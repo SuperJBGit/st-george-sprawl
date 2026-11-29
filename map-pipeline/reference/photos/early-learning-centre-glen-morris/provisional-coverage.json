@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Early Learning Centre (Glen Morris)",
+      "label": "North stair, lobby and silver bays",
+      "a": [
+        473.15,
+        763.87
+      ],
+      "b": [
+        477.95,
+        763.69
+      ],
+      "view": 1,
+      "note": "2026-11-26 · Krawczyk shows stair approach and rail pair, tall glass, roof lip and adjoining panels. Need a square entrance frame for the door subdivisions and stair recess."
+    },
+    {
+      "building": "Early Learning Centre (Glen Morris)",
+      "label": "North street pavilion and terrace",
+      "a": [
+        479,
+        761.85
+      ],
+      "b": [
+        487,
+        761.9
+      ],
+      "view": 0,
+      "note": "2026-11-26 · Arban shows low ribbons and raised terrace, but branches cross the guard and backing. A nearer street oblique would resolve the setback and transparency."
+    },
+    {
+      "building": "Early Learning Centre (Glen Morris)",
+      "label": "East parking edge",
+      "a": [
+        499.85,
+        765.3
+      ],
+      "b": [
+        500.35,
+        768.7
+      ],
+      "view": 2,
+      "note": "2026-11-26 · Arban shows a low awning over the side opening. Confirm the shallow return and narrower door and sidelight arrangement."
+    },
+    {
+      "building": "Early Learning Centre (Glen Morris)",
+      "label": "East stepped return",
+      "a": [
+        496.56,
+        777.8
+      ],
+      "b": [
+        496.42,
+        782.69
+      ],
+      "view": 3,
+      "note": "2026-11-26 · Stacked opaque panels and glazing corners are visible, with their sizes and depths approximate. Obtain a closer as-built oblique."
+    }
+  ]
+}

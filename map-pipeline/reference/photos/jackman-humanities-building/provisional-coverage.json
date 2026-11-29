@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George entrance and wings",
+      "a": [
+        682.41,
+        369.55
+      ],
+      "b": [
+        682.48,
+        375.1
+      ],
+      "view": 4,
+      "note": "Three estimated lower north-wing window stations. Seek a leaf-off photograph along St. George for their edges and sill levels."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George entrance and wings",
+      "a": [
+        682.25,
+        384.02
+      ],
+      "b": [
+        682.22,
+        389.59
+      ],
+      "view": 1,
+      "note": "Y4.29–5.95 m. Boyd door detail shows the entablature and four shafts. Match the capitals and transom against an unobstructed frontage; the recessed door plane is separate."
+    }
+  ]
+}

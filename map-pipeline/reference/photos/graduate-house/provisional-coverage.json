@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Graduate House",
+      "label": "Court glazed west wall and overlook",
+      "a": [
+        415.94,
+        778.65
+      ],
+      "b": [
+        415.95,
+        800.47
+      ],
+      "view": 4,
+      "note": "Arban TSA 14 shows the opaque base turning into the glazed upper wall. Stock brick and planter junction need a nearer reverse."
+    },
+    {
+      "building": "Graduate House",
+      "label": "East lane upper screen",
+      "a": [
+        448.3,
+        799
+      ],
+      "b": [
+        448.31,
+        818
+      ],
+      "view": 2,
+      "note": "U of T lane image shows the upper screen. Tree and neighbouring houses obscure the lower service floor. Seek public leaf-off views."
+    }
+  ]
+}

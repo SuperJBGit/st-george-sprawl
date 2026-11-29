@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Graduate House",
+      "label": "Court north connector",
+      "a": [
+        416.03,
+        778.93
+      ],
+      "b": [
+        434.7,
+        778.4
+      ],
+      "view": 4,
+      "note": "Arban TSA 14. Y1.39–10.32 only: three exposed upper stacks and roof; planter-hidden base and roof depth excluded."
+    }
+  ]
+}

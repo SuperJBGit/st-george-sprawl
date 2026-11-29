@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Innis College",
+      "label": "St. George east range",
+      "a": [
+        677.85,
+        604.09
+      ],
+      "b": [
+        678.5,
+        649.07
+      ],
+      "view": 1,
+      "note": "Grouped upper openings, corner glazing and exposed piers only. The approach and threshold need a separate match to the directions photo."
+    },
+    {
+      "building": "Innis College",
+      "label": "Sussex arcade and southeast return",
+      "a": [
+        678.5,
+        649.07
+      ],
+      "b": [
+        647.53,
+        649.46
+      ],
+      "view": 3,
+      "note": "Visible corner turn, soffit and deep pier returns. Construction conceals the thresholds."
+    }
+  ]
+}

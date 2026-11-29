@@ -1,0 +1,222 @@
+{
+  "building": "Flavelle House",
+  "walls": [
+    {
+      "id": "northeast-entrance-portico",
+      "wall": "Queen’s Park drive portico and wall behind, (1117.63,695.59) to (1127.38,700.89)",
+      "directions": [
+        "NE",
+        "E",
+        "N"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_005.jpg",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_004.jpg",
+        "https://commons.wikimedia.org/wiki/File:Faculty_of_Law,_University_of_Toronto.jpg",
+        "https://www.jackmanlaw.utoronto.ca/sites/default/files/styles/content_header_2560_1340_75/public/assets/image/2024/Flavelle-banner-0A1A5363.jpg?h=c2f7ca61&itok=A-T3ILif",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "The four pale Corinthian columns support the projecting brick pediment with a semicircular lunette. Build full steps/grade through the dentilled eaves and triangular head. In shade, preserve the centre doorway’s light stone surround, fan or carved surround above the lintel, white jambs, and differently sized lower openings and paired upper sashes. The roof and platform are separate depths. Recent owner and 2011 leaf-off corroborate the 2020 unobscured porch."
+    },
+    {
+      "id": "northeast-north-adjacent-bays",
+      "wall": "Stepped front towards the drive’s north lawn, (1117.63,695.59) via (1115.92,698.71), (1111.10,696.08), (1111.88,694.65), (1106.65,691.80) to (1103.52,692.01)",
+      "directions": [
+        "NE",
+        "E",
+        "N"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_003.jpg",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_004.jpg",
+        "https://commons.wikimedia.org/wiki/File:Faculty_of_Law,_University_of_Toronto.jpg",
+        "https://www.jackmanlaw.utoronto.ca/sites/default/files/styles/content_header_2560_1340_75/public/assets/image/2024/Flavelle-banner-0A1A5363.jpg?h=c2f7ca61&itok=A-T3ILif",
+        "https://www.flickr.com/photos/rfmcdonald/5840677001/",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Continue the red brick across the narrow wall and small projecting gabled stone-trimmed bay with tall arched multi-light glazing. Carry lower stone courses, visible sash, corner quoins, eaves and break in slate roof. Temporary scaffolding and shrubs in 2020 leave the last lower openings provisional. 2011 north neighbour reverse corroborates the gables and return heights."
+    },
+    {
+      "id": "southeast-arched-pavilion",
+      "wall": "Flat-roofed arched-window room and visible corner, (1133.47,713.08) to (1128.62,721.95) and short adjoining face toward (1126.29,709.17)",
+      "directions": [
+        "E",
+        "SE",
+        "S",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_006.jpg",
+        "https://www.jackmanlaw.utoronto.ca/sites/default/files/styles/square_1_1_600/public/assets/image/2024/Jackman_banner.jpg?h=1a639646&itok=-UpTABgg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/3facb37b-35c1-420d-a51d-d5aa3717f33a/scott-norsworthy-jackman-law-19.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/FlavelleHouse1.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Model the one-storey brick room below the gable, pale capping band, dent of brick below the dark parapet, thick stone arch rings and divided fanlights over multi-lite sashes. Both exposed faces turn clearly in Thomas1313’s reverse. Norsworthy’s room-side view corroborates the corner rhythm through the glazing. Keep modern glass behind it outside this house. Ground and visible corners through parapet are supported. The scaffold railing is temporary."
+    },
+    {
+      "id": "conservatory-to-portico-return",
+      "wall": "East short narrow wall, gabled shoulder and bay, (1127.38,700.89) via (1124.96,705.33), (1127.61,706.77), (1126.29,709.17) to (1133.47,713.08)",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_006.jpg",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_004.jpg",
+        "https://commons.wikimedia.org/wiki/File:Holwood_House,_March_1907.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/FlavelleHouse1.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Place the cream-finished upper oriel, brick piers, remnant lower light and roof between the porch and low arched room. Gabled brick rises behind with a small Palladian grouping and two lower sash openings partly hidden by the conservatory roof. Overlapping winter and 2020 frames support general reveal depths and wall rhythm. Fit exact oriel depth with a narrow angle."
+    },
+    {
+      "id": "north-return-roof-and-upper",
+      "wall": "North terminal and north/east flank from (1091.52,682.15) through (1092.34,679.35), (1099.13,679.36), (1103.51,682.17) to (1103.52,692.01)",
+      "directions": [
+        "N",
+        "NE",
+        "NW",
+        "E"
+      ],
+      "sources": [
+        "https://www.flickr.com/photos/rfmcdonald/5840677001/",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_003.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2020/pb/bgrd/backgroundfile-157079.pdf#page=55",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Orthophoto locks the rectangular north wing and roof intersection. The Music side reverse shows the upper gable brick, eave and a contrasting trim band, with the main portico farther left/down the approach. Vegetation and the modern neighbour screen the lowest north terminal. Use photographed gable and upper wall widths, and leave partly hidden sash locations provisional."
+    },
+    {
+      "id": "west-lawn-and-garden-portico",
+      "wall": "West exposed rear wall and covered porch, (1091.53,682.16) to (1091.53,696.50) via west projection (1085.09,696.49) to (1085.10,708.44)",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Behind_Faculty_of_Law,_U_of_T.JPG",
+        "https://commons.wikimedia.org/wiki/File:FacultyofLaw.JPG",
+        "https://www.toronto.ca/legdocs/mmis/2020/pb/bgrd/backgroundfile-157079.pdf#page=55",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Replicate the second, smaller garden-facing pediment and columns over the brick wall, separate from the wide east entrance. The older leaf-off frame sees cream dentils, lunette and narrow sash rhythm to left, with dormers and brick chimneys above. City photo 42 corroborates the west side before completion of its 2020 scaffold work. Former Law extension to camera-right is superseded by present Jackman/Forum geometry. Verify stair, plinth and door grade against a current west photo."
+    },
+    {
+      "id": "south-transition-to-forum",
+      "wall": "Exposed house pieces above and alongside the 2016 Forum, west seam (1085.10,708.44) to (1103.63,708.51) and slant to (1118.79,717.04)/(1128.62,721.95)",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg",
+        "https://www.jackmanlaw.utoronto.ca/sites/default/files/styles/square_1_1_600/public/assets/image/2024/Jackman_banner.jpg?h=1a639646&itok=-UpTABgg",
+        "https://images.adsttc.com/media/images/5832/5f34/e58e/cef8/7b00/0404/large_jpg/E2.jpg?1479696172",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Norsworthy’s 2023 view shows the surviving red-brick east gable edge, low arched window and the visible junction to narrow clear modern glazing above the entry flight. Use the plan and overhead to stop masonry at the actual attachment. The south slope above the modern roof carries visible slate, dormers and chimney heads. Keep the underlying common wall inside the building."
+    },
+    {
+      "id": "site-and-neighbour-junctions",
+      "wall": "Gate approach, north law/music lawn and neighbour boundaries",
+      "directions": [
+        "NE",
+        "E",
+        "N",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_001.jpg",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_008.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2020/pb/bgrd/backgroundfile-157079.pdf#page=55",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Register entrance axis against path 2082 and set rear approach from path 58. Thomas1313 gate frames show red-brick piers, pale stone cap/base and iron work on the Queen’s Park approach. Iron gate capture is site context. Edward Johnson and Falconer are separate to the north. West lawn slopes into Philosopher’s Walk, and modern Jackman and the separate Bora Laskin Library sit to the south/west."
+    },
+    {
+      "id": "roof-circuit",
+      "wall": "Irregular pitched wings, roof returns, chimneys and dormers above both porticoes and the south seam",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:2020-09-09_Holwood_House_(Toronto)_005.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/FlavelleHouse1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Behind_Faculty_of_Law,_U_of_T.JPG",
+        "https://www.toronto.ca/legdocs/mmis/2020/pb/bgrd/backgroundfile-157079.pdf#page=55",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg"
+      ],
+      "detail": "2025 ortho traces the north crossing gables and hip/valley breaks through the two porticoes. Ground photos establish small domed green dormer caps, brick stacks and contrasting dark slate. Use the modern south connection edge and unmodified historic mass in the old winter shots. Exact hidden valley and chimney heights are estimates."
+    },
+    {
+      "id": "north-terminal-plinth-gap",
+      "wall": "North terminal low bays between (1092,679) and (1105,692)",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "Existing northerly views lose lower returns to plaza furniture, the corner and scaffolding/vegetation. Ortho supplies location and overall silhouette only.",
+      "searches": [
+        "McDonald 2011 Edward Johnson reverse",
+        "2020 Toronto heritage report figure 42",
+        "2020 Thomas1313 entrance series",
+        "late fall, winter snow, archive Holwood, ROM and music approaches",
+        "2025 City overhead"
+      ],
+      "fieldShot": "Stand on the public path beside the Edward Johnson lawn near (1097,676), face south for the whole terminal and both visible brick returns. Then from (1110,679) face southwest beneath foliage for the lower bays and service recess."
+    },
+    {
+      "id": "west-plinth-and-south-contact-gap",
+      "wall": "West garden portico base and low southwest contact, X1085–1104 at Z696–709",
+      "directions": [
+        "W",
+        "SW",
+        "NW",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Older leaf-off views show the silhouette and some windows. The 2020 figure has scaffolding and the grade-to-door view predates the new Forum. Depth of steps, foundation, sill shapes and the current low accessible route remain open.",
+      "searches": [
+        "City 2020 Edward Johnson grounds photo, figure 42",
+        "Behind Faculty leaf-off and pre-2016 version",
+        "Norsworthy 2023 Jackman reverse and 2016 architect terrace",
+        "Philosopher’s Walk early spring and winter searches"
+      ],
+      "fieldShot": "From the top of the public Philosopher’s Walk stair on path 58 near (1078,701), face east to show grade and full garden porch. A second photo from (1083,694) looking southeast should show left bays and right contact without the hedge."
+    },
+    {
+      "id": "concealed-south-joint",
+      "wall": "Concealed façade behind the Forum join, X1104–1129 / Z708–722 under the exposed roof",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "The completed low Forum interrupts the external wall. Street pictures and the north/east architect elevations show the exposed line and separate interior structure. Covered wall faces are unseen.",
+      "searches": [
+        "2016 as-built gallery and architectural site plan",
+        "2023 Norsworthy outer and inner photographs",
+        "2025 City orthophoto"
+      ],
+      "fieldShot": "The common wall behind the enclosed Forum has no public exterior sight line. The accessible east exterior lip at about (1134,724), facing NW, can verify only the visible conservatory-to-entry seam."
+    }
+  ]
+}
+

@@ -1,0 +1,200 @@
+{
+  "facades": [
+    {
+      "building": "University College",
+      "label": "Laidlaw east museum portal",
+      "a": [
+        906.3,
+        964.57
+      ],
+      "b": [
+        906.3,
+        960.91
+      ],
+      "note": "Y 0.3-4.65 m, door leaves and arch profile.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw north near paired groups",
+      "a": [
+        905.02,
+        958.807
+      ],
+      "b": [
+        901.49,
+        958.825
+      ],
+      "note": "Y 1.55-4.71 m, paired ground-level heads above the foot.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw north upper arches",
+      "a": [
+        897.42,
+        958.846
+      ],
+      "b": [
+        872.41,
+        958.974
+      ],
+      "note": "Y 7.84-11.56 m, first seven upper openings. Cars affect lower rows.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen east wall",
+      "a": [
+        819.684,
+        953.59
+      ],
+      "b": [
+        819.619,
+        957.959
+      ],
+      "note": "Y 3.18-4.17 m, four heads from the eave corner toward the joining wing.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen north wall",
+      "a": [
+        816.86,
+        952.485
+      ],
+      "b": [
+        816.15,
+        952.481
+      ],
+      "note": "Y 3.20-4.13 m. First north arch behind the game trunk excluded.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen north wall",
+      "a": [
+        811.92,
+        952.459
+      ],
+      "b": [
+        810.0,
+        952.449
+      ],
+      "note": "Y 3.55-4.48 m. First north arch behind the game trunk excluded.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Joining wing, two upper lights",
+      "a": [
+        821.53,
+        959.2
+      ],
+      "b": [
+        824.26,
+        959.2
+      ],
+      "note": "Y 4.92-6.54 m. Left edge clips the western photograph panel.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Croft south drum group",
+      "a": [
+        816.566,
+        1055.28
+      ],
+      "b": [
+        813.777,
+        1054.982
+      ],
+      "note": "Y 4.54-6.97 m, central three lights. The gable sits above this group at Y 8.63-12.57 m.",
+      "view": 10
+    },
+    {
+      "building": "University College",
+      "label": "Croft southwest drum group",
+      "a": [
+        809.927,
+        1052.475
+      ],
+      "b": [
+        808.534,
+        1050.062
+      ],
+      "note": "Y 4.54-6.97 m, three clear lights. Ends are points on the drum.",
+      "view": 16
+    },
+    {
+      "building": "University College",
+      "label": "Chemistry arcade beside Croft",
+      "a": [
+        826.0,
+        1047.319
+      ],
+      "b": [
+        829.84,
+        1047.357
+      ],
+      "note": "Y 0.96-3.27 m, visible colonnette row and raised sill. Upper roof and far entrance provisional.",
+      "view": 10
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw court arches",
+      "a": [
+        866.039,
+        981.057
+      ],
+      "b": [
+        882.319,
+        980.928
+      ],
+      "note": "Y 1.05-4.83 m, five central arch bays and their visible piers. Tree crosses adjacent bay.",
+      "view": 12
+    },
+    {
+      "building": "University College",
+      "label": "Rear stair pavilion oculus",
+      "a": [
+        877.71,
+        1021.61
+      ],
+      "b": [
+        879.79,
+        1021.59
+      ],
+      "note": "Y 10.21-12.29 m. Circular opening and rim only.",
+      "view": 17
+    },
+    {
+      "building": "University College",
+      "label": "Lift, north base and copper",
+      "a": [
+        871.3,
+        1021.09
+      ],
+      "b": [
+        873.55,
+        1021.09
+      ],
+      "note": "Y 1.68-3.40 m for three base lights and Y 4.25-10.6 m for the north cladding.",
+      "view": 17
+    },
+    {
+      "building": "University College",
+      "label": "Lift, west return upper cladding",
+      "a": [
+        871.17,
+        1021.14
+      ],
+      "b": [
+        871.17,
+        1022.25
+      ],
+      "note": "Y 4.35-8.0 m, exposed return. Glazed link and crown remain provisional.",
+      "view": 17
+    }
+  ]
+}

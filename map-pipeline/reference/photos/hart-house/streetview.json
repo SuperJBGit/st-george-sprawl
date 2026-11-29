@@ -1,0 +1,102 @@
+[
+ {
+  "file": "st_2024-08_h73_p22_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6638153,-79.3953447,109a,75y,73h,112t/data=!3m7!1e1!3m5!1sXyLGiVLxTH09U25LgFHNqA!2e0",
+  "pano_lat": 43.6638153,
+  "pano_lon": -79.3953447,
+  "heading": 73.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (seen: Hart House W facade 49.3 m edge, front-on 19 deg, 17 m)",
+  "occlusion": "big horse-chestnut tree and ivy hide about 60% of the frame, incl. the central bay; info card hides the top left",
+  "usable": false,
+  "notes": "Aug 2024, leaf-on. Superseded by the Apr 2014 winter capture at the same spot. Visible: ivy-covered grey rubble stone wall, limestone-framed mullioned windows with leaded panes, an arched doorway with red doors at left."
+ },
+ {
+  "file": "st_2014-04_h73_p22_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6638017,-79.3953192,109a,75y,73h,112t/data=!3m8!1e1!3m6!1s1TlxbLsLDARaOfa1i3BUHg!2e0!5s20140401T000000",
+  "pano_lat": 43.6638017,
+  "pano_lon": -79.3953192,
+  "heading": 73.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2014-04",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (same pano spot; seen at 73 deg heading)",
+  "occlusion": "winter, leafless: bare tree in front, lamp post at left; dates strip covers the bottom ~20%; frame cuts the top of the gable and is too close to see the whole W end",
+  "usable": true,
+  "notes": "winter, leafless (Apr 2014, panoid 1TlxbLsLDARaOfa1i3BUHg; other dates at this spot Aug 2024, Sep 2014, Aug 2011, Jul 2009). Hart House W end: dark grey rubble stone with limestone dressings; three storeys of mullioned windows (2-4 lights, leaded) with label mouldings, a two-storey projecting oriel/bay at right with its own crenellated parapet, pointed-arch (Tudor) openings at ground floor, stepped crenellated parapets on the gables."
+ },
+ {
+  "file": "st_2026-04_h344_p22_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6636535,-79.3933827,110a,75y,344h,112t/data=!3m7!1e1!3m5!1spGa5uBa4zQCu5rKF8CCe2w!2e0",
+  "pano_lat": 43.6636535,
+  "pano_lon": -79.3933827,
+  "heading": 344.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2026-04",
+  "facades_visible": [],
+  "frame_share": "Hart House not in frame (Queen's Park Cres W street view)",
+  "occlusion": "-",
+  "usable": false,
+  "notes": "Apr 2026; snapped to the road; frame shows the street and Soldiers... no Hart House. Hart House S side has no pano (pedestrian)."
+ },
+ {
+  "file": "st_2024-08_h163_p22_2.jpg",
+  "final_url": "https://www.google.com/maps/@43.6642303,-79.39449,109a,75y,163h,112t/data=!3m7!1e1!3m5!1sJpn93B92Z8KmvTq5mNR3Cw!2e0",
+  "pano_lat": 43.6642303,
+  "pano_lon": -79.39449,
+  "heading": 163.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "100% N facade (29.9 m edge, 4 m away): pure wall texture, building top/edges not in frame",
+  "occlusion": "extreme close-up in a narrow gap between buttress/tower walls; no trees",
+  "usable": true,
+  "notes": "Aug 2024. Material close-up only: coursed rough-faced (rock-faced) ashlar in dark grey/charcoal with lighter grey and some buff stones; irregular course heights about 15-30 cm; moss at the right buttress; deep-set mullioned windows (stone sills) at bottom edge. No bay count possible."
+ },
+ {
+  "file": "st_2026-08_h247_p22_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6641054,-79.3935472,110a,75y,247h,112t/data=!3m7!1e1!3m5!1s_eDIepgnF4GmHUplw7glIw!2e0",
+  "pano_lat": 43.6641054,
+  "pano_lon": -79.3935472,
+  "heading": 247.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2026-08",
+  "facades_visible": [
+   "E"
+  ],
+  "frame_share": "E facade 38%+30%+26% of frame (three E wall stretches, 24-27 m)",
+  "occlusion": "construction hoarding with printed groundhog art covers the lowest ~2 m; no tree cover; info card covers only sky",
+  "usable": true,
+  "notes": "Aug 2026 (newest; no winter date checked since no foliage). Hart House E end (Great Hall's E gable): buff-grey rough ashlar; main gable wall about 3 storeys high with a crenellated parapet and corner turret/pinnacle at left and a tall square chimney stack at right; six pointed-arch (Gothic) windows with tracery in a row at the upper level (2-light each, plus a larger 7th at right), a lower stepped porch block with pointed-arch doorway at left and right, stepped buttress faces, small blue-glazed windows at right lower."
+ },
+ {
+  "file": "st_2024-08_h164_p22_3.jpg",
+  "final_url": "https://www.google.com/maps/@43.6641479,-79.3948499,109a,75y,164h,112t/data=!3m7!1e1!3m5!1sonF5K2t4Z3A9mqA0EWl_SA!2e0",
+  "pano_lat": 43.6641479,
+  "pano_lon": -79.3948499,
+  "heading": 164.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "N facade wall at 3-4 m; one window only",
+  "occlusion": "extreme close-up, building outline not visible; no trees",
+  "usable": true,
+  "notes": "Aug 2024. Detail only: a large steel-framed window (black metal casement/transom grid, about 4 x 3 panes, with an opening hopper sash) set in a limestone surround with a projecting sloped stone sill, in rock-faced dark grey ashlar with moss on the right buttress; copper-green flashing at the bottom edge. Not usable for overall form."
+ }
+]

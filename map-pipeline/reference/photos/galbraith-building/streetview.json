@@ -1,0 +1,70 @@
+[
+ {
+  "file": "st_2026-08_h73_p32_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6597556,-79.3966486,107a,75y,73h,122t/data=!3m7!1e1!3m5!1s3YjbNpY4ryluMAA7wOCz0Q!2e0",
+  "pano_lat": 43.6597556,
+  "pano_lon": -79.3966486,
+  "heading": 73.0,
+  "pitch": 32.0,
+  "fov": 75.0,
+  "date": "2026-08",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (walk_tools seen: W facade 59.5 m edge, front-on 19 deg, 24 m)",
+  "occlusion": "big maple and signal pole cover the left half and the base; summer leaf-on",
+  "usable": true,
+  "notes": "Aug 2026 panoid 3YjbNpY4ryluMAA7wOCz0Q, pitch +32. Winter version exists (st_2014-04). Only the upper storeys are readable between tree crowns."
+ },
+ {
+  "file": "st_2014-04_h74_p17_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6597503,-79.3966878,107a,75y,74.34h,107.09t/data=!3m8!1e1!3m6!1s7DKiSIW0rIfaRUBK19HhGA!2e0!5s20140401T000000",
+  "pano_lat": 43.6597503,
+  "pano_lon": -79.3966878,
+  "heading": 74.34,
+  "pitch": 17.09,
+  "fov": 75.0,
+  "date": "2014-04",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (same viewpoint; seen check at 73 deg heading)",
+  "occlusion": "winter, leafless: bare trees; signal pole in front; dates strip covers the bottom ~15% of frame",
+  "usable": true,
+  "notes": "winter, leafless (Apr 2014, panoid 7DKiSIW0rIfaRUBK19HhGA) chosen via See more dates (dates seen: Aug 2026, Aug 2025, Jul 2024, Jun 2019, Jul 2018, Aug 2017, Sep 2014, Apr 2014, Oct 2011, Jul 2009; only Apr 2014 is leafless). Best W-face view."
+ },
+ {
+  "file": "st_2025-08_h342_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6594372,-79.3957294,106a,75y,342h,115t/data=!3m7!1e1!3m5!1sztGv4laIbDCWccSolAkz9g!2e0",
+  "pano_lat": 43.6594372,
+  "pano_lon": -79.3957294,
+  "heading": 342.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2025-08",
+  "facades_visible": [
+   "S"
+  ],
+  "frame_share": "29% S face (walk_tools seen: S facade of Galbraith 71.9 m edge, 30 m away; Cumberland House 30% in foreground, Engineering Annex 22%)",
+  "occlusion": "Cumberland House's brick porch/column fills the left third, a van and the annex wall the lower right; view is down a narrow lane; leaf-on tree at top",
+  "usable": true,
+  "notes": "Aug 2025 (only date offered here). Visible: S face upper 6 storeys of buff brick with 4 columns of tall narrow windows grouped in pairs separated by wide piers; ground floor recessed band of windows; a glass curtain-wall stair tower at the right edge. Winter pano not checked (no clear line anyway)."
+ },
+ {
+  "file": "st_2020-10_h164_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6603458,-79.3960036,108a,75y,164h,115t/data=!3m7!1e1!3m5!1snl9OB-KKCICOoOh98KCoWA!2e0",
+  "pano_lat": 43.6603458,
+  "pano_lon": -79.3960036,
+  "heading": 164.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2020-10",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "see seen-check; very close pano in the lane (Galbraith Rd), pitch +25, only the 5th-7th storeys fully visible",
+  "occlusion": "no trees; camera close to the wall so the ground floor and the top are cut off; info card covers upper left",
+  "usable": true,
+  "notes": "Oct 2020 (newest offered; 'See more dates' not opened). Close-up of N face: buff-brown brick wall with vertical cream precast/stone pilasters at regular spacing (about 2.3 m apart by eye), tall paired windows between pilasters with white/silver horizontal mullion and a darker spandrel panel per floor, some with A/C units; brick panel colour varies (darker brown vs buff) between pilasters; bottom shows a ground-floor band with deeper recess."
+ }
+]

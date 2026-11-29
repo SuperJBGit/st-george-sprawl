@@ -1,0 +1,74 @@
+{
+  "facades": [
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George south brick field",
+      "a": [
+        686.1,
+        1220.41
+      ],
+      "b": [
+        686.1,
+        1212.89
+      ],
+      "view": 0,
+      "note": "Grade to coping approximately 12.3 m. Broad blank field and two low sashes; trees cover part of the toe."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George entrance projection",
+      "a": [
+        686.59249,
+        1211.09
+      ],
+      "b": [
+        686.59619,
+        1208.64
+      ],
+      "view": 0,
+      "note": "Threshold to about 11.1 m. Main recessed door and pale tall frame; reveal depth estimated."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George north sash bank",
+      "a": [
+        685.56033,
+        1205.81
+      ],
+      "b": [
+        685.57731,
+        1190.51001
+      ],
+      "view": 0,
+      "note": "Approx. 0.48–11.2 m. Tall repeated lights, middle panels and low sash; northern terminal bays screened."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin stair light",
+      "a": [
+        649.27999,
+        1221.60333
+      ],
+      "b": [
+        652.13996,
+        1221.61657
+      ],
+      "view": 2,
+      "note": "Approx. 0.4–9.4 m. Tall stair light, opaque base and three upper vents."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin canopy and door",
+      "a": [
+        652.96,
+        1222.61
+      ],
+      "b": [
+        656.41,
+        1222.61
+      ],
+      "view": 2,
+      "note": "Visible public double door, canopy edge and two posts, Y 0.1–3.15 m. Hedge screens the paving."
+    }
+  ]
+}

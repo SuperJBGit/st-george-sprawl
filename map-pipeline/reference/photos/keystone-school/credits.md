@@ -1,0 +1,12 @@
+# Keystone School exterior sources
+
+The current school lists 186 St George Street. The leasing brochure identifies the building as the 1889 James O. Buchanan House. [School contact and address](https://keystoneschools.ca/contact-us)
+
+| Camera | Source and date | Exterior evidence |
+| --- | --- | --- |
+| v0 | Metropolitan Commercial Realty Inc., 186 St George Street leasing brochure, PDF URL in November 2022 directory, file marked FEB 23. Photographer and exposure date uncredited. Full embedded cover photograph 1280 × 960, reviewed uncropped at 1080 × 810. [Cover and plans](https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1) | St George entrance, columned porch, raised threshold, protective hood, upper front sash and pale trim. The main-floor outline on physical page 5 fixes the angled porch return. The spruce obscures the northern end. |
+| v1 | Keystone School gallery on Our Kids, published image path October 2024, exact exposure date and photographer unknown. Full 1000 × 563 image. [Aerial](https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg) · [Listing](https://www.ourkids.net/school/keystone-international-schools/1139) | Northeast oblique looking southwest. Both north cross-gables, stepped roof of the west wing, chimney, sash groups and exposed iron stair. Lower east face screened by evergreen. |
+| v2 | Delta Upsilon Toronto chapter, winter house exterior. Date and photographer uncredited. Full 3000 × 2250 photograph, reviewed uncropped at 960 × 720 with a temporary enlarged edge detail. [Winter photograph](https://dutoronto.org/images/snow.webp) · [Chapter house](https://dutoronto.org/house) | The far right beyond 182 shows a canted upper sash, projecting panelled skirt and low sloping hood on the red house at 186. A tree covers most of that red wall. The pale house in the centre belongs to Delta Upsilon. |
+| Cross-check | Delta Upsilon Toronto chapter, snow-free front. [Colour photograph](https://dutoronto.org/images/H1.webp) | The right edge contains only a sliver of red brick. It adds no separately measurable wall. |
+
+No redistribution licence was identified for these photographs. They are linked and were inspected for geometry. The saved comparison images contain original game renders. Brick, fish-scale gable texture, sash, ironwork and lettering use original materials and geometry.

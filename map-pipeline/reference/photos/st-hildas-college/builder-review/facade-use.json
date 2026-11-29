@@ -1,0 +1,82 @@
+{
+  "walls": [
+    {
+      "id": "east-original-principal",
+      "status": "built",
+      "label": "Devonshire original entrance range",
+      "views": [
+        "v0",
+        "v2",
+        "v8",
+        "v9"
+      ],
+      "note": "Both four-bay flanks and projecting entrance, ground to the curved gable; basement treatments behind shrubs are generalized."
+    },
+    {
+      "id": "east-original-returns",
+      "status": "built",
+      "label": "Original east pavilions and quoins",
+      "views": [
+        "v1",
+        "v3",
+        "v10",
+        "v11"
+      ],
+      "note": "Three arched lights on each projecting pavilion, upper sash, quoins and water table; the north side door position and the later joins are approximate."
+    },
+    {
+      "id": "east-kirkwood-north-wing",
+      "status": "provisional",
+      "label": "Kirkwood east meadow frontage",
+      "views": [
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "note": "Z598.06 to 627.69, including the shallow bay around Z602. Basement through dormers. Snow and aerial fix the wing; the tight ACO photo may show the opposite addition."
+    },
+    {
+      "id": "east-rowlinson-south-wing",
+      "status": "provisional",
+      "label": "Rowlinson east frontage",
+      "views": [
+        "v6",
+        "v7"
+      ],
+      "note": "Z686.82 to 711.52, outer wall, eave and northward shoulder. Six divided bays are an interpolation. The distant oblique mainly resolves the junction; the aerial supplies the roof break."
+    },
+    {
+      "id": "north-kirkwood-terminal",
+      "status": "gap",
+      "fieldShot": "From path 106 near (799,587.4), face southwest for the entire north cap, grade openings and roof. Follow the available campus path near (791.5,594) and look west/southwest at the north stair or end jamb, then turn south along the east wing.",
+      "note": "Northern controls from (773.22,598.09) to (786.29,598.06), then shorter face offset south to z601.98 and z605.14. The tour aerial clips this wall and the snow oblique screens its far end. The neighbour is Innis Residence across the northwest lane, with separate red brick."
+    },
+    {
+      "id": "west-kirkwood-lane",
+      "status": "gap",
+      "fieldShot": "From the public or permitted west campus lane 292 near (765.7,615), face east for (773.2,598)–(773.4,640.6). Shift south to (765.6,637) and face northeast for stair junction and plinth. Use Devonshire north approach if the west lane is gated.",
+      "note": "City 742 west x≈773.2–773.4, z≈598.1–640.6. Innis and Rotman screens block street reverse. Aerial at library tour faces the east elevation, not opposite flank. West-facing openings and current grade on this run are unseen."
+    },
+    {
+      "id": "west-original-yards-roof",
+      "status": "provisional",
+      "label": "Original south arm upper garden return",
+      "views": [
+        "v6"
+      ],
+      "note": "X770.15 to 788.67 near Z670.25, upper wall above 7.3 m and the garden-facing dormers. Rear grade, openings below that level and the precise repeat count need a field view."
+    },
+    {
+      "id": "west-backyard-and-courts-gap",
+      "status": "gap",
+      "fieldShot": "From the west lane near (765.6,649.7), face east into the St. Hilda’s backyard for service door, first-floor sash and canopy. If permitted on the garden path, move to (779,666), take NNE and SSE views to both inward court walls. From (766.6,684) face northeast into the west arm’s return.",
+      "note": "Two local west-facing recesses around x≈773–790 across z≈641–672, and the longer projecting rear wing x≈770/z670–685. Photographed aerial is shaded/overlaid; current garden and service openings have no grade-level wall photo. 1940 plans predate later roof and path changes."
+    },
+    {
+      "id": "south-massey-end-and-west-rowlinson",
+      "status": "gap",
+      "fieldShot": "From path 224 near (799.5,710.5) move safely to the south side of its junction, then face north. From the same path at (782.8,709.3), face northeast at the south cap and west flank. If too close for roof/grade, take the public east sidewalk at (819.9,717.5) facing northwest.",
+      "note": "City south cap (789.26,711.55)–(804.09,711.52), roughly 14.8 m, and west line x≈789.2, z686.4–711.6. Aerial and winter primary façade photos resolve some east-side roof and z-axis extension; the low outer south and west faces at grade remain unseen. The slightly separated Massey College is across path 224."
+    }
+  ]
+}

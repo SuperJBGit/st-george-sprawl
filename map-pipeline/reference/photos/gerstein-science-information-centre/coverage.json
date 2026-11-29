@@ -1,0 +1,74 @@
+{
+  "facades": [
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Samuel addition · entrance block",
+      "a": [
+        974.75586,
+        1113.89
+      ],
+      "b": [
+        975.01917,
+        1126.58
+      ],
+      "note": "Glass doors, surround, parapet and stair. The northern overlap with the lower reading-room wing is excluded. People obscure parts of the two end leaves.",
+      "view": 0
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Samuel addition · reading-room lights north of entrance",
+      "a": [
+        974.88749,
+        1102.8
+      ],
+      "b": [
+        974.69856,
+        1112.01
+      ],
+      "note": "Three upper sash bays, approximately y=3.5–8.1 m. Excludes the cropped fourth bay and hedge-screened lower wall.",
+      "view": 0
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Historic library · tower doorway",
+      "a": [
+        975.98,
+        1147.77
+      ],
+      "b": [
+        975.87,
+        1153.5
+      ],
+      "note": "Upper paired arches and roof spring across the tower. The render’s tree screens the porch gable and much of the lower west face; doorway only partly visible.",
+      "view": 1
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Historic library · north tower return above trees",
+      "a": [
+        981.71,
+        1147.9
+      ],
+      "b": [
+        975.98,
+        1147.77
+      ],
+      "note": "Upper arcades and eave only, approximately y=13.4–20.1 m. The foot of this return is obscured.",
+      "view": 1
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Recessed link · west upper lights south of entrance",
+      "a": [
+        982.09,
+        1129.04
+      ],
+      "b": [
+        981.96,
+        1135.43
+      ],
+      "view": 0,
+      "note": "West-facing upper glazing, horizontal divisions and parapet only, y 4.32–8.69 m. The foreground entrance clips one end. The short perpendicular return and lower level remain open."
+    }
+  ]
+}

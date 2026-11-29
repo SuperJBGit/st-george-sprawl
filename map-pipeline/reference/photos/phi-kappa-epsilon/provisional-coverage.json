@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        713.425,
+        97.22
+      ],
+      "b": [
+        713.43,
+        97.6
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Hitchcock shows an oval plaque directly under 163. Check its present finish and wording from a frontal sidewalk detail."
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        725.5,
+        86.9
+      ],
+      "b": [
+        727.23,
+        86.92
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 The projecting north service canopy is visible. A clear driveway oblique is needed for its supports, soffit, jamb and threshold."
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        727.81,
+        86.92
+      ],
+      "b": [
+        735.56,
+        86.98
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Only strips of the north wall and low apertures show between trees and vehicles. Obtain a second angle for count and sill heights."
+    }
+  ]
+}

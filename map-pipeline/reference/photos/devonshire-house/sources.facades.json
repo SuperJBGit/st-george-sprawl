@@ -1,0 +1,152 @@
+{
+  "building": "Devonshire House",
+  "walls": [
+    {
+      "id": "south-house-hoskin",
+      "wall": "South House Hoskin elevation and eastern shoulder, (838.01,797.14) to (888.34,797.86)",
+      "directions": [
+        "S",
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre2.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq1.jpg"
+      ],
+      "detail": "Undated leaf-off street original registers the ground-to-eave red-brick wall and its roof rhythm. Repeated sashes, chimney, plinth and short east corner are visible. Tree/trunk and fence masks interrupt grade."
+    },
+    {
+      "id": "south-house-lantern",
+      "wall": "South House west terminal and the modern lantern around (837.85,786.32) to (838.01,797.14)",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://thomaspaynearc.com/wp-content/uploads/Munk-1-Cropped.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre2.jpg"
+      ],
+      "detail": "The architect and leaf-off street frames give the full projecting glass grid, tall fins, adjacent entrance/hood and the abutment to old brick. Soldiers’ Tower in the dusk background is a separate building."
+    },
+    {
+      "id": "east-house-garden",
+      "wall": "East House and Graham Library garden-facing west elevation, approximately (878.80,730.18) to (879.94,784.67)",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre1.jpg",
+        "https://thomaspaynearc.com/wp-content/uploads/Munk-2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/34/Munkcentre.jpg",
+        "https://live.staticflickr.com/65535/52202014653_6615c0b15d_b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/2Tu1W3X00W.jpg"
+      ],
+      "detail": "Overlap the 2008 snow and later photos for the current lower connected stretch, arched lobby and tall timber mullions. The upper three gables and masonry in the c.1909 source corroborate retained fabric. The archive omits the modern junctions."
+    },
+    {
+      "id": "north-house-court",
+      "wall": "North House south-facing garden wall and library junction, (844.82,731.07) to (878.80,730.18)",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre3.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/81/JohnW.GrahamLibrary%2CTrinityCollege1.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/f/ff/JohnW_GrahamLibrary%2CTrinityCollege2.jpg"
+      ],
+      "detail": "Overlapping leaf-off photos locate the first visible lower arch, glazed joint, brick upper sash and gable. Local west end grade and deeper returns are screened by the trees."
+    },
+    {
+      "id": "south-house-court",
+      "wall": "South House north-facing garden return, (837.85,786.32) to (879.94,784.67)",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://munkschool.utoronto.ca/sites/default/files/styles/landscape_3_2_600/public/assets/media/images/2022-04/Devonshire-exterior-w-reflecting-pool-3500x2333.jpg.jpg?itok=hpAUltDH",
+        "https://thomaspaynearc.com/wp-content/uploads/Munk-1-Cropped.jpg"
+      ],
+      "detail": "The 2022-hosted dusk frame supports the low window strip, narrow fins and form at the East House joint. The architect's lantern photo confirms the western end mass. The adjacent hedge and tree block a continuous opening count."
+    },
+    {
+      "id": "south-house-court-hidden",
+      "wall": "Unresolved deeper South House north-facing wall and cloister threshold",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "No current leaf-off frontal resolves the north-facing South House wall at the hidden sections, especially the lower openings.",
+      "searches": [
+        "https://munkschool.utoronto.ca/sites/default/files/styles/landscape_3_2_600/public/assets/media/images/2022-04/Devonshire-exterior-w-reflecting-pool-3500x2333.jpg.jpg?itok=hpAUltDH",
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre3.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/2Tu1W3X00W.jpg",
+        "https://www.trinity.utoronto.ca/about-trinity-college/policies/accessibility/accessibility-architectural-physical/"
+      ],
+      "fieldShot": "When Bosanquet Garden is open, stand near (851,746) and aim southeast, including the junction and grade."
+    },
+    {
+      "id": "north-house-outer-upper",
+      "wall": "North House outer upper wall and roof, (837.11,718.60) to (887.52,717.96)",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq3.jpg"
+      ],
+      "detail": "September 2019 official aerial gives roof, gables, brick upper wall and some near sash. White Larkin volume in the foreground is separate. Exact lower bays and NW terminal remain field gaps."
+    },
+    {
+      "id": "north-house-outer-low",
+      "wall": "North House north plinth, public-facing NW short west terminal, City 747",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Trees and the Larkin volume mask most ground openings and the full short terminal. Baked height and plan establish mass only.",
+      "searches": [
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq3.jpg",
+        "https://www.trinity.utoronto.ca/campus-map/",
+        "https://dai.mun.ca/pdfs/cbu/Bulletin49.pdf#page=47"
+      ],
+      "fieldShot": "Stand on the public Larkin-side path near (884.4,696.6), face southwest at the grade, then from Devonshire Place near (831.5,720) look east at the terminal."
+    },
+    {
+      "id": "east-house-outer-upper",
+      "wall": "East House wall opposite Trinity, with north and southeast shoulder projections",
+      "directions": [
+        "E",
+        "S",
+        "N"
+      ],
+      "sources": [
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq1.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq3.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MunkCentre2.jpg"
+      ],
+      "detail": "2019 reverse stills place the East House roof, end mass and modern seam. The leaf-off Hoskin frame supports its southeast corner. The pale Trinity complex and chapel on the far side of the drive are separate."
+    },
+    {
+      "id": "east-house-outer-low",
+      "wall": "Graham Library east access and lower east wall between the cloisters near X 892",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "The campus map locates the ramp and doors, but the aerial photos do not resolve the ground-level construction anywhere along the deep east drive.",
+      "searches": [
+        "https://www.trinity.utoronto.ca/campus-map/",
+        "https://www.trinity.utoronto.ca/about-trinity-college/policies/accessibility/accessibility-architectural-physical/",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq1.jpg",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "map-pipeline/reference/photos/trinity-college/sources.md"
+      ],
+      "fieldShot": "From the public drive about (899.6,756.3), look west at the ramp and entrance, then cover the low wall from (899.4,732.2) southwest and (899.8,788.7) northwest."
+    }
+  ]
+}

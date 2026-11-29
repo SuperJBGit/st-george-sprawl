@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Innis Residence",
+      "label": "St. George · portal and curved stacked bay",
+      "a": [
+        716.29,
+        611.98
+      ],
+      "b": [
+        716.48,
+        617.64
+      ],
+      "view": 2,
+      "note": "ACO entrance view and the May 2002 front view establish the arch and curved bay. Door-head height, glazed strip and soffit depth are approximate. Refit against the springing line and a clear threshold view."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "St. George · stepped north block",
+      "a": [
+        720.68,
+        583.61
+      ],
+      "b": [
+        716.43,
+        612.98
+      ],
+      "view": 3,
+      "note": "The ACO northern oblique shows a stepped podium. The projected end bays read too flat at the lower storeys. Compare their undersides and corner glazing at pedestrian height."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "St. George · stepped south block",
+      "a": [
+        716.48,
+        616.69
+      ],
+      "b": [
+        716.15,
+        642.08
+      ],
+      "view": 1,
+      "note": "The ACO southern oblique establishes the stepped street massing. The heights and lower projections vary between bays. Register each exposed end against the adjoining window stack."
+    }
+  ]
+}

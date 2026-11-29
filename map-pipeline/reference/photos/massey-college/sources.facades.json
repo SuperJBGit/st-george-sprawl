@@ -1,0 +1,268 @@
+{
+  "building": "Massey College",
+  "walls": [
+    {
+      "id": "south-hoskin-hall",
+      "wall": "Hoskin outer south wing, SW brick corner to Master's Court screen and Devonshire turn",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Massey_College%2C_University_of_Toronto.jpg/500px-Massey_College%2C_University_of_Toronto.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege4.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg"
+      ],
+      "detail": "City 745 south steps from x≈783 to 814, z≈797–801. Upper hall City 743 x≈783–804 at z≈784–793, labelled 12.22 m. Recess the dark horizontal opening above the low garden screen; show brick projections, cast-concrete clerestory grid and tall rib/cap rhythm. Sokolov's 10 May 2022 image gives the centre span and side joints. ACO corner and Jowett north-west oblique corroborate the eastern return. Grade and screen foot are partly screened by planting."
+    },
+    {
+      "id": "southeast-master-court",
+      "wall": "Master's Court, Hoskin/Devonshire low forecourt exterior E and S returns",
+      "directions": [
+        "E",
+        "S",
+        "SE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege3.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26"
+      ],
+      "detail": "At southeast City 745 steps x≈799.8–816.0, z≈793–799 and the adjacent recessed east bay. The 1963 plan labels the Master's residence outside the main quad. Build the perimeter brick wall, low glass strip and offset brick piers on confirmed views. Jowett shows glazing and planting on the master's inside run. Wall depth and the gate/door hardware are provisional where ivy covers them."
+    },
+    {
+      "id": "east-porter-gate",
+      "wall": "Devonshire east gate, porter's bank and adjoining short return",
+      "directions": [
+        "E",
+        "SE",
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MasseyCollege3.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College10_CharlesBirnbaum.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg"
+      ],
+      "detail": "East side of commons junction at City 745 x≈815.6–816.0 and circa z≈775–794; City 744 x≈809.0–814.7/z≈774.8–779.9 corroborates the covered passage. The date-labelled Bob Krawczyk 2005 photo shows upper punched slit row, lower tall vertical voids, blank brick piers, recessed portal and wall right of it. 2014 reverse from west gate confirms the east through route. Set the gate centre and portal offset against plan prior to authoring."
+    },
+    {
+      "id": "east-residence-exterior",
+      "wall": "Devonshire outer residential wing north of the porter's gate",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/8331/8143142596_ae28479e2b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21"
+      ],
+      "detail": "City 745 east outer face z≈718.6–775, x≈812.1–815.8, interrupted by plan jogs. The 31 Oct 2012 oblique from Bosanquet Garden, east across Devonshire, places the screenlike brick masses and limited slit glimpses against the clock tower and Rotman behind. A14 and floor plan register two descending comb groups and recessed vertical stacks as original design. Limit photo-derived modelling to clearly legible brick blocks and visible divisions; exact grade openings and NE changes require field check."
+    },
+    {
+      "id": "east-residence-grade-gap",
+      "wall": "Ground openings and NE jog on the outside of the east residence",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "Bosanquet Garden's trunks and planting cut across the plinth and do not resolve the detailed east opening schedule. A14 is a design drawing. Full current grade finish is unverified.",
+      "searches": [
+        "https://live.staticflickr.com/8331/8143142596_ae28479e2b.jpg",
+        "https://www.acotoronto.ca/building.php?ID=2583",
+        "https://torontosocietyofarchitects.ca/buildings/massey-college-university-of-toronto/",
+        "https://searcharchives.ucalgary.ca/massey-college-7"
+      ],
+      "fieldShot": "On the east Devonshire sidewalk (831.6,736.4), face west for the mid-wing slots and ground level. Move to (831.5,718) and face west-southwest for the northeastern jog around (816,718)."
+    },
+    {
+      "id": "north-outer",
+      "wall": "North exterior between NW service corner and Devonshire jog",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "City 745 bounds the main north edge from (770.7,714.7) to (809.1,713.5) with returns near (809.1,718.6) and (814.2,718.6). Original sheet A14 records top profiles, staggered brick fins and glazed vertical seams. Current public views found no legible outer north frame. The quad photographs show the opposite sides of these wings.",
+      "searches": [
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg",
+        "https://searcharchives.ucalgary.ca/massey-college-7",
+        "https://urbanarchive.org/o/toronto-archives/lo/077687d9-ad21-4baf-ba79-0d179b7085b6",
+        "https://commons.wikimedia.org/wiki/File:Trinity_College,_Toronto,_in_Winter.jpg",
+        "https://www.trinity.utoronto.ca/campus-map/"
+      ],
+      "fieldShot": "From cross-path 224 just north of the college near (787.5,710.3), face south for central ground windows and parapet; take overlapping corner views from (766.8,709.6) facing southeast and (820.4,710.7) facing southwest. Use the Devonshire sidewalk if cross-path access is restricted."
+    },
+    {
+      "id": "west-outer-hoskin-commons",
+      "wall": "West exterior of the southwest commons block and southwest corner",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/ce5accac.jpg"
+      ],
+      "detail": "Roger Jowett's 1963 figures 4–5 show exterior west vertical brick fins and narrow tall glazing beside a long brick plane, foreground base to masonry above the window heads, with the wall in the distance. A14 keys the large horizontal group of fins to the southern commons unit. City 745 outside west/SW outline is stepped around x≈773–783/z≈780.9–800.6. St. Thomas Aquinas is across a narrow southern lane; verify today's base before claiming checked coverage."
+    },
+    {
+      "id": "west-outer-residences",
+      "wall": "Outer west residential run north of the west gate to the NW corner",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21"
+      ],
+      "detail": "City west edge x≈770.7–774.6 and z≈714.7–780.9. The long Jowett oblique supports the directional rhythm behind the commons fin window. A14 registers the full original sequence of nearly blank brick cheeks, thin strips and two stepped fin groups. Endpoint-to-endpoint extent is from City. Current finish, base and far-NW endpoint details remain provisional and require the west lane shot."
+    },
+    {
+      "id": "west-gate-inner",
+      "wall": "Inner face of west gate and its lower court returns",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://masseycollege.ca/wp-content/uploads/2026/03/about.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College8_CharlesBirnbaum.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College9_CharlesBirnbaum.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College10_CharlesBirnbaum.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21"
+      ],
+      "detail": "Facing west from by the south pool, owner site asset published 2026 and Birnbaum 2014 show stair/ramp meeting, low flat pergola above the dark recessed gate, brick mass right and larger upper rectangular glazing left/back. The labelled plan puts the west gate just north of the southwest commons, near west court x≈783–789/z≈774–781. City interior recesses supply plan control; locate the gate portal against plan and photos before authoring."
+    },
+    {
+      "id": "west-gate-outer-gap",
+      "wall": "Exterior face of west gate and path approach between Massey and engineering/church neighbours",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "College confirms a second accessible gate. West-gate inward face and original plan are visible, but Jowett west street views do not resolve the present outer threshold, bars and exterior retaining/deck changes. Locate the opening near south end of the west residential run before adding exact hardware.",
+      "searches": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=23",
+        "https://www.acotoronto.ca/images/buildings/Large/47aaeb59.jpg",
+        "https://searcharchives.ucalgary.ca/massey-college-7",
+        "https://masseycollege.ca/about/contact-us/"
+      ],
+      "fieldShot": "On mapped path 163 near (771.4,777), face east toward the west gate and take both low sidewalls, ramp, gate jambs and the neighbour boundary; use permission if passage is restricted. Continue north to (767.8,761.1), facing ENE for the west residential recesses."
+    },
+    {
+      "id": "quad-north-residence",
+      "wall": "Inner face of north residence at the head of the lawn, with NW/NE court returns",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=24",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=25",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Massey_College_in_the_University_of_Toronto_-_51289141839.jpg/500px-Massey_College_in_the_University_of_Toronto_-_51289141839.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/MasseyCollege-sig.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College1_copyright-Milan-Ilnyckyj.jpg"
+      ],
+      "detail": "North courtyard end outer controls x≈779.8–805.9 with asymmetric z≈721.2–725.4, plus flanking returns. Jowett's leaf-off long view by the pool and labelled northward view show full three-storey height and recurring dark glazing ribbons between projecting brick party walls. Coleman's 28 June 2021 northward view confirms ground entrance and central window divisions where canopy parts. Retain original frame pattern where corroborated; mark individual obscured ground openings provisional."
+    },
+    {
+      "id": "quad-west-residences",
+      "wall": "West courtyard-facing wall, from southwest gate/clock to NW end",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=24",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=25",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Massey_College_in_the_University_of_Toronto_-_51288423406.jpg/500px-Massey_College_in_the_University_of_Toronto_-_51288423406.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Massey_College_in_the_University_of_Toronto_-_51289141839.jpg/500px-Massey_College_in_the_University_of_Toronto_-_51289141839.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College1_copyright-Milan-Ilnyckyj.jpg"
+      ],
+      "detail": "City inner west x≈778.1–783.7 across z≈723.7–771.1 with small turns toward west gate. 1963 figures 11–15 give depth ordering and 2021 Coleman/TCLF views localize the brick projections, three visible levels, recessed narrow windows and end cheeks. Reuse only established repeats. Deep well/entrance detail behind tree trunks is partial."
+    },
+    {
+      "id": "quad-east-residences",
+      "wall": "East courtyard-facing rooms between east gate and NE end",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [
+        "https://www.sindark.com/massey/massey-news/Massey-News-2012-2013.pdf#page=3",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=24",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=25",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Free-Massey-quad-at-night.jpg/500px-Free-Massey-quad-at-night.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Massey_College_in_the_University_of_Toronto_-_51289141839.jpg/500px-Massey_College_in_the_University_of_Toronto_-_51289141839.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Massey_College_in_the_University_of_Toronto.jpg/500px-Massey_College_in_the_University_of_Toronto.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College10_CharlesBirnbaum.jpg"
+      ],
+      "detail": "City inner east x≈803.1–807.8 at z≈731.5–780.9 with staggered returns and an arm around z≈722–731. Winter 2012–13 elevated view and full-height Jowett gate/detail shots reveal glazed strips divided by floor and deep brick cheeks. Coleman/CC0 nighttime view confirm lower windows at visible south and mid sections. Mark far-NE shaded room recesses provisional where foliage and angle suppress individual heads."
+    },
+    {
+      "id": "quad-south-commons",
+      "wall": "North face of dining hall/common rooms and the south court connections",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Massey-college-in-toronto.jpg/500px-Massey-college-in-toronto.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Free-Massey-quad-at-night.jpg/500px-Free-Massey-quad-at-night.jpg",
+        "https://masseycollege.ca/wp-content/uploads/2026/03/about.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College8_CharlesBirnbaum.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College9_CharlesBirnbaum.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College10_CharlesBirnbaum.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/pic_2022-07-21_161113.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/pic_2022-07-21_161149.jpg"
+      ],
+      "detail": "From west gate to east gate along south edge of inside ring near z≈780.3–780.9, across x≈789.6–807.5. Build narrow pool border, row of lower glass doors/windows, flat open concrete pergola and upper glazed clerestory/recessed brick hall. Charles Birnbaum 2014 north-to-south and cross-axis views and college 2026 asset overlap at both low returns. No need to invent garden furniture or interior rooms."
+    },
+    {
+      "id": "quad-clock-tower",
+      "wall": "Freestanding clock tower in southwest quadrangle beside pool and west gate",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=21",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/467dbf88-6227-4fb0-95a9-173930809f25/content#page=26",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/pic_2022-07-21_161113.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/pic_2022-07-21_160629-scaled.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Massey_College_in_the_University_of_Toronto_-_51288423406.jpg/500px-Massey_College_in_the_University_of_Toronto_-_51288423406.jpg",
+        "https://masseycollege.ca/wp-content/uploads/2026/03/about.jpg",
+        "https://www.tclf.org/sites/default/files/thumbnails/image/Massey-College8_CharlesBirnbaum.jpg",
+        "https://www.sindark.com/massey/massey-news/Massey-News-2012-2013.pdf#page=3"
+      ],
+      "detail": "First-floor plan item 6, toward the west end of the south pool. City shape (788,765.8)–(791.8,772.8) is a useful independent point in World 942; compare image proportions before snapping all tower edges. The stepped brick shaft, narrow shadow slots, openwork upper structure and clock/bell profile are visible. Height exceeds the 9.51 m residential roof; exact tower top and slot depths are provisional."
+    }
+  ]
+}

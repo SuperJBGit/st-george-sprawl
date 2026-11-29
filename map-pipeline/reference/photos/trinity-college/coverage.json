@@ -1,0 +1,298 @@
+{
+  "facades": [
+    {
+      "building": "Trinity College",
+      "label": "Hoskin central gabled entrance",
+      "a": [
+        951.55,
+        777.01996
+      ],
+      "b": [
+        954.82,
+        777.0008
+      ],
+      "note": "Y 1.03 to 5.24 m. Paired entrance doors, nested arch, upper landing and exposed jambs. Stair run and lower treads are short in the portrait and excluded from credit. Checked in final-v6.jpg.",
+      "view": 6
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin gatehouse west return",
+      "a": [
+        948.11611,
+        774.97
+      ],
+      "b": [
+        948.11906,
+        775.41
+      ],
+      "note": "Y 6.00–8.45 m. Short shadowed stone strip immediately behind the west octagonal shaft. Excludes both ends, base and openings. Checked in final-v2.jpg.",
+      "view": 2
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin west gatehouse shoulder",
+      "a": [
+        944.61,
+        774.07989
+      ],
+      "b": [
+        946.27,
+        774.07045
+      ],
+      "note": "Y 1.60–3.74 and 5.34–9.47 m. Ground window and single tall upper two-light group. Hedge masks the plinth. Checked in final-v2.jpg.",
+      "view": 2
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin west hall and oriel",
+      "a": [
+        936.15,
+        772.79672
+      ],
+      "b": [
+        936.98,
+        772.7909
+      ],
+      "note": "Y 6.20–9.35 m. Right-hand exposed upper mullions of the projecting hall bay. Branches and the fabric banner obscure the rest. Checked in final-v2.jpg.",
+      "view": 2
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin west hall and oriel",
+      "a": [
+        939.95,
+        772.77006
+      ],
+      "b": [
+        941.31,
+        772.76052
+      ],
+      "note": "Y 1.63–3.64 and 5.37–9.17 m. Rectangular bay between the oriel and gatehouse shoulder. Ground and plinth are screened by planting. Checked in final-v2.jpg.",
+      "view": 2
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin east gatehouse shoulder",
+      "a": [
+        960.04,
+        774.6001
+      ],
+      "b": [
+        961.67,
+        774.59055
+      ],
+      "note": "Y 9.54–11.38 m. Upper window and jambs. A game tree crosses the lower window and adjoining wall. Checked in final-v1.jpg.",
+      "view": 1
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin east residential bays",
+      "a": [
+        964.66,
+        773.14305
+      ],
+      "b": [
+        965.98,
+        773.13541
+      ],
+      "note": "Y 1.63–3.73 and 5.61–7.30 m. Flat lower bay west of the oriel. Foundation and upper lintel relief excluded. Checked in final-v1.jpg.",
+      "view": 1
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin east residential bays",
+      "a": [
+        968.64,
+        773.12001
+      ],
+      "b": [
+        970.16,
+        773.11121
+      ],
+      "note": "Y 1.59–3.72, 5.49–7.16 and 8.58–10.25 m. Central exposed lights and horizontal sills of the canted eastern oriel. Checked in final-v1.jpg.",
+      "view": 1
+    },
+    {
+      "building": "Trinity College",
+      "label": "Quadrangle south entrance and oriel",
+      "a": [
+        954.44,
+        758.882
+      ],
+      "b": [
+        951.89,
+        758.94811
+      ],
+      "note": "Y 0.25–4.06 m at the doorway and Y 5.06–10.57 m on the projecting central glazed bay. No credit for shaded flanks or the rear of the tower. Checked in final-v3.jpg.",
+      "view": 3
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan courtyard porch",
+      "a": [
+        926.92951,
+        739.78
+      ],
+      "b": [
+        926.92544,
+        738.98
+      ],
+      "note": "Y 0.85–2.85 m. Exposed door leaf, jambs and stair at the southern end of the hall. Upper porch and gable are covered by game foliage. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan Hall courtyard windows",
+      "a": [
+        926.79523,
+        724.51
+      ],
+      "b": [
+        926.78609,
+        723.37
+      ],
+      "note": "Y 4.68–7.90 m. The exposed hall window centred at z 723.94. Other central hall windows sit behind game foliage. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan Hall courtyard windows",
+      "a": [
+        926.7662,
+        720.89
+      ],
+      "b": [
+        926.75642,
+        719.67
+      ],
+      "note": "Y 7.20–7.90 m. Only the head and upper lights above the game tree at the north window. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan Hall courtyard windows",
+      "a": [
+        926.87895,
+        734.95
+      ],
+      "b": [
+        926.85209,
+        731.6
+      ],
+      "note": "Y 0.60–1.47 m. Visible balustrade between foreground tree trunks. Upper windows over this portion are outside the interval. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan oriel south return",
+      "a": [
+        928.52473,
+        718.42898
+      ],
+      "b": [
+        929.10379,
+        718.1123
+      ],
+      "note": "Y 6.75–8.15 m. Glazing and horizontal transom on the angled courtyard return. Lower portion is behind a game tree. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Strachan oriel front",
+      "a": [
+        929.62,
+        717.45
+      ],
+      "b": [
+        929.62,
+        716.35
+      ],
+      "note": "Y 2.70–8.15 m. Central vertical door-height oriel lights and transoms. Roof termination and side slope remain uncertain. Checked in final-v4.jpg.",
+      "view": 4
+    },
+    {
+      "building": "Trinity College",
+      "label": "Henderson Tower courtyard gateway",
+      "a": [
+        967.41696,
+        723.7
+      ],
+      "b": [
+        967.40933,
+        725.01
+      ],
+      "note": "Y 0.45 to 3.55 m at the left arch and jamb and Y 8.6 to 10.37 m at the exposed upper window lights. The grille has low contrast. Gate depth and the passage are outside the review. Checked in final-v5.jpg.",
+      "view": 5
+    },
+    {
+      "building": "Trinity College",
+      "label": "Henderson north residential bays",
+      "a": [
+        968.64876,
+        709.05
+      ],
+      "b": [
+        968.64459,
+        709.91
+      ],
+      "note": "Y 1.18–2.62 m. Lower paired window exposed below the tree canopy. No upper-floor credit. Checked in final-v5.jpg.",
+      "view": 5
+    },
+    {
+      "building": "Trinity College",
+      "label": "Henderson south residential bays",
+      "a": [
+        968.08623,
+        735.29
+      ],
+      "b": [
+        968.07825,
+        736.51
+      ],
+      "note": "Y 1.18–2.62 m. Visible ground-floor grouped window. The upper rows are obscured by a foreground tree. Checked in final-v5.jpg.",
+      "view": 5
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin central gabled entrance",
+      "a": [
+        949.56,
+        777.03162
+      ],
+      "b": [
+        950.41,
+        777.02664
+      ],
+      "note": "Y 1.77 to 3.23 m. Exposed timber wicket west of the main portal. The game tree partly screens its head. Checked in final-v6.jpg.",
+      "view": 6
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin central gabled entrance",
+      "a": [
+        955.38,
+        776.99752
+      ],
+      "b": [
+        956.52,
+        776.99084
+      ],
+      "note": "Y 13.2 m to the east sloping coping, approximately 16 m. Gable stone and the outline of the coping. Fine carving excluded. Checked in final-v0.jpg.",
+      "view": 0
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin central gabled entrance",
+      "a": [
+        956.89,
+        776.98867
+      ],
+      "b": [
+        957.18,
+        776.98697
+      ],
+      "note": "Y 1.98 to 3.40 m. Right narrow light east of the main doors. Excludes its sill behind the stair post. Checked in final-v6.jpg.",
+      "view": 6
+    }
+  ]
+}

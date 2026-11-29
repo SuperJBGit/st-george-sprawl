@@ -1,0 +1,209 @@
+{
+  "name": "Keystone School",
+  "slug": "keystone-school",
+  "modelSha256": "a3a33cdd0b3369fd1cb10178c7c5de765da3df006fc701a8403e05d47f1f44c0",
+  "facadeLabels": [
+    "St George gabled frontage and elevated porch",
+    "North cross-gables and exposed iron stair",
+    "North site retaining cheek beside exterior stair",
+    "Lower west wing facing north",
+    "South-facing upper bay beside Delta Upsilon"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "keystone-school-v0.png",
+      "size": [
+        1080,
+        810
+      ],
+      "view": {
+        "cam": [
+          691.2115,
+          1.7767,
+          219.559
+        ],
+        "look": [
+          673.6848,
+          6.7294,
+          227.8224
+        ],
+        "fov": 68.4018,
+        "imageSize": [
+          1080,
+          810
+        ],
+        "ref": "https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1",
+        "label": "St George entrance, leasing cover"
+      },
+      "sha256": "c0788bc4ba41ec6b20da3e712b1fb7af8361b5644e62b66ca08f3136f05210bf",
+      "source": "https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1"
+    },
+    {
+      "id": "v1",
+      "file": "keystone-school-v1.png",
+      "size": [
+        1000,
+        563
+      ],
+      "view": {
+        "cam": [
+          693.0745,
+          20.0085,
+          200.8042
+        ],
+        "look": [
+          679.4704,
+          12.5201,
+          213.4079
+        ],
+        "fov": 69.1794,
+        "imageSize": [
+          1000,
+          563
+        ],
+        "ref": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg",
+        "label": "North and east cross-gables, school aerial"
+      },
+      "sha256": "e278d4216e6c556277166e3504c31a827aedbc712e0148e71bf571b9d2074b59",
+      "source": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "keystone-school-v2.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Winter south return at right, Delta Upsilon chapter",
+        "cam": [
+          697.6325,
+          1.7098,
+          243.1336
+        ],
+        "look": [
+          678.0019,
+          5.5314,
+          243.314
+        ],
+        "fov": 58.1335,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://dutoronto.org/images/snow.webp"
+      },
+      "sha256": "c8fd98b3041b87e590e940602e001dc0881813a96a4cd1ed38d5f596d479a201",
+      "source": "https://dutoronto.org/images/snow.webp"
+    },
+    {
+      "id": "from-ne",
+      "file": "keystone-school-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          721.7905372981451,
+          44.304087402525106,
+          193.33389407831314
+        ],
+        "look": [
+          665.6434936523438,
+          10.220000267028809,
+          224.2642059326172
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "db157c06c4cab44fc6328e3dda6cc4bb12eccbe787bb831f186194aa78de5ecd"
+    },
+    {
+      "id": "from-se",
+      "file": "keystone-school-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          692.7829631124694,
+          40.12671592664941,
+          273.52982548017843
+        ],
+        "look": [
+          665.6434936523438,
+          10.220000267028809,
+          224.2642059326172
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "514e9528dd58843256941cdf519b894118820e87d34889a9d5ded9fe728a5da0"
+    },
+    {
+      "id": "from-sw",
+      "file": "keystone-school-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          609.4964500065424,
+          44.30408740252512,
+          255.19451778692127
+        ],
+        "look": [
+          665.6434936523438,
+          10.220000267028809,
+          224.2642059326172
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "00dc77d0c4585f61fc8163548692b37a26e260af2a2839806bda26ebc308d9e3"
+    },
+    {
+      "id": "from-nw",
+      "file": "keystone-school-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          638.5040241922181,
+          40.12671592664941,
+          174.99858638505594
+        ],
+        "look": [
+          665.6434936523438,
+          10.220000267028809,
+          224.2642059326172
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "9eac4a03a3b2eceeff4881211a2643cc3f054c7893b115af0895f9f503a902e4"
+    }
+  ]
+}

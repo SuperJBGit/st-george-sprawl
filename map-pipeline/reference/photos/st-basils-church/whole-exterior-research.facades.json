@@ -1,0 +1,192 @@
+{
+  "building": "St. Basil's Church",
+  "walls": [
+    {
+      "id": "south-front-rose-arch",
+      "wall": "St. Joseph main frontispiece, City x1477.63–1488.47 z804.71–809.03",
+      "directions": [
+        "S",
+        "W",
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/x4I0oAeaio.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StBasilsChurch2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG/960px-St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2025/02/Picture1-450x212.jpg"
+      ],
+      "detail": "Full façade from front stair and grade to main steep gable. Large pointed rose/tracery composition, ranked lower lights, pilasters and portal. Oblique captures bracket the paved landing. Planting masks local lower jambs and risers."
+    },
+    {
+      "id": "south-bell-tower",
+      "wall": "Bell tower and spire City 1480, x1488.45–1495.35 z803.52–810.64",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/x4I0oAeaio.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StBasilsChurch2.jpg",
+        "https://live.staticflickr.com/4470/36833109044_09472ae45f_b.jpg",
+        "https://live.staticflickr.com/2880/32690616572_4a42fc15d3_b.jpg",
+        "https://live.staticflickr.com/65535/52830144415_f5c9a8f919_b.jpg",
+        "https://live.staticflickr.com/65535/53641225600_423b198ff4_b.jpg",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2025/02/Picture1-450x212.jpg"
+      ],
+      "detail": "Tower supports vertical buttress pairs, small middle arcades, tall paired louvres, green tapered spire dormers and cross. City h21.43 m and max46.12 m. Reverse tower silhouette also visible from the Bay side. Upper fine trim may be simplified."
+    },
+    {
+      "id": "east-tower-entry",
+      "wall": "Tower east door and gabled vestibule on the drive side at the southeast end of City 1480",
+      "directions": [
+        "E",
+        "S",
+        "N"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833109044_09472ae45f_b.jpg",
+        "https://live.staticflickr.com/2880/32690616572_4a42fc15d3_b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StBasilsChurch2.jpg"
+      ],
+      "detail": "Close east oblique and snow view confirm dormer, stone arch doorway, steps and short buttress. Separate from the road-side front elevation. Ground tie-in and exact recess depth remain provisional."
+    },
+    {
+      "id": "west-south-nave-return",
+      "wall": "West-facing south nave and southwest limb, City x1477.63–1483.43 z783.5–804.71",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG/960px-St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG",
+        "https://live.staticflickr.com/4487/36833102144_3797b84477_b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/x4I0oAeaio.jpg",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2024/07/10-PA5-12-8-USMC-Archives.jpg"
+      ],
+      "detail": "Limestone/buff masonry, taper buttresses and pointed side windows. Near west doorway includes gabled surround, deep timber threshold and steps. Separate the tiny stone garage at left in the 2017 photo from the church."
+    },
+    {
+      "id": "west-side-portal",
+      "wall": "West side entrance projection in World around x1480.7–1484.0 z777.1–783.3",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4487/36833102144_3797b84477_b.jpg",
+        "https://live.staticflickr.com/4508/37543078431_0a66225f6a_b.jpg",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2024/07/10-PA5-12-8-USMC-Archives.jpg"
+      ],
+      "detail": "2017 close oblique gives pointed arch, lancet above and low rail/stair rise. Some offsets are absent in City; use World jog only as provisional location. Identify adjacent steps and exact footprint in a public field frame."
+    },
+    {
+      "id": "west-nave-north",
+      "wall": "West facing nave from the west door tab to north corner, x1483.2–1489.9 z757.96–783.5",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4508/37543078431_0a66225f6a_b.jpg",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2024/07/10-PA5-12-8-USMC-Archives.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG/960px-St._Basil%27s_Church%2C_Toronto%2C_west_side.JPG"
+      ],
+      "detail": "Long series of buff brick and narrow paired lancets, low curved openings and repeat buttresses. The 1930s-era view extends through lower openings beyond current tree cover. Use historic grade and garden treatment only as context."
+    },
+    {
+      "id": "north-gable-edge",
+      "wall": "North-facing rear gable edge x1489.88–1505.44 z757.96–762.52",
+      "directions": [
+        "N",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4500/36833112754_c2bbf1128f_b.jpg",
+        "https://live.staticflickr.com/4508/37543078431_0a66225f6a_b.jpg",
+        "https://live.staticflickr.com/65535/52830144415_f5c9a8f919_b.jpg"
+      ],
+      "detail": "Both ground obliques locate the gable and edge buttress profile. North face is very oblique and has no directly legible whole wall from grade to ridge. Bay aerial gable in the foreground belongs to Odette. Keep unexposed inner front provisional."
+    },
+    {
+      "id": "north-gable-base",
+      "wall": "North rear face and basement apertures between both terminal corners",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "The flank shots barely turn the corner. Bay street above/side shots show east wall basement pieces and roof with north face screened by geometry or at too little angle. Current threshold and lower setup unresolved.",
+      "searches": [
+        "St. Michael's College archives and 2023 iScano perspective, Heritage Planning 2021 and William Hay/Clover Hill historic material",
+        "St. Mary Street north approach, Scollard Park and Bay Street neighbour reverses",
+        "January/February snow views and April 2023 late leaf-off reverse; additional keywords winter, rear and accessible",
+        "Game World 61 and 62, City 1479–1482 and published campus access map"
+      ],
+      "fieldShot": "From the St. Mary Street side of the public path behind the church near 43.666696,-79.389158, face south for the whole north gable, plinth and both corner returns. From the east lawn near 43.666641,-79.388838, face southwest for the church-to-Odette seam and low doors."
+    },
+    {
+      "id": "east-nave-northern-run",
+      "wall": "East facing northern nave between corner and Odette, x1502.70–1506.55 z762.5–776.8",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4500/36833112754_c2bbf1128f_b.jpg",
+        "https://live.staticflickr.com/2880/32690616572_4a42fc15d3_b.jpg",
+        "https://live.staticflickr.com/65535/52830144415_f5c9a8f919_b.jpg",
+        "https://live.staticflickr.com/65535/53641225600_423b198ff4_b.jpg"
+      ],
+      "detail": "2017 ground reverse plus two dates from Bay show one paired lancet group, punched basement openings, wide gable slope and roof dormer. Shrubs and neighbour projections hide the near junction. Read exposure from rising grade, not a constant step."
+    },
+    {
+      "id": "east-nave-southern-run",
+      "wall": "East-facing nave south of Odette x1494.13–1499.31 z792.9–804.7 and the tower joint",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833109044_09472ae45f_b.jpg",
+        "https://live.staticflickr.com/2880/32690616572_4a42fc15d3_b.jpg",
+        "https://live.staticflickr.com/65535/52830144415_f5c9a8f919_b.jpg",
+        "https://live.staticflickr.com/65535/53641225600_423b198ff4_b.jpg"
+      ],
+      "detail": "Close court photo shows at least two paired lancet stations, buttresses and low foundation behind parking. Snow/leaf-off restores roof, some side details and east vestibule. Cropped/occluded portions at the north end remain pending."
+    },
+    {
+      "id": "odette-connecting-roof",
+      "wall": "Church-to-Odette link near (1511.91,784.05)–(1508.91,795.47), plus adjacent low north appendage 1479",
+      "directions": [
+        "N",
+        "E",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4507/36833105734_123e06202b_b.jpg",
+        "https://live.staticflickr.com/4470/36833109044_09472ae45f_b.jpg",
+        "https://live.staticflickr.com/4500/36833112754_c2bbf1128f_b.jpg",
+        "https://stmikes.utoronto.ca/wp-content/uploads/2025/02/Picture1-450x212.jpg"
+      ],
+      "detail": "The right-angle junction and roofs are independently corroborated. St. Basil's high nave and Odette's dormered long block are separate physical parts. Do not extend any Odette wall entitlement beyond interface."
+    },
+    {
+      "id": "odette-seam-low",
+      "wall": "Both sides of the exposed lower seam and doorway near the connector",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Overgrown and foreshortened by the connected wing in available views. Owner LiDAR screenshot is context without readable thresholds. Current grade and screen are unmeasured.",
+      "searches": [
+        "St. Michael's College archives and 2023 iScano perspective, Heritage Planning 2021 and William Hay/Clover Hill historic material",
+        "St. Mary Street north approach, Scollard Park and Bay Street neighbour reverses",
+        "January/February snow views and April 2023 late leaf-off reverse; additional keywords winter, rear and accessible",
+        "Game World 61 and 62, City 1479–1482 and published campus access map"
+      ],
+      "fieldShot": "From the St. Mary Street side of the public path behind the church near 43.666696,-79.389158, face south for the whole north gable, plinth and both corner returns. From the east lawn near 43.666641,-79.388838, face southwest for the church-to-Odette seam and low doors."
+    }
+  ]
+}

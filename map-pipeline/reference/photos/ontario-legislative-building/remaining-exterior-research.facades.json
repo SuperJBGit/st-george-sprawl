@@ -1,0 +1,372 @@
+{
+  "building": "Ontario Legislative Building",
+  "walls": [
+    {
+      "id": "reviewed-south-nine",
+      "wall": "Nine accepted south-front and pavilion intervals in coverage.json",
+      "directions": [
+        "S",
+        "E",
+        "W",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/ontario-legislative-building/front24.jpg",
+        "map-pipeline/reference/photos/ontario-legislative-building/wide21.jpg",
+        "map-pipeline/reference/photos/ontario-legislative-building/lund16.jpg"
+      ],
+      "detail": "Preserve the covered central arcade/towers, two range walls, two pavilion gables and inward returns, and east setback faces. See the existing endpoints and view IDs in coverage.json. Grade through accepted roof silhouette."
+    },
+    {
+      "id": "north-library-front",
+      "wall": "Gouinlock library north façade, (1156.35,1063.94) to (1193.20,1063.07) across the terraced front",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:North_facade,_Ontario_Legislative_Building_-_Toronto,_Canada_-_DSC00224.jpg",
+        "https://commons.wikimedia.org/wiki/File:North_entrance_of_Ontario_Legislative_Building.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_north-west.jpg",
+        "https://www.heritagetoronto.org/wp-content/uploads/10476_fbd6a245f471bf2-1800x1350.jpeg",
+        "https://www.toronto.ca/wp-content/uploads/2025/11/8f92-queens-park-north-revitalization-public-meeting-presentation-nov-4-2025.pdf#page=22"
+      ],
+      "detail": "Build grade through shaped crown. The City front breaks into flank bars at X1158.04–1167.90 and X1180.96–1190.97 and a slightly recessed central wall X1167.93–1180.98. Preserve three narrow stacked window axes on each flank, three broad central upper arches over three-light sashes, carved spandrels, arcade with one full portal and two small arch openings, balcony, steps and balustrades. Fit cornice and flat-backed central crest from the straight and oblique frames. Use conserved 2022 crest, with ordinary stone and carved accent materials."
+    },
+    {
+      "id": "library-west-front-and-turret",
+      "wall": "West library flank, north corner (1156.35,1063.94) south to curved stair bay (1155.1,1081.24)–(1154.54,1090.97)",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_north-west.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._Approach_from_Wellesley_St_W.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Grade through cornice. North flank has continuous masonry returns, tall arches over upper stacked window tiers and small rectilinear openings at foot. The round stair projection at X1150.05 carries three tall light tiers above a distinct low band. Use baked arc; photographs govern the windows and flat continuous parapet across the straight wall. Lawn wrap and parked vehicles obscure sill elevation locally."
+    },
+    {
+      "id": "library-east-flank-turret",
+      "wall": "East library flank, X1193.20–1195.17 from Z1063.07 to 1092.36, stair arc to X1200.03",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario._View_from_north-west.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_Queen%27s_Park_Cres_E.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Court-axis image resolves the rounded bay and south adjoining stacks, grade to cornice. Crescent East image confirms colour, base and tall nearer wall behind foliage. Continuous parapet and X1193–1195 steps are supported in plan. The tree and oblique angle limit individual openings north of the turret. Use only the visible stacks and conservatively retain shell behind the masked north length."
+    },
+    {
+      "id": "library-east-north-base-gap",
+      "wall": "Low east library flank north of the stair arc, X1193.2–1195.0, Z1063–1080",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "Near-corner rusticated stone and roof can be staged. The June reverse views lose the ground openings and sides of returns to the roadside tree and to depth compression. A current head-on winter frame is needed for bay-level detail.",
+      "searches": [
+        "Bahga June Wellesley and Crescent East frames",
+        "Toronto 2025 orthophoto",
+        "OLA North Wing and heritage restoration",
+        "winter Queens Park library entrance"
+      ],
+      "fieldShot": "From the south sidewalk of Wellesley near the northeast lot throat (1204,1050), face southwest along the library flank. Capture curb, full base and turret in one frame, with a second from the north sidewalk if the tree still blocks the nearest bay."
+    },
+    {
+      "id": "northeast-wing-end",
+      "wall": "East original range at its north end, (1216.56,1094.47) to (1240.87,1096.00), and inboard circular bay",
+      "directions": [
+        "N",
+        "W",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario._View_from_north-west.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_north-east.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Grade where clear to north gable peak. Axis of the court-axis photograph sees the gable with three small arch lights above grouped rectangular opening stacks, offset flanking wall, and the curved inboard stair bay (X1212.82–1216.78, Z1102.32–1110.40). Keep chimney and hipped roof behind the gable separate. Lower middle bays are interrupted by a tree, parked vehicles and perspective."
+    },
+    {
+      "id": "east-court-crossrange",
+      "wall": "North face of the east rear crossbar, (1183.25,1128.68) to (1213.81,1132.02)",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario._View_from_north-west.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "The far wall of the view shows a pale low hip and raised glazed panel above a run of round-headed top openings and stacked rectilinear lower rows. Establish main cornice and the visible field across approximately X1192–1213, keeping exact ground apertures provisional where equipment hides the base. The taller gable in the left foreground is the east original wing; the red library sits on the right."
+    },
+    {
+      "id": "east-court-inner-returns",
+      "wall": "Inboard east wing wall at X1216.8–1220.4, Z1110.4–1129.7, and short upper connector into the library",
+      "directions": [
+        "W",
+        "N",
+        "S",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario._View_from_north-west.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Model clear roof outline, tower shoulder and visible upper wall faces. The roof corridor joins the library at about X1179, Z1107 and falls toward the central block at Z1129. Overhead traces roof edges. Set exact connector join heights during game camera fit."
+    },
+    {
+      "id": "east-court-inner-grade-gap",
+      "wall": "Lower east rear court and underside of connector, X1179–1220, Z1107–1132",
+      "directions": [
+        "W",
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Vehicles, terrain angle, stair projections and the shadowed connector screen the car-level wall. Current opening count, materials under the connector and exact grade recess remain unverified.",
+      "searches": [
+        "Bahga east court axis and Queen’s Park Crescent East reverse",
+        "Toronto 2025 roof and paving",
+        "Assembly visitor parking guide and published park existing conditions"
+      ],
+      "fieldShot": "From the south public sidewalk at the Wellesley east parking entrance near (1205,1050), shoot south with a longer lens, then obliquely southwest from farther east along Wellesley. Request an authorised view at the court edge if the tower still masks the base."
+    },
+    {
+      "id": "east-outer-porch-and-outer-wall",
+      "wall": "East perimeter from (1240.87,1096.00) to (1236.70,1172.20), including the porch from Z1136.65 to 1148.64",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_Queen%27s_Park_Cres_E.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_north-east.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_-_East_Wing_Exterior,_October_12_2026.jpg"
+      ],
+      "detail": "The Crescent image identifies the long east outer wall and roof break, a lower projecting stair volume and gabled shoulder. The oblique adds exposed rectangular window stacks and a short gable-and-chimney sequence. Orthophoto ties the widest masonry projection to X1251.43. Build visible base slivers, band courses, porch roof and openings only where legible. Match the 2026 photograph at the southern turn."
+    },
+    {
+      "id": "east-porch-and-plinth-gap",
+      "wall": "Obscured east low openings and blocked staircase landing, X1239–1251, Z1096–1168",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "The summer Crescent view hides several base bays behind large trunks and leaves. Assembly describes the former immigration stair as blocked. Its surviving stair and closure can be represented only after matching the official stairs landmark to the local porch and sight line.",
+      "searches": [
+        "Assembly Explore Queen’s Park staircase photograph endpoint returned HTTP 403",
+        "Winter 2018 OAFP account and Assembly Curiosities podcast",
+        "Bahga northeast and Crescent East photos; winter and early spring Commons and Archives searches"
+      ],
+      "fieldShot": "Use the public footway at the east crosswalk near (1284,1142), face west for the low projection and the return toward the north. Then take a lower wide frame looking northwest from the south end of the east park-side walk near (1245,1187). Include the blocked landing, lower windows and ground break."
+    },
+    {
+      "id": "outer-south-pavilion-corners",
+      "wall": "Outer southwest and southeast pavilion turns into their long walls just north of the checked gables",
+      "directions": [
+        "SW",
+        "SE",
+        "W",
+        "E"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/ontario-legislative-building/front24.jpg",
+        "map-pipeline/reference/photos/ontario-legislative-building/wide21.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_-_East_Wing_Exterior,_October_12_2026.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_-_West_Wing_Exterior,_October_12_2026.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_Queen%27s_Park_Cres_E.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg"
+      ],
+      "detail": "Tie the existing south gables to the City outer wall endpoints west at (1117.17,1172.75), east at (1236.70,1172.20). Recent court views lock the gables and their inward faces. Adjacent exterior photos resolve the continuous material and the visible upper corner returns; close lower openings on the outer faces remain provisional."
+    },
+    {
+      "id": "west-outer-high-wall",
+      "wall": "West perimeter from (1111.02,1098.39) to (1117.17,1172.75), upper storeys and roof",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_-_West_Wing_Exterior,_October_12_2026.jpg",
+        "https://heatherandlittle.com/project/queens-park-toronto-ontario/"
+      ],
+      "detail": "1987 leaf-off view from University College Tower shows the west profile from the northern gables and tall chimneys through the central arched projection toward the south pavilion, and the high arched-window register. Orthophoto locks plan and roof, and recent south-court view and contractor imagery support modern roof material and adjacent upper junction. Fit visible upper masonry cautiously, preserve historic west asymmetry and use a separate missing-wall row for present lower details."
+    },
+    {
+      "id": "west-outer-grade-gap",
+      "wall": "West Drive grade-level wall, private vice-regal porch and steps, Z1098–1172, especially X1103–1117 and Z1140–1150",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "Leaves, deep shadows and the foreground roof obscure much of the 1987 plinth. Ontario records a 2009 accessible entrance on West Drive. The old aerial cannot establish the resulting doors, landing, grading or remaining low window types.",
+      "searches": [
+        "UC Tower 1987 reverse; ACO exterior close-ups without located low wall; Ontario Newsroom 2009 entrance event; Lieutenant Governor suite gallery; west approach winter and archives searches; Toronto 2025 orthophoto"
+      ],
+      "fieldShot": "From the public campus-side sidewalk of Queen’s Park Crescent West near (1071,1125) face east-southeast, then from the Anatomy Lane corner at about (1085,1186) face northeast. Include the projecting portico roof and full grade/base, shooting in leaf-off season."
+    },
+    {
+      "id": "northwest-end",
+      "wall": "West original range at its north end, (1111.02,1098.39) via (1119.40,1096.11) to (1134.65,1095.93)",
+      "directions": [
+        "N",
+        "NW",
+        "E"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._Approach_from_Wellesley_St_W.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "The elevated leaf-off west reverse gives the gabled silhouette, chimneys and upper opening bands. The Wellesley court photo ties the inward rounded wall to the gabled end at its camera-right edge. The far-base obstruction and foreshortening limit the count on the north-facing wall."
+    },
+    {
+      "id": "northwest-end-grade-gap",
+      "wall": "Northwest range north foot, X1111–1135, Z1096–1099",
+      "directions": [
+        "N",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "The north-facing basement, terminal door count and front of the short north return are foreshortened or behind landscaping. Courtyard photo sees the round projection from the side; the University College reverse predates current West Drive accessibility work.",
+      "searches": [
+        "Bahga Wellesley west court; University College tower leaf-off 1987; Heritage North conservation (library only); 2025 orthophoto"
+      ],
+      "fieldShot": "From the south sidewalk of Wellesley about (1122,1051), aim south toward the northwest range gable with a longer lens. Then move east along the public sidewalk to see the plinth where the inner curve meets the gable."
+    },
+    {
+      "id": "west-court-crossrange",
+      "wall": "North face of west rear crossbar, (1132.30,1133.39) to (1172.43,1123.85)",
+      "directions": [
+        "N",
+        "NW"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._Approach_from_Wellesley_St_W.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "From the west court mouth, retain the far wall with at least two fully visible pointed roof dormers and a third partial shoulder, round-headed upper windows and separate rectangular openings in the lower rows, through roof ridge. Plate strip and vehicles mask portions of the base. Confirm the ends against City points at X1132, 1158 and 1172."
+    },
+    {
+      "id": "west-court-inward-curves",
+      "wall": "West rear court east-facing range (X1133–1139, Z1103.66–1133.39), outward west-facing library and short railings",
+      "directions": [
+        "E",
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._Approach_from_Wellesley_St_W.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_north-west.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "The near library curve at camera-left is the broader flat-roofed projection. The opposing camera-right curve on the old west wing has a shallow metal cap and a different field of smaller lights. Stage each section as a distinct assembly and keep radius and offsets tied to the City arc. Middle levels through eaves best supported."
+    },
+    {
+      "id": "west-court-connector-grade-gap",
+      "wall": "West rear court lower join and connector west face, X1133–1173, Z1112–1133",
+      "directions": [
+        "E",
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "The far crossbar spans the view, but projecting masonry and parked cars mask its lower junctions, the west side of the centre connector and any recess beneath it.",
+      "searches": [
+        "Bahga Wellesley and library northwest; University College Tower west reverse; City orthophoto and Assembly grounds map"
+      ],
+      "fieldShot": "From the south sidewalk at the west Wellesley court entry near (1142,1051) take a portrait looking south, then a telephoto from near (1120,1051) looking southeast to see the other side of the west stair bay. Use authorised access if the lower connector is still hidden."
+    },
+    {
+      "id": "annex-south-grade",
+      "wall": "2021 Visitor Welcome Centre below the west south range, lower exterior against roughly X1133–1160, Z1159",
+      "directions": [
+        "S",
+        "SW",
+        "E"
+      ],
+      "sources": [
+        "https://www.heritagetoronto.org/wp-content/uploads/10-LAO-Visitor-Welcome-Centre-1349x1800.jpg",
+        "https://www.heritagetoronto.org/wp-content/uploads/7-LAO-Visitor-Welcome-Centre-1-1800x1350.jpg",
+        "https://www.heritagetoronto.org/wp-content/uploads/9-LAO-Visitor-Welcome-Centre.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_-_West_Wing_Exterior,_October_12_2026.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Build separately below the accepted west range. Low roof below the old first-floor sills, long daylight glazing band above a stone plinth, warm-lined canopy, glass-covered connection, recessed public doors and route down from lawn level. Photos frame the grade relationship and approximate endpoints; confirm exact roof/contact edge against exposed foundation rather than shifting historic wall. See site controls for the ramp."
+    },
+    {
+      "id": "roof-north-library-and-courts",
+      "wall": "Roof returns over the library, central rear connection and asymmetrical original wings",
+      "directions": [
+        "N",
+        "NW",
+        "W",
+        "E",
+        "NE",
+        "S"
+      ],
+      "sources": [
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._Approach_from_Wellesley_St_W.jpg",
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario._View_from_north-west.jpg",
+        "https://commons.wikimedia.org/wiki/File:Queen%27sPk-Mar05.jpg",
+        "https://heatherandlittle.com/project/queens-park-toronto-ontario/"
+      ],
+      "detail": "Use 2025 overhead for library rectangular flat deck and inner roof well, copper edging and short rear connector, hip/dormer contrast and west glazing strip. Street and earlier elevated views govern roof profile and chimneys that still match the orthophoto. Tie rear sheets into the already-reviewed roof silhouette. Preserve central ridge and accepted domes; set exact back ridge, skylight curb and chimney heights at comparison."
+    },
+    {
+      "id": "hidden-back-closures",
+      "wall": "Screened inboard rear roof-well and connector walls behind the library and central block",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Overhead resolves roof plan and invisible roof well outline, but no ground photograph or public approach sees the internal faces through the remaining masonry. Equipment changes since historical aerials are possible.",
+      "searches": [
+        "2025 Toronto aerial; 2005 E Pluribus Anthony; 1987 A J Butler; OLA Then and Now; roofing contractor gallery"
+      ],
+      "fieldShot": "No clear public grade sight line into the screened well. Request an authorised elevated maintenance or conservation document showing the inward wall faces and the connector abutments."
+    },
+    {
+      "id": "independent-neighbour-edges",
+      "wall": "Wellesley and Crescent setbacks separating Whitney Block east and University of Toronto west",
+      "directions": [
+        "E",
+        "W",
+        "N"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario,_Toronto._View_from_Queen%27s_Park_Cres_E.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ontario_Legislature_viewed_from_UC_Tower,_University_of_Toronto,_1987_-_panoramio.jpg",
+        "https://www.toronto.ca/wp-content/uploads/2025/11/8f92-queens-park-north-revitalization-public-meeting-presentation-nov-4-2025.pdf#page=22",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Separate the Legislature’s two rear courts and outer building envelope from surrounding buildings across roads. The UC Tower reverse foreground roof belongs to the university precinct. Whitney Block begins across the eastern crescent. Neither is a continuation of the building façade."
+    }
+  ]
+}
+

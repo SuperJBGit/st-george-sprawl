@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, east passage street glazing",
+      "a": [
+        766.098,
+        1193
+      ],
+      "b": [
+        766.26,
+        1227
+      ],
+      "view": 7,
+      "note": "Y 0.20–4.8 m. NAK DSC5659. The east corner, near sill, dark transom and fading southern bay run are visible. The far endpoint carries about 2–3 m uncertainty."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, north-facing entrance by Simcoe link",
+      "a": [
+        760.55,
+        1187.078
+      ],
+      "b": [
+        766.07,
+        1187.06
+      ],
+      "view": 7,
+      "note": "Y 0.10–4.75 m. Timber pair, flanking glass, side pier and underside in DSC5659. The City 1903 northeast projection anchors the turn; the return immediately beside the open door is an estimate."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, southeast upper masonry",
+      "a": [
+        766.23,
+        1219.25
+      ],
+      "b": [
+        766.29,
+        1232.73
+      ],
+      "view": 8,
+      "note": "Y 19–39 m. Broad masonry strips around a narrow glazed stack at the south end of the east face. Trees and the Simcoe roof obscure lower levels."
+    }
+  ]
+}

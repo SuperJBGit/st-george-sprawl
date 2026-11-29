@@ -1,0 +1,107 @@
+{
+  "building": "Graduate Students Union",
+  "walls": [
+    {
+      "id": "bancroft-south",
+      "wall": "Front on Bancroft Avenue, X447.8–460.9 near Z1137.3–1137.5",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/42/Graduate_Students%27_Union.JPG",
+        "https://cdn-s3.thevarsity.ca/2026/03/NEWS-UTGSU_BOD-Justin_Chan-DegrootTHEVARSITY.web_.jpg",
+        "https://cdn-s3.thevarsity.ca/2026/02/NEWS-UTGSU_BOD-LucasGarciaVidalTHEVARSITY.WEB_.jpg",
+        "https://www.oise.utoronto.ca/home/sites/default/files/2024-01/gsu-pub-outside.jpg"
+      ],
+      "detail": "Full two-level brick front, pediment, paired oriel windows, eastern doorway, cornice, high central curved gable, low barred panels and grade. Lower estimates around Y0–4 m, upper about Y4–8 m from local grade. The flat game fallback 16 m and City max 23.57 m exceed the source-visible street front. Unmeasured silhouette beyond the gable."
+    },
+    {
+      "id": "south-entry",
+      "wall": "16 Bancroft signed south door and patio edge, X≈455.5–460.9 at Z≈1137.5",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://cdn-s3.thevarsity.ca/2026/03/NEWS-UTGSU_BOD-Justin_Chan-DegrootTHEVARSITY.web_.jpg",
+        "https://cdn-s3.thevarsity.ca/2026/02/NEWS-UTGSU_BOD-LucasGarciaVidalTHEVARSITY.WEB_.jpg",
+        "https://www.oise.utoronto.ca/home/sites/default/files/2024-01/gsu-pub-outside.jpg"
+      ],
+      "detail": "White pilasters, segmental pediment, six square fanlight panes, black door with narrow sidelights and raised sill, patio and planter. Use March 2026 leaf-off angle for relief and exposed step. Sign and fence changed between photos. Actual dimensions approximate."
+    },
+    {
+      "id": "east-exposed",
+      "wall": "Narrow exposed east cheek at X≈460.8 immediately north of Z1137.5",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/42/Graduate_Students%27_Union.JPG",
+        "https://cdn-s3.thevarsity.ca/2026/03/NEWS-UTGSU_BOD-Justin_Chan-DegrootTHEVARSITY.web_.jpg"
+      ],
+      "detail": "Small brick cheek and upper rectangular window visible in SimonP SE angle. Identify the grey/rose band on the other side of the slit as the adjacent Bancroft Hall. Right angle and upper sill support only. Deep slit and hidden base unresolved."
+    },
+    {
+      "id": "bancroft-hall-joint",
+      "wall": "East side to Bancroft Hall, X460.8 near Z1109–1135",
+      "directions": [
+        "E",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Baked footprints touch. Photos identify the front slit but cannot see the inner wall or determine the full shared length. Do not propagate its single upper window.",
+      "searches": [
+        "2026 door crop and SimonP SE historic front",
+        "World 218/86 and City 1106/1092",
+        "Bancroft Hall reverse and Huron route"
+      ],
+      "fieldShot": "From the public Bancroft sidewalk at X464 Z1143 face northwest at the narrow opening. The shared or fenced portion is inaccessible. Do not enter the slit."
+    },
+    {
+      "id": "west-gym-face",
+      "wall": "West gym flank toward the Koffler lane, X447.8–448.2 Z1109.6–1137.3",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "Owner gym interior photos show high windows on two long side walls but no resolved exterior stations. Koffler photogallery looks away from this face. No clear ground-to-eave source for this flank.",
+      "searches": [
+        "Koffler 569 east entrance and event reverse",
+        "UTGSU owner gym and patio gallery",
+        "Baraca Club and Knox Youth Centre archive",
+        "winter, late autumn and Street View leads"
+      ],
+      "fieldShot": "From the publicly open Bancroft walkway between 16 Bancroft and Koffler House near X442 Z1138, face north and shoot the GSU west gym wall. Follow the rear access only if open, then look southeast from near X444 Z1106 to include the rear ramp and door."
+    },
+    {
+      "id": "rear-north-ramp",
+      "wall": "North wall and rear raised jog, X448.3–456.1 near Z1104.8–1109.6",
+      "directions": [
+        "N",
+        "W",
+        "E"
+      ],
+      "sources": [],
+      "detail": "City ground plan and owner description establish a rear entry through the gym and ramp. The upper wall, ramp alignment and exactly which side of the rear projection carries its door have no usable photo.",
+      "searches": [
+        "Owner accessibility section and 2025 gallery",
+        "City footprint and 2024 aerial",
+        "Koffler reverse, nearby exit and winter maps",
+        "Baraca/Knox archives"
+      ],
+      "fieldShot": "Use the open public or signed visitor path near X444 Z1106 and face southeast. Include the entire ramp, landings, rear door and upper wall. If access is closed, shoot from the allowed gate or request an owner photograph."
+    },
+    {
+      "id": "roof-aerial",
+      "wall": "Long gym roof behind front gable and rear projection",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---2024-Aerial.png",
+        "https://upload.wikimedia.org/wikipedia/commons/4/42/Graduate_Students%27_Union.JPG"
+      ],
+      "detail": "Plan distinguishes the long dark roof strip of GSU west of Bancroft Hall from the curved Koffler and larger Earth Sciences roof to the east. Photo confirms the small raised front gable. Roof overview is footprint/shape evidence and cannot credit any hidden wall."
+    }
+  ]
+}

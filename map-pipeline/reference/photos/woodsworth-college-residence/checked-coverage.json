@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        714.86,
+        477.03
+      ],
+      "view": 1,
+      "note": "Street podium, buff brick and three-level rhythm, approximately Y 4.50–12.47. Lower doors, glass divisions and soffit depth remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Bloor · west storefront and window stacks",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        744,
+        439.485
+      ],
+      "view": 0,
+      "note": "Western Bloor podium corner and three-level rhythm. Exact terminal bay, lower doors and panel sequence remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Southwest · single wide return light",
+      "a": [
+        714.86,
+        477.03
+      ],
+      "b": [
+        718.09,
+        477.04
+      ],
+      "view": 1,
+      "note": "Single broad light above the southwest glazed corner, approximately Y 4.50–12.47. Frame thickness, threshold and continuation remain provisional."
+    }
+  ]
+}

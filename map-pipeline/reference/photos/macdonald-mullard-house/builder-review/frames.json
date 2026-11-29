@@ -1,0 +1,266 @@
+{
+  "name": "Macdonald-Mullard House",
+  "slug": "macdonald-mullard-house",
+  "modelSha256": "7903722272a575dc7f27e5f73fa8b4b44e3faa16a49c71baf1f3acc739a291a0",
+  "facadeLabels": [
+    "St George paired sash and canted bay",
+    "Front room and south garden return",
+    "Knox-facing stair, vault and oriels",
+    "North cornice above the passage"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "macdonald-mullard-house-v0.png",
+      "size": [
+        600,
+        400
+      ],
+      "view": {
+        "cam": [
+          710.6659,
+          1.7449,
+          1098.9807
+        ],
+        "look": [
+          730.5442,
+          3.8128,
+          1099.7399
+        ],
+        "fov": 98.5109,
+        "imageSize": [
+          600,
+          400
+        ],
+        "label": "St George west facade, University of Toronto 2015",
+        "ref": "https://www.utoronto.ca/sites/default/files/picpath/2015-12-09-sgs-renovations-exterior.jpg"
+      },
+      "sha256": "cd9abe19a0cebfab8d3a5e447f98bbacc1f82ca75bffb3ea9ff5d2d53a8bed38",
+      "source": "https://www.utoronto.ca/sites/default/files/picpath/2015-12-09-sgs-renovations-exterior.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "macdonald-mullard-house-v1.png",
+      "size": [
+        640,
+        480
+      ],
+      "view": {
+        "cam": [
+          697.4326,
+          1.6707,
+          1115.1147
+        ],
+        "look": [
+          713.8827,
+          2.8344,
+          1103.7992
+        ],
+        "fov": 50.3759,
+        "imageSize": [
+          640,
+          480
+        ],
+        "label": "St George winter southwest oblique, Alan L Brown",
+        "ref": "https://torontoplaques.ca/Graphics/Macdonald-Mowat_House.jpg"
+      },
+      "sha256": "6d94d7e55067dedadfb41386df33707f20f5f5393a7ec4350d5b6d88b82d403c",
+      "source": "https://torontoplaques.ca/Graphics/Macdonald-Mowat_House.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "macdonald-mullard-house-v2.png",
+      "size": [
+        650,
+        488
+      ],
+      "view": {
+        "cam": [
+          720.1915,
+          1.6776,
+          1109.6602
+        ],
+        "look": [
+          733.9189,
+          6.7054,
+          1096.0117
+        ],
+        "fov": 67.0018,
+        "imageSize": [
+          650,
+          488
+        ],
+        "label": "Knox-facing stair and oriels, Andrew Ruppenstein 2010",
+        "ref": "https://www.hmdb.org/Photos1/132/Photo132554.jpg?11252005"
+      },
+      "sha256": "903f21feefdf9ee750d2027caf706f7f8a4d8017c1dfef312249bee6dad6f099",
+      "source": "https://www.hmdb.org/Photos1/132/Photo132554.jpg?11252005"
+    },
+    {
+      "id": "v3",
+      "file": "macdonald-mullard-house-v3.png",
+      "size": [
+        695,
+        860
+      ],
+      "view": {
+        "cam": [
+          697.5913,
+          1.727,
+          1077.1084
+        ],
+        "look": [
+          715.5788,
+          2.6867,
+          1085.7991
+        ],
+        "fov": 42.7201,
+        "imageSize": [
+          695,
+          860
+        ],
+        "label": "Front and north return, M O Hammond 1926",
+        "ref": "map-pipeline/reference/photos/macdonald-mullard-house/hammond-1926-nw.jpg"
+      },
+      "sha256": "9df57043ba3920f0e8a919e7184bb9125730e2f0ddba20fed3f1f6b37d361cdb",
+      "source": "../hammond-1926-nw.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "macdonald-mullard-house-v4.png",
+      "size": [
+        960,
+        1200
+      ],
+      "view": {
+        "cam": [
+          698.5296,
+          1.5223,
+          1110.2748
+        ],
+        "look": [
+          716.47,
+          1.8425,
+          1101.4407
+        ],
+        "fov": 44.9254,
+        "imageSize": [
+          960,
+          1200
+        ],
+        "label": "Front and south projection, M O Hammond 1926",
+        "ref": "map-pipeline/reference/photos/macdonald-mullard-house/hammond-1926-sw.jpg"
+      },
+      "sha256": "3820209ac8a8ad98983e731f500ad2d6d3fdcfbcbd621803d1f4d30278ccf852",
+      "source": "../hammond-1926-sw.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "macdonald-mullard-house-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          793.7141847509126,
+          43.45914455410721,
+          1059.1654942003322
+        ],
+        "look": [
+          733.4570092773438,
+          6.880000114440918,
+          1092.3599975585937
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "39de7850275b3c180185555cd23edc52624edcb6396877910b2bf6052fae0b28"
+    },
+    {
+      "id": "from-se",
+      "file": "macdonald-mullard-house-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          763.1912752350705,
+          39.64608784698834,
+          1146.3358881467136
+        ],
+        "look": [
+          733.4570092773438,
+          6.880000114440918,
+          1092.3599975585937
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "288a4eea5b569f3b31f6b10f53862c48c131f590a8d9b67bc22e01869b4d53cc"
+    },
+    {
+      "id": "from-sw",
+      "file": "macdonald-mullard-house-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          673.1998338037747,
+          43.459144554107326,
+          1125.5545009168554
+        ],
+        "look": [
+          733.4570092773438,
+          6.880000114440918,
+          1092.3599975585937
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "2502987787ac90930bf4a786c9202435cd6ef4af8e83c8000ffb28060d29517f"
+    },
+    {
+      "id": "from-nw",
+      "file": "macdonald-mullard-house-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          703.722743319617,
+          39.6460878469884,
+          1038.3841069704736
+        ],
+        "look": [
+          733.4570092773438,
+          6.880000114440918,
+          1092.3599975585937
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "062d71595fa05fa732c53470c639030da9eeeb909814145e56c9dc3b3e97e8d6"
+    }
+  ]
+}

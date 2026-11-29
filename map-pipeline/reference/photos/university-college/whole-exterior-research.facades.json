@@ -1,0 +1,304 @@
+{
+  "building": "University College",
+  "walls": [
+    {
+      "id": "front-tower",
+      "wall": "Front Campus tower, porch and central south frontage",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.flickr.com/photos/18378305@N00/55304503073/",
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=67"
+      ],
+      "detail": "Existing south portal and tower review held. Surrounding roof and windows visible in the south overview only."
+    },
+    {
+      "id": "front-flanks",
+      "wall": "Front Campus flanking pavilions and southwest chemistry entrance",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=67",
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=70",
+        "https://blogs.studentlife.utoronto.ca/lifeatuoft/files/2019/07/IMG_7642-e1564065877904.jpeg"
+      ],
+      "detail": "Existing flanking authored ranges; modern snow offers separated gables and masonry above the shrubs. Lower eastern pavilion and chemistry leaves are partial."
+    },
+    {
+      "id": "croft-sun-facing",
+      "wall": "Croft Chapter House south, east and southwest drum and lantern",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=70",
+        "https://commons.wikimedia.org/wiki/File:University_College_(5769833417).jpg"
+      ],
+      "detail": "Existing checked south and southwest groups only. Obliques support gable and arcade junction and leave canopy, lantern height and plinth provisional."
+    },
+    {
+      "id": "croft-back",
+      "wall": "Croft Chapter House north/rear arc at West Hall junction",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Canopy, adjacent masonry and trees hide the rear arc and threshold.",
+      "searches": [
+        "ERA 2025 south/east Croft figure and Weston garden reverse",
+        "B Sutherland west oblique",
+        "UC restoration and spring/fall alumni archive"
+      ],
+      "fieldShot": "From west public approach near X809 Z1025 face SE (about 125°) along the exposed rear turn toward the West Hall join."
+    },
+    {
+      "id": "circle-historic",
+      "wall": "King’s College Circle historic east range, Z966–1038",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=67",
+        "map-pipeline/reference/photos/university-college/web/east-stair-2011.jpg",
+        "map-pipeline/reference/photos/university-college/web/senate-2018.jpg"
+      ],
+      "detail": "Preserve seven checked upper, stair and entrance intervals in existing coverage. Wider ERA image controls arched header alignment from Senate toward Laidlaw. Roof slope, car-masked threshold and tree-covered wall base are provisional."
+    },
+    {
+      "id": "circle-low-occlusions",
+      "wall": "Circle lower historic wing, east stair facets and apse plinth outside checks",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Trees, oblique stair cut-off and parked cars block continuous registration at grade.",
+      "searches": [
+        "ERA Circle oblique",
+        "Tiffany.anne.t, Mutovkin, L.W.Yang, Penyalai and seasonal Commons search",
+        "winter east portal and local source packet"
+      ],
+      "fieldShot": "Use the Circle path around X937 Z1039, face west, and take overlapping eye-level frames north to the apse and south down the short return."
+    },
+    {
+      "id": "laidlaw-east",
+      "wall": "Laidlaw east museum entrance and short northeast corner",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=68"
+      ],
+      "detail": "2025 oblique supports the portal and east/north turn. Retain checked door and arches. Small corner and grade offsets outside the check remain provisional."
+    },
+    {
+      "id": "laidlaw-back-run",
+      "wall": "Laidlaw Lane long north wall X848–906 near Z959",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=68"
+      ],
+      "detail": "Existing checked upper sample X872.41–897.42 and lower pairs X901.49–905.02. More upper arcade in the oblique. The lower rhythm, west endpoint and roof coping need independent controls."
+    },
+    {
+      "id": "laidlaw-back-low",
+      "wall": "Laidlaw Lane western lower openings, grade and thresholds",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "The 2025 NE oblique is foreshortened and cars/shade cover the lower wall; the historic images predate Laidlaw.",
+      "searches": [
+        "ERA figure 3 and key plans",
+        "Back Campus Fields architect and Commons reverse",
+        "Laidlaw Lane panorama, UC Archives winter"
+      ],
+      "fieldShot": "From the Lane edge near X863 Z945 face south (~164° true), capture the west half from coping to pavement and sweep left to the visible museum corner."
+    },
+    {
+      "id": "kitchen",
+      "wall": "Former kitchen and joining wing, X810–824 Z952–959",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=68"
+      ],
+      "detail": "Four east lower heads, the exposed north heads and joining upper pair are already checked. Photo still supports the low hipped profile and projecting stack."
+    },
+    {
+      "id": "kitchen-foot",
+      "wall": "Former kitchen plinth, north chimney foot and joining door",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Hedge and canopy hide lower grade and basement/entry treatment.",
+      "searches": [
+        "ERA figure 4 and campus plan",
+        "principal’s 2013 magazine note",
+        "Back Campus reverse and winter landscape search"
+      ],
+      "fieldShot": "From public north path X832 Z943 face southwest toward X820 Z952, then step west to see ground and where the chimney joins."
+    },
+    {
+      "id": "bissell-garden",
+      "wall": "Bissell House garden/south face X799–819, near Z969",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=69"
+      ],
+      "detail": "Already modeled provisionally. Oblique shows lower entrance gable, threshold alignment and tall chimney. Hedge hides the foot and the gable backing remains over-high in existing view 15."
+    },
+    {
+      "id": "bissell-outer",
+      "wall": "Bissell House west and north perimeter and west historic wing join",
+      "directions": [
+        "W",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Garden oblique gives the south wall. Back Campus and west-wing reverse searches gave no clean bases for these two faces.",
+      "searches": [
+        "U of T Bissell and Ainslie Garden",
+        "B+H Back Campus Fields gallery",
+        "Commons and University archives, winter reverse",
+        "Morrison and Sir Daniel Wilson neighbour views"
+      ],
+      "fieldShot": "From public Back Campus approach near X786 Z958 face E (~74°), then from the Laidlaw Lane path near X808 Z943 face S (~164°). Stay on public paving."
+    },
+    {
+      "id": "west-portal",
+      "wall": "West range outer façade at garden passage and north toward Z987",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=69",
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=70"
+      ],
+      "detail": "Portal and near bays retain their checked limits. Foreshortened farther north windows are provisional; foliage masks isolated plinth and window sills."
+    },
+    {
+      "id": "west-upper-junction",
+      "wall": "West outer range north of Z987 and foot near Bissell",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "Northward end and visible base do not register independently through the trees.",
+      "searches": [
+        "ERA figure 7 and west-passage packet",
+        "Bissell garden and Back Campus reverse",
+        "winter west and Morrison / Sir Daniel Wilson views"
+      ],
+      "fieldShot": "On west garden path approx. X810 Z994 face E, then move north along the same public paving for the ground-to-eave run up to the Bissell junction."
+    },
+    {
+      "id": "quad-north",
+      "wall": "Laidlaw south arcade facing Clark Quadrangle X848–898 at Z981",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=71",
+        "https://media.eraarch.ca/wp-content/uploads/2025/07/15170748/UofTQuad_MG0457_MinaM-scaled.jpg",
+        "https://images.squarespace-cdn.com/content/v1/51783db4e4b0df66511d024d/1371473158298-CR0R3BXBJO0O24SBADS7/10.jpg"
+      ],
+      "detail": "Existing five central arch units checked. Outer rows and 2025 ramp wall visible, especially east-side lower arches in the older winter reverse. Pre-renewal paving is historical only."
+    },
+    {
+      "id": "quad-west",
+      "wall": "East face of west historic wing, court cloister and south end pavilion at X841–844, Z974–1027",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cloister_of_University_College%2C_Toronto.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=71",
+        "https://ramyzhang.com/blog/assets/2024-08-19/uc-2.jpg"
+      ],
+      "detail": "2011 leaf-off close reverse supports grouped columns, roof supports, breaks in low parapet, darker stone trim, window heads and dormers, with the south end pavilion beyond. North end outside frame; snow and deep shade conceal threshold heights."
+    },
+    {
+      "id": "quad-east",
+      "wall": "West face of east historic wing, X902–904 at Z984–1014 and southern court join",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/51783db4e4b0df66511d024d/1371473158298-CR0R3BXBJO0O24SBADS7/10.jpg",
+        "https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/1665605198264-OWUFN8F9XVJ5YMJR6WUP/231-KSARC%2BUniversity%2BCollege.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf#page=71"
+      ],
+      "detail": "Winter from west cloister reveals recessed lower stone strip, paired and single bays and distinct forward steep-roofed pavilions. KSA near edge shows stepped southwest-facing entry volume at southern court junction. Tree trunks and short wall wings obscure sill stations."
+    },
+    {
+      "id": "quad-north-face-west-hall",
+      "wall": "West Hall north-facing wall, X845.5–869.6 Z1027",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/1665605198264-OWUFN8F9XVJ5YMJR6WUP/231-KSARC%2BUniversity%2BCollege.jpg",
+        "https://media.eraarch.ca/wp-content/uploads/2025/07/15170757/UofTQuad_MG0479_MinaM-scaled.jpg"
+      ],
+      "detail": "Post-restoration winter view distinguishes broad intermediate blank stone, grouped upper round heads and sparse lower rectangles. Existing shared four-bay recipe is provisional; do not duplicate East Hall’s middle rows onto this face."
+    },
+    {
+      "id": "quad-north-face-east-hall",
+      "wall": "East Hall north-facing wall X887.9–910.6 near Z1027",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/1665605198264-OWUFN8F9XVJ5YMJR6WUP/231-KSARC%2BUniversity%2BCollege.jpg",
+        "https://media.eraarch.ca/wp-content/uploads/2025/07/15170757/UofTQuad_MG0479_MinaM-scaled.jpg"
+      ],
+      "detail": "Post-restoration winter view shows separate upper arch row, smaller middle arches and mixed ground-level paired lights. In a south-facing photo this is the left half; trees and dark stone obscure short near-grade breaks."
+    },
+    {
+      "id": "quad-north-face-centre",
+      "wall": "North face of rear stair and copper lift X869.6–887.9 near Z1022",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/1665605198264-OWUFN8F9XVJ5YMJR6WUP/231-KSARC%2BUniversity%2BCollege.jpg",
+        "https://media.eraarch.ca/wp-content/uploads/2025/07/15170757/UofTQuad_MG0479_MinaM-scaled.jpg",
+        "https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/2dcb3de6-fda6-4848-b2eb-9cec54ed1d53/237-KSARC%2BUniversity%2BCollege.jpg"
+      ],
+      "detail": "Frontal winter view resolves the stair side tower, copper crown and horizontal relationship between lift and both halls. Existing oculus, base and north/west lift checks hold. Add only visible extents of glazed link; trunks cross it."
+    },
+    {
+      "id": "quad-east-deep-return",
+      "wall": "East court covered threshold and deep south return",
+      "directions": [
+        "S",
+        "W",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Organic occlusion and dark doorway make stair and door recess unresolved. The exposed west-facing portion is separately inventoried.",
+      "searches": [
+        "2015 court album, winter view from west cloister",
+        "KSA renovation winter and ERA project",
+        "Hitchcock and Carreiro in local packet"
+      ],
+      "fieldShot": "Stand on the west court path near X854 Z1005 facing E (~74°), then move to the east public path for a diagonal through the return without entering doors."
+    }
+  ]
+}

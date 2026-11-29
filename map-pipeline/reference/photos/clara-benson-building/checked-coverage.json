@@ -1,0 +1,144 @@
+{
+  "facades": [
+    {
+      "building": "Clara Benson Building",
+      "label": "Harbord two-tier gym and corner slit",
+      "a": [
+        500.98,
+        853.557
+      ],
+      "b": [
+        531.06,
+        853.48
+      ],
+      "note": "Five pale-framed lower groups, Y 2.53\u20135.69, and five brick-separated clerestories, Y 11.12\u201313.23. West-end plinth and the parked bus are outside this extent.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Harbord two-tier gym and corner slit",
+      "a": [
+        535,
+        853.471
+      ],
+      "b": [
+        545.76,
+        853.451
+      ],
+      "note": "Thin low corner window and pale head, Y 1.80\u20132.58, with interruptions from the streetlight.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Harbord two-tier gym and corner slit",
+      "a": [
+        531.17,
+        853.48
+      ],
+      "b": [
+        546.27,
+        853.45
+      ],
+      "note": "Lower gym roof and green coping silhouette at Y 11.42\u201311.56.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Huron curtain, separate lights and fascia",
+      "a": [
+        546.271,
+        853.55
+      ],
+      "b": [
+        546.35,
+        871.35
+      ],
+      "note": "First three groups of tall glass, white uprights, a low rail and head. Y 5.39\u201311.42. Upper/lower extent of narrow jamb extensions estimated.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Huron curtain, separate lights and fascia",
+      "a": [
+        546.359,
+        873
+      ],
+      "b": [
+        546.43,
+        889.2
+      ],
+      "note": "Narrow horizontal bank and head at Y 5.70\u20136.64. Tree overlaps interrupt the south end. The slim vertical lights below are provisional.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "320 Huron lobby and nameplate",
+      "a": [
+        546.43,
+        889.08
+      ],
+      "b": [
+        546.47,
+        897.43
+      ],
+      "note": "Nameplate, jambs, double doors, sidelight, stone lintel and lower transom. Y 0.04\u20132.90; upper transom cropped.",
+      "view": 1
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "320 Huron lobby and nameplate",
+      "a": [
+        546.47,
+        898.3
+      ],
+      "b": [
+        546.48,
+        900.2
+      ],
+      "note": "Partial three-light strip south of the portal. Y 1.57\u20132.05; the picture cuts the southern end.",
+      "view": 1
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "320 Huron lobby and nameplate",
+      "a": [
+        546.45,
+        894.12
+      ],
+      "b": [
+        546.46,
+        895.07
+      ],
+      "note": "One sidelight between silver verticals, Y 0.10\u20132.16. Name and address sit above the person. Art and the obscured lower glass are outside review.",
+      "view": 3
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Raised gym roof and stepped returns",
+      "a": [
+        531.17,
+        853.48
+      ],
+      "b": [
+        531.15,
+        859.77
+      ],
+      "note": "Exposed east cheek between Y 11.50\u201313.97 and coping.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Raised gym roof and stepped returns",
+      "a": [
+        531.22,
+        872.36
+      ],
+      "b": [
+        531.27,
+        912.44
+      ],
+      "note": "East-facing recessed gym roof wall, Y 11.50\u201313.97. Reflections in the source glass give no firm secondary openings.",
+      "view": 0
+    }
+  ]
+}

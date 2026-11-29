@@ -1,0 +1,172 @@
+{
+  "building": "Earth Sciences Centre",
+  "walls": [
+    {
+      "id": "willcocks-north-runs",
+      "wall": "Willcocks street wall, City 1083/1084, X≈461.7–529.7, Z≈1062.3–1069.6",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre3.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre4.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre5.jpg"
+      ],
+      "detail": "Pale brick grid and distinctive top portholes, stepped greenhouse zone, glazed link and deep pedestrian portal. Setback joints and some lower openings need a match because of foliage."
+    },
+    {
+      "id": "willcocks-near-end",
+      "wall": "Pale chamfer/gable at the photographed Willcocks edge",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre1.jpg"
+      ],
+      "detail": "Photo fixes plain brick proportions, small punchings, canopy end and roof termination. Confirm dot windows continuing to the precise end, and its City plane, during camera fit."
+    },
+    {
+      "id": "huron-pale-run",
+      "wall": "Huron pale long wing, outer line X≈546–548, showing tall glazed end and repetitive bays",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/EarthSciencesCentre2.jpg"
+      ],
+      "detail": "Four regular upper sash levels over a glazed base and pale/green grid, tall end seam and terrace ramp. Confirm which side of Bancroft the cropped end occupies before applying any interval to the second wing."
+    },
+    {
+      "id": "huron-bancroft-junction-gap",
+      "wall": "Other Huron run and frontage at the public Bancroft cut, Z≈1138–1155 and south along Huron to 1219.5",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "City confirms two stretches with a central notch and end returns. No uniquely identified continuous Huron continuation for every sash or lower recessed wall. Preserve undocumented grade and return parts.",
+      "searches": [
+        "22 Russell/Ursula Franklin, 25/33 Willcocks, Bancroft and Huron first and reverse views",
+        "Winter, snow, late-autumn and early-spring searches around both named courts and neighbours",
+        "University owner, ACO, architecture archive, landscape documents and public walks",
+        "City and World footprints and campus maps. No continuous legible rear panorama."
+      ],
+      "fieldShot": "From the public Huron sidewalk on the opposite side near 43.660640,-79.398980, face west along the southern Huron block; take a second shot north from the Bancroft opening. Include the tall glazed bay, adjacent pale end and the complete ground edge."
+    },
+    {
+      "id": "bancroft-south-block-portal",
+      "wall": "5 Bancroft north-facing entry to the southern block, red brick spurs near X≈480–507 with atrium connector",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://welsh.physics.utoronto.ca/media/images/Earth_Sciences_Building.2e16d0ba.original.fill-1200x450.jpg",
+        "https://cdn-s3.thevarsity.ca/2024/11/NEWS-Enviromental_School_Fossil_Fuels-ANTHONYGRECO_THEVARSITY-A-photo-of-the-School-of-Environment-at-U-of-T-located-at-5-Bancroft-Ave-1-web-1.jpg"
+      ],
+      "detail": "Leaf-off doors, concrete surround, glazed tall seam, pale head bands and adjacent red brick deep windows. Match each distinct approach before setting portal chainage. The neighbouring brick in the entry reflection is across the walk."
+    },
+    {
+      "id": "bancroft-drum",
+      "wall": "Curved southern-court rotunda, City 1098 around X≈505–526.7, Z≈1152–1178.8",
+      "directions": [
+        "N",
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://ir.4sqi.net/img/general/original/508893471_JcxyVBCRrBsOTviiBlJ-htnKY5gZM7xDOHzlhyi9TZQ.jpg",
+        "https://cdn-s3.thevarsity.ca/2024/11/NEWS-Enviromental_School_Fossil_Fuels-ANTHONYGRECO_THEVARSITY-A-photo-of-the-School-of-Environment-at-U-of-T-located-at-5-Bancroft-Ave-1-web-1.jpg"
+      ],
+      "detail": "Build the photographed curved red wall, open undercroft, tall window sectors, belt courses and louvers. Registration of the direct photo’s further arc is provisional. Flowers, trees and depth hide parts of the lower sides."
+    },
+    {
+      "id": "bancroft-pale-end",
+      "wall": "Pale high gabled court end and adjacent tall blank cheek",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/c/cf/Earth_Sciences_Centre.JPG"
+      ],
+      "detail": "Separate paired middle sash, three deep lower reveals and old roof profile. Exact end allocation between the southern approaches remains provisional pending matching the brick curvature behind and grade path."
+    },
+    {
+      "id": "ursula-south-gap",
+      "wall": "22 Ursula Franklin southern street frontage and south projection around Z≈1219–1225.6, X≈494–546.5",
+      "directions": [
+        "S",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "Visitor sources identify the southeast public entrance. Existing oblique photos fail to pin the complete entry reopening, southern lower windows and connection to Huron. No guess across the large stock wall.",
+      "searches": [
+        "22 Russell/Ursula Franklin, 25/33 Willcocks, Bancroft and Huron first and reverse views",
+        "Winter, snow, late-autumn and early-spring searches around both named courts and neighbours",
+        "University owner, ACO, architecture archive, landscape documents and public walks",
+        "City and World footprints and campus maps. No continuous legible rear panorama."
+      ],
+      "fieldShot": "From the public south sidewalk on Ursula Franklin at 43.659953,-79.399198, face north toward 22 Ursula Franklin, with the full entrance, both ends, and rear projection. Pair it with a north-facing oblique from the Huron corner."
+    },
+    {
+      "id": "north-boreal-court-gap",
+      "wall": "Willcocks wing's concave south rear and Bancroft-facing north-court wings",
+      "directions": [
+        "S",
+        "W",
+        "E"
+      ],
+      "sources": [],
+      "detail": "City documents the curved concourse and inner walls. University tipi photo proves the court and shows only small non-registerable window fragments behind foliage. No dependable current courtyard wall run.",
+      "searches": [
+        "22 Russell/Ursula Franklin, 25/33 Willcocks, Bancroft and Huron first and reverse views",
+        "Winter, snow, late-autumn and early-spring searches around both named courts and neighbours",
+        "University owner, ACO, architecture archive, landscape documents and public walks",
+        "City and World footprints and campus maps. No continuous legible rear panorama."
+      ],
+      "fieldShot": "Use the signed public north courtyard path near 43.661042,-79.399929, face toward the curved Willcocks rear and both wing junctions in one wide shot. In a second photo turn toward the Huron wing. Evergreens may require small lateral shifts."
+    },
+    {
+      "id": "carolinian-far-court-gap",
+      "wall": "Undocumented remainder of Carolinian south inner court, approximately X 504–525 at Z 1178–1209, and east wing inner return",
+      "directions": [
+        "E",
+        "W",
+        "N"
+      ],
+      "sources": [],
+      "detail": "The rotunda and portal are covered in separate rows. Trees and crop conceal the linked stock walls farther into the court and the inner Huron wing facade.",
+      "searches": [
+        "22 Russell/Ursula Franklin, 25/33 Willcocks, Bancroft and Huron first and reverse views",
+        "Winter, snow, late-autumn and early-spring searches around both named courts and neighbours",
+        "University owner, ACO, architecture archive, landscape documents and public walks",
+        "City and World footprints and campus maps. No continuous legible rear panorama."
+      ],
+      "fieldShot": "From the public 5 Bancroft plaza near game coordinates (515,1159), GPS 43.660645,-79.399447, face south along the Carolinian courtyard. Photograph the red drum, wing and ground-level portico together. Use the closest publicly open path if the direct point is planted."
+    },
+    {
+      "id": "west-neighbour-gap",
+      "wall": "West stepped edges against Faculty Club, Bancroft and Borden, X≈461–496 along the two wings",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "City outlines and campus location separate the buildings. Rare visible transitions in source photos do not establish hidden party junctions, service doors or the complete low skewed wing.",
+      "searches": [
+        "22 Russell/Ursula Franklin, 25/33 Willcocks, Bancroft and Huron first and reverse views",
+        "Winter, snow, late-autumn and early-spring searches around both named courts and neighbours",
+        "University owner, ACO, architecture archive, landscape documents and public walks",
+        "City and World footprints and campus maps. No continuous legible rear panorama."
+      ],
+      "fieldShot": "From the public west half of Bancroft near 43.660165,-79.399670, follow the signed public walkway only where open and face northeast into the west-return steps. Include the neighbour edge and court entry, and take the reverse from the north path."
+    }
+  ]
+}

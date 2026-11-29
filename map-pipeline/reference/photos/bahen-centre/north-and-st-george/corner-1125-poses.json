@@ -1,0 +1,64 @@
+{
+  "name": "Bahen Centre for Information Technology",
+  "views": [
+    {
+      "label": "corner-1125-v10",
+      "cam": [
+        667,
+        1.7,
+        1233
+      ],
+      "look": [
+        667,
+        8.8,
+        1252
+      ],
+      "fov": 75,
+      "imageSize": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "corner-1125-v14",
+      "lat": 43.6605996,
+      "lon": -79.3969912,
+      "heading": 200,
+      "pitch": 10,
+      "fov": 90,
+      "eye": 2.5,
+      "imageSize": [
+        800,
+        775
+      ],
+      "ref": "../map-pipeline/reference/photos/bahen-centre/st_May-2019_h200_p10_018.jpg"
+    },
+    {
+      "label": "corner-1125-v17",
+      "cam": [
+        704,
+        1.7,
+        1265
+      ],
+      "look": [
+        679,
+        9.3,
+        1263
+      ],
+      "fov": 60,
+      "imageSize": [
+        800,
+        800
+      ]
+    }
+  ],
+  "bounds": [
+    585,
+    -0.1,
+    1245,
+    692,
+    41,
+    1365
+  ],
+  "liveOverlapHits": []
+}

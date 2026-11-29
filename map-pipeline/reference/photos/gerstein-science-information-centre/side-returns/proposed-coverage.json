@@ -1,0 +1,20 @@
+{
+  "facades": [
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Historic library · southwest gable bay",
+      "a": [982.92188, 1186.10],
+      "b": [982.99445, 1193.10],
+      "view": 3,
+      "note": "Bahga, 7 June 2018. West gable arch heads Y 5.85–7.25 m and three upper sashes Y 8.30–10.92 m. Tree-screened lower sills and roof depth excluded."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Historic library · south stone return",
+      "a": [984.33, 1194.59367],
+      "b": [1002.53, 1194.50633],
+      "view": 3,
+      "note": "Bahga, 7 June 2018. Seven middle arches and photographed upper sash groups at Y 3.23–11.42 m. Ramp-screened basement and east continuation excluded."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 7,
+      "a": [
+        829.963,
+        1001.35
+      ],
+      "b": [
+        829.98162,
+        1009.73
+      ],
+      "note": "Y 1.90–12.48 m. Figure 7 and round 2 view 7 confirm the northern single stack and the three lower arches nearer the passage. Planting covers the lower stonework in the source."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 6,
+      "a": [
+        829.98162,
+        1009.73
+      ],
+      "b": [
+        829.993,
+        1014.85
+      ],
+      "note": "Y 0.048–15.72 m. Figure 6 and round 2 view 6 show the threshold and moulded arch. Figure 7 and view 7 show both upper lights and the local gable peak. Coverage comprises the exterior stone opening and visible reveal."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 7,
+      "a": [
+        829.993,
+        1014.85
+      ],
+      "b": [
+        829.9996,
+        1017.82
+      ],
+      "note": "Y 1.81–12.48 m. Figure 7 and round 2 view 7 confirm the three sash openings and stone courses immediately south of the passage. The adjoining return, ground and equipment are excluded."
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen · east wall",
+      "a": [
+        819.684,
+        953.59
+      ],
+      "b": [
+        819.619,
+        957.959
+      ],
+      "note": "Y 3.18-4.17 m, four heads from the eave corner toward the joining wing.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen · north return",
+      "a": [
+        816.86,
+        952.485
+      ],
+      "b": [
+        816.15,
+        952.481
+      ],
+      "note": "Y 3.20-4.13 m. First north arch behind the game trunk excluded.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen · north return",
+      "a": [
+        811.92,
+        952.459
+      ],
+      "b": [
+        810.0,
+        952.449
+      ],
+      "note": "Y 3.55-4.48 m. First north arch behind the game trunk excluded.",
+      "view": 9
+    }
+  ]
+}

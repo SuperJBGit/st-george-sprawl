@@ -1,0 +1,10 @@
+# Sidney Smith Hall photographic references
+
+Each local JPEG is the Wikimedia 1,280-pixel rendition of the full image. All four retain the original framing. There is no crop, perspective correction or reprojection. Any resized copy of a photograph in a comparison retains the licence listed below. Model materials and lettering are generated independently.
+
+| File / model view | Photographer and date | Original → local pixels | Subject and licence |
+|---|---|---|---|
+| [mutovkin.jpg](mutovkin.jpg) · 0 | Sergei Mutovkin, 24 August 2001 | 4096 × 3072 → 1280 × 960 | Westward view from the St. George stairs. Doors, canopy, balcony, classroom corner and office fins. [Source](https://commons.wikimedia.org/wiki/File:Sidney_Smith_Building_Entrance,_UofT_(2001)_(50945598801).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [moffatt.jpg](moffatt.jpg) · 1 | Robert B. Moffatt, 26 April 2010 | 2565 × 1544 → 1280 × 770 | Northwest from Willcocks and St. George. East classroom elevation, south-facing office plane, office east end and terrace stairs. [Source](https://commons.wikimedia.org/wiki/File:Sidney_Smith_Hall,_University_of_Toronto,_John_B._Parkin_Associates.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [nat.jpg](nat.jpg) · 2 | Nat, 16 June 2010 | 2816 × 1584 → 1280 × 720 | St. George oblique. Lower glazing, south service leaves, planted stair dividers and three blind bays on the taller building. The trees mask several ground bays. [Source](https://commons.wikimedia.org/wiki/File:Sid_Smith_Building,_University_of_Toronto.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [simonp.jpg](simonp.jpg) · 3 | SimonP (Simon Pulsifer), 12 September 2009 | 3072 × 2304 → 1280 × 960 | West classroom range from the Huron lawn. Five panels, narrow lights, terrace guard and south louvre. The trees screen the western lobby. [Source](https://commons.wikimedia.org/wiki/File:Sidney_Smith_Hall.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |

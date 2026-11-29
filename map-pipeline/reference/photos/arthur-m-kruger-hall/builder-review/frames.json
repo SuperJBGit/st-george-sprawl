@@ -1,0 +1,318 @@
+{
+  "name": "Arthur M. Kruger Hall",
+  "slug": "arthur-m-kruger-hall",
+  "modelSha256": "a9ef467b6bec25a6aa83bd4a583ad3fc7518b38ce3f15d34fa8efa9fc11bdb90",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "arthur-m-kruger-hall-v0.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "label": "MacArthur colour archive",
+        "cam": [
+          708.9,
+          1.65,
+          558.8
+        ],
+        "look": [
+          718,
+          5.6,
+          549.2
+        ],
+        "fov": 84,
+        "imageSize": [
+          800,
+          533
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fdfacd31257eb1a513e5b02aa081e9aa.jpg"
+      },
+      "sha256": "c99d7cccd9843952f9195c48edd2d1e4c4e11d98d3994e0f5d58f9999284e338",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/fdfacd31257eb1a513e5b02aa081e9aa.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "arthur-m-kruger-hall-v1.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "SimonP January southwest",
+        "cam": [
+          703.5,
+          1.65,
+          579.8
+        ],
+        "look": [
+          715.6,
+          6.65,
+          568.2
+        ],
+        "fov": 50,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "winter.jpg"
+      },
+      "sha256": "00b69f5bbcd1163ce98488ffa68fac60d86b8d61ce4e902186f17ebc2f2b2874",
+      "source": "../winter.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "arthur-m-kruger-hall-v2.png",
+      "size": [
+        800,
+        573
+      ],
+      "view": {
+        "label": "James Cook Bronfman court",
+        "cam": [
+          746,
+          1.65,
+          505
+        ],
+        "look": [
+          757.6,
+          4.2,
+          523.2
+        ],
+        "fov": 74,
+        "imageSize": [
+          800,
+          573
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/d960066fbece69c50333e25d38bdcb48.jpg"
+      },
+      "sha256": "a74a1c0e301dc8fa3c65b0d662f5bedfeca35dc6540eda7b572b297f98b52886",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/d960066fbece69c50333e25d38bdcb48.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "arthur-m-kruger-hall-v3.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "label": "Summer street companion",
+        "cam": [
+          708,
+          1.7,
+          549
+        ],
+        "look": [
+          718,
+          4.4,
+          554.4
+        ],
+        "fov": 83,
+        "imageSize": [
+          800,
+          600
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Woodsworth_College_in_the_summer.JPG"
+      },
+      "sha256": "a21c6ad8143094c425eb44c70c6770ffdfab440267ec4132a050958d3007f070",
+      "source": "https://commons.wikimedia.org/wiki/File:Woodsworth_College_in_the_summer.JPG"
+    },
+    {
+      "id": "v4",
+      "file": "arthur-m-kruger-hall-v4.png",
+      "size": [
+        800,
+        637
+      ],
+      "view": {
+        "label": "Archive renovation front",
+        "cam": [
+          702,
+          1.65,
+          551.7
+        ],
+        "look": [
+          718.5,
+          5.9,
+          549.2
+        ],
+        "fov": 67,
+        "imageSize": [
+          800,
+          637
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/9d1a5a005903f22fc70d00d740a5c875.jpg"
+      },
+      "sha256": "93e878852e19f8371574033b3ce3c89ba749522b4a7e8fa1b6591d4d9550a80d",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/9d1a5a005903f22fc70d00d740a5c875.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "arthur-m-kruger-hall-v5.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "label": "June 2026 retained tower",
+        "cam": [
+          703.5,
+          1.7,
+          581.7
+        ],
+        "look": [
+          721,
+          6.7,
+          570.4
+        ],
+        "fov": 88,
+        "imageSize": [
+          800,
+          600
+        ],
+        "ref": "https://cdn.skyrisecities.com/sites/default/files/images/articles/2026/11/62129/62129-204596.jpeg"
+      },
+      "sha256": "7d50a2ee02b8753d95506cfa07180381c208e5c33e31d1141dccc16c94e0dabe",
+      "source": "https://cdn.skyrisecities.com/sites/default/files/images/articles/2026/11/62129/62129-204596.jpeg"
+    },
+    {
+      "id": "v6",
+      "file": "arthur-m-kruger-hall-v6.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "label": "May 2026 court looking southwest",
+        "cam": [
+          751,
+          3.1,
+          525.2
+        ],
+        "look": [
+          740,
+          4.5,
+          545
+        ],
+        "fov": 77,
+        "imageSize": [
+          800,
+          600
+        ],
+        "ref": "https://cdn.skyrisecities.com/sites/default/files/images/articles/2026/11/62129/62129-204599.jpeg"
+      },
+      "sha256": "ffa0c58ec3937f613caf6ca5b31d6eae62ddaaddf93435039b222c6eb997e0b6",
+      "source": "https://cdn.skyrisecities.com/sites/default/files/images/articles/2026/11/62129/62129-204599.jpeg"
+    },
+    {
+      "id": "from-ne",
+      "file": "arthur-m-kruger-hall-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          841.4936331346084,
+          68.79298648743479,
+          476.8046129414161
+        ],
+        "look": [
+          740.6321838378906,
+          7.565000057220459,
+          532.3672192382812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "cdc95d38866ff32af2038f10ac34f9e24845c89ff4d335ea1aed3e24e894689c"
+    },
+    {
+      "id": "from-se",
+      "file": "arthur-m-kruger-hall-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          802.032612886461,
+          75.22605642504098,
+          643.8259263441162
+        ],
+        "look": [
+          740.6321838378906,
+          7.565000057220459,
+          532.3672192382812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a5e84f288c92ce1dd7b2a265618c02b86ec1157cfb431b9b89ead857f4dd6d89"
+    },
+    {
+      "id": "from-sw",
+      "file": "arthur-m-kruger-hall-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          639.7707345411728,
+          68.7929864874347,
+          587.9298255351463
+        ],
+        "look": [
+          740.6321838378906,
+          7.565000057220459,
+          532.3672192382812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1e2fed97f05d23f5bffa4a135dea395799dc4d7e5d84bceb8407ef691823b77d"
+    },
+    {
+      "id": "from-nw",
+      "file": "arthur-m-kruger-hall-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          679.2317547893202,
+          75.22605642504085,
+          420.90851213244645
+        ],
+        "look": [
+          740.6321838378906,
+          7.565000057220459,
+          532.3672192382812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4971f7113507847cd11ae1f33e3aee8a4c534a93fb3597dde29c6b03ec8a244e"
+    }
+  ]
+}

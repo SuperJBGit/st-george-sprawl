@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Galbraith Building",
+      "label": "North inner entrance cheek",
+      "a": [
+        726.43,
+        1303.0679
+      ],
+      "b": [
+        732.3996,
+        1302.9983
+      ],
+      "view": 13,
+      "note": "25 Nov 2026. Ozimek close oblique and inside view 15. Exposed cheek from rear of outer pier to door screen. Approximate Y 0.87 to 5.78 m. Heights, finish and concealed cheek behind pier are inferred."
+    },
+    {
+      "building": "Galbraith Building",
+      "label": "South inner entrance cheek",
+      "a": [
+        726.6367,
+        1320.7934
+      ],
+      "b": [
+        732.6063,
+        1320.7237
+      ],
+      "view": 12,
+      "note": "25 Nov 2026. Ozimek frontal and Somerville completion and inside view 15. Exposed cheek from rear of outer pier to door screen. Approximate Y 0.87 to 5.78 m. Heights, finish and concealed cheek behind pier are inferred."
+    },
+    {
+      "building": "Galbraith Building",
+      "label": "W face (St George St)",
+      "a": [
+        726.5594,
+        1295.3
+      ],
+      "b": [
+        726.6467,
+        1302.78
+      ],
+      "view": 13,
+      "note": "25 Nov 2026. North shoulder sash pattern at Y 1.63 to 6.50 m. Basement-ribbon extent and foliage-obscured ends are provisional."
+    },
+    {
+      "building": "Galbraith Building",
+      "label": "W face (St George St)",
+      "a": [
+        726.86,
+        1321.076
+      ],
+      "b": [
+        726.9594,
+        1329.6
+      ],
+      "view": 12,
+      "note": "25 Nov 2026. South shoulder sash pattern at Y 1.63 to 6.50 m. Basement-ribbon extent and foliage-obscured ends are provisional."
+    }
+  ]
+}

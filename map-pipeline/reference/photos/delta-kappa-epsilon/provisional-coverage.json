@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "Lowther veranda and southwest gable",
+      "a": [
+        712.25,
+        144.3
+      ],
+      "b": [
+        713.2,
+        144.3
+      ],
+      "view": 4,
+      "note": "2026-11-26 \u00b7 Ellingson shows an opaque basement opening below the western sash. Recheck the sill, backing and depth from a front-on walk-level photo."
+    }
+  ]
+}

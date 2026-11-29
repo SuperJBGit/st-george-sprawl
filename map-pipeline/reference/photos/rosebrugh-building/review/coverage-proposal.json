@@ -1,0 +1,76 @@
+{
+  "facades": [
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court \u00b7 signed entrance tower",
+      "a": [
+        967.05,
+        1393.26
+      ],
+      "b": [
+        972.75,
+        1393.3
+      ],
+      "view": 0,
+      "note": "Door, fanlight, narrow sash stack, columns, canopy underside and upper brick piers. Foreground cap around Y 16.5; higher brick behind rises to about 22 m."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court \u00b7 triplet bay",
+      "a": [
+        972.7,
+        1395.56
+      ],
+      "b": [
+        979.05,
+        1395.52
+      ],
+      "view": 1,
+      "note": "Below the stepped coping around Y 19.5. Paired lower rows and upper triplet with blind middle from the court and the archive. The east attachment is masked by glass in the contemporary view."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court \u00b7 west cheek of triplet bay",
+      "a": [
+        972.79,
+        1393.3
+      ],
+      "b": [
+        972.7,
+        1395.56
+      ],
+      "view": 0,
+      "note": "Short brick return and belt only. Glazing cannot be counted on this return."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "Donnelly garden \u00b7 historic east arcade",
+      "a": [
+        986.497,
+        1378.7
+      ],
+      "b": [
+        986.01,
+        1335.3
+      ],
+      "view": 2,
+      "note": "Y approximately 7\u201322. Seven large arches, fourteen small upper openings and upper corbel course. Longitudinal ends estimated. The photograph looks from the enclosed gallery."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "Haultain court \u00b7 exposed west arch heads",
+      "a": [
+        966.79,
+        1376.16
+      ],
+      "b": [
+        966.9,
+        1383.88
+      ],
+      "view": 3,
+      "note": "Y approximately 13.7\u201319.4. Two partial segmental heads and layered cornice in SimonP\u2019s background. Revised positions projected through the existing registered Haultain camera; see model log."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

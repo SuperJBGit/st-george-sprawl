@@ -1,0 +1,200 @@
+{
+  "facades": [
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George portico and door plane",
+      "a": [
+        680.83,
+        384.04
+      ],
+      "b": [
+        680.94,
+        389.58
+      ],
+      "view": 0,
+      "note": "Y 0.23 to 4.28 m at the doors and transom. Foliage clips the south-side threshold. The street face of the entablature is a separate plane."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George entablature and four column axes",
+      "a": [
+        682.25,
+        384.02
+      ],
+      "b": [
+        682.22,
+        389.59
+      ],
+      "view": 1,
+      "note": "Y 4.29 to 5.95 m. Four capitals and the inscribed front register. Only the northern two bases are exposed in this photo. Column z 384.45, 385.34, 388.26, 389.14."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor east flank and corner mezzanine",
+      "a": [
+        669.57,
+        407.29
+      ],
+      "b": [
+        682.28,
+        407.33
+      ],
+      "view": 2,
+      "note": "Y 3.49 to 25.53 m. Four ground-floor dental lights and the east door surround below Y 3.49 are visible in portions. Traffic furniture crosses the sign."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west upper flank",
+      "a": [
+        641.25,
+        407.2
+      ],
+      "b": [
+        653.55,
+        407.24
+      ],
+      "view": 4,
+      "note": "Y 4.92 to 25.53 m. Five window stations, street belt and terminal coping. The neighbour hides the west end wall."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor recessed middle upper bank",
+      "a": [
+        653.56,
+        405.68
+      ],
+      "b": [
+        669.56,
+        405.73
+      ],
+      "view": 3,
+      "note": "Y 4.92 to 25.53 m. Six stations and the projecting end flanks align. Lower shops are on the continuous street plane."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west and middle shop openings",
+      "a": [
+        642.03,
+        407.2
+      ],
+      "b": [
+        668.54,
+        407.29
+      ],
+      "view": 2,
+      "note": "Y 1.05 to 4.37 m in storefront groups. Canopies, display windows and intervening piers can be compared. Cars, traffic heads and pedestrians interrupt the plinth. Individual door pivots and present tenant widths are provisional."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George southern wing upper bank",
+      "a": [
+        682.13,
+        395.27
+      ],
+      "b": [
+        682.28,
+        407.33
+      ],
+      "view": 3,
+      "note": "Y 4.92 to 25.53 m. Five upper-window stations face east. The sidewalk planting masks most of the base."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George middle upper bank",
+      "a": [
+        680.76,
+        378.72
+      ],
+      "b": [
+        680.96,
+        395.28
+      ],
+      "view": 3,
+      "note": "Y 7.77 to 25.53 m. Six upper axes in the recessed centre. Tree crowns cross the middle mezzanine. The four-column portico below has its own views."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George northern wing upper bank",
+      "a": [
+        682.37,
+        366.24
+      ],
+      "b": [
+        682.52,
+        378.71
+      ],
+      "view": 2,
+      "note": "Y 8.18 to 25.53 m. Five axes turn toward the north terminal edge. Leaf screen conceals much of the low wall."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George northern wing three lower lights",
+      "a": [
+        682.41,
+        369.55
+      ],
+      "b": [
+        682.48,
+        375.1
+      ],
+      "view": 4,
+      "note": "Y 0.83 to 3.26 m, three lower windows between trees. Estimated end stations, sill and heads. No openings proposed for the hidden end strips."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west shoulder return",
+      "a": [
+        653.55,
+        405.68
+      ],
+      "b": [
+        653.55,
+        407.24
+      ],
+      "view": 4,
+      "note": "Y 7.77 to 25.43 m. Visible brick thickness and eave at the western inside corner. The southeast camera cannot verify the opposite face of the eastern shoulder."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George north shoulder return",
+      "a": [
+        680.76,
+        378.72
+      ],
+      "b": [
+        682.52,
+        378.71
+      ],
+      "view": 2,
+      "note": "Y 7.77 to 25.45 m on the south-facing shoulder. Roof edge and brick plane register. Low wall is under canopy."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor decorated upper centre",
+      "a": [
+        653.6,
+        404.53
+      ],
+      "b": [
+        669.49,
+        404.53
+      ],
+      "view": 3,
+      "note": "Y 25.65 to 33.05 m. Six dark spandrels, paired tiers of glazing, shaft divisions and balustrade. Individual emblems and urn outlines are simplified."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George decorated upper centre",
+      "a": [
+        679.38,
+        379.01
+      ],
+      "b": [
+        679.38,
+        394.71
+      ],
+      "view": 3,
+      "note": "Y 25.65 to 33.05 m. Six dark panels and the pale pilaster and balustrade group. No separate rear-face credit."
+    }
+  ]
+}

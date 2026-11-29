@@ -1,0 +1,188 @@
+{
+  "facades": [
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        714.86,
+        477.03
+      ],
+      "view": 1,
+      "note": "Street podium, buff brick and three-level rhythm, approximately Y 4.50–12.47. Lower doors, glass divisions and soffit depth remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Bloor · west storefront and window stacks",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        744,
+        439.485
+      ],
+      "view": 0,
+      "note": "Western Bloor podium corner and three-level rhythm. Exact terminal bay, lower doors and panel sequence remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Southwest · single wide return light",
+      "a": [
+        714.86,
+        477.03
+      ],
+      "b": [
+        718.09,
+        477.04
+      ],
+      "view": 1,
+      "note": "Single broad light above the southwest glazed corner, approximately Y 4.50–12.47. Frame thickness, threshold and continuation remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.269,
+        463.86
+      ],
+      "b": [
+        754.304,
+        482.17
+      ],
+      "view": 3,
+      "note": "Three levels, Y 4.50-12.47. First registered jamb is the south edge of the cropped first wide light. Last is the south jamb of the final narrow slit. V5 independently locates the southern group."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.304,
+        482.17
+      ],
+      "b": [
+        754.31,
+        485.41
+      ],
+      "view": 5,
+      "note": "Blind masonry from last slit to south outline, above the glazing at Y 3.14 up to the coping at 13.06. No credit around the corner."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.798,
+        444.0
+      ],
+      "b": [
+        714.805,
+        447.55
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.832,
+        462.1
+      ],
+      "b": [
+        714.839,
+        465.8
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.854,
+        473.9
+      ],
+      "b": [
+        714.859,
+        476.4
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    }
+  ],
+  "uncertainFacades": [
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.267,
+        462.7
+      ],
+      "b": [
+        754.269,
+        463.86
+      ],
+      "view": 3,
+      "note": "Only the south portion of the cropped wide light survives in the photo. Its northern jamb is not visible."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.269,
+        463.86
+      ],
+      "b": [
+        754.31,
+        485.41
+      ],
+      "view": 3,
+      "note": "Clear base and recessed soffit evident at Y 0-3.14, but planting and floor edge interrupt the grade and frame spacing. Lower end held out, not an identified entrance."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        714.86,
+        477.03
+      ],
+      "view": 4,
+      "note": "Glazed base beneath the three upper residential levels; exact pitch, door leaves, sill, frit boundaries and setback are estimates."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Bloor · west storefront and window stacks",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        744,
+        439.485
+      ],
+      "view": 0,
+      "note": "Recessed glass composition only at the Bloor corner; lights behind trees and beyond the left crop are unresolved."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Southwest · single wide return light",
+      "a": [
+        714.86,
+        477.03
+      ],
+      "b": [
+        718.09,
+        477.04
+      ],
+      "view": 4,
+      "note": "Pale glazing turns beneath the end pier. Southern continuation hidden by hoarding and a tree."
+    }
+  ]
+}

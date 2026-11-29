@@ -1,0 +1,28 @@
+{
+  "facades": [
+    {
+      "building": "Simcoe Hall",
+      "label": "Circle entrance pavilion",
+      "view": 0,
+      "a": [799.61, 1207.91],
+      "b": [793.29, 1201.07],
+      "note": "Diagonal pavilion between the wings, from grade to the pediment apex. SimonP shows the paired door leaves, fanlight, stair and Palladian window. Hitchcock resolves the paired pilasters, columned doorcase and flagstaff. The short cheek walls meet the wings inside this entrance treatment."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "Circle east wing, three rectangular bays",
+      "view": 0,
+      "a": [798.24, 1212.22],
+      "b": [807.29, 1212.05],
+      "note": "Three stacked pairs of rectangular sash windows and the parapet on the north-facing wall. The interval ends at the baked Convocation Hall split. Hitchcock also shows a doorway past this limit."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "Circle north wing, four arched bays",
+      "view": 1,
+      "a": [789.8, 1202.12],
+      "b": [789.8, 1189.12],
+      "note": "Four round-headed upper windows over rectangular lower sash, followed by the blank end pier in Hitchcock's wider frame. The tree obscures portions of the outer pier. The north-facing end wall and its openings are outside the interval."
+    }
+  ]
+}

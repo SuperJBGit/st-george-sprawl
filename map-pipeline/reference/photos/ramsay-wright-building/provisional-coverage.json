@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Harbord plaza and entry",
+      "a": [
+        596.7,
+        893.35
+      ],
+      "b": [
+        603,
+        893.3
+      ],
+      "view": 0,
+      "note": "2026-11-26 · DIALOG shows a recessed framed entrance, canopy and rails. Photograph the landing and switchback side-on for exact ramp geometry and soffit depth."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Plaza cross-wing return",
+      "a": [
+        590.13,
+        890
+      ],
+      "b": [
+        590.16,
+        893.4
+      ],
+      "view": 0,
+      "note": "2026-11-26 · DIALOG resolves the corner piers and turning glass. Obtain the rest of the return square-on."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Recessed east entrance link",
+      "a": [
+        656.84,
+        887
+      ],
+      "b": [
+        656.88,
+        891
+      ],
+      "view": 1,
+      "note": "2026-11-26 · HRCx shows the recess behind the street range. Obtain a current square photo of the steps, fascia, lower doors and rails."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Auditorium east wall",
+      "a": [
+        675.4,
+        866
+      ],
+      "b": [
+        675.5,
+        875
+      ],
+      "view": 1,
+      "note": "2026-11-26 · HRCx records the pale fascia and green edge. Trees in the registered frame hide the upper profile; obtain an unobstructed registered camera and leaf-off shoulder photo."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Blind south shoulder",
+      "a": [
+        570.35,
+        919.36
+      ],
+      "b": [
+        577.2,
+        919.35
+      ],
+      "view": 2,
+      "note": "2026-11-26 · Only the exposed upper brick above world 55 is supported. Obtain a public oblique toward the shoulder to identify the base of the exposed area."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court · west cheek of triplet bay",
+      "a": [
+        972.79,
+        1393.3
+      ],
+      "b": [
+        972.7,
+        1395.56
+      ],
+      "view": 0,
+      "note": "Short brick return and belt only. Glazing cannot be counted on this return. Verify the cheek and Donnelly-side transition at walking height."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "Donnelly garden · historic east arcade",
+      "a": [
+        986.497,
+        1378.7
+      ],
+      "b": [
+        986.01,
+        1335.3
+      ],
+      "view": 2,
+      "note": "Y approximately 7–22. Seven large arches, fourteen small upper openings and upper corbel course. Longitudinal ends estimated. The photograph looks from the enclosed gallery. Verify the cheek and Donnelly-side transition at walking height."
+    }
+  ]
+}

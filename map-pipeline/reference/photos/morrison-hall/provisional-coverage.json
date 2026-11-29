@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Morrison Hall",
+      "label": "St. George entrance projection",
+      "a": [
+        717.29,
+        939.24
+      ],
+      "b": [
+        717.32,
+        943.59
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Lintel inscription only, y3.7\u20134.0 m. Menal documents light metal letters. A frontal measured photo would resolve glyph widths and mounting depth."
+    },
+    {
+      "building": "Morrison Hall",
+      "label": "North garden residential wall",
+      "a": [
+        771,
+        930.21
+      ],
+      "b": [
+        775.9,
+        930.17
+      ],
+      "view": 3,
+      "note": "2026-11-26 \u00b7 East garden canopy and projecting upper bay only. Take a broadside image from the garden path to fix the projection, threshold and opening spacing."
+    }
+  ]
+}

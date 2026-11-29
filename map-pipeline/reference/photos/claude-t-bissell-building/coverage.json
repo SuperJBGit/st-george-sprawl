@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Claude T. Bissell Building",
+      "label": "North Inforum window bays",
+      "a": [
+        676.58651,
+        687.62694
+      ],
+      "b": [
+        658.76296,
+        677.2983
+      ],
+      "view": 0,
+      "note": "Stations 2.20–22.80 m. Five north bays, levels 4–5 double-height lights and level 6 short upper lights, Y 19.55–28.45 m. The foreground roof masks the western lower storeys; end turns, side screens, seventh floor and link excluded."
+    },
+    {
+      "building": "Claude T. Bissell Building",
+      "label": "North Inforum window bays",
+      "a": [
+        675.79051,
+        687.16566
+      ],
+      "b": [
+        670.2531,
+        683.95676
+      ],
+      "view": 1,
+      "note": "Stations 3.12–9.52 m. From the east jamb of the first paired lower light to the west jamb of the second, levels 2–3 and inclined concrete undersides, Y 12.10–18.62 m. This 6.40 m lower interval lies inside the 20.60 m upper interval in plan. Ground contact and western lower lights excluded."
+    },
+    {
+      "building": "Claude T. Bissell Building",
+      "label": "West ramp, signed concrete bay",
+      "a": [
+        638.30572,
+        688.48986
+      ],
+      "b": [
+        638.24813,
+        693.58954
+      ],
+      "view": 2,
+      "note": "Stations 2.15–7.25 m along the west wall, measured from (638.33,686.34). Central 5.10 m of ribbed backing and two-line lettering only, Y 11.90–13.60 m. Bicycles, trees, grade, ramp, lower plinth, flanking City wall and link receive no credit."
+    }
+  ]
+}

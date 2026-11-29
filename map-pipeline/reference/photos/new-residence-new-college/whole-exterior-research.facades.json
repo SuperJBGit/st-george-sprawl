@@ -1,0 +1,169 @@
+{
+  "building": "New Residence (New College)",
+  "walls": [
+    {
+      "id": "willcocks-entry",
+      "wall": "North public Willcocks entrance, x≈409–427 at z≈1062 with recessed core",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [
+        "https://d1xr9ge2lt6hbx.cloudfront.net/concours/gpd_18/project/3662/13863/UoT-NewCollege2_013_DoubleSpace.jpg",
+        "https://d1xr9ge2lt6hbx.cloudfront.net/concours/gpd_18/project/3662/13864/UoT-NewCollege2_023_DoubleSpace.jpg",
+        "https://d1xr9ge2lt6hbx.cloudfront.net/concours/gpd_18/project/3662/13861/IMG_20200415_125454.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/IMG_0008B.jpg"
+      ],
+      "detail": "Reflective bridge overhead, concrete column and division between stepped central entry, glazed cheeks, deep soffit lights and separate grade door. Compare current doublespace photos with the older grey approach. Depth is provisional until matched to paving."
+    },
+    {
+      "id": "willcocks-upper",
+      "wall": "North end of visible zinc/glass and brick bars, x≈404–429, z≈1062–1066",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5c98/28ba/0d42/2200/1a9b/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c83/28ba/0d42/2200/1a96/medium_jpg/stringio.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/Willcocks.jpg",
+        "https://d1xr9ge2lt6hbx.cloudfront.net/concours/gpd_18/project/3662/13863/UoT-NewCollege2_013_DoubleSpace.jpg"
+      ],
+      "detail": "North terminal has two distinct bars with glazed connecting elements, zinc cladding, characteristic suspended brick cheek, floor bands and tall side glazing. Evergreen hides portions of the NW lower corner."
+    },
+    {
+      "id": "spadina-wall",
+      "wall": "West elevation, x≈404.96–405.28, z≈1062.55–1117.60",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5cc8/28ba/0d42/2200/1aa6/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c94/28ba/0d42/2200/1a9a/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cb2/28ba/0d42/2200/1aa1/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c83/28ba/0d42/2200/1a96/medium_jpg/stringio.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/Willcocks.jpg"
+      ],
+      "detail": "Main street brick wall from Willcocks down to south setback. Window casements project from varied staggered openings. Clear brick panel seams, overhanging underside, glazed mezzanine, pale columns. Original ground storefront layout predates the renovation. Pitch/extent can be registered across the full leaf-off frontal."
+    },
+    {
+      "id": "spadina-west-garden",
+      "wall": "West Garden upper cut and flanking brick plate returns in north half",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5cc8/28ba/0d42/2200/1aa6/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c94/28ba/0d42/2200/1a9a/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cb2/28ba/0d42/2200/1aa1/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cdb/28ba/0d42/2200/1aab/medium_jpg/stringio.jpg"
+      ],
+      "detail": "Match pronounced interruption, open soffit/side slabs and recessed glazing; architect locates the cut from level five to eight. Relative stations register from west front with plan and City envelope. Interior depth is provisional."
+    },
+    {
+      "id": "east-grid",
+      "wall": "East zinc/glass bar, x≈428.7 and z≈1062.65–1125.95",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5c87/28ba/0d42/2200/1a97/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c98/28ba/0d42/2200/1a9b/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cd0/28ba/0d42/2200/1aa8/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cb6/28ba/0d42/2200/1aa2/medium_jpg/stringio.jpg"
+      ],
+      "detail": "Full longitudinal top and repeated horizontal room/window bands, lighter panel frames with dark vent inserts, and long cantilever over the grade. Both obliques bracket opposite approaches to the court. South terminal is cropped or shadowed."
+    },
+    {
+      "id": "east-garden",
+      "wall": "Three-storey elevated east garden opening, soffit and outer recess along east bar",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5c87/28ba/0d42/2200/1a97/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c8b/28ba/0d42/2200/1a98/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5caa/28ba/0d42/2200/1a9f/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cd0/28ba/0d42/2200/1aa8/medium_jpg/stringio.jpg"
+      ],
+      "detail": "Use large rectangular opening through several floors with deep white head, sides, terrace rail, glazing and round supports. The pre-renovation exterior still fixes the upper void. The later enclosure of a lower void is a separate change."
+    },
+    {
+      "id": "east-grade-historic",
+      "wall": "East forecourt and lower glazing, visible under the suspended addition",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5010/5c87/28ba/0d42/2200/1a97/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5c8b/28ba/0d42/2200/1a98/medium_jpg/stringio.jpg",
+        "https://images.adsttc.com/media/images/5010/5cd0/28ba/0d42/2200/1aa8/medium_jpg/stringio.jpg"
+      ],
+      "detail": "Original photos show the court, columns, grade landing and lengthy original glass band in shade. Use fixed structural and walkway features across the original photo support only. New College reports later east solarium and Lebel & Bouliane encloses a former exterior void."
+    },
+    {
+      "id": "east-grade-gap",
+      "wall": "Post-renovation east lower enclosure, terminal threshold and southern grade",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "Renovation sources show interior solarium and ground changes. Current fully registered exterior wall is missing; earlier photos leave lower transparent/open-bay allocation unresolved.",
+      "searches": [
+        "Saucier and Perrotte original photographs and plans; TSA architecture gallery",
+        "New College 2022 construction update and Lebel & Bouliane renovation photos",
+        "Winter, December, early spring and snow searches for Spadina, Willcocks, Koffler and New College III",
+        "Opposite Wilson precinct, GSU and Faculty Club, Koffler reverse and 2024 aerial",
+        "Open Spadina Street View pin returned no inspectable panorama"
+      ],
+      "fieldShot": "From public Willcocks use the open walkway east of 45 Willcocks near 43.661058,-79.400568, facing west, then near 43.660868,-79.400532 facing west-northwest. Include modern glazing, current threshold, overhang underside, grade and stair/ramp. Stay outside any signed residence-only area."
+    },
+    {
+      "id": "south-upper",
+      "wall": "South roof edge and upper terminal above Koffler, x≈411.6–429.4 at z≈1125",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---2024-Aerial.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Koffler_House.JPG/960px-Koffler_House.JPG.webp",
+        "https://images.adsttc.com/media/images/5010/5cc8/28ba/0d42/2200/1aa6/medium_jpg/stringio.jpg"
+      ],
+      "detail": "Plan and aerial fix adjoining footprints, roof edge and setback. The Koffler west control shows only a small dark residence fragment. Available photos support silhouette only, with no countable full south window wall."
+    },
+    {
+      "id": "south-junction-gap",
+      "wall": "South lower wall at City x≈412–429, z≈1116.4–1125.95 and Koffler seam",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "World 9 and 89 meet at the south line. City rings nearly meet. Lower wall is screened by Koffler and shadow; seams and service opening are unverified.",
+      "searches": [
+        "Saucier and Perrotte original photographs and plans; TSA architecture gallery",
+        "New College 2022 construction update and Lebel & Bouliane renovation photos",
+        "Winter, December, early spring and snow searches for Spadina, Willcocks, Koffler and New College III",
+        "Opposite Wilson precinct, GSU and Faculty Club, Koffler reverse and 2024 aerial",
+        "Open Spadina Street View pin returned no inspectable panorama"
+      ],
+      "fieldShot": "From the public east Spadina sidewalk near 43.660648,-79.400948, face east at the low joint between the dark New College volume and buff Koffler House. Include both corners, pavement and roof step. From normal public Bancroft paving approaching the east court (near 43.660789,-79.400461), face west at the far southeast end if the walkway is open."
+    }
+  ]
+}

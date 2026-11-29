@@ -1,0 +1,30 @@
+{
+  "bounds": [
+    826,
+    0,
+    999,
+    837,
+    16.5,
+    1019.5
+  ],
+  "minArea": 0.02,
+  "pedestrian": {
+    "label": "On the St. George to UC quadrangle walk",
+    "cam": [
+      816,
+      1.65,
+      1009
+    ],
+    "look": [
+      830,
+      3.65,
+      1012.29
+    ],
+    "fov": 65,
+    "imageSize": [
+      1024,
+      768
+    ]
+  },
+  "hits": []
+}

@@ -1,0 +1,48 @@
+{
+  "facades": [
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Undergraduate wing, lower courtyard glazing and infill",
+      "a": [
+        620.757,
+        1170
+      ],
+      "b": [
+        620.726,
+        1163.36
+      ],
+      "view": 5,
+      "note": "2026-11-24. City part 993. MP137 shows the courtyard-facing first bay at the right of the corner pier. The transom, its two exposed lower jambs and dark centre infill pass at Y 1.47–3.09 m. View 12 confirms the modeled corner from the path. The photo hedge obscures the sill and lower glass."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Undergraduate wing, lower courtyard glazing and infill",
+      "a": [
+        620.723,
+        1162.64
+      ],
+      "b": [
+        620.614,
+        1139.22
+      ],
+      "view": 7,
+      "note": "2026-11-24. City part 993. Manek and the Gerry approach show three continuous lower transoms with masonry below, bounded by the concrete bay piers. The visible head and transom band passes at Y 1.94–3.09 m. View 11 confirms the repeating elevation from the service walk. Hedge and rail occlusion prevent credit for the lower sidelight bottoms and toe strips."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Undergraduate wing, lower St. George return",
+      "a": [
+        615.7,
+        1170.658
+      ],
+      "b": [
+        620.11,
+        1170.642
+      ],
+      "view": 5,
+      "note": "2026-11-24. City part 993. MP137 resolves the dark transom turning into the entrance recess below the pale beam at Y 1.94–3.09 m. View 12 shows the turn and continuous low masonry. The step, full lower infill and toe strip are excluded."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

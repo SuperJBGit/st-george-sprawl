@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Zeta Psi",
+      "label": "Prince Arthur portal and loggia",
+      "a": [
+        667.1,
+        266.59
+      ],
+      "b": [
+        669.99,
+        266.65
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Paired solid stair cheeks and cap match the close frontal. Check the lower foot, rail end and rise/run in a full oblique including the sidewalk."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "1907 wing paired arches",
+      "a": [
+        649.45,
+        268.23
+      ],
+      "b": [
+        656.78,
+        268.27
+      ],
+      "view": 2,
+      "note": "2026-11-26 \u00b7 Three paired-light groups are visible. Recheck arch relief, mullion bases and sill depth in a raking oblique."
+    }
+  ]
+}

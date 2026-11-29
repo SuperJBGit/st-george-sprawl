@@ -1,0 +1,109 @@
+{
+  "building": "South Borden Building",
+  "walls": [
+    {
+      "id": "spadina-west",
+      "wall": "South Borden wedge frontage on Spadina, from (461.13,1202.32) through (465.84,1226.42)",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldgSouth.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg1.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/2026-07/UofT96673_2024-07-10-South-Borden-Building-Polina-Teif-52-scaled.jpg"
+      ],
+      "detail": "Dark masonry, shallow counting bays, two sash rows, raised pink band and bowed/rusticated base arches. Match blocked brick arches individually. Foliage obstructs part of 2024 image and the older leaf-off base is partly covered by parked vehicles."
+    },
+    {
+      "id": "ursula-south-return",
+      "wall": "Ursula Franklin side, west corner through broad south wall toward (487.64,1227.01)",
+      "directions": [
+        "S",
+        "SW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldgSouth.jpg"
+      ],
+      "detail": "Recessed brick-filled arch, window pair and deeper east factory glazing. Use the photographed openings and distinguish small outlying entrance projection; exact far end is cut by perspective."
+    },
+    {
+      "id": "south-current-entrance-gap",
+      "wall": "Active Ursula Franklin entrance, lower east part of the south wall",
+      "directions": [
+        "S",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "2026 visitor listing confirms use. No recent view shows exact portal and sign geometry. Older photo glimpses grade near the far corner.",
+      "searches": [
+        "City Dairy stables, 487 Spadina Crescent, Borden South and Russell/Ursula Franklin",
+        "Winter and shoulder-season photos from Spadina, Daniels and Earth Sciences approaches",
+        "University Daniels recent photo, ACO on both Borden buildings, 1910/2023 paired view",
+        "Campus map and baked City/World. No current complete east side panorama verified."
+      ],
+      "fieldShot": "From the public Ursula Franklin sidewalk at 43.659851,-79.399636, face north across No. 487 and include the Free Store doorway, exact sill, east corner and the next Earth Sciences wall. Avoid parked cars by shifting a few metres east."
+    },
+    {
+      "id": "north-link-exterior",
+      "wall": "Two-storey former dairy bridge between independent Borden blocks, roughly (460,1189) to (466.5,1201.7)",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg2.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/2026-07/UofT96673_2024-07-10-South-Borden-Building-Polina-Teif-52-scaled.jpg"
+      ],
+      "detail": "Brick between the two masses, red lintel/girder, aged green cornice and three opening groups. Preserve lower passthrough and use actual underside and masonry depth. No exterior merge with North Borden."
+    },
+    {
+      "id": "north-link-inner",
+      "wall": "First north-facing service and loading wall of South Borden visible under the span",
+      "directions": [
+        "N",
+        "NW"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/2026-07/UofT96673_2024-07-10-South-Borden-Building-Polina-Teif-52-scaled.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg2.jpg"
+      ],
+      "detail": "Current image shows doors, a raised landing, window and fire escape. Bound to the near portion of the wall behind the pier. Brick wing visible farther through opening is Earth Sciences."
+    },
+    {
+      "id": "north-inner-gap",
+      "wall": "North face east of the photographed link/landing roughly X 472–487.9 at Z≈1201.4",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "The link fixes the first physical interval but hides farther bays and any opening pattern next to Earth Sciences. Portal outer view alone cannot settle area in shade.",
+      "searches": [
+        "City Dairy stables, 487 Spadina Crescent, Borden South and Russell/Ursula Franklin",
+        "Winter and shoulder-season photos from Spadina, Daniels and Earth Sciences approaches",
+        "University Daniels recent photo, ACO on both Borden buildings, 1910/2023 paired view",
+        "Campus map and baked City/World. No current complete east side panorama verified."
+      ],
+      "fieldShot": "From the public Spadina walkway near 43.660171,-79.400086, face east-southeast through the bridge opening, using the sidewalk rather than the drive. Capture the north face of South Borden, the fire stair, sill and pass-through. An unobstructed far north wall may require an owner photo."
+    },
+    {
+      "id": "east-service-gap",
+      "wall": "East alley wall from (487.87,1201.36) to (487.64,1227.01)",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "No positive whole east side photo. The close southwest picture ends before the east return. Preserve stock while keeping the separation from Earth Sciences.",
+      "searches": [
+        "City Dairy stables, 487 Spadina Crescent, Borden South and Russell/Ursula Franklin",
+        "Winter and shoulder-season photos from Spadina, Daniels and Earth Sciences approaches",
+        "University Daniels recent photo, ACO on both Borden buildings, 1910/2023 paired view",
+        "Campus map and baked City/World. No current complete east side panorama verified."
+      ],
+      "fieldShot": "From the public sidewalk at the Earth Sciences-side corner near 43.660011,-79.399506, face northwest along South Borden’s east side. Move north only if the lane is signed open to pedestrians. Include the full base, loading terrace and north corner."
+    }
+  ]
+}

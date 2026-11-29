@@ -1,0 +1,116 @@
+{
+  "facades": [
+    {
+      "building": "Rotman School of Management",
+      "label": "Original north street bank",
+      "a": [
+        715.513,
+        674.09
+      ],
+      "b": [
+        715.706,
+        691.469
+      ],
+      "view": 2,
+      "note": "Y 9.34-11.69 m above local grade. Front trim and continuous upper ribbon in the 2009 oblique. Trees interrupt the lower storeys."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original southern street bank",
+      "a": [
+        716.734,
+        694.83
+      ],
+      "b": [
+        716.928,
+        712.399
+      ],
+      "view": 2,
+      "note": "Y 10.72-13.08 m above local grade. Clear upper band to the zinc-clad corner. The dated 2001 and 2009 frames document its pre-expansion state."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original southern street bank",
+      "a": [
+        716.906,
+        710.379
+      ],
+      "b": [
+        716.928,
+        712.399
+      ],
+      "view": 2,
+      "note": "Y 1.67-4.31 m above local grade. Terminal street bays above the plinth, visible on the corner in 2001. Lower bark and furnishings partly obscure the 2009 oblique."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original south corner",
+      "a": [
+        717.03,
+        712.578
+      ],
+      "b": [
+        721.809,
+        712.497
+      ],
+      "view": 2,
+      "note": "Y 5.54-7.91 m above local grade. Upper half of the three-storey corner wrap. No extension across the wider brick end."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original south corner",
+      "a": [
+        717.01,
+        712.579
+      ],
+      "b": [
+        719.41,
+        712.538
+      ],
+      "view": 2,
+      "note": "Y 10.72-13.08 m above local grade. Short upper wrap in the aerial, ending before the brick infill."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Downey gable and south return",
+      "a": [
+        716.5,
+        721.12
+      ],
+      "b": [
+        716.569,
+        731.65
+      ],
+      "view": 4,
+      "note": "Y 9.02 to the sloping verge, apex 14.28 m above local grade. West outline and attic window only. Tree crowns mask the base and most of the two lower rows in the game."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Event Hall street and sheltered approach",
+      "a": [
+        716.322,
+        742.46
+      ],
+      "b": [
+        716.708,
+        771.307
+      ],
+      "view": 4,
+      "note": "Y 5.49-13.55 m above local grade. Full upper rhythm between black slab and coping. Interior seat, reflection and glazing depth are estimates."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Upper glass west facade",
+      "a": [
+        733.402,
+        716.91
+      ],
+      "b": [
+        733.758,
+        755.808
+      ],
+      "view": 4,
+      "note": "Y 20.1-39.45 m above local grade. Upper western rectangle and vertical bay rhythm. Each operable panel and the adjoining terrace remain estimated."
+    }
+  ]
+}

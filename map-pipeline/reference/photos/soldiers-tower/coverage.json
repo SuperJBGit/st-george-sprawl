@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Soldiers' Tower",
+      "label": "South tower face and memorial arch",
+      "view": 0,
+      "a": [
+        926.5,
+        950.4
+      ],
+      "b": [
+        935.7,
+        950.4
+      ],
+      "note": "Front Campus south shaft between the two forward buttresses, from the plinths through the memorial arch, stained-glass window, clock and belfry to the front pinnacles. Gatorfan252525's 2024 view shows both jambs and daylight through the far mouth. The two other views confirm the bay sequence. The 3.90 m clear arch is part of this 9.20 m interval. The outer buttress projections, side and rear elevations, west screen, smaller arch, Hart House and passage collision have no separate coverage here."
+    },
+    {
+      "building": "Soldiers' Tower",
+      "label": "Back Campus north passage, window and clock",
+      "view": 3,
+      "a": [
+        928.01,
+        942.824
+      ],
+      "b": [
+        934.07,
+        943.0321
+      ],
+      "note": "Central north shaft. Portal spring and jambs above approx. 0.8 m, traceried chamber window and clock/belfry to 31.3 m. Vehicles and shrub cover ground and outer shoulders. View 6 independently checks the portal and facing lining."
+    },
+    {
+      "building": "Soldiers' Tower",
+      "label": "West belfry and stone turret above the memorial screen",
+      "view": 4,
+      "a": [
+        926.985,
+        943.85
+      ],
+      "b": [
+        926.8181,
+        948.9
+      ],
+      "note": "Upper west wall only, y25.7-35.4 m. Butler (1987) and Mario (2006). The UC roof conceals the foot in the elevated view."
+    },
+    {
+      "building": "Soldiers' Tower",
+      "label": "West belfry and stone turret above the memorial screen",
+      "view": 3,
+      "a": [
+        926.8495,
+        947.95
+      ],
+      "b": [
+        926.8148,
+        949.0
+      ],
+      "note": "Stone turret crown and recessed lights only, y16.3-21.65 m. Plan projection and rear shaft are provisional. Foliage and screen conceal its foot."
+    },
+    {
+      "building": "Soldiers' Tower",
+      "label": "East belfry and hopper above Hart House",
+      "view": 7,
+      "a": [
+        934.55,
+        944.39
+      ],
+      "b": [
+        934.49,
+        947.13
+      ],
+      "note": "Actual City segment at y17.6-35.4 m. Raysonho (2015) and Pearson (1925). The close frame checks the hopper and upper pipe. The estimated lower endpoint is provisional."
+    },
+    {
+      "building": "Soldiers' Tower",
+      "label": "East upper shaft, south of the City step",
+      "view": 5,
+      "a": [
+        934.29,
+        947.14
+      ],
+      "b": [
+        934.2521,
+        948.35
+      ],
+      "note": "Upper field and belfry flank above Hart House, y25.3-35.4 m. Pearson (1925). No east lower-storey or cross-jog credit."
+    }
+  ]
+}

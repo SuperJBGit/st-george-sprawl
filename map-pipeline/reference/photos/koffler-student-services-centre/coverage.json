@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "College - west library pavilion",
+      "a": [
+        630.66,
+        1413.68
+      ],
+      "b": [
+        644.82,
+        1413.85
+      ],
+      "view": 4,
+      "note": "The two historical College photographs show this projecting pavilion, its smaller low entrance, tall upper light and curved pediment. Current cladding and joinery at this end have no close comparison."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "College - six reading-room bays",
+      "a": [
+        644.84,
+        1412.16
+      ],
+      "b": [
+        673.73,
+        1412.51
+      ],
+      "view": 4,
+      "note": "The archives show six tall segmental lights and paired basement windows. SimonP supplies current sash and pier details toward the 214 entrance. The western bays rely on the archival rhythm."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "College - 214 entrance pavilion",
+      "a": [
+        673.72,
+        1414.2
+      ],
+      "b": [
+        687.88,
+        1414.37
+      ],
+      "view": 1,
+      "note": "Two fitted College photographs show projecting pilasters, modillions, name panel, 214 transom, flaring flight, rail and lamp plinths. The City roof remains visible behind the pediment."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "St George - southeast pavilion return",
+      "a": [
+        687.88,
+        1414.37
+      ],
+      "b": [
+        688.07,
+        1395.45
+      ],
+      "view": 5,
+      "note": "The 1911 corner photograph shows stacked openings. Hitchcock’s raking return photograph resolves recessed lower wells and balusters. Trees conceal sections of the upper storey."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "St George - old library range",
+      "a": [
+        686.07,
+        1374.29
+      ],
+      "b": [
+        686.23,
+        1358.44
+      ],
+      "view": 2,
+      "note": "The northern three bays closest to the bookstore have the clearest modern comparison. The remainder of the modeled range uses the historical oblique rhythm with estimated spacing and has no separate review interval."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "St George - bookstore portal",
+      "a": [
+        688.02,
+        1358.46
+      ],
+      "b": [
+        688.13,
+        1346.93
+      ],
+      "view": 2,
+      "note": "Hitchcock’s 2017 bookstore view shows a lower doorway, slit windows, stone balcony and upper opening. The closest northern corner and portions of the upper frame are cropped or covered."
+    }
+  ]
+}

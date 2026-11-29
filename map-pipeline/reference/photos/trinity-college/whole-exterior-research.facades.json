@@ -1,0 +1,264 @@
+{
+  "building": "Trinity College",
+  "walls": [
+    {
+      "id": "hoskin-original",
+      "wall": "Original south Hoskin elevation across the portal, both shoulders and residence ends",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/hoskin-2021.jpg",
+        "map-pipeline/reference/photos/trinity-college/southeast-2023.jpg",
+        "map-pipeline/reference/photos/trinity-college/southwest-2025.jpg",
+        "map-pipeline/reference/photos/trinity-college/east-bay-2016.jpg"
+      ],
+      "detail": "Historic stone wall and existing authored ranges. Preserve the published gatehouse, oriels and discrete checked bands unchanged. Stone scale and upper silhouette retained from the existing pack."
+    },
+    {
+      "id": "hoskin-secondary-door",
+      "wall": "South outer residence porch near x988.41 z772.74",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/east-door-2008.jpg",
+        "map-pipeline/reference/photos/trinity-college/east-bay-2016.jpg"
+      ],
+      "detail": "Existing review records front arch and exposed jambs Y0.30–3.00, with remaining porch cheeks and setback provisional. No new support for the exact cheek depth."
+    },
+    {
+      "id": "chapel-apse",
+      "wall": "Hoskin end of chapel and the angled apse faces z799.2–803.3",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/returns/chapel-hoskin-2001.jpg",
+        "map-pipeline/reference/photos/trinity-college/southwest-2025.jpg"
+      ],
+      "detail": "Existing source for apse and short blank western piece. Preserve the checks. Modern foliage crosses the angled glass."
+    },
+    {
+      "id": "chapel-west-side",
+      "wall": "Chapel's Devonshire side and low junction near x904–909 z784.8–799.4",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "The existing 2001 angle sees the end and short stone fold. It leaves the west-facing flank and the low-to-tall joining detail behind the terminal or intervening vegetation.",
+      "searches": [
+        "D. Hałas Trinity Flickr album, winter 2007 Wachowich and December 2019 TrinityStudentArchivist",
+        "2026 Mecanoo/RDHA and Doublespace Lawson reverse, campus opening gallery and 2022–25 construction gallery lead",
+        "Tom Arban gh3 quadrangle photo series, Trinity visitor guide and ACO",
+        "Graham Library / Munk / Devonshire Place and ROM / Philosopher's Walk reverse searches, City footprint and Street View location lead"
+      ],
+      "fieldShot": "From the Hoskin public sidewalk at the west end of the chapel, about 43.664869,-79.396033, face northeast. Include the wall behind the apse and the next corner with the low block."
+    },
+    {
+      "id": "strachan-outer-west",
+      "wall": "Outer Strachan and service return between x903.6–910.7, z693.4–765.3",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "The published Strachan images face east into the court and cannot establish the outer side. Graham Library and adjacent volumes interrupt the public view.",
+      "searches": [
+        "D. Hałas Trinity Flickr album, winter 2007 Wachowich and December 2019 TrinityStudentArchivist",
+        "2026 Mecanoo/RDHA and Doublespace Lawson reverse, campus opening gallery and 2022–25 construction gallery lead",
+        "Tom Arban gh3 quadrangle photo series, Trinity visitor guide and ACO",
+        "Graham Library / Munk / Devonshire Place and ROM / Philosopher's Walk reverse searches, City footprint and Street View location lead"
+      ],
+      "fieldShot": "From the signed pedestrian gap on the Devonshire side nearest Graham Library around 43.665395,-79.396307, face east for the lower Strachan bays and service wall. From the Larkin side approximately 43.665736,-79.396429 aim southeast at the northwest corner only where open."
+    },
+    {
+      "id": "north-cosgrave-upper",
+      "wall": "Outer Cosgrave–Seager along City z692.85–693.36 between x903.56 and 983.83",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/3133/3237513395_5412f8de6d_b.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/mopis_fullslider_desktop/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_06_p.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg"
+      ],
+      "detail": "Older 2008 oblique and 2026 Lawson reverse verify wall attribution and surviving pitched/raked roof and pale dormer/stone rhythm on visible bays. The aerial separates both terminals and the roof breaks. Near-left fragment in the Lawson frame has at least three readable nearby dormers and two partly readable window tiers. Register those stations by roof controls before extending. Trees and screen interrupt the footprint-wide baseline."
+    },
+    {
+      "id": "north-cosgrave-lower",
+      "wall": "North closure at sidewalk and accessible entrances, z692.85–693.36",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "2008 fence and 2026 planting/screen cut across the lower apertures and doors. Current thresholds and westerly Larkin junction do not have a continuous frontal source.",
+      "searches": [
+        "D. Hałas Trinity Flickr album, winter 2007 Wachowich and December 2019 TrinityStudentArchivist",
+        "2026 Mecanoo/RDHA and Doublespace Lawson reverse, campus opening gallery and 2022–25 construction gallery lead",
+        "Tom Arban gh3 quadrangle photo series, Trinity visitor guide and ACO",
+        "Graham Library / Munk / Devonshire Place and ROM / Philosopher's Walk reverse searches, City footprint and Street View location lead"
+      ],
+      "fieldShot": "From the public walk between Lawson and old Trinity, near 43.665861,-79.395975, face south for the whole Cosgrave-Seager north base and entrances. Then from Philosopher's Walk opposite Henderson, near 43.665672,-79.395215, face west for the exterior arch and flanking lower windows."
+    },
+    {
+      "id": "northeast-cosgrave-end",
+      "wall": "East-facing northeast closure x983.8–984.0 z692.9–704.4 and recessed terminal x978.6",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/1350/1057011308_adaabaa427_b.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/mopis_fullslider_desktop/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_06_p.jpg"
+      ],
+      "detail": "Aerial sets roof and end geometry. December east reverse resolves the gabled closure and some upper masonry/window groups through branches. Narrow little return and base remain provisional."
+    },
+    {
+      "id": "east-henderson-arch",
+      "wall": "Philosopher's Walk side of Henderson tower, x978.66–978.77 z721.1–728.4",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/1350/1057011308_adaabaa427_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Trinity_College%2C_Toronto%2C_in_Winter.jpg"
+      ],
+      "detail": "December 2006 reverse fixes the outer array from arched foot opening and pale surround to three paired window rows and crenellated coping. Railing masks lower threshold. Independently measured City part 753 is h16.02, max22.13 m and should be tested against photographed front endpoints and roof."
+    },
+    {
+      "id": "east-henderson-north-run",
+      "wall": "Philosopher's Walk wall from north shoulder to rear step, x978.6–978.8 z704.4–721.1",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/1350/1057011308_adaabaa427_b.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg"
+      ],
+      "detail": "Leaf-off reverse documents flat stone bays, grouped rectangular lights and small gables/dormers in readable openings. Visible three to four tiers above the low foreground rail. Twigs and trunk erase groups, particularly at the northern end. Exact bay centers provisional pending registration."
+    },
+    {
+      "id": "east-henderson-south-run",
+      "wall": "Philosopher's Walk south residence wing from tower to setback, x981.1–981.4 z721.2–752.9",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/1350/1057011308_adaabaa427_b.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg"
+      ],
+      "detail": "Left of the tower in the winter reverse, match visible rectangular lower openings, paired middle tiers and dormer breaks. The nearest south end disappears out of the frame. Carry only the matched visible repeat."
+    },
+    {
+      "id": "east-hoskin-return",
+      "wall": "Far south outer east setback and pavilion: x980.1–981.4 z752.9–760.5, then x996.4–996.6 z760.4–772.7",
+      "directions": [
+        "E",
+        "N"
+      ],
+      "sources": [],
+      "detail": "The eastern Hoskin photos mainly show the south-facing porch. The long outside face and corner steps from Philosopher’s Walk remain undemonstrated.",
+      "searches": [
+        "D. Hałas Trinity Flickr album, winter 2007 Wachowich and December 2019 TrinityStudentArchivist",
+        "2026 Mecanoo/RDHA and Doublespace Lawson reverse, campus opening gallery and 2022–25 construction gallery lead",
+        "Tom Arban gh3 quadrangle photo series, Trinity visitor guide and ACO",
+        "Graham Library / Munk / Devonshire Place and ROM / Philosopher's Walk reverse searches, City footprint and Street View location lead"
+      ],
+      "fieldShot": "Stand near the public Philosopher's Walk entry on Hoskin near 43.665217,-79.395008 and face northwest. Pair with a look west from the bend around 43.665438,-79.395121."
+    },
+    {
+      "id": "court-whitaker-henderson-welch",
+      "wall": "East court residential west-facing planes at x967.4–968.7 from z704.7 to 750.0",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/henderson-winter.jpg",
+        "map-pipeline/reference/photos/trinity-college/henderson-oblique.jpg",
+        "https://live.staticflickr.com/92/259832962_6578c69544_b.jpg",
+        "https://live.staticflickr.com/111/259833444_bb3eb308b3_b.jpg",
+        "https://live.staticflickr.com/3371/3238356748_b53d0160df_b.jpg"
+      ],
+      "detail": "Existing checked courtyard gate and short ground windows stay. Hałas close view verifies the Welch stair flight, visible ochre door, side cheek and adjacent lower/middle paired openings. The July wide oblique relates both flanks and their doors. Further upper and behind-tree bays remain provisional."
+    },
+    {
+      "id": "henderson-passage",
+      "wall": "Henderson void between court x967.4 and east portal x978.7, z721.1–728.6",
+      "directions": [
+        "W",
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/92/259832962_6578c69544_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Trinity_College%2C_Toronto%2C_in_Winter.jpg",
+        "https://live.staticflickr.com/1350/1057011308_adaabaa427_b.jpg"
+      ],
+      "detail": "Independent west entrance straight-on, view from inside to court, and distant east opening show a through-passage. Visible ashlar voussoirs and brick face, side jambs and threshold. Neither full interior vault profile nor exterior grade is measured. Existing stock backing closes the passage; preserve the requested traversal route in any separate building work."
+    },
+    {
+      "id": "court-cosgrave-seager",
+      "wall": "South-facing north closure from x925.3 to 968.7 at z703.3–705.3",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/returns/cosgrave-2016.jpg",
+        "https://live.staticflickr.com/3259/3238355682_971a60d1cf_b.jpg",
+        "https://live.staticflickr.com/3257/3238359852_9bc31fe364_b.jpg"
+      ],
+      "detail": "Existing two entry projections and named checked rows retained. July 2008 adds an identifiable lower door and plaid glazing near the east entry, portrait resolves Ashley Gate rooster and its surrounding rectangular divided panes. West lower cheek and tucked adjoining thresholds still need matched obliques."
+    },
+    {
+      "id": "court-strachan",
+      "wall": "East-facing courtyard Strachan hall/oriel/porch x926.7–929.7 z714.5–744.9",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/strachan-winter.jpg",
+        "map-pipeline/reference/photos/trinity-college/strachan-2016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a6/Trinity_College%2C_Toronto%2C_in_Winter.jpg",
+        "https://images.squarespace-cdn.com/content/v1/58811ba703596e4e5107e3a4/1529635474059-XFM6KSJY9UNHD32MGE8G/gh3-trinity-college-3.jpg"
+      ],
+      "detail": "Existing accepted ranges stand. View through Henderson fixes the central hall window rhythm at snowy ground and the lower terrace. Gh3 adds a landscape baseline and views of distant outer jambs. These do not reveal the hidden exterior west."
+    },
+    {
+      "id": "court-south-gate",
+      "wall": "North-facing southern court wall and main portal from x924.8 to 968.0 z757.8–761.1",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/trinity-college/quad-south-2016.jpg",
+        "map-pipeline/reference/photos/trinity-college/quad-south-2020.jpg",
+        "https://images.squarespace-cdn.com/content/v1/58811ba703596e4e5107e3a4/1529635474059-XFM6KSJY9UNHD32MGE8G/gh3-trinity-college-3.jpg"
+      ],
+      "detail": "Existing south-court checks stand. Gh3 gives the post-2007 width and alignment between turning spurs and gate. Tree-overlaid central wall and roof carry only visible portions."
+    },
+    {
+      "id": "court-residence-cheeks",
+      "wall": "Concealed lower recess sides beside the north Cosgrave doors and at both sides of southeast court corner",
+      "directions": [
+        "E",
+        "W",
+        "S",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Existing obliques show the frontage and fragments of returns; the recessed jamb planes and floor changes remain screened in matching photos.",
+      "searches": [
+        "D. Hałas Trinity Flickr album, winter 2007 Wachowich and December 2019 TrinityStudentArchivist",
+        "2026 Mecanoo/RDHA and Doublespace Lawson reverse, campus opening gallery and 2022–25 construction gallery lead",
+        "Tom Arban gh3 quadrangle photo series, Trinity visitor guide and ACO",
+        "Graham Library / Munk / Devonshire Place and ROM / Philosopher's Walk reverse searches, City footprint and Street View location lead"
+      ],
+      "fieldShot": "From the public quad paving face across each entrance at 30–45 degrees, including two full jambs and steps. Start at 43.665666,-79.395871 and aim northward across the two Cosgrave entrances. Visit only when open to visitors."
+    }
+  ]
+}

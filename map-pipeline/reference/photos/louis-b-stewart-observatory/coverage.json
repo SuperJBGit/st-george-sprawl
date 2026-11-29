@@ -1,0 +1,116 @@
+{
+  "facades": [
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "West entrance range",
+      "a": [
+        957.8017,
+        990.06699
+      ],
+      "b": [
+        957.6098,
+        992.55961
+      ],
+      "note": "Y 1.96–4.00 m. Three north-group lights above raised basement. Excludes the basement vent and surrounding ground.",
+      "view": 0
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "West entrance range",
+      "a": [
+        957.48621,
+        994.16486
+      ],
+      "b": [
+        957.36416,
+        995.75017
+      ],
+      "note": "Y 2.48–4.48 m. Historic doorway, transom and stone arch. Upper opening visible above people and rails. Current stair and approach excluded.",
+      "view": 0
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "West entrance range",
+      "a": [
+        957.25362,
+        997.18592
+      ],
+      "b": [
+        957.0548,
+        999.76828
+      ],
+      "note": "Y 2.10–3.98 m. Three south-group lights, limited to exposed glazing and surrounds above the people.",
+      "view": 0
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "North rubble return",
+      "a": [
+        959.77425,
+        989.19768
+      ],
+      "b": [
+        961.31956,
+        989.31815
+      ],
+      "note": "Y 1.96–4.10 m. Pair of narrow lights nearest the west corner. Sign, branches and far bay excluded.",
+      "view": 2
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "Tower west elevation",
+      "a": [
+        956.71665,
+        1001.54906
+      ],
+      "b": [
+        956.36379,
+        1005.05133
+      ],
+      "note": "Y 7.32–9.58 m. Upper triple beneath the cornice. The freestanding noticeboard obscures lower levels.",
+      "view": 0
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "Tower south elevation",
+      "a": [
+        959.02002,
+        1006.31775
+      ],
+      "b": [
+        959.40849,
+        1006.35228
+      ],
+      "note": "Y 0.65–2.32 m. Visible right-hand part of the blue tower door. Shrub masks the other jamb and threshold.",
+      "view": 1
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "Tower south elevation",
+      "a": [
+        958.25305,
+        1006.24958
+      ],
+      "b": [
+        958.91045,
+        1006.30801
+      ],
+      "note": "Y 7.74–9.65 m. West part of the wide upper sash. Scene foliage masks part of the east half.",
+      "view": 1
+    },
+    {
+      "building": "Louis B. Stewart Observatory",
+      "label": "Tower north elevation",
+      "a": [
+        960.97202,
+        1001.09255
+      ],
+      "b": [
+        957.77872,
+        1000.67874
+      ],
+      "note": "Y 7.40–9.90 m. Triple of tall arched lights above the low wing. Attached roof masks lower storeys.",
+      "view": 2
+    }
+  ]
+}

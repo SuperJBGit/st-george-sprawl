@@ -1,0 +1,35 @@
+# Woodsworth College Residence — podium revision
+
+The checked court opening sequence runs from Z 463.86 to 482.17 on the west face of the east wing. The southern blind pier extends another 3.24 m to Z 485.41. Two university photographs establish the last broad window group, narrow slit and blind pier in that order. The three previously accepted street sections retain their original bounds. The sidewalk photograph adds three pale fields at ground level. [Exact proposals](proposed-intervals.json) · [Camera parameters and jamb stations](registration.json) · [Photo credits](credits.md)
+
+## Ordinary photographic views
+
+| View | Verdict |
+| --- | --- |
+| v0 · Bloor and St. George, 635 × 850 | Compared the TOBuilt photograph to the ordinary model at the northwest junction. The two brick faces meet above recessed glazing, with the broad end opening on the St. George side. Refit the camera on the street corner, podium top, lower band and tower. The western Bloor run reaches the left of the source crop. The abrupt change visible farther east in the overview marks the present evidence boundary. Credit X 714.79–744.00 for the composition already accepted. The trees, traffic and dark storefront in the source prevent assigning any individual Bloor door or terminal storefront light. |
+| v1 · St. George southwest, 600 × 800 | The full 37.55 m west run and the 3.23 m south-facing cheek are visible. Moving the narrower street panes forward keeps the sash visible obliquely. The broad cheek light and its blind masonry pier stand above the glazing. Exact sunlight, roof-screen projection and depth of the lower turn differ. |
+| v2 · Arban northwest, 570 × 850 | The view corroborates the first large west light, following narrow shafts and thin overhang above clear/pale glass. The adjacent building and signal project differently into the game approach. The higher sky reflections and darker brick in the game limit a colour match. No additional length is assigned from this view. |
+| v3 · University exhibit from the tower, 533 × 800 | The cropped first wide light, intervening pairs, final 3.34 m group, 0.55 m slit and 3.24 m pier are distinguishable on the same east-wing plane. The first measured jamb is Z 463.86 and the last is Z 482.17 at Y 4.50–12.47. The starting fragment from Z 462.70 remains provisional. The photograph has 16.32° roll against the level renderer. Rotating a private inspection copy about its centre aligns the two images. The ground-level glazed end projects about 16 px from its held-out source pick at working width 480. The southern base, exact glass setback and grade therefore receive only provisional treatment. |
+| v4 · Eilers sidewalk, 960 × 622 | A licensed landscape crop of the 1 May 2004 southwest frame keeps the lower wall, canopy edge, narrower slots and glazed return in one image. The dark runs alternate with three pale fields. Conservatively credit the interiors of the west fields at Z 444.00–447.55, 462.10–465.80 and 473.90–476.40, Y 1.70–3.05. The car, fencing and street furniture mask the sill. A projected seven-point corner fit on the equivalent 540-pixel-wide working crop has about 4.7 px radial RMS. The pale field boundaries are approximate within about a metre. |
+| v5 · University Planning, 746 × 420 | The second court oblique independently confirms a substantial blind end beyond the narrow slit. The fitted frame clears the tower cladding. A separate check from this angle exposed the last slit disappearing behind its reveal and prompted the final shallower detail. The source rolls by about 5.5°. The masonry and window control coordinates have 3.31 px RMS per coordinate after levelling. Neighbouring roofs, right-hand glass, lawn and paving differ substantially. Credit the blind pier above Y 3.14 only. |
+
+## Four ordinary corners
+
+| View | Inspection |
+| --- | --- |
+| from-ne | The taller north tower rises behind the stepped City podium. The outer service lane and eastern Bloor block retain generic horizontal bands. The seam shows where the street reference stops. |
+| from-se | The court opens between two podium legs. The south gap and neighbouring red building are separate. The east service facade and southern end of the east wing have no qualifying street image. |
+| from-sw | The west wall turns onto the short south-facing cheek before the setback. The courtyard glass lies on the opposite wing. No extra grade openings on the inner north turn can be located from above. |
+| from-nw | The Bloor and St. George runs meet under the established tower. The broad-to-narrow transition and the abrupt handover from modelled Bloor brick to City beyond X 744 are visible. The overview provides no further window stations. |
+
+## Registration and coverage limits
+
+The eight court opening intervals, ordered southward, are [462.70, 463.86], [464.85, 465.41], [466.00, 466.97], [468.00, 469.40], [471.44, 472.86], [474.31, 475.27], [476.46, 479.80] and [481.62, 482.17] m. These are brick jambs on the projected City line. The first interval begins inside a window cropped by the photograph. The coordinate fit to 15 visible jamb edges plus the south coping and soffit has 1.95 px RMS per coordinate on the 480 × 720 working image. Exact station values select model geometry. Alternative plausible cameras move a jamb by several decimetres. No court opening is inferred north of Z 462.70. The north inner turn, west inner glass beyond the older partial evidence and the external east boundary receive no new credit.
+
+The inherited tower, southern lantern and exposed ends retain their earlier evidence status. The v4 west sidewalk fields total 9.75 m of conservatively visible glass. The western 29.21 m of the Bloor facade and the southwest cheek retain qualitative base support. The eastern 24.82 m of Bloor, outer service elevation, south-wing ends and exact door or ramp locations remain open. The most useful field shot is on the public St. George east sidewalk near (709,468), facing southeast along the base with the signed door, threshold, soffit and ramp landing in the same frame. The full-building source inventory accompanies the checkpoint.
+
+## Feedback and QA
+
+The archived initial review showed a conflicting end bay, deep street reveals and repeated base reflections. The first revision fitted the court plane, used the Eilers sidewalk photograph to group glass and retained the lower course. In the next pass the pale glass gained contrast and the court acquired distinct darker glazing, reveal linings and opening rails. The second court photograph exposed foreground cladding crossing the view. Moving the camera clear exposed a second issue at the final slit. The last revision adjusted its recess to keep the aperture visible at both angles.
+
+The gallery contains six street or court matches and four ordinary corners. The comparison sheet uses game baselines at the final cameras and includes only the licensed Eilers crop. The university images and the two ACO photographs remain at their original hosts. [Baseline and final comparison](ordinary-comparison.jpg) · [Bounded QA](qa.json)

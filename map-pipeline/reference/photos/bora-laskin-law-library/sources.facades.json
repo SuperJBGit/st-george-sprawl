@@ -1,0 +1,125 @@
+{
+  "building": "Bora Laskin Law Library",
+  "walls": [
+    {
+      "id": "west-philosophers-walk",
+      "wall": "Library outer west elevation from north stair/planter corner to south terminal",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5832/5f9a/e58e/ceb1/c100/02a3/large_jpg/_TH_1102_copy.jpg?1479696276",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/73d3b1e0-0d06-4c40-8b7f-59a0dd063267/scott-norsworthy-jackman-law-12.jpg",
+        "https://bllreference.wordpress.com/wp-content/uploads/2016/02/2016-02-22-08-39-46.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253"
+      ],
+      "detail": "City 774/782 west line (1043.79,711.20)–(1044.00,754.71), 43.51 m. The 2016 B+H southwest dusk and 2023 Norsworthy northwest approach overlap across the full upper fin run. Tall regular projecting pale segmented fins, dark infill glazing and staggered opaque panels above largely stone lower structure; a continuous warm lower window section toward the south. At the north stair the base is a taller raw concrete retaining and planter stack with a louvred slot. Use City nominal 12.56 m as parapet control and fit the real stepped walk grade. Under-planting base limits are provisional."
+    },
+    {
+      "id": "northwest-stair-return",
+      "wall": "West end of the north elevation, stair-side fin return and raised planter side",
+      "directions": [
+        "N",
+        "NW",
+        "W"
+      ],
+      "sources": [
+        "https://bllreference.wordpress.com/wp-content/uploads/2016/02/2016-02-22-08-39-46.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/73d3b1e0-0d06-4c40-8b7f-59a0dd063267/scott-norsworthy-jackman-law-12.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631403ff4383b06be7d9_0804_N150_jpg2.jpg"
+      ],
+      "detail": "City z≈711.2 from (1043.79,711.20) to (1053.97,711.17), about 10.18 m, plus the 2.1 m recess. Library's 22 Feb 2016 leaf-off photo resolves the right-angle fin turn, top fastening and split dark glass; stair flight and pipe rails at left, tall concrete planter/retaining cheek and dark louvre below. Norsworthy 2023 confirms the same corner through mature spring/summer leaves, which conceal the north base. Do not repeat upper fins along the full north glass terrace."
+    },
+    {
+      "id": "north-flavelle-terrace",
+      "wall": "Recessed north terrace wall and long reflective strip toward Flavelle",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [
+        "https://bllreference.wordpress.com/wp-content/uploads/2016/02/2016-02-22-08-39-46.jpg",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631d2014ec8130515069_1306_N232_jpg2.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631403ff4383b06be7d9_0804_N150_jpg2.jpg"
+      ],
+      "detail": "City 776/784 from approximately (1054,711.17) to (1089.97,711.06), depth 2.1 m to the offset wall around z713.2. In the 2016 stair photo the low mirrored curtain wall begins east of the finned return and visually continues toward reflected historic chimneys. Hariri Pontarini’s terrace photo from beside the mirrored wall confirms full-height panes above a slim reflective sill. Match only the visible glazed upper/terrace section and its black mullions, with precise grade and door break provisional near the Forum."
+    },
+    {
+      "id": "north-forum-gap",
+      "wall": "North-eastern end of the terrace where the glass bends to the Flavelle/Forum seam",
+      "directions": [
+        "N",
+        "NE",
+        "E"
+      ],
+      "sources": [],
+      "detail": "City north notches x≈1090–1103.63 cross z713.04 to z708.51. East half of the glass length lies at raking angle across the upper terrace. Current sill, reveal joint and lower termination are unclear in the architect frame, and 2016 opening photo has planting. Flavelle brick is a separate footprint.",
+      "searches": [
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631d2014ec8130515069_1306_N232_jpg2.jpg",
+        "https://bllreference.wordpress.com/wp-content/uploads/2016/02/2016-02-22-08-39-46.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://bllreference.wordpress.com/2015/10/26/construction-then-and-now-part-1/",
+        "https://www.hariripontarini.com/projects/jackman-law-building",
+        "https://www.scottnorsworthy.com/institutions/jackman-law"
+      ],
+      "fieldShot": "From the north terrace on path 58 around (1075.4,700.8), face SSE for the whole glass run and low stone base. From (1083.2,695.4) face south-southeast into the end of the mirror and Flavelle/Forum joint. Frame both sides of the seam and present approach grade."
+    },
+    {
+      "id": "south-hoskin-return",
+      "wall": "Library southwest terminal and south low outer wall facing Hoskin approach",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/5832/5f9a/e58e/ceb1/c100/02a3/large_jpg/_TH_1102_copy.jpg?1479696276",
+        "https://images.adsttc.com/media/images/5832/5f1c/e58e/cef8/7b00/0403/large_jpg/_TH_0601__2.jpg?1479696148",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-pw-night-690.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/ab3e4110-9fe7-4259-96ce-d9e546059404/scott-norsworthy-jackman-law-08.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/d2352c97-8e01-4ff9-b8ca-26473b2f3e9c/scott-norsworthy-jackman-law-07.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253"
+      ],
+      "detail": "City 774 southern short line (1044.00,754.71)–(1068.04,754.64), 24.04 m. Dusk oblique shows short south fin return and stone/retaining base toward stair. The modern 2023 approach keeps the more distant library at left and the tall Jackman end on right. Build the library's upper regular fin and infill pattern and visible stone/terrace base. Terrain and hedges still hide the southeastern few metres at ground. Do not place the tall, glazed Jackman underslung tip on the library."
+    },
+    {
+      "id": "inner-court-east-return",
+      "wall": "Library southeast return facing passage between library and crescent",
+      "directions": [
+        "E",
+        "SE",
+        "S"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/e428497c-3997-496e-8b62-70fe84ef099f/scott-norsworthy-jackman-law-09.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/d2352c97-8e01-4ff9-b8ca-26473b2f3e9c/scott-norsworthy-jackman-law-07.jpg",
+        "https://images.adsttc.com/media/images/5832/5f1c/e58e/cef8/7b00/0403/large_jpg/_TH_0601__2.jpg?1479696148",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253"
+      ],
+      "detail": "Mapped inward step x≈1068.0, z738.07–754.64 (16.57 m), then z≈738.0 west-east to x≈1083.79 (15.83 m). Norsworthy 2023 looks back toward the southwest from Forum path; library on photo right, crescent stone and fins left. Library shows projecting bronze-grey panel fields alternating with narrow split dark glazing above a low stone base and planting edge. The eastern face at the x≈1068 step is the likely match; resolve the short perpendicular return and exact occupied height with the plan and field shot before copying the whole group around the corner."
+    },
+    {
+      "id": "east-crescent-forum-join",
+      "wall": "Library eastern diagonal largely joined to Jackman and the Forum",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "City 774 from (1083.79,738.02) through (1091.08,728.09) to (1103.63,708.51) largely aligns with Jackman City parts and the Flavelle/Forum connection. Exact surviving exterior face behind the covered join is inaccessible. The current obliques show the open lower passage to the south. Upper City blocks 777/785 are visible roof controls only.",
+      "searches": [
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631403ff4383b06be7d9_0804_N150_jpg2.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/e428497c-3997-496e-8b62-70fe84ef099f/scott-norsworthy-jackman-law-09.jpg",
+        "https://updc.utoronto.ca/project/jackman-law-building/",
+        "https://www.archdaily.com/799800/university-of-toronto-faculty-of-law-jackman-law-building-b-plus-h-architects-plus-hariri-pontarini-architects"
+      ],
+      "fieldShot": "At the public bend of path 2114 by (1080,745), face northeast toward the Forum and register to the adjacent crescent west face. Continue to (1086.5,737.5) if public, face northeast for the final exposed jamb. Shared interior wall has no public exterior viewpoint."
+    }
+  ]
+}

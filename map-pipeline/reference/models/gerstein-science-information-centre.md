@@ -1,0 +1,39 @@
+# Gerstein Science Information Centre
+
+## King’s College Circle, 24 November 2026
+
+[Matched views with the previous and revised model](gerstein-science-information-centre-comparison.jpg) · [Full-size west tower and reading-room detail](../photos/gerstein-science-information-centre/review-v2.jpg)
+
+The 1954 Samuel addition and the 1892 library have distinct entrances 30.6 m apart. The broad rectangular stone portal and blue awning belong to the northern block. The square Romanesque tower and the lower arcaded range belong to the older library. The saved frontal and northwest cameras use the original photo aspect ratios. [Source credits, plan controls and registration](../details/gerstein-science-information-centre.md) · [Tower sources and limitations](../photos/gerstein-science-information-centre/historic-sources.md)
+
+| Elevation | What changed after comparing the renders | What remains visible in the comparison |
+| --- | --- | --- |
+| Samuel entrance and reading room, view 0 | Removed the extra red-brick storey above the photographed west parapet. Separated the banks of sash with limestone piers, paired transom rails and raised sills. Rebuilt the portal cornice, opaque upper lights, lower glazing, handles, fabric banners and part of the glazed link at the south edge. | The doorway and stair are aligned at pedestrian height. The photo has warmer directional light, seasonal hedges, people and banner printing. The game uses original fabric artwork and glass reflections. The deeper south return and the unsighted part of the roof still lack adequate references. |
+| Historic tower, view 1 | Replaced the tall empty black arcades with paired recessed slits, concentric stone mouldings and shafts. Rebuilt the carved gable, blind arcade, hipped tile roof and finial. Lowered the reading-room eave to 8.79 m and added the dormer and fluted chimney. | The winter photograph shows the lower arcade through bare branches. The ordinary game view is leaf-on, and a mapped tree hides much of the doorway. The supplemental public view 2 shows the entrance and wing from closer to the Circle. The chimney depth and small carvings are estimates. |
+| Remaining sides | Original City footprints and unseen exterior walls are retained. | Unreviewed sides and the rear link remain open on the progress map. |
+
+During the first roof correction, rays from the fitted 2015 camera through pixels (60,160), (200,178) and (320,182) hit City remainder 947 behind the west reading room. The footprint split had detached its building name and left it with a residential brick material and a 13.28 m roof. The bake now includes the named volumes 939 and 946 and matching unnamed fragments 940, 947 and 948. It splits only small western roof strips, checks conservation of plan area, and leaves the gameplay collision polygons intact. The inward end of each setback is estimated. Rendered triangle heights are independent of the cadastral data.
+
+After a City-data refresh, run `python map-pipeline/bake_gerstein_roofs.py` with Shapely 2.1 or later, then check both registered views and the ordinary close-up. A changed source signature requires a new registration. `window.__harness.view(view, width, height)` fits successive photographs at their native aspect ratios in one loaded city.
+
+Photo credits on the comparison are Raysonho (CC0, 2015) and SimonP (CC BY-SA 3.0, 2007). The paired images are proportionally resized. The comparison is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+No overlapping material pairs above 0.02 m² were reported in the rendered west entrance and historic range bounds (970, 0.16, 1098) to (988, 31, 1166.5). [Scene check](../photos/gerstein-science-information-centre/scene-check.json)
+
+## 25 November 2026 · Whole-building review and King's College Circle portal
+
+The historic west door has a fixed lamp and lintel suitable for checking the concentric arch independently of the camera. In view 8 the highest roundel centre now falls near (340,543) on the 640 × 960 frame. Bahga's corresponding crest ornament is near (350,542); the old outer stone crest was near row 587. Allow several pixels for the vine and the different surface relief. The lamp still aligns within about 6 px vertically. The broader outer moulding, inset roundels, short dentil band, pale tympanum and four orders of shafts are local to this doorway. Game masonry is darker, and its jamb capitals and carving remain simplified. The complete stair toe is outside the photograph.
+
+[Source, earlier render and revised render](../photos/gerstein-science-information-centre/side-returns/portal-1125-comparison.jpg). Matched centre crops of the original frames, proportionally reduced; source by Sarbjit Bahga, 7 June 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The comparison uses the same licence. The model uses independently generated geometry and materials. [Source credits and four corner inspections](../photos/gerstein-science-information-centre/side-returns/review.md) · [Registered cameras and full scene scan](../photos/gerstein-science-information-centre/side-returns/portal-1125-poses.json).
+
+| Wall X/Z (m) | Reviewed height and limits |
+|---|---|
+| Historic west portal, carrier X975.46, centre Z1150.54 | Visible lamp, door and lintel within the earlier chord Z1149.20–1152.03, Y1.65–4.35. New outer arch from about Z1148.28 to 1152.80, spring Y3.51, crest Y5.77. View 8 resolves the central crown and exposed left spring. Ivy obscures parts of the right spring. Cut depth and ornament spacing are estimates. |
+| Historic southwest west gable (982.92,1186.10) → (982.99,1193.10) | View 3 supports the triplet heads at Y5.85–7.25 and three upper sashes at Y8.30–10.92. The apex was within about 6 px horizontally and 3 px vertically. Leaf cover screens the lower openings. |
+| Historic south return (984.33,1194.59) → (1002.53,1194.51) | Seven arches and grouped upper sashes at Y3.23–11.42. Views 3 and 5 show the return; the ramp and planting in the photograph limit the basement evidence. The simpler game grade exposes more stone at the base. |
+| Morrison east (1029.17,1077.74) → (1029.37,1118.79), north (1022.56,1077.76) → (1029.17,1077.74) | Provisional. Long east panes approximately Y2.11–13.62, terminal east and north lights Y5.62–16.87. Day and dusk sources show the terminal corner, distinct piers and barrel roof. View 6 hits a foreground wall; view 7 shows the profile from a 1.67 m eye, with trees across the far bays. The game glass is lighter and its framing flatter. Recess depth and low north opening remain estimates. |
+| Samuel west and other sides | Retain the existing view 0 entrance reading. The four diagonal inspections distinguish the Samuel block, historic ranges and Morrison tower. The eastern stacks, south service continuation and deep Samuel return still lack street-level alignment. |
+
+**Field photo.** From the Medical Sciences side of Anatomy Lane near (1009,1201), face north-northwest. Include the last historic gable bay at left, the first three service bays, the ramp toe and their shared grade in a single frame. Those landmarks would locate the transition beyond X1002.53 and constrain basement heads.
+
+**Replay and checks.** Views 1, 2, 4 and 8 were recaptured in one lit city scene. The side-returns folder contains portal-1125-v1/v2/v4/v8.jpg. Original street views, Morrison approaches and the four diagonal inspections remain in the same folder or its parent. TypeScript passed. The Gerstein model has 21,485 triangles, 51 material groups and zero overlap groups. The portal scan also returned zero. A building-wide scene box found one rounded 0.02 m² pair at (1046.5,13.3,1168.5). A repeat in the same scene returned the identical pair with the whole Gerstein overlay temporarily detached. [Isolation check](../photos/gerstein-science-information-centre/side-returns/portal-1125-local-check.json).

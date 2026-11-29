@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Athletic Centre",
+      "label": "Harbord \u00b7 arcade and recessed entrance",
+      "a": [
+        432.25,
+        859.39
+      ],
+      "b": [
+        441.45,
+        859.32
+      ],
+      "view": 4,
+      "note": "2026-11-26 \u00b7 Swim Club winter guide shows dark recessed doors, ramp guard with vertical infill and a return. Obtain front and side photos for soffit and rail return depth."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Harbord and Spadina \u00b7 splayed corner pier",
+      "a": [
+        419,
+        860.32
+      ],
+      "b": [
+        416,
+        862.36
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Pale pier is continuous to the cornice; photographed taper differs from faceted model transition. Confirm profile from a closer oblique."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Classic \u00b7 east entrance bay",
+      "a": [
+        470,
+        929.83
+      ],
+      "b": [
+        484,
+        929.8
+      ],
+      "view": 5,
+      "note": "2026-11-26 \u00b7 Entrance silhouette is visible beyond Clara Benson. Grade and door divisions need a square photograph."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Classic \u00b7 upper red band and fins",
+      "a": [
+        475,
+        929.82
+      ],
+      "b": [
+        490,
+        929.78
+      ],
+      "view": 5,
+      "note": "2026-11-26 \u00b7 Upper band and returns visible above junction. Western fin spacing needs an independent view."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Classic junction \u00b7 upper corner return",
+      "a": [
+        494.7,
+        929.77
+      ],
+      "b": [
+        494.84,
+        928.25
+      ],
+      "view": 5,
+      "note": "2026-11-26 \u00b7 Only roof lip and red upper return exposed above the separate adjoining building. Obtain elevated street oblique for the return depth."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Transitional Year Programme",
+      "label": "St. George · arched porch and shingled west elevation",
+      "a": [
+        716.08,
+        493.94
+      ],
+      "b": [
+        716.15,
+        496.13
+      ],
+      "view": 1,
+      "note": "SimonP, 12 September 2009, and programme west view hosted August 2021. The projecting centre sash and two fixed lights are supported. Bow depth, sill profile and reveal remain estimates. Obtain a perpendicular view plus a close side view along the sill."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "South · near upper wall and transverse gables",
+      "a": [
+        725.5,
+        507.55
+      ],
+      "b": [
+        729.86,
+        508.28
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest oblique, date unreported. The farther gable and roof direction are visible above the gate and 121 St. George. Eave projection, far roof height and adjoining lower return need a reverse from the public courtyard."
+    }
+  ]
+}

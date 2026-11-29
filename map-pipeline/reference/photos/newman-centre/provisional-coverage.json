@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Newman Centre",
+      "label": "St. George arched porch and canted bay",
+      "a": [
+        717.74,
+        780.75
+      ],
+      "b": [
+        717.75,
+        783.97
+      ],
+      "view": 0,
+      "note": "Thomas1313, 2020. The stair and arch axis are visible. Right-hand rail, stone capitals and the darker inner door need a side oblique from the exterior landing showing the soffit and jamb together."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin gabled bay",
+      "a": [
+        727.25,
+        795.985
+      ],
+      "b": [
+        729.73,
+        796.01
+      ],
+      "view": 1,
+      "note": "Abdallahh, March 2011, and Good Old Pete, October 2023. Three attic lights below the verge. Their depth, muntin profiles and projecting verge need a straighter daylight detail."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Ballroom east cheek",
+      "a": [
+        739.35,
+        798.83
+      ],
+      "b": [
+        739.47,
+        801.23
+      ],
+      "view": 3,
+      "note": "Krawczyk southeast and GoginkLobabi April 2017. The low volume and upper cornice are visible. Ground-level masonry and planting edge are partly hidden; use a low oblique along the drive showing footing, return and retaining edge."
+    }
+  ]
+}

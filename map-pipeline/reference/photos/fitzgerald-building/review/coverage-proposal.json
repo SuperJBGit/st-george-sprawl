@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Fitzgerald Building",
+      "label": "College \u00b7 restored nine-bay block",
+      "a": [
+        1030.02,
+        1411.55
+      ],
+      "b": [
+        1057.57,
+        1411.24
+      ],
+      "view": 0,
+      "note": "Evans and the CC0 Scott photograph establish nine bays and the restored two glazed lights plus two entrance openings."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "College \u00b7 three-bay southeast addition",
+      "a": [
+        1057.57,
+        1411.24
+      ],
+      "b": [
+        1066.36,
+        1411.14
+      ],
+      "view": 2,
+      "note": "Three bays with lower cornice; east return openings remain unresolved."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "Taddle Creek \u00b7 historic portal and southwest wall",
+      "a": [
+        1030.02,
+        1411.55
+      ],
+      "b": [
+        1029.51,
+        1372.29
+      ],
+      "view": 1,
+      "note": "Historical green door, fanlight, fluted portal, curved pediment and balcony. Registration is strongest at the entrance and southwest corner."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "South court \u00b7 glass enclosure and square entrance",
+      "a": [
+        1056.04,
+        1400.28
+      ],
+      "b": [
+        1055.9,
+        1388.97
+      ],
+      "view": 3,
+      "note": "East glass and square entry at the southern court between City parts 899 and 900. Verified against the OSM perimeter and the Evans and Lehoux entrance photographs."
+    }
+  ]
+}

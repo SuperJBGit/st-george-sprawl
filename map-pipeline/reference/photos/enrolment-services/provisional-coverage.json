@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Enrolment Services",
+      "label": "St. George · north end and central entrance",
+      "a": [
+        677.91,
+        341.55
+      ],
+      "b": [
+        678.48,
+        345.91
+      ],
+      "view": 2,
+      "note": "Registrar photo hosted in 2025 shows three nosings and the ramp. Obtain a side view of the door plane and lowest tread to establish recess and slope."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "St. George · south bay and glazed corner tower",
+      "a": [
+        678.13,
+        351.14
+      ],
+      "b": [
+        677.55,
+        354.76
+      ],
+      "view": 1,
+      "note": "SimonP 2010 and the winter front show continuous spandrels. Inspect the exposed City strip and cap-to-main-roof junction in the same diagonal."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "Jackman side · south return and dormer",
+      "a": [
+        666.3,
+        354.51
+      ],
+      "b": [
+        669.3,
+        354.7
+      ],
+      "view": 1,
+      "note": "Winter diagonal loses the western endpoint in the planting. Look east along Jackman to establish the last bay and base."
+    }
+  ]
+}

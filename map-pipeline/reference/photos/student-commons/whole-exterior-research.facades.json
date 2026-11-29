@@ -1,0 +1,158 @@
+{
+  "building": "Student Commons",
+  "walls": [
+    {
+      "id": "south-college",
+      "wall": "Historic College Street frontage along X≈552–583.6, Z≈1423.5",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-11_1920_Op.jpg",
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-13_1920_Op.jpg",
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-33_Banner_2560x1066_ALT.jpg",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102004-jpg.308808/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102027-jpg.308809/"
+      ],
+      "detail": "Complete south from slab steps and door arch through lower glazing, deep red brick and upper sash bands. Fit modern green box at the east edge separately."
+    },
+    {
+      "id": "south-east-glass",
+      "wall": "Older green glass-box porch and southeast corner of the historic building",
+      "directions": [
+        "S",
+        "E",
+        "SE"
+      ],
+      "sources": [
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-11_1920_Op.jpg",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102050-jpg.308810/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102139-jpg.308811/",
+        "https://www.acotoronto.ca/images/buildings/Large/xgJ1fpVAMa.jpg"
+      ],
+      "detail": "The protruding translucent box and its visible side, lower brick and support edge. Keep distinct from Huron's separate west porch and the new east stair block."
+    },
+    {
+      "id": "west-huron-entry",
+      "wall": "Huron-facing public entry with glazed above-door porch",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101855-jpg.308804/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101908-jpg.308805/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101925-jpg.308806/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101943-jpg.308807/",
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-83_1920_Op.jpg",
+        "https://cdn-s3.thevarsity.ca/2022/09/NEWS-student_commons_opening-Jessie_Schawlb-THE-VARSITY-web-.jpg"
+      ],
+      "detail": "Current accessible doors, pale concrete surround, lower brick pattern and projecting upper glass module. West plane at X≈551.8–552.0. Fit portal and upper module chainage from same dated frames."
+    },
+    {
+      "id": "west-huron-run",
+      "wall": "Huron from the southwest corner through the porch and visible north sash bays",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101855-jpg.308804/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_101943-jpg.308807/",
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-83_1920_Op.jpg"
+      ],
+      "detail": "Repeated upper historic openings and deep base. Leaf-off frames provide exposed brick and path. Northernmost return and low service fixtures go out of frame."
+    },
+    {
+      "id": "west-north-gap",
+      "wall": "Far west termination and northwest turn at (551.97,1380.18)",
+      "directions": [
+        "W",
+        "N",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "Long wall register does not settle the farthest ground opening and corner. Neighbour and crop screen the face beyond the visible Huron run.",
+      "searches": [
+        "College and Huron leaf-off March, snowy architect angle and December night sources",
+        "Former Dental College/Daniels, Student Commons, 215 Huron, Fields and Bahen reverse",
+        "University site plans, World and City outlines, Superkül, landscape architect and ACO",
+        "No independently legible modern panorama of the complete rear ground line."
+      ],
+      "fieldShot": "From the public west sidewalk on Huron, north of the main door near 43.658754,-79.398321, face east-southeast for the long west façade’s farther bays, its thresholds and the northwest turn."
+    },
+    {
+      "id": "east-south-brick",
+      "wall": "South brick section of the Fields passage, X≈583.6 to 584.0, Z≈1406.4–1423.7",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125526-jpg.339085/",
+        "https://cdn.skyrisecities.com/forum/attachments/20211215_203919-jpg.369535/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102139-jpg.308811/",
+        "https://jrstudio.ca/wp-content/uploads/2022/04/UTSC-29_MobileImage_1080x1920_Op-e1733758155200.jpg"
+      ],
+      "detail": "Southeast and normal pedestrian controls establish tall brick wall, lintels and low sash/vents, base and narrow east walk. The opposite brick and limestone wall in the lane is Fields Institute."
+    },
+    {
+      "id": "east-new-stair",
+      "wall": "Six-storey light-clad east addition and inset grade entry, approximately Z 1394–1407",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125546-jpg.339086/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125613-jpg.339087/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125637-jpg.339088/",
+        "https://cdn.skyrisecities.com/forum/attachments/20211215_204005-jpg.369536/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210327_102139-jpg.308811/"
+      ],
+      "detail": "Pale panel block, glazed vertical slot, middle square opening and full lower door wall. Side cheeks and whole assembly are visible in opposing views. Exact as-built rectangular outline and entry station need fit against City."
+    },
+    {
+      "id": "east-north-brick",
+      "wall": "Lower opposite ends of the north wing along the Fields passage, X≈586 and Z≈1381–1393",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125637-jpg.339088/",
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125641-jpg.339089/"
+      ],
+      "detail": "Blank historic brick and sparse low vents beyond stair tower, plus corner of returned masonry. Registered near offset supported, partial north-facing photo fit."
+    },
+    {
+      "id": "north-rear-visible",
+      "wall": "Rear brick wing and returned face from Bahen-side approach",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [
+        "https://cdn.skyrisecities.com/forum/attachments/20210731_125641-jpg.339089/"
+      ],
+      "detail": "Main rear upper and middle window grid visible above retaining wall and railing. Likely north plane near Z≈1381 per adjacent east brick and background towers. Camera fit required before credit, especially the stepped farther end."
+    },
+    {
+      "id": "north-rear-grade-gap",
+      "wall": "Rear lowest windows and perimeter transitions behind ramp, railing and planting",
+      "directions": [
+        "N",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "One useful oblique supports the rear mass and openings above the rail. No current photograph registers the entire foot, far western sub-edge and threshold.",
+      "searches": [
+        "College and Huron leaf-off March, snowy architect angle and December night sources",
+        "Former Dental College/Daniels, Student Commons, 215 Huron, Fields and Bahen reverse",
+        "University site plans, World and City outlines, Superkül, landscape architect and ACO",
+        "No independently legible modern panorama of the complete rear ground line."
+      ],
+      "fieldShot": "From the public Bahen courtyard path just northeast of Student Commons near 43.658965,-79.397810, face west-southwest and include the rear wing corner, full rail and grade. If the low opening run is blocked, use the north Huron sidewalk at 43.658754,-79.398321 and look southeast without entering a service driveway."
+    }
+  ]
+}

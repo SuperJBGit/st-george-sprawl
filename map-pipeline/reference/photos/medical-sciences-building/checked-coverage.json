@@ -1,0 +1,200 @@
+{
+  "facades": [
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratories, south third-floor window run",
+      "a": [
+        907.19985,
+        1303.08906
+      ],
+      "b": [
+        941.19654,
+        1302.61434
+      ],
+      "view": 2,
+      "note": "Y 4.40–14.15 m. ERA Figure 14 and the clear-lane render agree on the five square lights in two-plus-three rhythm and the uninterrupted jointed field below. Scope covers the grouping and blank field. The wider camera shifts the lights horizontally. Corner wraps, roof, exact joints and recess depth are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratories, south third-floor window run",
+      "a": [
+        932.69737,
+        1302.73302
+      ],
+      "b": [
+        936.19703,
+        1302.68416
+      ],
+      "view": 2,
+      "note": "Y 1.45–4.40 m. Exposed east-half concrete down to the base seam in the gap between the trailer and tall fencing in ERA Figure 14. The plain mask below the seam and the screened lower wall remain outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratories, central west balconies",
+      "a": [
+        900.836,
+        1260.85997
+      ],
+      "b": [
+        900.918,
+        1269.05956
+      ],
+      "view": 3,
+      "note": "Y 11.66–13.64 m. Upper dark balcony slot and its projecting concrete edges in ERA Figure 13. Fine branches cross the source. Balcony depth, lower slots, ends and flanking wall are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, blank south end",
+      "a": [
+        1014.14999,
+        1234.27715
+      ],
+      "b": [
+        1019.63988,
+        1234.24241
+      ],
+      "view": 4,
+      "note": "Y 4.20–12.20 m. Figure 11 and the terrace render show blank jointed precast beyond the slit-window field. Scope covers the blank mass and facing character. The short step, fin spacing, planting-obscured base and passage are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, southeast cheek",
+      "a": [
+        1020.0177,
+        1233.99001
+      ],
+      "b": [
+        1019.98368,
+        1230.29017
+      ],
+      "view": 4,
+      "note": "Y 3.50–11.90 m. Blank cheek visible beyond the southeast corner in Figure 11. Scope covers the short return and panel treatment above the foreground barrier. The farther setback and roof cap are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Middle laboratory tower, courtyard ground glazing",
+      "a": [
+        1010.64971,
+        1275.98337
+      ],
+      "b": [
+        1020.54917,
+        1275.88049
+      ],
+      "view": 5,
+      "note": "Y 0.65–4.60 m. Two central ground glazing divisions, square piers and continuous concrete head in Figure 15. The lower area is vertically offset in the estimated camera. Scope covers the opening and pier arrangement. Doors, thresholds, flanks and pane divisions are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratory tower, lane plinth west return",
+      "a": [
+        942.94144,
+        1303.14
+      ],
+      "b": [
+        942.94871,
+        1305.90999
+      ],
+      "view": 6,
+      "note": "Y 11.00–19.00 m. The clear middle of the near blind return shows vertical relief in Figure 17 and the lane render. Scope covers blind ribbed facing. Panel-by-panel relief, gallery, distant towers and construction-screened base are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "East laboratory tower, south glazed base and upper bays",
+      "a": [
+        1063.83713,
+        1324.93151
+      ],
+      "b": [
+        1066.98682,
+        1324.88722
+      ],
+      "view": 7,
+      "note": "Y 3.42–7.12 m. Clear portion of the elevated glazing immediately east of the render tree in Figure 20 comparison. Scope covers the glazed base and its concrete head. Mullion count, signage, terrace underside, east continuation and the Donnelly link are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "East laboratory tower, south glazed base and upper bays",
+      "a": [
+        1063.28718,
+        1324.93924
+      ],
+      "b": [
+        1066.33688,
+        1324.89636
+      ],
+      "view": 7,
+      "note": "Y 11.30–16.16 m. Unscreened near bay in Figure 20 and in the game, with narrow lights and relief bands. The cut is limited to the legible opening and adjacent precast. Pane and rib counts and the façade beyond the crop are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Circle entrance, public door bank and soffit",
+      "a": [
+        984,
+        1230.956835
+      ],
+      "b": [
+        962.8,
+        1231.109353
+      ],
+      "view": 8,
+      "note": "Y 0.86–4.12 m. Heritage Planning Figure 8 shows the public-facing door banks, concrete piers and canopy edge. Bahga view 1 supplies the oblique check on the recess and soffit. The stair rails were compared in both views. The surrounding plaza grade, exact stair rise and deep Cube Wall and Welcome Path opening are outside the check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratories and stair, north face",
+      "a": [
+        947,
+        1231.22084
+      ],
+      "b": [
+        906.7,
+        1231.509058
+      ],
+      "view": 10,
+      "note": "Y 2.90–7.20 m. Figure 12 supports the lowest horizontal sash band, broad structural divisions and vertical joints in the apron directly above. The planting-screened base, west corner stair and upper ribbons are outside this new check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, first glazed return",
+      "a": [
+        981.91,
+        1222.4188
+      ],
+      "b": [
+        983.99,
+        1222.40216
+      ],
+      "view": 9,
+      "note": "Y 2.25–10.20 m. Figure 10 and the west oblique show the narrow dark vertical opening and stepped concrete join between the two pale auditorium panels. The exact opening depth and the planted lowest portion remain open."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Queen’s Park Crescent, north end of east elevation",
+      "a": [
+        1073.334535,
+        1297.35
+      ],
+      "b": [
+        1073.31,
+        1286.62
+      ],
+      "view": 11,
+      "note": "Y 1.18–5.62 m. The University December 2024 photograph shows two separated lower glazing groups above the projecting relief apron turning the corner. Signage, the modeled relief pattern and upper floors are outside this check."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Welcome Path east approach, lower north return",
+      "a": [
+        1072.95,
+        1286.623569
+      ],
+      "b": [
+        1060.45,
+        1286.747495
+      ],
+      "view": 11,
+      "note": "Y 1.18–7.20 m. The University December 2024 oblique supports the exposed corner wrap and lower glazing under the overhang. The apron receives credit only as far as X 1063.07, where it gives way to the plain base. The distant Medallion, bridge, tunnel mouth and relief detail are outside this interval."
+    }
+  ]
+}

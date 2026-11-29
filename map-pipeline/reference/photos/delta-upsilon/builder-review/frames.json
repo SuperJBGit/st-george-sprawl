@@ -1,0 +1,236 @@
+{
+  "name": "Delta Upsilon",
+  "slug": "delta-upsilon",
+  "modelSha256": "59d017649aab4ac92d31b9900ac948141def92d8df83c5fa074b3c34d3b70e1d",
+  "facadeLabels": [
+    "St. George · twin limestone bows and central porch",
+    "South · first limestone return",
+    "North · first limestone return"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "delta-upsilon-v0.png",
+      "size": [
+        1024,
+        768
+      ],
+      "view": {
+        "label": "Chapter · entrance in colour",
+        "cam": [
+          693.8,
+          1.72,
+          237.25
+        ],
+        "look": [
+          678.3,
+          5.65,
+          243.18
+        ],
+        "fov": 64,
+        "imageSize": [
+          1024,
+          768
+        ],
+        "ref": "https://dutoronto.org/images/H1.webp"
+      },
+      "sha256": "1cb6deb74afedee44f2ed2afdc373e7905945c957f9232c9c7a15d8f98b89a4b",
+      "source": "https://dutoronto.org/images/H1.webp"
+    },
+    {
+      "id": "v1",
+      "file": "delta-upsilon-v1.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Chapter · winter approach",
+        "cam": [
+          702.1,
+          1.68,
+          237.08
+        ],
+        "look": [
+          678.2,
+          5.67,
+          243.18
+        ],
+        "fov": 56,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://dutoronto.org/images/snow.webp"
+      },
+      "sha256": "eb30561ca81d51656c0d81d8b23fab6a9b57a7af1e3fe2b97f14516ca03ea847",
+      "source": "https://dutoronto.org/images/snow.webp"
+    },
+    {
+      "id": "v2",
+      "file": "delta-upsilon-v2.png",
+      "size": [
+        900,
+        600
+      ],
+      "view": {
+        "label": "McCreath · south bow beyond Zeta Psi",
+        "cam": [
+          698.2,
+          1.7,
+          277.1
+        ],
+        "look": [
+          676.6,
+          5.89,
+          254.9
+        ],
+        "fov": 63,
+        "imageSize": [
+          900,
+          600
+        ],
+        "ref": "https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg"
+      },
+      "sha256": "9953b52b1258dee66b343414b2440408ac55b6188a2851677f036ab38173ec4a",
+      "source": "https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "delta-upsilon-v3.png",
+      "size": [
+        820,
+        610
+      ],
+      "view": {
+        "label": "Chapter · porch and pierced terrace",
+        "cam": [
+          686.1,
+          1.65,
+          243.42
+        ],
+        "look": [
+          678.65,
+          3.91,
+          243.18
+        ],
+        "fov": 81,
+        "imageSize": [
+          820,
+          610
+        ],
+        "ref": "https://dutoronto.org/images/H1.webp"
+      },
+      "sha256": "26ad1598d18a519023ddf0991705c847a0c3d652480d0ab2e1405be096fd29c9",
+      "source": "https://dutoronto.org/images/H1.webp"
+    },
+    {
+      "id": "from-ne",
+      "file": "delta-upsilon-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          716.3594571713261,
+          35.431995702324755,
+          217.52566649158143
+        ],
+        "look": [
+          669.9349853515625,
+          7.25,
+          243.10000305175782
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "fc8d62ffa131cfd283494eb7141c370af6aee50f3a7c1b49be752aaa078d3285"
+    },
+    {
+      "id": "from-se",
+      "file": "delta-upsilon-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          692.541782090722,
+          32.16187394234899,
+          284.13757193190213
+        ],
+        "look": [
+          669.9349853515625,
+          7.25,
+          243.10000305175782
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "bfe11cf63e8adcecac18a157407d06bc357cb11d9b81ab85f0b5100ae62d4829"
+    },
+    {
+      "id": "from-sw",
+      "file": "delta-upsilon-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          623.5105135317989,
+          35.431995702324855,
+          268.67433961193433
+        ],
+        "look": [
+          669.9349853515625,
+          7.25,
+          243.10000305175782
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "33f8df876550cca890a25e9b8670bc66738f8710278151066d04c6c846810bc9"
+    },
+    {
+      "id": "from-nw",
+      "file": "delta-upsilon-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          647.328188612403,
+          32.16187394234909,
+          202.0624341716134
+        ],
+        "look": [
+          669.9349853515625,
+          7.25,
+          243.10000305175782
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "77a3e383488e88454d4e0981291bb19efcdfd24e3b97f562096a53191010816b"
+    }
+  ]
+}

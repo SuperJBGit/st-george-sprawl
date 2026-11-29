@@ -1,0 +1,14 @@
+node_modules/
+dist/
+game/.renders/
+__pycache__/
+*.zip
+*.patch
+# third-party imagery (Google Street View / Earth screenshots, web photos): kept locally only
+map-pipeline/reference/photos/**/*.jpg
+map-pipeline/reference/photos/**/*.jpeg
+map-pipeline/reference/photos/**/*.png
+map-pipeline/reference/photos/**/*.webp
+map-pipeline/reference/models/*.jpg
+# City of Toronto 3D Massing shapefile (large); download it to re-run bake_massing.py
+map-pipeline/raw/massing2025/

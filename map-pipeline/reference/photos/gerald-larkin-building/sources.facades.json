@@ -1,0 +1,139 @@
+{
+  "building": "Gerald Larkin Building",
+  "walls": [
+    {
+      "id": "west-devonshire",
+      "wall": "West Devonshire Place short elevation and old southwest landing",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/GeraldLarkin1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/GeraldLarkin2.jpg",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d6fe/large_jpg/elevation-west-south-2.jpg?1789783486"
+      ],
+      "detail": "City 750 x≈841.7, z670.03–695.66, 25.63 m. ACO winter frames show broad blind grey masonry above a continuous ground glass row, a high horizontal slit short of both ends, pale vertical seam piers, oxidized crest relief and open end of southeast-running colonnade at the southwest steps, grade to parapet. Confirm present step/rail transitions by field match after Lawson public realm work. Recent drawing supports the upper brick fields."
+    },
+    {
+      "id": "south-concrete-fins",
+      "wall": "South Howland Greene and Trinity Lane elevation, west corner to the accessible east end",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/GeraldLarkin1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/GeraldLarkin2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/55/Gerald_Larkin_Buidling_Exterior.jpg",
+        "https://www.trinity.utoronto.ca/app/uploads/2026/09/20-TrinityCollege-LawsonCentreforSustainability-LR-Doublespace.jpg"
+      ],
+      "detail": "City 750 between (841.77,695.66) and (886.91,695.58), length 45.14 m. Adjacent library/Devonshire House north wing is separated by the lane. Leaf-off ACO wide frame plus current Doublespace aerial disclose the repeated tall paired concrete fins and dark vertically stacked glazing. Brown gives the lower glazed entrance at the eastern end. Lawn fence, bare trunks and older hedge obscure grade in short patches. Use 11.82 m City parapet control and match height to the near leaf-off views."
+    },
+    {
+      "id": "southeast-powered-entry",
+      "wall": "South end of the lane colonnade and the southeast powered Buttery entrance",
+      "directions": [
+        "S",
+        "SE",
+        "E"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/55/Gerald_Larkin_Buidling_Exterior.jpg",
+        "https://www.trinity.utoronto.ca/app/uploads/2026/09/20-TrinityCollege-LawsonCentreforSustainability-LR-Doublespace.jpg"
+      ],
+      "detail": "At the south/east corner around (886.91,695.58). Brown (catalogued 2019) shows two large dark glass leaves beneath the pale transverse lintel and tall vertical bays, with rail/ramp and its ground termination. Blossom hides some jambs and immediate east return. The 2026 aerial and the owner map confirm the corner location; width of recessed portion and current rail profile provisional."
+    },
+    {
+      "id": "east-trinity-lane-end",
+      "wall": "East short end beside Trinity Lane and the Lawson central volume",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://www.trinity.utoronto.ca/app/uploads/2026/09/20-TrinityCollege-LawsonCentreforSustainability-LR-Doublespace.jpg",
+        "https://images.adsttc.com/media/images/6aad/ee6f/d8c8/8201/89ac/d707/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_6.jpg?1789783696"
+      ],
+      "detail": "City x≈886.85 z670.12–695.58, 25.46 m. 2019 northern oblique shows the plane at left of Larkin's corner beside the pre-construction field. Contemporary Nevil Thomas Wing approach gives a cropped and raking reverse of the rough largely blank wall at photo left beyond the slatted gate. Register upper bulk and pale/dark material break only where legible. Glazing/vents, masonry-to-ground transition and southeast door return are unconfirmed on the exterior east plane."
+    },
+    {
+      "id": "east-lower-gap",
+      "wall": "East wall lower openings and near corner returns",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "The deep oblique and slatted gate obscure lower joints and the north end. Owner route documents a publicly accessible southeast entrance but does not show jamb geometry into the east face.",
+      "searches": [
+        "https://www.trinity.utoronto.ca/campus-map/",
+        "https://www.trinity.utoronto.ca/about-trinity-college/policies/accessibility/accessibility-architectural-physical/",
+        "https://www.trinity.utoronto.ca/lawson-centre-for-sustainability/view-our-progress/",
+        "https://images.adsttc.com/media/images/6aad/ee6f/d8c8/8201/89ac/d707/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_6.jpg?1789783696",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://www.archdaily.com/1185408/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha"
+      ],
+      "fieldShot": "From campus path 289 at (888.4,686.7) where permitted, face WSW toward the end. Step south to (888.4,696.2), face northwest into the powered door return, then use (900,686.7) westward to capture both end jambs and parapet if the gate allows line of sight."
+    },
+    {
+      "id": "north-academic-court-upper",
+      "wall": "North long wall at the Academic Courtyard, from theatre attachment to northeast end",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/6aad/ee70/8d91/7901/8920/593d/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_1.jpg?1789783703",
+        "https://images.adsttc.com/media/images/6aad/ee70/d8c8/8201/89ac/d70a/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_24.jpg?1789783713",
+        "https://images.adsttc.com/media/images/6aad/ee6f/8d91/7941/9dd8/c0fb/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_11.jpg?1789783705",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d702/large_jpg/site-plan-colour-11.jpg?1789783490",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489"
+      ],
+      "detail": "City north line z≈670.0 from x≈841.7–886.8. GIT attaches x≈853.4–863.9 at grade; the open courtyard is east of the attachment. In Doublespace's 2026 Devonshire view the older wall recedes at right above the new low link, with dark horizontal segmented light bands between pale piers and a deeply visible rooftop screen. The Lawson north-to-south reverse through the study window shows an overlapping approximately two-bay fragment at the courtyard maple: grey panel under upper lights, pale full height columns, a blind lower bay with door and a separate glazed lower bay. Exact last window on either side is provisional, especially behind tree and link."
+    },
+    {
+      "id": "north-grade-occlusions",
+      "wall": "Current lower north wall behind the tree, northwestern link, and northeast terminal",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "The completed reverse reveals a small portion of ground behind the courtyard tree. Rows between it and the new enclosed entrance link are unseen at visitor level; the 2019 aerial predates the September 2026 opening and can't confirm the new plinth. Link envelope belongs with Lawson/GIT where the site plan shows a separate volume.",
+      "searches": [
+        "https://www.trinity.utoronto.ca/lawson-centre-for-sustainability/view-our-progress/",
+        "https://images.adsttc.com/media/images/6aad/ee6f/8d91/7941/9dd8/c0fb/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_11.jpg?1789783705",
+        "https://images.adsttc.com/media/images/6aad/ee70/d8c8/8201/89ac/d70a/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_24.jpg?1789783713",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d702/large_jpg/site-plan-colour-11.jpg?1789783490",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489",
+        "https://www.trinity.utoronto.ca/2026/09/14/doors-open-trinity-colleges-lawson-centre-for-sustainability-officially-opens-to-the-community/"
+      ],
+      "fieldShot": "In public Academic Courtyard centred near (875,658), face south and include grade to roofline with the theatre seam at right. Take a second south-southwest view from (884,660) to resolve the NE jog, jamb and glazing. From Devonshire sidewalk (831.3,667), look east across the completed low Lawson-GIT connection and Larkin NW seam."
+    },
+    {
+      "id": "theatre-lawson-connection",
+      "wall": "Larkin north-west junction with the separately mapped George Ignatieff Theatre and Lawson entrance link",
+      "directions": [
+        "N",
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://d1vlmco8ur52ud.cloudfront.net/06-26-2019-201359-7145.pdf#page=9",
+        "https://images.adsttc.com/media/images/6aad/ee70/8d91/7901/8920/593d/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_1.jpg?1789783703",
+        "https://images.adsttc.com/media/images/6aad/ee70/d8c8/8201/89ac/d70a/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_24.jpg?1789783713",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d702/large_jpg/site-plan-colour-11.jpg?1789783490",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489"
+      ],
+      "detail": "World 161 and City 751 register the low 1979 theatre to the north of the Larkin bar. 2019 Fringe p.9 shows old recessed dark door, flag sign and barred lights at its entrance. 2026 front photo and plans place finished low connecting volume, colonnade, separate powered lobby and connected ramp north of the Larkin west end. Old standalone theatre entrance geometry is useful historical comparison. Keep the current building's door/roof boundary distinct from new shared access when assigning ownership."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "Enrolment Services",
+  "slug": "enrolment-services",
+  "modelSha256": "a25c73a981c51ff6bd60f8aca88c274159e6c28961776b08a5e98b5b3a246399",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "enrolment-services-v0.png",
+      "size": [
+        1000,
+        859
+      ],
+      "view": {
+        "label": "Bob Krawczyk · winter street elevation",
+        "cam": [
+          704,
+          2.35,
+          346.5
+        ],
+        "look": [
+          677,
+          7.8,
+          345.6
+        ],
+        "fov": 50,
+        "imageSize": [
+          1000,
+          859
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/172StGeorge.jpg"
+      },
+      "sha256": "b3ea0a162a74ba381b9de0e01a15f756838e6dbfdf86dfd45ecf75a5cfc1be12",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/172StGeorge.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "enrolment-services-v1.png",
+      "size": [
+        960,
+        724
+      ],
+      "view": {
+        "label": "SimonP · winter southeast corner",
+        "cam": [
+          700,
+          2,
+          369
+        ],
+        "look": [
+          674.6,
+          8.1,
+          347.9
+        ],
+        "fov": 53,
+        "imageSize": [
+          960,
+          724
+        ],
+        "ref": "simonp-172-winter.jpg"
+      },
+      "sha256": "b9e358ca4a4f8055f00831d31b0c34a84575f3ab4d91c6b2fca0219d50bc917b",
+      "source": "../simonp-172-winter.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "enrolment-services-v2.png",
+      "size": [
+        1024,
+        768
+      ],
+      "view": {
+        "label": "Registrar · curved approach and glazed entrance",
+        "cam": [
+          687.73,
+          1.58,
+          343.85
+        ],
+        "look": [
+          678.7,
+          4.7,
+          344.06
+        ],
+        "fov": 94,
+        "imageSize": [
+          1024,
+          768
+        ],
+        "ref": "https://www.registrar.utoronto.ca/wp-content/uploads/2025/05/Registrars-Office-172.jpg"
+      },
+      "sha256": "552c4a2754012569cc3020e7a21ee665bb37e77bc1024dd181f53a0afecd5c06",
+      "source": "https://www.registrar.utoronto.ca/wp-content/uploads/2025/05/Registrars-Office-172.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "enrolment-services-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          718.4075439943201,
+          39.675087759637876,
+          317.6836721035096
+        ],
+        "look": [
+          667.7649841308594,
+          8.932499885559082,
+          345.5816711425781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7d740119b5fb24f774a8f5f853c7d31a3e0dd053b11d2687672c7a51e679a1e6"
+    },
+    {
+      "id": "from-se",
+      "file": "enrolment-services-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          693.9827174054175,
+          37.82349554168248,
+          393.1740853863987
+        ],
+        "look": [
+          667.7649841308594,
+          8.932499885559082,
+          345.5816711425781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "6252ea0b03d8755a4b02230561ce15a1bfd09aab6f4a96cda6d85cfafe2366b5"
+    },
+    {
+      "id": "from-sw",
+      "file": "enrolment-services-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          617.1224242673986,
+          39.675087759637904,
+          373.47967018164667
+        ],
+        "look": [
+          667.7649841308594,
+          8.932499885559082,
+          345.5816711425781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "920afe30c5c644eeae8da8e2c3e54ad9fa97351d22c7184a2c59a24814148846"
+    },
+    {
+      "id": "from-nw",
+      "file": "enrolment-services-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          641.5472508563013,
+          37.82349554168242,
+          297.9892568987576
+        ],
+        "look": [
+          667.7649841308594,
+          8.932499885559082,
+          345.5816711425781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d08f313a01cad3f9f8fa1b5f2986d4809f61e668892fe5dc0fd67bd4edd782dc"
+    }
+  ]
+}

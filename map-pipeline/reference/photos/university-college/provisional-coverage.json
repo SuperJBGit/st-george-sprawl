@@ -1,0 +1,284 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "University College",
+      "label": "Laidlaw · Back Campus elevation",
+      "a": [
+        906.3,
+        958.8
+      ],
+      "b": [
+        847.8,
+        959.1
+      ],
+      "view": 8,
+      "note": "ERA Architects, 2025, figure 3. Repeat count and height are estimates toward the western end. Cars hide parts of the basement. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · east museum entrance",
+      "a": [
+        906.3,
+        966.5
+      ],
+      "b": [
+        906.3,
+        958.8
+      ],
+      "view": 8,
+      "note": "ERA Architects, 2025, figure 3. The roofline clips the source, with opening depth and upper lights estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Clark Quadrangle arcade",
+      "a": [
+        848.1,
+        981.2
+      ],
+      "b": [
+        898.4,
+        980.8
+      ],
+      "view": 12,
+      "note": "ERA Architects, 2025, figure 10, and ERA renovation gallery. Arcade and two upper rows supported. Spring height, depth, step dimensions and obscure ends are estimates. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen · east wall",
+      "a": [
+        819.7,
+        952.5
+      ],
+      "b": [
+        819.6,
+        959.2
+      ],
+      "view": 9,
+      "note": "ERA Architects, 2025, figure 4. Lower wall and roof monitor obscured. See checked-coverage.json for exposed portions. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Former kitchen · north return",
+      "a": [
+        819.7,
+        952.5
+      ],
+      "b": [
+        809.7,
+        952.447
+      ],
+      "view": 9,
+      "note": "ERA Architects, 2025, figure 4. Northwest wing. The nearby trunk, hedge and uncertain western join interrupt the return. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · north of quadrangle passage",
+      "a": [
+        829.962,
+        1000.9
+      ],
+      "b": [
+        829.907,
+        987
+      ],
+      "view": 7,
+      "note": "ERA Architects, 2025, figure 7. Repeated heads continue north. Approximate spacing and green occlusion at the base. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · court cloister",
+      "a": [
+        840.82,
+        974.2
+      ],
+      "b": [
+        841.4,
+        1018.2
+      ],
+      "view": 11,
+      "note": "ERA Architects, 2025, figure 9, and ERA renovation gallery. Open timber surrounds and posts are visible. Post-to-bay rhythm and roof depth are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "West cloister · low south pavilion court front",
+      "a": [
+        844,
+        1018.2
+      ],
+      "b": [
+        844,
+        1027.4
+      ],
+      "view": 11,
+      "note": "ERA Architects, 2025, figure 9, and ERA renovation gallery. Low south pavilion and end of gallery visible between trees. Lower fittings and roof intersection provisional. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of West Hall",
+      "a": [
+        845.5,
+        1027.4
+      ],
+      "b": [
+        869.6,
+        1027.1
+      ],
+      "view": 14,
+      "note": "Rémi Carreiro, 2009, and ERA Architects, 2025, figure 9. Trees limit count and placement, particularly at the base. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · rear stair pavilion",
+      "a": [
+        869.6,
+        1021.7
+      ],
+      "b": [
+        887.9,
+        1021.5
+      ],
+      "view": 14,
+      "note": "Rémi Carreiro, 2009. Gable, circular opening, paired low opening and intervening arches visible. Roof cuts and window surrounds estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of East Hall",
+      "a": [
+        887.9,
+        1026.9
+      ],
+      "b": [
+        910.6,
+        1026.8
+      ],
+      "view": 14,
+      "note": "Rémi Carreiro, 2009, and Jeff Hitchcock, 2015. Short court-facing sections are visible and repeat profile inferred only within the registered run. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "East wing · court wall near Laidlaw",
+      "a": [
+        901.81,
+        984.6
+      ],
+      "b": [
+        901.9,
+        988.2
+      ],
+      "view": 13,
+      "note": "Jeff Hitchcock, 2015. Corner and lower arches partially visible. Window positions estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "East wing · court wall north of covered entry",
+      "a": [
+        904.2,
+        988.2
+      ],
+      "b": [
+        904.3,
+        1003.8
+      ],
+      "view": 13,
+      "note": "Jeff Hitchcock, 2015. Read visible single, paired and tripled openings. The recorded wall run estimates spacing between groups. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "East wing · court wall south of covered entry",
+      "a": [
+        902.8,
+        1003.8
+      ],
+      "b": [
+        903,
+        1013.6
+      ],
+      "view": 13,
+      "note": "Jeff Hitchcock, 2015. Part visible through trees. The southeast turn and passage interior remain outside the registration. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Chemistry entrance · south arcade beside Croft",
+      "a": [
+        824.02,
+        1047.3
+      ],
+      "b": [
+        834.2,
+        1047.4
+      ],
+      "view": 10,
+      "note": "ERA Architects, 2025, figure 8. The visible arch and dormer rhythm is supported. Depth and dimensions, hiding at the far end and doorway leaves are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Bissell House · garden-side south elevation",
+      "a": [
+        799.2,
+        969
+      ],
+      "b": [
+        818.7,
+        969.4
+      ],
+      "view": 15,
+      "note": "ERA Architects, 2025, figure 5. One gabled face and several openings. The existing tall backing perimeter and roof junction remain visible differences. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Croft Chapter House · outer drum segment 1",
+      "a": [
+        823.669,
+        1049.415
+      ],
+      "b": [
+        821.614,
+        1052.974
+      ],
+      "view": 10,
+      "note": "ERA Architects, 2025, figure 8, and B Sutherland, 2011. Mapped circle and lantern volumes with photographed arches. Exact opening positions, roof pitches and lower culvert or threshold are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Croft Chapter House · outer drum segment 2",
+      "a": [
+        821.614,
+        1052.974
+      ],
+      "b": [
+        818.055,
+        1055.029
+      ],
+      "view": 10,
+      "note": "ERA Architects, 2025, figure 8, and B Sutherland, 2011. Mapped circle and lantern volumes with photographed arches. Exact opening positions, roof pitches and lower culvert or threshold are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Croft Chapter House · outer drum segment 3",
+      "a": [
+        818.055,
+        1055.029
+      ],
+      "b": [
+        813.945,
+        1055.029
+      ],
+      "view": 10,
+      "note": "ERA Architects, 2025, figure 8, and B Sutherland, 2011. Mapped circle and lantern volumes with photographed arches. Exact opening positions, roof pitches and lower culvert or threshold are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Croft Chapter House · outer drum segment 4",
+      "a": [
+        813.945,
+        1055.029
+      ],
+      "b": [
+        810.386,
+        1052.974
+      ],
+      "view": 10,
+      "note": "ERA Architects, 2025, figure 8, and B Sutherland, 2011. Mapped circle and lantern volumes with photographed arches. Exact opening positions, roof pitches and lower culvert or threshold are estimated. Recheck this interval from a clear side-on exterior view."
+    }
+  ]
+}

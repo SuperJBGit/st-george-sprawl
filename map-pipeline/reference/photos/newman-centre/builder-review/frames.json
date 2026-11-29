@@ -1,0 +1,347 @@
+{
+  "name": "Newman Centre",
+  "slug": "newman-centre",
+  "modelSha256": "585c681e8e92ba4503ac0a75c44ce5d85252eee39f2f9bb8a875bd6fa58da296",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "newman-centre-v0.png",
+      "size": [
+        1000,
+        667
+      ],
+      "view": {
+        "label": "Thomas1313 west doorway",
+        "cam": [
+          707.4,
+          1.65,
+          780.1
+        ],
+        "look": [
+          718,
+          4.15,
+          784.8
+        ],
+        "fov": 67,
+        "imageSize": [
+          1000,
+          667
+        ],
+        "ref": "door.jpg"
+      },
+      "sha256": "d3c5975081d7a4326d01f35327d01e4c35f8fdf690933a1ff61cc34d450232db",
+      "source": "../door.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "newman-centre-v1.png",
+      "size": [
+        1000,
+        664
+      ],
+      "view": {
+        "label": "abdallahh leaf-off Hoskin elevation",
+        "cam": [
+          726.3,
+          1.7,
+          822.4
+        ],
+        "look": [
+          730,
+          7.85,
+          792
+        ],
+        "fov": 64,
+        "imageSize": [
+          1000,
+          664
+        ],
+        "ref": "hoskin.jpg"
+      },
+      "sha256": "2e41c12d6a5696f8e3cf177aac1bfb2000216ec0f89e8674a94c23b0fb9d7324",
+      "source": "../hoskin.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "newman-centre-v2.png",
+      "size": [
+        900,
+        578
+      ],
+      "view": {
+        "label": "OHT west gable and turret",
+        "cam": [
+          695,
+          1.65,
+          785.4
+        ],
+        "look": [
+          719,
+          7.7,
+          785.5
+        ],
+        "fov": 60,
+        "imageSize": [
+          900,
+          578
+        ],
+        "ref": "https://acotoronto.ca/images/buildings/Large/BC1l6IQIV1.jpg"
+      },
+      "sha256": "a77aa9c7d90117ca873a9584eb74ba24b690556bb542e2d4442741715d49cb59",
+      "source": "https://acotoronto.ca/images/buildings/Large/BC1l6IQIV1.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "newman-centre-v3.png",
+      "size": [
+        900,
+        550
+      ],
+      "view": {
+        "label": "Krawczyk ballroom and church-side veranda",
+        "cam": [
+          752.6,
+          1.67,
+          815.7
+        ],
+        "look": [
+          738.4,
+          7.66,
+          790.9
+        ],
+        "fov": 66,
+        "imageSize": [
+          900,
+          550
+        ],
+        "ref": "https://acotoronto.ca/images/buildings/Large/gkmwAReZPo.jpg"
+      },
+      "sha256": "801d104e53e7961192b1fe3fbe1adcc4fd0d7763d3772ce488fbcddc7cbcaac2",
+      "source": "https://acotoronto.ca/images/buildings/Large/gkmwAReZPo.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "newman-centre-v4.png",
+      "size": [
+        650,
+        433
+      ],
+      "view": {
+        "label": "Arban elevated gap at Rotman",
+        "cam": [
+          696,
+          19,
+          751
+        ],
+        "look": [
+          722,
+          11.5,
+          754
+        ],
+        "fov": 103,
+        "imageSize": [
+          650,
+          433
+        ],
+        "ref": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-1.webp"
+      },
+      "sha256": "46992e4c9f74b81e478aa1b94e4ae31428c69e22fe82986f429f9b9d3853f599",
+      "source": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-1.webp"
+    },
+    {
+      "id": "v5",
+      "file": "newman-centre-v5.png",
+      "size": [
+        960,
+        539
+      ],
+      "view": {
+        "label": "GoginkLobabi south ballroom",
+        "cam": [
+          742,
+          1.7,
+          819
+        ],
+        "look": [
+          733.1,
+          6.58,
+          793
+        ],
+        "fov": 67,
+        "imageSize": [
+          960,
+          539
+        ],
+        "ref": "south-2017.jpg"
+      },
+      "sha256": "171c4dc02f17b26bf0fcc154247e748c3d557dc2aa2c218b4bace170ccba82f2",
+      "source": "../south-2017.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "newman-centre-v6.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Pjposullivan church-side reverse",
+        "cam": [
+          754.1,
+          1.68,
+          810.8
+        ],
+        "look": [
+          754.5,
+          5.85,
+          790.5
+        ],
+        "fov": 83,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "church-2015.jpg"
+      },
+      "sha256": "8d0f86757825200239c0c507dae0dad1f961a61bb7f83e7753710ff1f3db0252",
+      "source": "../church-2015.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "newman-centre-v7.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Good Old Pete southwest turret",
+        "cam": [
+          716.8,
+          1.65,
+          802.5
+        ],
+        "look": [
+          723.6,
+          7.64,
+          793.4
+        ],
+        "fov": 82,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "southwest-2023.jpg"
+      },
+      "sha256": "565ec4e9646af3004cf2054e357f977868cc597b6ad876470cfee05e932d4254",
+      "source": "../southwest-2023.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "newman-centre-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          790.9746970763763,
+          43.904511186241734,
+          757.9701586859551
+        ],
+        "look": [
+          732.8337097167969,
+          8.609999656677246,
+          789.9988952636719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7e35963fd4796b1cd40cfb39deacfe6d9f6a0e3adff900be3340358c11d749c6"
+    },
+    {
+      "id": "from-se",
+      "file": "newman-centre-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          763.1401935817548,
+          42.00665086696882,
+          845.0135191165439
+        ],
+        "look": [
+          732.8337097167969,
+          8.609999656677246,
+          789.9988952636719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8275887e48dba761635d22d3a6d9cfa60af64fa488e635ab4b93eb2782287f5d"
+    },
+    {
+      "id": "from-sw",
+      "file": "newman-centre-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          674.6927223572175,
+          43.904511186241734,
+          822.0276318413888
+        ],
+        "look": [
+          732.8337097167969,
+          8.609999656677246,
+          789.9988952636719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "15aee4f280ef26d7e16b0ca4c008f2d38e6e8c820499f9d989aa2ee5c3509059"
+    },
+    {
+      "id": "from-nw",
+      "file": "newman-centre-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          702.5272258518389,
+          42.00665086696881,
+          734.9842714107999
+        ],
+        "look": [
+          732.8337097167969,
+          8.609999656677246,
+          789.9988952636719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "437ca3950923dd773a19598ea442bb7c0a758e6477d995bdf2ac8dc02feb335a"
+    }
+  ]
+}

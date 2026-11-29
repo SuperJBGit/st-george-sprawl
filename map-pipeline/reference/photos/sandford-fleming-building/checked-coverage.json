@@ -1,0 +1,242 @@
+{
+  "facades": [
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, north arc",
+      "a": [
+        856.92,
+        1302.38
+      ],
+      "b": [
+        858.78,
+        1303.91
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley comparison. Visible curved cornice, parapet and coping at y = 17.41–19.77 m near the turn into the centre arc."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [
+        858.78,
+        1303.91
+      ],
+      "b": [
+        860.73,
+        1307.56
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley frontal comparison. North window, paired columns and crown at y = 9.75–19.77 m. View 6 confirms the column and window profiles."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [
+        858.9,
+        1304.135
+      ],
+      "b": [
+        859.68,
+        1305.595
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley frontal comparison. The north portal at screen right has a visible sill, timber leaves, and stone jambs at y = 0.20–4.19 m."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [
+        860.73,
+        1307.56
+      ],
+      "b": [
+        861.2,
+        1310.64
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley and Jphillips23 comparisons. Central sill, recessed sash with transom, column pair, soffit and parapet at y = 9.75–19.77 m."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [
+        861.2,
+        1310.64
+      ],
+      "b": [
+        860.79,
+        1313.72
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley and Jphillips23 comparisons. Central sash, column pair, soffit and parapet at y = 9.75–19.77 m."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [
+        860.79,
+        1313.72
+      ],
+      "b": [
+        859.4,
+        1316.71
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley and Jphillips23 comparisons. Paired shafts and upper trim at y = 11.4–19.77 m. Foliage interrupts the south window and base."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, south arc",
+      "a": [
+        859.4,
+        1316.71
+      ],
+      "b": [
+        856.62,
+        1319.212
+      ],
+      "view": 4,
+      "note": "2026-11-24, refreshed Farley comparison. Visible upper cornice, parapet and coping at y = 17.41–19.77 m. The lower south portal is partly obscured."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north shoulder",
+      "a": [
+        851.696,
+        1299.0
+      ],
+      "b": [
+        851.603,
+        1291.3
+      ],
+      "view": 4,
+      "note": "2026-11-24, round-four Farley frontal comparison. Upper cornice and parapet at y = 16.89–19.74 m. The new continuous front runs through this previously checked interval."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north shoulder",
+      "a": [
+        851.632,
+        1293.7
+      ],
+      "b": [
+        851.603,
+        1291.3
+      ],
+      "view": 5,
+      "note": "2026-11-24, round-four Mutovkin oblique. The smaller door's projecting stone cap aligns at y = 6.66–6.98 m. The aperture width and reveal remain outside this check."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north upper return",
+      "a": [
+        849.72,
+        1287.8
+      ],
+      "b": [
+        845.2,
+        1287.91
+      ],
+      "view": 5,
+      "note": "2026-11-24, round-four Mutovkin oblique. Visible coping, parapet and mitered cornice return at y = 16.33–19.74 m. The low northeast pavilion obscures the lower return."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road northeast pavilion porch",
+      "a": [
+        852.84,
+        1271.96
+      ],
+      "b": [
+        852.84,
+        1269.6
+      ],
+      "view": 5,
+      "note": "2026-11-24, round-three Mutovkin comparison. The visible front segment shows the recessed opening, timber leaves, stone arch and lower cap at y = 0.68–5.47 m. Endpoints are on the authored porch plane. The side return and projecting depth remain estimates."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "Sandford Fleming, south lane two bays",
+      "a": [
+        809.55,
+        1341.231
+      ],
+      "b": [
+        817.75,
+        1341.159
+      ],
+      "view": 7,
+      "note": "2026-11-24, final south-lane comparison. Two visible four-storey bay axes, sashes, belt and cornice at y = 0.29–19.63 m on the outer City strip 857. The adjacent bays and foreground buildings lie outside this review."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north shoulder",
+      "a": [
+        851.6362,
+        1294.06
+      ],
+      "b": [
+        851.61028,
+        1291.91
+      ],
+      "view": 5,
+      "note": "Y 0.30–5.14 m. The corrected small doorway’s threshold, arched stone opening and lower timber agree in position with Mutovkin. The game opening remains narrower in projection. Approach grade, exact reveal depth and cap width are outside this check."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road southeast pavilion, exposed east front",
+      "a": [
+        852.1483,
+        1346.46
+      ],
+      "b": [
+        852.13432,
+        1342.67
+      ],
+      "view": 8,
+      "note": "Y 3.31–13.56 m. One upper and one lower sash, corner stone and the continuous belt and cornice show in the ACO oblique and the canopy-masked diagnostic. The ordinary view is screened by game foliage. Basement, parapet silhouette and deeper range are outside this check."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "Southeast pavilion, exposed south lane return",
+      "a": [
+        851.75,
+        1346.91851
+      ],
+      "b": [
+        844.2,
+        1346.89042
+      ],
+      "view": 8,
+      "note": "Y 8.54–13.56 m. The two near upper sash axes, belt-side quoins and cornice return agree with the ACO oblique in the canopy-masked diagnostic. The third upper axis, parapet and distant west end are outside this check."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "Southeast pavilion, exposed south lane return",
+      "a": [
+        850.55,
+        1346.91405
+      ],
+      "b": [
+        848.45,
+        1346.90623
+      ],
+      "view": 8,
+      "note": "Y 3.31–7.67 m. Near lower sash and the adjoining stone courses on the south return, in the ACO oblique and masked diagnostic. Foreground branches and the higher base-course residual limit the extent."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road south shoulder",
+      "a": [
+        850.12144,
+        1327.75
+      ],
+      "b": [
+        850.07153,
+        1325.05
+      ],
+      "view": 9,
+      "note": "Y 1.12–6.12 m. Glazed timber pair, signed crest transom, stone surround and projecting cap. Baker and the ACO oblique, corroborated by the ECP detail. Seven stair rises and cheek depth remain estimates."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "North cornice above the passage",
+      "a": [
+        724.48,
+        1084.11
+      ],
+      "b": [
+        731.56,
+        1084.09
+      ],
+      "note": "1926 northwest image supports attic boards and cornice Y 9.66\u201312.94. Partial upper outline only; restored north openings and chimney heights require current evidence.",
+      "view": 3
+    }
+  ]
+}

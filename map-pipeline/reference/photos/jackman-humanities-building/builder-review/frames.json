@@ -1,0 +1,264 @@
+{
+  "name": "Jackman Humanities Building",
+  "slug": "jackman-humanities-building",
+  "modelSha256": "36db901553fd01d3e99e05a71ce7d9a43b94c4820ed3c3da8c661455387bc0b4",
+  "facadeLabels": [
+    "St. George entrance and wings",
+    "Bloor shopfronts and upper banks"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "jackman-humanities-building-v0.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "cam": [
+          687.744,
+          1.871,
+          384.274
+        ],
+        "look": [
+          671.343,
+          9.234,
+          393.038
+        ],
+        "fov": 74.82,
+        "imageSize": [
+          960,
+          720
+        ],
+        "label": "St. George entrance from north, LEvalyn 2022",
+        "ref": "map-pipeline/reference/photos/jackman-humanities-building/levalyn-entry.jpg"
+      },
+      "sha256": "8dcff108ef2d45382432c58365b607a3787f04cf65b8b95b682b80aca14c299f",
+      "source": "../levalyn-entry.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "jackman-humanities-building-v1.png",
+      "size": [
+        800,
+        609
+      ],
+      "view": {
+        "cam": [
+          687.569,
+          2.061,
+          389.368
+        ],
+        "look": [
+          670.807,
+          4.61,
+          378.759
+        ],
+        "fov": 65.717,
+        "imageSize": [
+          800,
+          609
+        ],
+        "label": "St. George entrance from south, Tim Boyd 2025",
+        "ref": "https://www.hmdb.org/Photos8/871/Photo871178.jpg?662025101400AM"
+      },
+      "sha256": "59da540ed92a268cc4bf246189fbd8ca8f1c07c2f85e3bc0adbd00c8d0392e74",
+      "source": "https://www.hmdb.org/Photos8/871/Photo871178.jpg?662025101400AM"
+    },
+    {
+      "id": "v2",
+      "file": "jackman-humanities-building-v2.png",
+      "size": [
+        1000,
+        797
+      ],
+      "view": {
+        "cam": [
+          712.302,
+          1.769,
+          430.781
+        ],
+        "look": [
+          698.158,
+          7.475,
+          417.843
+        ],
+        "fov": 51.223,
+        "imageSize": [
+          1000,
+          797
+        ],
+        "label": "Southeast crossing, Tim Boyd 2025",
+        "ref": "https://www.hmdb.org/Photos8/871/Photo871179.jpg?67202595700PM"
+      },
+      "sha256": "dabf842d114e7344874f12af48b9045c830a66d77205a47e44acf5a1a9c5b057",
+      "source": "https://www.hmdb.org/Photos8/871/Photo871179.jpg?67202595700PM"
+    },
+    {
+      "id": "v3",
+      "file": "jackman-humanities-building-v3.png",
+      "size": [
+        828,
+        820
+      ],
+      "view": {
+        "cam": [
+          707.966,
+          34.204,
+          438.272
+        ],
+        "look": [
+          694.999,
+          28.046,
+          424.347
+        ],
+        "fov": 47.235,
+        "imageSize": [
+          828,
+          820
+        ],
+        "label": "Elevated southeast, Bob Krawczyk",
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/MedicalArts3.jpg"
+      },
+      "sha256": "2deb0d5d31e0ce1f0489df97e82c91d26716f53b7d617bbac9c1c316d53ef1c6",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/MedicalArts3.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "jackman-humanities-building-v4.png",
+      "size": [
+        989,
+        820
+      ],
+      "view": {
+        "cam": [
+          712.505,
+          1.71,
+          436.238
+        ],
+        "look": [
+          698.88,
+          7.365,
+          422.733
+        ],
+        "fov": 48.52,
+        "imageSize": [
+          989,
+          820
+        ],
+        "label": "Bloor street shops, Bob Krawczyk",
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/MedicalArts1.jpg"
+      },
+      "sha256": "33e404d62333bf23f3978d93d01d163a4af47220899c6a58ed4fb61301c5ef79",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/MedicalArts1.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "jackman-humanities-building-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          759.9380133954974,
+          80.12749583632217,
+          332.4330361048965
+        ],
+        "look": [
+          661.5401000976562,
+          20.395,
+          386.63852844238284
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "30abe682506e03e0be33d2326be023f23ae0c3c6b5107386a8ca708451759fce"
+    },
+    {
+      "id": "from-se",
+      "file": "jackman-humanities-building-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          715.9136599480958,
+          80.3127001686653,
+          485.34153061322564
+        ],
+        "look": [
+          661.5401000976562,
+          20.395,
+          386.63852844238284
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "c824975914c1fab1f53af33b0f371352753c67af45fb09a948072fd3d0e43b48"
+    },
+    {
+      "id": "from-sw",
+      "file": "jackman-humanities-building-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          563.1421867998152,
+          80.12749583632214,
+          440.8440207798692
+        ],
+        "look": [
+          661.5401000976562,
+          20.395,
+          386.63852844238284
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a5869ef2ab22f7ade5eedf31ae8afaea4754e7637f1a1e7c42d1c85cccf107b8"
+    },
+    {
+      "id": "from-nw",
+      "file": "jackman-humanities-building-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          607.1665402472166,
+          80.31270016866536,
+          287.93552627153997
+        ],
+        "look": [
+          661.5401000976562,
+          20.395,
+          386.63852844238284
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "e304f4dd93dddcb4b0c0ad55d88ee1bff6bf906dc878599c3f59ef581a157f19"
+    }
+  ]
+}

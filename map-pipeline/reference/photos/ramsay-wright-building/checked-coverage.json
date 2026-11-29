@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Ramsay Wright Building",
+      "label": "St. George tall end",
+      "a": [
+        679.5,
+        893
+      ],
+      "b": [
+        679.5,
+        913.45
+      ],
+      "view": 1,
+      "note": "HRCx street reference. Brick cheeks and location of the recessed vertical slit; glazing divisions and its lower end remain approximate."
+    }
+  ]
+}

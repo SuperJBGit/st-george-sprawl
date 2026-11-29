@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "Lot C external portal",
+      "a": [
+        587.58,
+        1369.93
+      ],
+      "b": [
+        587.58,
+        1376.13
+      ],
+      "view": 33,
+      "note": "2026-11-26 \u00b7 Owner photo locates two light destination plates and the dark centre display on the head. Survey the jambs, head and threshold from the Huron sidewalk before fixing their elevations."
+    },
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "Chadwick garden glazed return",
+      "a": [
+        661.9,
+        1274.15
+      ],
+      "b": [
+        661.89,
+        1278.8
+      ],
+      "view": 24,
+      "note": "2026-11-26 \u00b7 Glazing and recessed entry are visible. Take a garden-facing eye-level view to establish the mullion offsets, door widths and reveal."
+    },
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "Chadwick street gable and landing",
+      "a": [
+        680.2,
+        1269.42
+      ],
+      "b": [
+        680.3,
+        1265.5
+      ],
+      "view": 31,
+      "note": "2026-11-26 \u00b7 Side approach, raised plinth and guard are visible. Photograph the exposed stair end, handrail and landing edge in one leaf-off oblique."
+    }
+  ]
+}

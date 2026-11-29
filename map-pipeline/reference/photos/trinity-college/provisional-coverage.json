@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Trinity College",
+      "label": "Henderson Tower courtyard gateway",
+      "a": [
+        967.423,
+        723.73
+      ],
+      "b": [
+        967.396,
+        726.06
+      ],
+      "view": 5,
+      "note": "The Henderson winter photograph verifies the courtyard arch. The grille is folded open for driving in the game. The level passage, soffit and east opening use estimated dimensions between mapped endpoints. A view through both mouths would refine the profile."
+    }
+  ]
+}

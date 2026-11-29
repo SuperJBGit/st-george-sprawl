@@ -1,0 +1,318 @@
+{
+  "name": "Wycliffe College",
+  "slug": "wycliffe-college",
+  "modelSha256": "b63cbc2941d300de16b9781a6611cc2d075b89fd3e86439ecbfe3f3d0f6e8927",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "wycliffe-college-v0.png",
+      "size": [
+        1120,
+        625
+      ],
+      "view": {
+        "label": "Randy OHC · winter Hoskin approach",
+        "cam": [
+          922,
+          2.2,
+          795
+        ],
+        "look": [
+          951,
+          8,
+          837
+        ],
+        "fov": 58,
+        "imageSize": [
+          1120,
+          625
+        ],
+        "ref": "randy-ohc-hoskin.jpg"
+      },
+      "sha256": "aa27ca5f876e782f94d76578980bf7d0ec9d8fe79afa0f203796a57ea2b4f5b5",
+      "source": "../randy-ohc-hoskin.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "wycliffe-college-v1.png",
+      "size": [
+        1200,
+        798
+      ],
+      "view": {
+        "label": "College · entrance and projecting balcony",
+        "cam": [
+          954.5,
+          1.7,
+          818.7
+        ],
+        "look": [
+          965.2,
+          6.34,
+          839
+        ],
+        "fov": 53,
+        "imageSize": [
+          1200,
+          798
+        ],
+        "ref": "https://wycliffecollege.ca/sites/default/files/Wycliffe_Font_Entrance_edited_3.jpg"
+      },
+      "sha256": "4b3748caf173bc240165219ceb05f806c296b9fd50d6d9f00bacfd8891491d63",
+      "source": "https://wycliffecollege.ca/sites/default/files/Wycliffe_Font_Entrance_edited_3.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "wycliffe-college-v2.png",
+      "size": [
+        1024,
+        765
+      ],
+      "view": {
+        "label": "B. Sutherland · chapel and east college wing",
+        "cam": [
+          1047,
+          2,
+          813
+        ],
+        "look": [
+          1015,
+          7.5,
+          842
+        ],
+        "fov": 68,
+        "imageSize": [
+          1024,
+          765
+        ],
+        "ref": "sutherland-chapel.jpg"
+      },
+      "sha256": "84658389a9ed241e493182348fb7f30e0bb3f006bfcd7aff53322ebbc10a0602",
+      "source": "../sutherland-chapel.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "wycliffe-college-v3.png",
+      "size": [
+        1057,
+        705
+      ],
+      "view": {
+        "label": "College · chapel apse and west aisle",
+        "cam": [
+          1005.6,
+          1.7,
+          826.4
+        ],
+        "look": [
+          1021.7,
+          7.96,
+          841.2
+        ],
+        "fov": 76,
+        "imageSize": [
+          1057,
+          705
+        ],
+        "ref": "https://wycliffecollege.ca/sites/default/files/Chapel%20_outdside.jpg"
+      },
+      "sha256": "4c1b315a23757a1acc62d7afd27a234091f1be6805bfd23d32f7034a2314494b",
+      "source": "https://wycliffecollege.ca/sites/default/files/Chapel%20_outdside.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "wycliffe-college-v4.png",
+      "size": [
+        1000,
+        658
+      ],
+      "view": {
+        "label": "College · east chapel beyond sign",
+        "cam": [
+          1054.4,
+          1.8,
+          835.3
+        ],
+        "look": [
+          1026,
+          8.1,
+          846.5
+        ],
+        "fov": 68,
+        "imageSize": [
+          1000,
+          658
+        ],
+        "ref": "https://wycliffecollege.ca/sites/default/files/Wycliffe_Spring_Photo.JPG"
+      },
+      "sha256": "98daa477510ef70fb59b7cd6dc0a87cbccfa3749acd2ab03c7224b4ffdececc4",
+      "source": "https://wycliffecollege.ca/sites/default/files/Wycliffe_Spring_Photo.JPG"
+    },
+    {
+      "id": "v5",
+      "file": "wycliffe-college-v5.png",
+      "size": [
+        1023,
+        667
+      ],
+      "view": {
+        "label": "Jeff Hitchcock · east gable and projected arcade",
+        "cam": [
+          1011.9,
+          1.62,
+          825.1
+        ],
+        "look": [
+          998.3,
+          8.23,
+          836.8
+        ],
+        "fov": 77,
+        "imageSize": [
+          1023,
+          667
+        ],
+        "ref": "hitchcock-east-gable.jpg"
+      },
+      "sha256": "5f6dde1d2e4db226fe6b1d7d4a84f5f4e95bd54844eb5e490a5890c59dc547d9",
+      "source": "../hitchcock-east-gable.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "wycliffe-college-v6.png",
+      "size": [
+        420,
+        354
+      ],
+      "view": {
+        "label": "U.S. Embassy · west pavilion detail crop",
+        "cam": [
+          895.5,
+          1.75,
+          851.5
+        ],
+        "look": [
+          934.1,
+          8.7,
+          842.8
+        ],
+        "fov": 27,
+        "imageSize": [
+          420,
+          354
+        ],
+        "ref": "back-campus-field-crop.jpg"
+      },
+      "sha256": "80880fbcb7f92b8bd5b99dca69bcca84d4946251d0e090f912cc20b4b9066af9",
+      "source": "../back-campus-field-crop.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "wycliffe-college-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          1102.9149323835595,
+          83.30599792364669,
+          787.6849521442159
+        ],
+        "look": [
+          981.0617980957031,
+          9.335000038146973,
+          854.8114685058594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d2a10337ca7c6ecfd698322deedeaf5231188e191223d8890827ca869ab8897d"
+    },
+    {
+      "id": "from-se",
+      "file": "wycliffe-college-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          1038.4483080068253,
+          72.57286241167259,
+          958.9838057211279
+        ],
+        "look": [
+          981.0617980957031,
+          9.335000038146973,
+          854.8114685058594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "eaf7a1aa3a2cc7f2d9fd867fa161fe4fc7c3501acb466f46d910a7810be19745"
+    },
+    {
+      "id": "from-sw",
+      "file": "wycliffe-college-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          859.2086638078467,
+          83.30599792364669,
+          921.9379848675028
+        ],
+        "look": [
+          981.0617980957031,
+          9.335000038146973,
+          854.8114685058594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0452b39aa91701aaabd4df1ba355305c9878758bd9f73a9de4522fd210b1317c"
+    },
+    {
+      "id": "from-nw",
+      "file": "wycliffe-college-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          923.6752881845811,
+          72.57286241167259,
+          750.6391312905909
+        ],
+        "look": [
+          981.0617980957031,
+          9.335000038146973,
+          854.8114685058594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1026c973fde317c271bc89c56b8567e327ce36c5e28706cd319500376f8195d5"
+    }
+  ]
+}

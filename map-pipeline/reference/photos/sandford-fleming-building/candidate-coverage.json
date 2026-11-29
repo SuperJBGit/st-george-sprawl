@@ -1,0 +1,93 @@
+{
+  "status": "candidate after shared scene comparison",
+  "facades": [
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, north arc",
+      "a": [852.74, 1300.486],
+      "b": [855.68, 1301.36],
+      "view": 5,
+      "note": "Oblique upper arc, y = 15.8–19.75 m. Entablature and parapet above foliage."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, north arc",
+      "a": [855.68, 1301.36],
+      "b": [858.78, 1303.91],
+      "view": 4,
+      "note": "Visible upper curve, y = 9.4–19.75 m. Paired columns, openings and silhouette between branches."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [858.78, 1303.91],
+      "b": [860.73, 1307.56],
+      "view": 4,
+      "note": "North portal and upper bay, y = 0.2–19.75 m. Tree trunks obscure parts of the jambs."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [860.73, 1307.56],
+      "b": [861.2, 1310.64],
+      "view": 4,
+      "note": "Central stone base, portal, upper window and entablature, y = 0.2–19.75 m. Oblique upper comparison in view 6."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [861.2, 1310.64],
+      "b": [860.79, 1313.72],
+      "view": 4,
+      "note": "Central stone base, portal, upper window and entablature, y = 0.2–19.75 m. Oblique upper comparison in view 6."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, centre arc",
+      "a": [860.79, 1313.72],
+      "b": [859.4, 1316.71],
+      "view": 4,
+      "note": "South side of the central bay, y = 6.2–19.75 m. Column pair and curved entablature between branches."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, south arc",
+      "a": [859.4, 1316.71],
+      "b": [855.7, 1320.04],
+      "view": 4,
+      "note": "South portal and upper bay at y = 0.2–19.75 m. The source shows the openings intermittently through branches."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road rotunda, south arc",
+      "a": [855.7, 1320.04],
+      "b": [854.4, 1320.3],
+      "view": 4,
+      "note": "South arc near the visible tangent, y = 15.8–19.75 m. Fascia and parapet."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north shoulder",
+      "a": [851.699, 1299.3],
+      "b": [851.589, 1290.12],
+      "view": 5,
+      "note": "Visible upper window rhythm and cornice, y = 7.25–19.74 m. The low entrance is visible between z = 1290.3 and 1292.6, with foliage covering much of the rest of the stone base."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road south shoulder",
+      "a": [850.179, 1330.85],
+      "b": [850.017, 1322.1],
+      "view": 4,
+      "note": "Stone base and upper opening groups seen intermittently between branches, y = 0.3–19.74 m. The stairs and low south pavilion lie outside the reference crop."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road north upper return",
+      "a": [849.72, 1287.8],
+      "b": [845.2, 1287.91],
+      "view": 5,
+      "note": "High northward return above the low pavilion, y = 16.3–19.74 m. Cornice and upper brick only. The lower return sits behind the foreground pavilion."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "facades": [
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [902.1, 1324.91],
+      "b": [902.39, 1357.96],
+      "view": 2,
+      "note": "Use views 2 and 0 together for the three upper ribbons, the adjacent punched window stack, and the recessed No. 5 entrance. Ground-floor credit is limited to the entries below."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [902.342, 1352.63],
+      "b": [902.387, 1357.78],
+      "view": 0,
+      "note": "Ground level at the public entrance only. Includes the canopy soffit, stone posts, recessed door bank and transom."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road northwest corner pier",
+      "a": [902.91, 1320.85],
+      "b": [902.95, 1324.9],
+      "view": 2,
+      "note": "Visible full-height plain stone pier and its setback to the west ribbon."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road clock tower",
+      "a": [900.31, 1358.09],
+      "b": [900.38, 1365.77],
+      "view": 0,
+      "note": "Clock, cap and projecting stair glazing hood. Foliage obscures part of the lower tower and staircase glazing."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Clock tower north return above the ribbon",
+      "a": [900.31, 1358.09],
+      "b": [904.1, 1358.08],
+      "view": 2,
+      "note": "Upper stone face above the north ribbon only. Verify visible run against the supplementary ACO front view."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Clock tower south return above the ribbon",
+      "a": [900.38, 1365.77],
+      "b": [905.5, 1366.09],
+      "view": 1,
+      "note": "Upper stone face and coping above the south ribbon only."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road south ribbon",
+      "a": [902.82, 1366.06],
+      "b": [902.96, 1381.72],
+      "view": 1,
+      "note": "Top strip of glazing and broad stone field. Use the supplementary ACO front view to see through the area occupied by the temporary banner in view 1."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [902.91, 1320.85],
+      "b": [920.8, 1320.7189],
+      "view": 2,
+      "note": "Three upper rows with long and short window strips and the setback between them. Foreground foliage and a site trailer limit base credit."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [902.96, 1381.72],
+      "b": [909.34, 1381.6742],
+      "view": 4,
+      "note": "Ground level beside the alley mouth through the second service door. View 1 supports the start of the upper ribbon only. The bridging span and the wall across the alley are outside this interval."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [929.7, 1316.7],
+      "b": [938.3, 1316.6],
+      "view": 3,
+      "note": "Gabled portal, tall central openings, oculus and alternating stone corners. The threshold and extreme base have limited visibility."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics portal west return",
+      "a": [929.7, 1319.7],
+      "b": [929.7, 1316.7],
+      "view": 3,
+      "note": "Plain brick above the site trailer at the gable return only."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics arched laboratory",
+      "a": [938.5, 1318.3677],
+      "b": [969.9, 1318.1528],
+      "view": 3,
+      "note": "Visible arch heads, piers and parapet. Cars and foreshortening limit base and far end inspection."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "building": "Anthropology Building",
+  "walls": [
+    {
+      "id": "north-ribbon",
+      "wall": "Ursula Franklin street wall from (550.43,1247.87) to (582.75,1247.94)",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/11/Anthropology_Building.JPG",
+        "https://uoftpharmacy.com/media/monograph/2012/monograph_201201.pdf#page=8"
+      ],
+      "detail": "Nearly full front ribbon, projecting cream canopy over the recessed glazing, tall brick flank panels and parapet. Keep repeated upper grid simple. Photographs span complementary portions of the façade."
+    },
+    {
+      "id": "north-entrance",
+      "wall": "Main Ursula Franklin approach, canopy and sculpture at the north elevation",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/11/Anthropology_Building.JPG",
+        "https://uoftpharmacy.com/media/monograph/2012/monograph_201201.pdf#page=8"
+      ],
+      "detail": "Glazed setback, step and accessible rail, pale canopy and columns. Fit station and recess depth against curb, sculpture and façade joints. Don't treat trim as an exterior wall plane."
+    },
+    {
+      "id": "north-low-end-gap",
+      "wall": "Isolated outer north corner ground panels and the exact Huron wrap",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Above-grade façade is documented. Ground crop, trees and glare hide the full far west jamb transition.",
+      "searches": [
+        "Huron and Ursula Franklin/Russell winter, late autumn and early spring searches",
+        "Hughes Building, Faculty of Pharmacy and anthropology archive/owner literature",
+        "Steam Plant, Bahen, McLennan and ceremony reverse photos",
+        "City and World footprint and OSM with public paths. No independently inspectable gap or rear lane panorama."
+      ],
+      "fieldShot": "Stand on the public sidewalk across Huron Street near 43.659680,-79.398860 opposite the middle of the west façade. Face east or east-northeast and include both corners, basement strip, main glazing and parapet."
+    },
+    {
+      "id": "east-upper-fragment",
+      "wall": "Upper east wall over the Steam Plant gap, X≈582.74",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.utoronto.ca/sites/default/files/2025-10/DJI_20250722141558_0038_D-crop.jpg",
+        "https://cdn.cib-bic.ca/images/projects/_project960x820/UofT87182_2021-01-07-Steam-Plant.jpg"
+      ],
+      "detail": "The 2025 reverse at image right and winter glimpse independently suggest a brick-separated tall-window grid. The window rows and parapet are suitable as provisional character for the visible upper fragment. The roof edge and separate plant roof set orientation. Exact bay extents and base are unresolved."
+    },
+    {
+      "id": "east-low-gap",
+      "wall": "East service face at X≈582.7 from (582.75,1247.94) to (582.74,1279.96), low levels and far endpoint",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "Low 17 Ursula Franklin plant wing, trees and limited corridor angle screen the entire threshold and feet. No registered door or recess.",
+      "searches": [
+        "Huron and Ursula Franklin/Russell winter, late autumn and early spring searches",
+        "Hughes Building, Faculty of Pharmacy and anthropology archive/owner literature",
+        "Steam Plant, Bahen, McLennan and ceremony reverse photos",
+        "City and World footprint and OSM with public paths. No independently inspectable gap or rear lane panorama."
+      ],
+      "fieldShot": "From the public Ursula Franklin sidewalk near 43.660102,-79.398314, face south into the narrow gap between Anthropology and the lower Steam Plant wing. Include the Anthropology east sills, both roof edges and the lower passage. Stay on the sidewalk."
+    },
+    {
+      "id": "west-huron-gap",
+      "wall": "Huron Street west wall X≈550.43, Z 1247.87–1280.1",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "No legible side-on west photograph. North images establish only the façade termination. Street canopy, crops and repeated north angles prevent a definite architecture attribution.",
+      "searches": [
+        "Huron and Ursula Franklin/Russell winter, late autumn and early spring searches",
+        "Hughes Building, Faculty of Pharmacy and anthropology archive/owner literature",
+        "Steam Plant, Bahen, McLennan and ceremony reverse photos",
+        "City and World footprint and OSM with public paths. No independently inspectable gap or rear lane panorama."
+      ],
+      "fieldShot": "Stand on the public sidewalk across Huron Street near 43.659680,-79.398860 opposite the middle of the west façade. Face east or east-northeast and include both corners, basement strip, main glazing and parapet."
+    },
+    {
+      "id": "south-rear-gap",
+      "wall": "Rear line and southern projection, Z≈1280–1282.4 around X 562–573.7",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "City documents the low projection and side returns but no present rear photo identifies cladding, window counts or access. Retain the stock rear.",
+      "searches": [
+        "Huron and Ursula Franklin/Russell winter, late autumn and early spring searches",
+        "Hughes Building, Faculty of Pharmacy and anthropology archive/owner literature",
+        "Steam Plant, Bahen, McLennan and ceremony reverse photos",
+        "City and World footprint and OSM with public paths. No independently inspectable gap or rear lane panorama."
+      ],
+      "fieldShot": "From the public east Huron sidewalk near the southwest corner of Anthropology, around 43.659640,-79.398710, face northeast toward the rear. If the service edge cannot be seen from the sidewalk, use an owner-authorized rear approach for a wide photo looking north at the low projection and threshold."
+    }
+  ]
+}

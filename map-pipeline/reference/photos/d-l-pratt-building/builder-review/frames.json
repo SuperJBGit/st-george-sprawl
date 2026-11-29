@@ -1,0 +1,231 @@
+{
+  "name": "D. L. Pratt Building",
+  "slug": "d-l-pratt-building",
+  "modelSha256": "3aa5b7ebed1e10974230461acfcd3d762e999e41a7a663ecfb53d9cb9a169d3d",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "d-l-pratt-building-v0.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "label": "Sethi winter northeast street oblique",
+        "cam": [
+          888.3593,
+          1.65,
+          1355.9327
+        ],
+        "look": [
+          873.2878,
+          5.9117,
+          1365.774
+        ],
+        "fov": 62.4125,
+        "imageSize": [
+          800,
+          533
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/6792ef0bb1cdc47b3914b7bc834a211d.jpg"
+      },
+      "sha256": "7aa0fdb8cc15ecdf48a9765101995e5a7e7ec11c7f5cb4f446e5baffd348e4a5",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/6792ef0bb1cdc47b3914b7bc834a211d.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "d-l-pratt-building-v1.png",
+      "size": [
+        696,
+        800
+      ],
+      "view": {
+        "label": "SimonP southeast street oblique",
+        "cam": [
+          885.6756,
+          1.65,
+          1407.1569
+        ],
+        "look": [
+          874.3259,
+          5.5116,
+          1393.1861
+        ],
+        "fov": 47.7035,
+        "imageSize": [
+          696,
+          800
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:D.L._Pratt_Building.JPG"
+      },
+      "sha256": "ee4a6f7af9305d17c473cd8dae2697acf2a1d2c01e7f95a7f210af34bc1e67a0",
+      "source": "https://commons.wikimedia.org/wiki/File:D.L._Pratt_Building.JPG"
+    },
+    {
+      "id": "v2",
+      "file": "d-l-pratt-building-v2.png",
+      "size": [
+        1024,
+        397
+      ],
+      "view": {
+        "label": "Parking approach to Pratt",
+        "cam": [
+          882,
+          1.65,
+          1393.8
+        ],
+        "look": [
+          861.4,
+          3.1,
+          1391.7
+        ],
+        "fov": 82,
+        "imageSize": [
+          1024,
+          397
+        ],
+        "ref": "https://transportation.utoronto.ca/wp-content/uploads/parking-6-kings-rd-D-L-Pratt-building-1024x397.png"
+      },
+      "sha256": "8970659d85d3a2653b2392cf52fcbe8d4ff987855f31461a939c4ad50f205641",
+      "source": "https://transportation.utoronto.ca/wp-content/uploads/parking-6-kings-rd-D-L-Pratt-building-1024x397.png"
+    },
+    {
+      "id": "v3",
+      "file": "d-l-pratt-building-v3.png",
+      "size": [
+        800,
+        775
+      ],
+      "view": {
+        "label": "Annex passage toward the north",
+        "cam": [
+          815.21,
+          2.35,
+          1363.14
+        ],
+        "look": [
+          815.18,
+          5.8,
+          1353.14
+        ],
+        "fov": 78,
+        "imageSize": [
+          800,
+          775
+        ],
+        "ref": "../sandford-fleming-building/st_2024-08_h344_p22_1.jpg"
+      },
+      "sha256": "501ff2bd296485e4aafbb954eda7381909b23008ae55e09699952ddbde3a07f6",
+      "source": "../../sandford-fleming-building/st_2024-08_h344_p22_1.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "d-l-pratt-building-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          927.9943363618759,
+          62.43635802683178,
+          1327.1732700026084
+        ],
+        "look": [
+          843.0073974609375,
+          10.845,
+          1373.99091796875
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7f65ab016ba716286e539c473aaaafbc9f06e038f1cd89dda2593bb806df70e4"
+    },
+    {
+      "id": "from-se",
+      "file": "d-l-pratt-building-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          886.2325712813172,
+          58.47758119997852,
+          1452.4565258333691
+        ],
+        "look": [
+          843.0073974609375,
+          10.845,
+          1373.99091796875
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "80efd50ecc7e4a0fd458317a93a1fa8b91cbdc2af4770038972d32f0ee8a77d2"
+    },
+    {
+      "id": "from-sw",
+      "file": "d-l-pratt-building-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          758.0204585599993,
+          62.43635802683168,
+          1420.8085659348915
+        ],
+        "look": [
+          843.0073974609375,
+          10.845,
+          1373.99091796875
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "792975c19ccc7689c70378e8417cc26bdbdbc70b97f5e59e2af6141274d26d6e"
+    },
+    {
+      "id": "from-nw",
+      "file": "d-l-pratt-building-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          799.7822236405577,
+          58.47758119997846,
+          1295.5253101041308
+        ],
+        "look": [
+          843.0073974609375,
+          10.845,
+          1373.99091796875
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "60322612fa8d5577371ca0722255bb13eba40bda77dc18d8ba47e0f975b85013"
+    }
+  ]
+}

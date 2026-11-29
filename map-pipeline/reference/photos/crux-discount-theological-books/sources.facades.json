@@ -1,0 +1,120 @@
+{
+  "building": "Crux Discount Theological Books",
+  "walls": [
+    {
+      "id": "tower-road-west-wing",
+      "wall": "Pale stone west wing along Tower Road, City 797 from (935.11,864.51) to (935.14,885.20), including short cants",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg/1920px-A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2013/te/bgrd/backgroundfile-58354.pdf#page=12"
+      ],
+      "detail": "The 2021 snow photo and 2013 field report show two large pale projecting multi-light window groups, intermediate shield and stone pier rhythm, the slate roof and end shoulders. Build the visible upper frontage and roof silhouette. Fencing and temporary barriers mask the bottom."
+    },
+    {
+      "id": "tower-road-sign-and-return",
+      "wall": "Bookshop approach and short northwest stone return near (935.11,864.51), adjacent to Wycliffe",
+      "directions": [
+        "W",
+        "N"
+      ],
+      "sources": [
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/02/lampsign.jpg",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/04/signb.jpg",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/04/signa.jpg"
+      ],
+      "detail": "The 2013 owner photos show the pale masonry return, high trim, sign bracket and separate lamp. The red projecting bay and its plinth in the same frame belong to Wycliffe. The exact sign offset remains provisional."
+    },
+    {
+      "id": "tower-road-lower-threshold",
+      "wall": "Lower bookstore threshold and plinth beyond the photographed sign",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "The owner maps identify the Tower Road approach. Photos clip or block the door and do not establish its modern ground datum.",
+      "searches": [
+        "https://www.cruxbooks.com/rw_common/themes/flancrest/images/mapbig.png",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/02/lampsign.jpg",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/04/signb.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg/1920px-A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg"
+      ],
+      "fieldShot": "From the public Tower Road walk near (929.6,867), face east at the doorway, lower approach and first stone buttress. Include the sign and brick junction for registration."
+    },
+    {
+      "id": "wycliffe-north-junction",
+      "wall": "North return toward (946.45,864.38) and the red college connection",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/02/lampsign.jpg",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/04/signa.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg/1920px-A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg"
+      ],
+      "detail": "The pale stone and red brick meet in the store’s close-up, and the winter image confirms their distinct roof and window treatment. Use only the return fragment visible before the court. The red brick, tall red tower and windows to its north are Wycliffe City 796."
+    },
+    {
+      "id": "north-court",
+      "wall": "Recessed north court and deep wing step from (946.45,864.38) toward (964.80,866.30)",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [],
+      "detail": "The college plan indicates the court and accessibility approach, but its deep stone wall, openings and attached seams cannot be identified in the public photos.",
+      "searches": [
+        "https://www.wycliffecollege.ca/sites/default/files/u1429/Accessibility-Map.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://cruxtheobooks.wordpress.com/wp-content/uploads/2013/04/signb.jpg",
+        "map-pipeline/reference/photos/wycliffe-college/sources.md"
+      ],
+      "fieldShot": "From the public Tower Road walk at the drive mouth around (929.5,862.3), look east-southeast into the court. If the street sightline closes, request an owner photo from the accessible approach."
+    },
+    {
+      "id": "south-hart-house-junction",
+      "wall": "Southwestern end and roof shoulder between Leonard Hall and Hart House near (935.14,885.20)",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg/1920px-A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg"
+      ],
+      "detail": "The 2021 snow frame gives the roof and an exposed stone shoulder. The dark gabled range, flags and separate tower to the south are Hart House and Soldiers’ Tower. Lower joint and recess remain field gaps."
+    },
+    {
+      "id": "south-recess",
+      "wall": "Lower south setback from (946.27,885.11) through (946.4,880.84) to (964.82,881.00)",
+      "directions": [
+        "S"
+      ],
+      "sources": [],
+      "detail": "Hart House and the oblique angle screen the farther south wall. No current lower-window or door evidence.",
+      "searches": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg/1920px-A_view_from_the_Back_Campus_of_the_University_of_Toronto.jpg",
+        "map-pipeline/reference/photos/hart-house/streetview.json",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "fieldShot": "From Tower Road at (929.7,887.5), look northeast across the gap for the plinth and recess. Stop at the public walk if the approach is closed."
+    },
+    {
+      "id": "east-rear",
+      "wall": "East rear edge (964.80,866.30) to (964.82,881.00)",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "Baked plan and roof form register the envelope. A current exterior wall photograph is absent.",
+      "searches": [
+        "https://www.wycliffecollege.ca/sites/default/files/u1429/Accessibility-Map.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "map-pipeline/reference/photos/wycliffe-college/sources.md"
+      ],
+      "fieldShot": "The rear is blocked from public paths by the Wycliffe and Hart House wings. Ask the college for an exterior photo from the east-side court or other ordinary authorized access."
+    }
+  ]
+}

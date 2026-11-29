@@ -1,0 +1,324 @@
+{
+  "name": "Zeta Psi",
+  "slug": "zeta-psi",
+  "modelSha256": "14573ce904d8f7bfe5eded75716a60cddb85dd62fd847206c0d4b4aa904d4ae0",
+  "facadeLabels": [
+    "Prince Arthur gable and chimney",
+    "Prince Arthur portal and loggia",
+    "1907 wing paired arches",
+    "Southeast tower and St George return"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "zeta-psi-v0.png",
+      "size": [
+        2048,
+        1536
+      ],
+      "view": {
+        "label": "Sisco Prince Arthur elevation",
+        "cam": [
+          667.92,
+          1.67,
+          285.94
+        ],
+        "look": [
+          667.39,
+          6.91,
+          266.58
+        ],
+        "fov": 65,
+        "imageSize": [
+          2048,
+          1536
+        ],
+        "ref": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885_.jpg"
+      },
+      "sha256": "10499b07a28e33c548a13bb2c12516f5669c59ce6ae010831ed6c0ec3dfd735b",
+      "source": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885_.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "zeta-psi-v1.png",
+      "size": [
+        1536,
+        2048
+      ],
+      "view": {
+        "label": "Sisco recessed entrance",
+        "cam": [
+          668.63,
+          1.65,
+          273.25
+        ],
+        "look": [
+          668.55,
+          3.21,
+          266.66
+        ],
+        "fov": 41,
+        "imageSize": [
+          1536,
+          2048
+        ],
+        "ref": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-2.jpg"
+      },
+      "sha256": "e526cf91aacca6cf138d6931dccc1796e2d6aa30e898bf8d084c4e1b7beef10a",
+      "source": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-2.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "zeta-psi-v2.png",
+      "size": [
+        2048,
+        1536
+      ],
+      "view": {
+        "label": "Sisco paired wing lights",
+        "cam": [
+          653.97,
+          1.49,
+          274.47
+        ],
+        "look": [
+          653.15,
+          3.09,
+          268.25
+        ],
+        "fov": 65,
+        "imageSize": [
+          2048,
+          1536
+        ],
+        "ref": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-6.jpg"
+      },
+      "sha256": "eedd27d93d1d3954945dd4a26828653d62ac2206cf49cb5b315538a4ef1ba564",
+      "source": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-6.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "zeta-psi-v3.png",
+      "size": [
+        3888,
+        2592
+      ],
+      "view": {
+        "label": "McCreath winter southeast corner",
+        "cam": [
+          694.5,
+          1.64,
+          285.2
+        ],
+        "look": [
+          667.45,
+          7.15,
+          263.87
+        ],
+        "fov": 65,
+        "imageSize": [
+          3888,
+          2592
+        ],
+        "ref": "https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg"
+      },
+      "sha256": "7d7bdd2196d8c1e4e35f7fb365107da0467acef1e8e7ccf8cb0f990c8d0f008e",
+      "source": "https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "zeta-psi-v4.png",
+      "size": [
+        1536,
+        2048
+      ],
+      "view": {
+        "label": "Sisco tower past porch",
+        "cam": [
+          660.72,
+          1.63,
+          271.96
+        ],
+        "look": [
+          671.18,
+          6.43,
+          265.53
+        ],
+        "fov": 62,
+        "imageSize": [
+          1536,
+          2048
+        ],
+        "ref": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-7.jpg"
+      },
+      "sha256": "7dce53ff6232dc8a1482e05f99cccfcf134e7dc58ebbe981eb6949aeea595502",
+      "source": "https://mylifelivedfull.wordpress.com/wp-content/uploads/2017/04/zeta-psi-frat-1885-7.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "zeta-psi-v5.png",
+      "size": [
+        1050,
+        766
+      ],
+      "view": {
+        "label": "City figure 19, southeast street view",
+        "cam": [
+          696.6,
+          2.52,
+          284.12
+        ],
+        "look": [
+          668.68,
+          7.59,
+          263.29
+        ],
+        "fov": 60,
+        "imageSize": [
+          1050,
+          766
+        ],
+        "ref": "https://www.toronto.ca/legdocs/mmis/2021/pb/bgrd/backgroundfile-163018.pdf#page=36"
+      },
+      "sha256": "58bb43c0d42a284f181a82bc608e35f9e9ee5d4135e2c9e9770f9d0598276923",
+      "source": "https://www.toronto.ca/legdocs/mmis/2021/pb/bgrd/backgroundfile-163018.pdf#page=36"
+    },
+    {
+      "id": "v6",
+      "file": "zeta-psi-v6.png",
+      "size": [
+        1024,
+        768
+      ],
+      "view": {
+        "label": "182 St George attribution and northern gap",
+        "cam": [
+          690.97,
+          1.66,
+          243.77
+        ],
+        "look": [
+          677.31,
+          4.62,
+          243.48
+        ],
+        "fov": 64,
+        "imageSize": [
+          1024,
+          768
+        ],
+        "ref": "https://dutoronto.org/_next/image?url=%2Fimages%2FH1.webp&w=2048&q=75"
+      },
+      "sha256": "613c945d018d93b532090d4e91b40435bcc17e77484ecd24d1f52907c3e5ece2",
+      "source": "https://dutoronto.org/_next/image?url=%2Fimages%2FH1.webp&w=2048&q=75"
+    },
+    {
+      "id": "from-ne",
+      "file": "zeta-psi-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          717.8250102479798,
+          42.44557837139669,
+          232.993483825266
+        ],
+        "look": [
+          663.4134216308594,
+          9.414999961853027,
+          262.9677673339844
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "fad31347d368379289912526090a3d7b01637c0a37c4fd1b2ffbe326fe11960f"
+    },
+    {
+      "id": "from-se",
+      "file": "zeta-psi-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          691.0062202647491,
+          39.821268006603816,
+          313.05630431688036
+        ],
+        "look": [
+          663.4134216308594,
+          9.414999961853027,
+          262.9677673339844
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "3d0b65746d3a15a3bee764dcdd30807b38cb62f0931687b80a813f3199f33aa1"
+    },
+    {
+      "id": "from-sw",
+      "file": "zeta-psi-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          609.0018330137391,
+          42.44557837139666,
+          292.94205084270277
+        ],
+        "look": [
+          663.4134216308594,
+          9.414999961853027,
+          262.9677673339844
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "76f21c63132283770c220d69857fd33f3599c485871fe45ec7963aa4eb6439ad"
+    },
+    {
+      "id": "from-nw",
+      "file": "zeta-psi-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          635.8206229969695,
+          39.821268006603866,
+          212.87923035108832
+        ],
+        "look": [
+          663.4134216308594,
+          9.414999961853027,
+          262.9677673339844
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "391f72f69438a670bc8efba36ec5552d18ae2d2e82a1c7f5ae0a134d7dfffded"
+    }
+  ]
+}

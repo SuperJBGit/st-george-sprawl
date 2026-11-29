@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George south brick field",
+      "a": [
+        686.1,
+        1220.41
+      ],
+      "b": [
+        686.1,
+        1212.89
+      ],
+      "view": 0,
+      "note": "Grade to coping approximately 12.3 m. Broad blank field and two low sashes; trees cover part of the toe."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George entrance projection",
+      "a": [
+        686.59249,
+        1211.09
+      ],
+      "b": [
+        686.59619,
+        1208.64
+      ],
+      "view": 0,
+      "note": "Threshold to about 11.1 m. Main recessed door and pale tall frame; reveal depth estimated."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "St. George north sash bank",
+      "a": [
+        685.56033,
+        1205.81
+      ],
+      "b": [
+        685.57731,
+        1190.51001
+      ],
+      "view": 0,
+      "note": "Approx. 0.48\u201311.2 m. Tall repeated lights, middle panels and low sash; northern terminal bays screened."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin stair light",
+      "a": [
+        649.27999,
+        1221.60333
+      ],
+      "b": [
+        652.13996,
+        1221.61657
+      ],
+      "view": 2,
+      "note": "Approx. 0.4\u20139.4 m. Tall stair light, opaque base and three upper vents."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin canopy and door",
+      "a": [
+        652.96,
+        1222.61
+      ],
+      "b": [
+        656.41,
+        1222.61
+      ],
+      "view": 2,
+      "note": "Visible public double door, canopy edge and two posts, Y 0.1\u20133.15 m. Hedge screens the paving."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin tall sash bank",
+      "a": [
+        657.39,
+        1220.982
+      ],
+      "b": [
+        677.08992,
+        1221.03815
+      ],
+      "view": 3,
+      "note": "Approx. 3.27\u201311.18 m. Repeated tall bank and middle panels. The hedge screens parts of the separate low row."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B brick wall and service landing",
+      "a": [
+        635.44922,
+        1191.74
+      ],
+      "b": [
+        635.44681,
+        1194.84
+      ],
+      "view": 4,
+      "note": "Door, steel deck, guard and braces, approximately Y 1\u20134.5 m; depth inferred from obliques."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B brick wall and service landing",
+      "a": [
+        635.44611,
+        1195.74
+      ],
+      "b": [
+        635.43065,
+        1215.63999
+      ],
+      "view": 5,
+      "note": "Belt and mostly solid brick above ramp, around Y 1.3\u20137 m. Parking grade hides the toe."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B south corner sash",
+      "a": [
+        635.83,
+        1216.48097
+      ],
+      "b": [
+        643.27998,
+        1216.4991
+      ],
+      "view": 5,
+      "note": "Two visible portions of tall sash, lower belt and corner; Y about 2.6\u20138.9 m. Outer crop and sign limit evidence."
+    }
+  ]
+}

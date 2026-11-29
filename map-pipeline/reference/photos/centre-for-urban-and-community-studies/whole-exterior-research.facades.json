@@ -1,0 +1,110 @@
+{
+  "building": "Centre for Urban and Community Studies",
+  "walls": [
+    {
+      "id": "spadina-west",
+      "wall": "Full Spadina frontage from SW corner to NW parapet terminal, City x406.5–406.8 z1390.2–1423.5",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/21fbeaab.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/95/455_Spadina_Avenue.JPG",
+        "https://www.torontojourney416.com/wp-content/uploads/2025/08/college-st-spadina-ave-1909-2025-tt-669x1024.jpg"
+      ],
+      "detail": "Four levels from sidewalk to main parapet (~13.21 m nominal shell). Three tall punched-window tiers with recurring piers, stone caps and corner treatment. Segment old strip storefronts and corner recess from photos. Street furniture and late-autumn trees hide limited base fragments. Verify exact office door and current tenant trim independently."
+    },
+    {
+      "id": "college-south",
+      "wall": "Full College frontage from SW street corner to its east terminal, City z1423.5–1423.8 x406.5–437.7",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/21fbeaab.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e9/NE_corner_of_Spadina_and_College_-abcdefg.png",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c2/College_St_near_Spadina_Ave_2023.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/95/455_Spadina_Avenue.JPG"
+      ],
+      "detail": "Four levels to parapet. Leaf-off panorama resolves upper repeats, historic coffee entrance and street end; recent 2023 oblique verifies openings and altered signage. Use image to locate mullions and bays, field photo for ground masked by van/transit stop. Exclude the gabled house to the east and CAMH tower."
+    },
+    {
+      "id": "spadina-college-corner",
+      "wall": "SW two-face retail corner and recessed glass threshold, City x406.52 z1423.52",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/21fbeaab.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/95/455_Spadina_Avenue.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e9/NE_corner_of_Spadina_and_College_-abcdefg.png"
+      ],
+      "detail": "Build both return legs and the shallow sheltered corner threshold on their two registered planes. Signs are dated and the glass recess depth is estimated."
+    },
+    {
+      "id": "north-lane-main",
+      "wall": "North end wall between NW corner and the inner return, City z1390.2–1390.4 x406.8–425.2",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "Footprint gives about 18.4 m of wall along the CAMH driveway. Public corner photos only establish its west terminal edge. Surface, service doors and grade are unresolved.",
+      "searches": [
+        "Exact address and former Centre and Cities Centre names in ACO, University records and CBRE",
+        "CAMH 250 College Clarke Institute reverse and Spadina driveway accessibility",
+        "Nov 2012 Geo Swan, Jan 2009 SimonP, Nov 2018 ACO, 2023 College streetcar and Aug 2025 intersection frames",
+        "World/City plan, OpenStreetMap W15401968 and Street View location check; no usable rear panorama verified"
+      ],
+      "fieldShot": "Stand on the east Spadina sidewalk at the CAMH driveway immediately north of 455 Spadina, about 43.658408,-79.400006. Face east-southeast for the northwest corner and full north wall. If the signed pedestrian route is open, move east and face southwest for the notch and low east junction."
+    },
+    {
+      "id": "east-inner-return",
+      "wall": "Recessed east-facing arm of the northern notch, City x425.1–425.2 z1390.4–1405.1",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "About 14.7 m of notch return established by City. Neither rear glazing nor potential service recess resolved.",
+      "searches": [
+        "Exact address and former Centre and Cities Centre names in ACO, University records and CBRE",
+        "CAMH 250 College Clarke Institute reverse and Spadina driveway accessibility",
+        "Nov 2012 Geo Swan, Jan 2009 SimonP, Nov 2018 ACO, 2023 College streetcar and Aug 2025 intersection frames",
+        "World/City plan, OpenStreetMap W15401968 and Street View location check; no usable rear panorama verified"
+      ],
+      "fieldShot": "Stand on the east Spadina sidewalk at the CAMH driveway immediately north of 455 Spadina, about 43.658408,-79.400006. Face east-southeast for the northwest corner and full north wall. If the signed pedestrian route is open, move east and face southwest for the notch and low east junction."
+    },
+    {
+      "id": "north-notch",
+      "wall": "North-facing wall across the east notch, City z1405.1–1405.3 x425.1–437.8",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "About 12.7 m of notch end is located in City and approximately corroborated by the World L. No reliable façade pitch, opening, loading or height break from the reverse photos.",
+      "searches": [
+        "Exact address and former Centre and Cities Centre names in ACO, University records and CBRE",
+        "CAMH 250 College Clarke Institute reverse and Spadina driveway accessibility",
+        "Nov 2012 Geo Swan, Jan 2009 SimonP, Nov 2018 ACO, 2023 College streetcar and Aug 2025 intersection frames",
+        "World/City plan, OpenStreetMap W15401968 and Street View location check; no usable rear panorama verified"
+      ],
+      "fieldShot": "Stand on the east Spadina sidewalk at the CAMH driveway immediately north of 455 Spadina, about 43.658408,-79.400006. Face east-southeast for the northwest corner and full north wall. If the signed pedestrian route is open, move east and face southwest for the notch and low east junction."
+    },
+    {
+      "id": "east-neighbour-junction",
+      "wall": "East face of main L arm adjoining the low separate College Street property, City x437.7 z1405.3–1423.8",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "Near-edge registration from City and World1183. Geo Swan resolves the adjacent gabled street frontage only. Contact versus narrow gap, upper party-wall treatment and the north termination remain unverified.",
+      "searches": [
+        "Exact address and former Centre and Cities Centre names in ACO, University records and CBRE",
+        "CAMH 250 College Clarke Institute reverse and Spadina driveway accessibility",
+        "Nov 2012 Geo Swan, Jan 2009 SimonP, Nov 2018 ACO, 2023 College streetcar and Aug 2025 intersection frames",
+        "World/City plan, OpenStreetMap W15401968 and Street View location check; no usable rear panorama verified"
+      ],
+      "fieldShot": "Stand on the south College sidewalk opposite the dark gabled house east of 455, around the line of x446, and face northwest. Repeat from the CAMH driveway walkway toward the back if access permits. Stop at posted access limits."
+    }
+  ]
+}

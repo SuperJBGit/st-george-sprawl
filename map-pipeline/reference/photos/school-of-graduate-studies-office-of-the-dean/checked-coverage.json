@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "School of Graduate Studies - Office of the Dean",
+      "label": "St. George \u00b7 stone base and timbered gable bay",
+      "a": [
+        718.28,
+        1063.91
+      ],
+      "b": [
+        718.36,
+        1072.01
+      ],
+      "view": 0,
+      "note": "Projecting bay from stone plinth through timber gable only. Carving, bargeboard thickness and eave shadow remain simplified."
+    }
+  ]
+}

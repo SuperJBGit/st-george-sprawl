@@ -1,0 +1,14 @@
+# Robarts Common photographs
+
+The addition is **Robarts Common**, the five-storey glass pavilion on Huron Street. Its accessible entrance faces the south plaza. Both cameras look north from the plaza. The concrete carrels on the right belong to the original library.
+
+| Local file | Original, photographer and terms | Framing and subject |
+|---|---|---|
+| south-september.jpg | ARandomName123, *Robarts Commons September 2024*, 25 September 2024, own work. [File and attribution](https://commons.wikimedia.org/wiki/File:Robarts_Commons_September_2024.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Full 4:3 frame downsampled by Commons to 1280 × 960. Two revolving entrances and flanking leaves, four floors above, tilted corner, shallow view along Huron and the dark service wall. |
+| south-april.jpg | Jason Zhang (Hiàn), *Robarts Library with cherry blossoms, April 2024*, 19 April 2024, own work. [File and attribution](https://commons.wikimedia.org/wiki/File:Robarts_Library_with_cherry_blossoms,_April_2024.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Full 4:3 frame downsampled by Commons to 1280 × 960. Independent view of the south glass and metal return beside the original southwest stack point. The ground floor falls below the frame. |
+
+The game materials and room geometry are original. The review sheet reduces the full photos uniformly and labels their respective authors and licences. Each photo retains the licence above. The two first-pass game captures are saved here for the comparison. Current ordinary captures live alongside the registered Robarts Library views.
+
+Diamond Schmitt identifies the glass folds, four study floors, south entrance and narrow multilevel link. U of T documents the connection to library floors 2–5. Their published text informed the model. The project photographers' images are outside the delivered reference set. [Diamond Schmitt](https://dsai.ca/projects/robarts-common/) · [University project planning report](https://governingcouncil.utoronto.ca/system/files/ogc/agendas/a0226-5ai-2014-2015gc.pdf) · [University opening record](https://president.utoronto.ca/official-opening-of-robarts-common/)
+
+The Commons category also contains Lunchcase's 31 January 2026 image (4). Fisher's stair tower and its bridge identify the pavilion in front of the original stacks in that frame. Its glass in the distance is insufficient to register another Common wall. A Jon Dev spring 2024 Flickr search result reserves all rights. Neither supplies geometry for a northern Common elevation. [Commons category](https://commons.wikimedia.org/wiki/Category:Robarts_Common) · [Winter photo](https://commons.wikimedia.org/wiki/File:John_P._Robarts_Research_Library_31_Jan_2026_(4).jpg) · [Flickr record](https://www.flickr.com/photos/90418835@N07/53603360655/)

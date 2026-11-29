@@ -1,0 +1,7 @@
+# Delta Upsilon | H. L. Hees House, 182 St. George Street
+
+World 525 and City massing 3674 identify the east front from (677.21,236.32) to (677.28,250.02). The 13.7 m span, central axis at z243.18 and neighbouring parcels register the overlay. The chapter's two original photographs show the entrance in both bare and snowy conditions. The six narrow window-bearing facets of each bow approximate the sweep of the limestone. The opening heights, bow curvature, porch projection, soffit and hand-fit roof surfaces are estimates. The City body is 8.96 m high and its maximum is 14.61 m. [Research and field-shot locations](../photos/delta-upsilon/whole-exterior-research.md)
+
+Both chapter photographs and James McCreath's photograph looking past 180 St. George are link-only references. The model uses generated glass, masonry, lettering and ornament. The reverse establishes only the south end of the front bow. The round dark turret belongs to 180. The straight side walls, rear jog and any historic garage remain unverified. [Chapter house](https://dutoronto.org/house) · [Snow-free image](https://dutoronto.org/images/H1.webp) · [Winter image](https://dutoronto.org/images/snow.webp) · [McCreath view](https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg)
+
+[City gallery](../photos/delta-upsilon/builder-review/index.html) · [Wall and view audit](../photos/delta-upsilon/builder-review/findings.md)

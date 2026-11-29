@@ -1,0 +1,121 @@
+{
+  "building": "Central Exams Facility",
+  "walls": [
+    {
+      "id": "west-front",
+      "wall": "Main McCaul frontage from (941.50,1506.46) to (942.61,1571.59)",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardSupplyBldg1.jpg",
+        "https://orientation.engsci.utoronto.ca/wp-content/uploads/2024/08/EX.jpeg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Exam_Centre.JPG"
+      ],
+      "detail": "Four visible opening tiers including low windows, brick piers and stone bands. Use the older ACO oblique for bay registration and the university view for post-conversion lower openings."
+    },
+    {
+      "id": "west-entries",
+      "wall": "Modified loading bay entrance and original 255 portal, on the north half of McCaul frontage",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://orientation.engsci.utoronto.ca/wp-content/uploads/2026/06/ExamCentre.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardSupplyBldg2.jpg",
+        "https://www.utoronto.ca/sites/default/files/Exam%20centre%20%28for%20web%20embed%29.jpg",
+        "https://orientation.engsci.utoronto.ca/wp-content/uploads/2024/08/EX.jpeg"
+      ],
+      "detail": "Black-framed accessible portal with a thick projecting surround and transom, older carved stone/wood portal next south, and the exposed outer plinth. Register their exact centres to the tower near Z 1530."
+    },
+    {
+      "id": "south-orde",
+      "wall": "Orde Street wall from (942.61,1571.59) toward (976.69,1571.18)",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Exam_Centre.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardSupplyBldg1.jpg"
+      ],
+      "detail": "January 2009 leaf-off photo shows almost the whole low-to-parapet interval, twin stone-framed doors, and sash groups. Far base and last bay are partly obscured by a tree. Confirm modern door hardware and last bay before claiming exact details."
+    },
+    {
+      "id": "south-far-base-gap",
+      "wall": "Far SE corner, last south bay near X 973–976.69 and local grade beyond the branch cover",
+      "directions": [
+        "S",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Last base panel and orientation of the wrap remain uncertain. The taller background volume is separate.",
+      "searches": [
+        "McCaul and Orde winter, late autumn and early-spring obliques",
+        "Orde Street Public School rear/courtyard and 256 McCaul reverse photos",
+        "Old Admin and Health Sciences lane photos and historic Toronto Board archives",
+        "City/baked world and TDSB site plan. No inspectable uninterrupted public lane panorama."
+      ],
+      "fieldShot": "From the Orde Street sidewalk near 43.658127,-79.392720, face north to capture both south doors and the southeast corner, then take a wider reverse from near 43.658175,-79.392403."
+    },
+    {
+      "id": "north-visible-lane",
+      "wall": "North lane wall Z≈1506 from X≈941.5 toward X≈975.9, with glazing and middle landing partly visible",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://transportation.utoronto.ca/wp-content/uploads/parking-lot-155-college-st.png",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/12/Copy-of-59025-52.jpg"
+      ],
+      "detail": "Use the current campus lane photo for tan brick, slim piers, lower sash and louvers, grade separation and rail. Bridge and tree conceal parts of the wall. Archive corroborates the junction and structural underside. Register clear bay extents before authoring."
+    },
+    {
+      "id": "north-terminal-gap",
+      "wall": "North east steps and outer projection around X≈975.9–980.3, Z≈1506–1515.3",
+      "directions": [
+        "N",
+        "E",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Bridge, Old Admin foreground and foliage prevent a continuous source registration of all connector faces. Nominal City shell establishes step footprint.",
+      "searches": [
+        "McCaul and Orde winter, late autumn and early-spring obliques",
+        "Orde Street Public School rear/courtyard and 256 McCaul reverse photos",
+        "Old Admin and Health Sciences lane photos and historic Toronto Board archives",
+        "City/baked world and TDSB site plan. No inspectable uninterrupted public lane panorama."
+      ],
+      "fieldShot": "From the east McCaul sidewalk at the 155 College parking-lane mouth near 43.658746,-79.393224, look east-southeast along the Exam Centre north wall. Include the corner, raised walk, bridge landing and last brick bay. Use only marked pedestrian space."
+    },
+    {
+      "id": "east-rear-gap",
+      "wall": "Main eastern rear X≈975.9–976.7, Z 1515.25–1571.18, including school/service-court wall",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "No current identifiable elevation with lower openings and ground. Historic owner text mentions egress. Orde School and Old Admin photos show separate buildings.",
+      "searches": [
+        "McCaul and Orde winter, late autumn and early-spring obliques",
+        "Orde Street Public School rear/courtyard and 256 McCaul reverse photos",
+        "Old Admin and Health Sciences lane photos and historic Toronto Board archives",
+        "City/baked world and TDSB site plan. No inspectable uninterrupted public lane panorama."
+      ],
+      "fieldShot": "From the public Orde Street sidewalk east of McCaul, near 43.658175,-79.392403, face northwest. Include the school fence, Exam Centre southeast corner, ground and parapet. If the school blocks the east wall, ask the University for a current service-court photo."
+    },
+    {
+      "id": "roof-lane",
+      "wall": "Visible McCaul tower and bridge face/underside toward Health Sciences",
+      "directions": [
+        "W",
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardSupplyBldg3.jpg",
+        "https://transportation.utoronto.ca/wp-content/uploads/parking-lot-155-college-st.png",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/12/Copy-of-59025-52.jpg"
+      ],
+      "detail": "McCaul tower coping and round opening, bridge glazing and triangular inner structure. Retain the City roof units and separate neighboring parcels. Bridge baselines and landing require independently registered evidence."
+    }
+  ]
+}

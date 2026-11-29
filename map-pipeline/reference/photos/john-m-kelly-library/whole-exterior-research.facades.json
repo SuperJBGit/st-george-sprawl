@@ -1,0 +1,171 @@
+{
+  "building": "John M. Kelly Library - St. Michael’s College",
+  "walls": [
+    {
+      "id": "north-upper-front",
+      "wall": "St. Joseph north glazing band, City x1387.64–1437.30 at z911.06–912.23",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CmNVfbjF6D.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/JohnMKellyLibrary2.jpg",
+        "https://library.stmikes.utoronto.ca/wp-content/uploads/sites/7/2016/01/52937631197_fd84755e84_o_v2.jpg",
+        "https://img.aireio.com/places/e4af8a88-e4ee-49c0-9d96-fa427f5d384a/2f8b8248-28f1-48b6-95d3-5a883632c830/John_M._Kelly_Library__University_of_St._Michael_s_College__toronto_ontario_CA_1.webp",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/"
+      ],
+      "detail": "All three suspended tiers, continuous corner-to-corner repeated sloped concrete fins and deep square glazing. Count regular bay centres from the broad ACO image and align to 2023 grade photo. Transform file proportions before importing exact dimensions."
+    },
+    {
+      "id": "north-entry-undercroft",
+      "wall": "Paved North forecourt and set-back undercroft, roughly across the western two-thirds of the City frontage",
+      "directions": [
+        "N",
+        "W",
+        "E"
+      ],
+      "sources": [
+        "https://img.aireio.com/places/e4af8a88-e4ee-49c0-9d96-fa427f5d384a/2f8b8248-28f1-48b6-95d3-5a883632c830/John_M._Kelly_Library__University_of_St._Michael_s_College__toronto_ontario_CA_1.webp",
+        "https://library.stmikes.utoronto.ca/wp-content/uploads/sites/7/2016/01/52937631197_fd84755e84_o_v2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/CmNVfbjF6D.jpg",
+        "https://live.staticflickr.com/31/51325587_91e1b5ec57_b.jpg",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/"
+      ],
+      "detail": "Open underside and multiple isolated concrete supports from pavement through soffit. Warm-grey recessed doors/glass wall and yellow kerb are visible. Ramp is at the west side, and vestibule is at platform grade. Existing ground recession and soffit depth require a calibrated match before hard dimensions."
+    },
+    {
+      "id": "north-closed-plinth",
+      "wall": "North east end beneath the fin banks, approx x1420–1437 z911.1–912.2",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CmNVfbjF6D.jpg",
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/"
+      ],
+      "detail": "Short inset opaque/clerestory ground zone turns east. Keep the concrete sloped/vertical plinth and narrow glass band distinct from open lobby. The starting x is estimated until matched to columns and corner."
+    },
+    {
+      "id": "northwest-west-return",
+      "wall": "West wing from St. Joseph corner through first part of lower flanking wing, City x1387.64–1388.0 z912.2–925.8",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/JohnMKellyLibrary2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/CmNVfbjF6D.jpg"
+      ],
+      "detail": "Side-facing apertures maintain three repeat rows but appear more deeply screened in shadow. End of the undercroft and hedges hide the exact lowest part of west end. Authored reference applies above projecting sill and to visible cheek at corner."
+    },
+    {
+      "id": "west-ribbed-core",
+      "wall": "Central west flank x1388.0–1388.54 z925.75–947.11",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/JohnMKellyLibrary2.jpg"
+      ],
+      "detail": "Upper core above the northern main flank visible in the background, exact extent and lowest face unavailable. Do not infer the same north aperture pitch through the solid core."
+    },
+    {
+      "id": "west-south-door-gap",
+      "wall": "South half of west flank and lane-end return, x1388.0–1388.9 z925.8–961.1, including any rear openings",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [],
+      "detail": "No clean documented pedestrian lower west flank. Muzzo building shade, hedges and foreground corner hide part of the wall. ACO only establishes upper core fragment.",
+      "searches": [
+        "ACO and USMC present campus gallery, dated 2020 leaf-off Pahwa exterior and 2023 photograph linked by the owner",
+        "2019 reverse attributed to street imagery in UrbanToronto neighbour thread; St. Basil Lane/Flahiff and Muzzo/Coach House reverse, St. Joseph College School side",
+        "Public library Matterport interior tour, 2021 City heritage and OLT records, 2024–26 redevelopment sources, winter/late autumn/early spring searches",
+        "Map/Street View location lead, World 5 / City 1459–1461, published campus access map"
+      ],
+      "fieldShot": "From the public St. Basil Lane end near 43.664594,-79.389835 look northeast along the open portion. Then from the St. Joseph sidewalk at the Muzzo gap face southeast. Stay outside any signed private driveway."
+    },
+    {
+      "id": "northeast-east-wing",
+      "wall": "Northeast east return, x1437.30–1437.55 z911.06–925.01",
+      "directions": [
+        "E",
+        "N"
+      ],
+      "sources": [
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/"
+      ],
+      "detail": "March 2020 and 2019 reverse show all three tiers of deep tapered modules, upper coping, lower opaque fins and narrow horizontal break. Check corner duplicated bay and lower curb/ramp against grade."
+    },
+    {
+      "id": "east-ribbed-core",
+      "wall": "East core projection x1437.55–1437.93 z925.01–946.36",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/The_wall_of_John_M_Kelly_Library.jpg/960px-The_wall_of_John_M_Kelly_Library.jpg"
+      ],
+      "detail": "Tall full-height vertically-ribbed service face and slight roof rise behind front. Concrete plinth, walk below and shadowed door fragment beside core visible. Tight concrete texture study supports rib section, but is unlocated."
+    },
+    {
+      "id": "east-south-band",
+      "wall": "East lower roof/southern strip x1437.93–1438.17 z946.36–959.93",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg"
+      ],
+      "detail": "Northeast diagonal sees the far low ribbed strip beyond core at roughly one to two upper tiers. Dense foreshortening and drive trees obscure exact count and final corner. Verify with lane-side camera."
+    },
+    {
+      "id": "south-rear",
+      "wall": "St. Basil Lane south face x1388.9–1438.17 z959.93–961.1",
+      "directions": [
+        "S"
+      ],
+      "sources": [],
+      "detail": "Neither driveway side oblique establishes a continuous south face. The City/World rectangular backing gives extent and separate inboard roof notch, with low apertures and loading/door scheme unknown.",
+      "searches": [
+        "ACO and USMC present campus gallery, dated 2020 leaf-off Pahwa exterior and 2023 Thinkr Avenue style photograph linked by the owner",
+        "2019 reverse attributed to street imagery in UrbanToronto neighbour thread; St. Basil Lane/Flahiff and Muzzo/Coach House reverse, St. Joseph College School side",
+        "Public library Matterport interior tour, 2021 City heritage and OLT records, 2024–26 redevelopment sources, winter/late autumn/early spring searches",
+        "Map/Street View location lead, World 5 / City 1459–1461, published campus access map"
+      ],
+      "fieldShot": "From public St. Basil Lane south of the library, near 43.664617,-79.389236, face north for the complete south base, rear doors and both corners. From the north St. Joseph sidewalk outside the east driveway, face southwest and include the lower east return."
+    },
+    {
+      "id": "east-flahiff-lane-joint",
+      "wall": "Detached east gap between Kelly and Cardinal Flahiff plus the lane return",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg",
+        "https://urbantoronto.ca/forum/attachments/1550245899193-png.173934/"
+      ],
+      "detail": "2019 street reverse confirms separate buildings and the driveway width relationship. 2020 photo shows visible sloping plinth and low section of service path. South end of the drive and current Flahiff construction are unresolved. Do not use the yellow-brick Flahiff porch as Kelly."
+    },
+    {
+      "id": "roof-centre-notch",
+      "wall": "Core roof and lightwell notch around x1409.9–1416.6 z939.6–946.8",
+      "directions": [
+        "N",
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "http://vikpahwa.com/wp-content/uploads/2020/03/20200306_2F5A8297_1179x900.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/JohnMKellyLibrary2.jpg"
+      ],
+      "detail": "Photos verify the taller core and ribbed sides. Precise interior/deck of the City polygon notch is unseen. Treat it as a shell break, with no exterior court inferred."
+    }
+  ]
+}

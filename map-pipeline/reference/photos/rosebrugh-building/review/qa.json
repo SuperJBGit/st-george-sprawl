@@ -1,0 +1,76 @@
+{
+  "triangles": 11592,
+  "materialGroups": 11,
+  "modelOverlapGroups": 0,
+  "sceneScan": {
+    "bounds": [
+      965.1,
+      0.015,
+      1334.5,
+      988,
+      23,
+      1397.2
+    ],
+    "minArea": 0.02,
+    "hits": []
+  },
+  "typeScript": "passed",
+  "comparison": [
+    {
+      "view": 0,
+      "dimensions": [
+        740,
+        1000
+      ],
+      "pixelsDeltaAbove16": 478863,
+      "bounds": [
+        0,
+        0,
+        740,
+        897
+      ]
+    },
+    {
+      "view": 1,
+      "dimensions": [
+        800,
+        533
+      ],
+      "pixelsDeltaAbove16": 64767,
+      "bounds": [
+        160,
+        69,
+        477,
+        451
+      ]
+    },
+    {
+      "view": 2,
+      "dimensions": [
+        1000,
+        750
+      ],
+      "pixelsDeltaAbove16": 284899,
+      "bounds": [
+        0,
+        0,
+        625,
+        750
+      ]
+    },
+    {
+      "view": 3,
+      "dimensions": [
+        960,
+        1280
+      ],
+      "pixelsDeltaAbove16": 20846,
+      "bounds": [
+        761,
+        416,
+        960,
+        623
+      ]
+    }
+  ]
+}

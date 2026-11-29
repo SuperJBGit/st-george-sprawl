@@ -1,0 +1,158 @@
+{
+  "facades": [
+    {
+      "building": "Haultain Building",
+      "label": "South court · west range",
+      "view": 3,
+      "a": [
+        929.65,
+        1381.9
+      ],
+      "b": [
+        939.43,
+        1381.77
+      ],
+      "note": "Y 3.55–17.115 m. View 3 and SimonP show the two outer openings in the lowest tall row, all three upper bays, sill courses and the copper cornice. Bridge shadows partly cover the base."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "South court · west range",
+      "view": 1,
+      "a": [
+        929.65,
+        1381.9
+      ],
+      "b": [
+        933.9,
+        1381.844
+      ],
+      "note": "Y 0.04–3.55 m. View 1 shows the southwest stone blocks, basement sash and stone course. The equipment housing masks the basement farther east in the source."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "South court · east range",
+      "view": 3,
+      "a": [
+        947.42,
+        1381.612
+      ],
+      "b": [
+        954.38,
+        1381.51
+      ],
+      "note": "Y 8.55–17.115 m. Views 0 and 3 confirm the two outer east-wing stacks and the upper cornice. The tower masks part of the innermost stack at these replay angles; the service connector and foreground roofs limit the lower wall."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "South court · projecting stair tower",
+      "view": 0,
+      "a": [
+        939.43,
+        1382.59
+      ],
+      "b": [
+        944.84,
+        1382.55
+      ],
+      "note": "Y 8.69–20.33 m. View 0 confirms the arched sash, blind companion, louvre, continuous main cornice, paired oculi and copper top. The ground and connector-obscured middle portion lie outside this interval."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "South court · projecting stair tower",
+      "view": 3,
+      "a": [
+        939.96,
+        1382.586
+      ],
+      "b": [
+        943.6,
+        1382.559
+      ],
+      "note": "Y 1.15–2.86 m. View 3 confirms the round basement opening and visible upper part of the blue door. The cited image cuts across the entry steps and threshold."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "West alley · service entrance and upper bays",
+      "view": 4,
+      "a": [
+        929.65,
+        1381.9
+      ],
+      "b": [
+        929.6,
+        1376.15
+      ],
+      "note": "Y 0.04–7.11 m. Views 4 and 1 confirm the hood, steps, stone corner, blue recessed door and openings immediately to the north. ACO's close photograph supplies the hood underside and door-panelling controls."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "West alley · service entrance and upper bays",
+      "view": 4,
+      "a": [
+        929.6,
+        1376.15
+      ],
+      "b": [
+        929.543,
+        1369.6
+      ],
+      "note": "Y 1.19–7.11 m. Views 4 and 3 confirm the next lower openings and repeated sash above them. Plant and utility fittings are outside the coverage."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "West alley · service entrance and upper bays",
+      "view": 3,
+      "a": [
+        929.65,
+        1381.9
+      ],
+      "b": [
+        929.399,
+        1353.201
+      ],
+      "note": "Y 8.69–17.115 m. The raised oblique confirms the upper sash rhythm and receding cornice. The extreme north end is narrow and partly screened by the adjacent structure."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "East alley · service elevation",
+      "view": 2,
+      "a": [
+        954.38,
+        1381.51
+      ],
+      "b": [
+        954.125,
+        1352.191
+      ],
+      "note": "Y 4.33–12.53 m. View 2 confirms the two long rows above the service door and the separation of paired stacks. ACO photograph 6 supplies the upper spacing at the recessed end."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "East alley · service elevation",
+      "view": 2,
+      "a": [
+        954.327,
+        1375.46
+      ],
+      "b": [
+        954.125,
+        1352.191
+      ],
+      "note": "Y 12.53–17.115 m. View 2 confirms the receding upper windows and cornice; the near upper sash and cornice are clipped. ACO photograph 6 supplements the parapet."
+    },
+    {
+      "building": "Haultain Building",
+      "label": "East alley · service elevation",
+      "view": 2,
+      "a": [
+        954.363,
+        1379.6
+      ],
+      "b": [
+        954.169,
+        1357.211
+      ],
+      "note": "Y 1.38–3.32 m. View 2 confirms the upper part of the near blue door and visible basement windows. Dumpsters and plant cover the thresholds and the lower wall toward the north end."
+    }
+  ]
+}

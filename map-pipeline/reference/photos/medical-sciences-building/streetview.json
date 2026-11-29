@@ -1,0 +1,19 @@
+[
+ {
+  "file": "st_2024-08_h74_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.660643,-79.3948487,107a,75y,74h,115t/data=!3m7!1e1!3m5!1sf4EZ-M1Wt_v17Mj7I9cBEg!2e0",
+  "pano_lat": 43.660643,
+  "pano_lon": -79.3948487,
+  "heading": 74.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "not checked with seen; trees cover roughly 80% of the frame, wall visible only as pale concrete behind trunks",
+  "occlusion": "leaf-on trees; only dates Aug 2024 and May 2021, both leafy (no winter date)",
+  "usable": false,
+  "notes": "Aug 2024. W side of MSB blocked by street trees; only pale concrete wall and a low wall plinth are visible. Not usable."
+ }
+]

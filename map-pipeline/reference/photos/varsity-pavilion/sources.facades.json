@@ -1,0 +1,198 @@
+{
+  "building": "Varsity Pavilion",
+  "walls": [
+    {
+      "id": "north-angular-box",
+      "wall": "Track-facing diagonal from (891.94,615.04) to (915.42,600.43), short east turn to (918.30,605.05)",
+      "directions": [
+        "N",
+        "NW",
+        "NE",
+        "E"
+      ],
+      "sources": [
+        "https://wsmtp.cpci.ca/images/dir/potm___41/296.jpg",
+        "https://wsmtp.cpci.ca/images/dir/potm___41/302.jpg",
+        "https://wsmtp.cpci.ca/images/dir/potm___41/301.jpg",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://commons.wikimedia.org/wiki/File:Varsity_Stadium_-_panoramio.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Use a projecting, chamfered upper box over a largely glazed ground floor. Above the pale round row of supports, separate the blue horizontal two-level glazing at the east end from the wider light silver panel field west of it. Use the angled plan face, sloping dark roof cap and visible dark soffit. The photos support grade through roof. Photo fit the individual relief depths and the small vertical slit. The 2026 image corroborates the early project details."
+    },
+    {
+      "id": "north-glass-and-arena-end",
+      "wall": "Blue glazed tower and orange brick north end, (918.30,605.05) → (924.37,601.16) → (930.12,605.55) → (947.06,604.37)",
+      "directions": [
+        "N",
+        "NE",
+        "W"
+      ],
+      "sources": [
+        "https://wsmtp.cpci.ca/images/dir/potm___41/302.jpg",
+        "https://wsmtp.cpci.ca/images/dir/potm___41/296.jpg",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://www.flickr.com/photos/55443545%40N00/4027566577/",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Track side from grade to parapet. Tall metal-glazed stair box reads as distinct from the adjacent lower level behind the overhang and solid brick service end. The 2009–10 close view shows a grid of vertical strips and horizontal divisions. The 2026 aerial corroborates the orange wall, upper lettering zone, dark inset opening, and glazing through the transition. Stands hide the foot of the easternmost bays."
+    },
+    {
+      "id": "trackside-colonnade",
+      "wall": "Open north trackside passage between the west entry node and main box, (848.38,615.36) to (891.94,615.04)",
+      "directions": [
+        "N",
+        "NW",
+        "S",
+        "SW"
+      ],
+      "sources": [
+        "https://wsmtp.cpci.ca/images/dir/potm___41/301.jpg",
+        "https://wsmtp.cpci.ca/images/dir/potm___41/296.jpg",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp5.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Model a continuous thin dark roof edge, underside and repeat pale cylindrical supports, with rail/gate planes beneath the canopy or on the track edge where visible. Save a viewport through to the lane and the Lawson Centre beyond. The City ring encloses the canopy footprint. Cap and pillar heights are estimated pending comparison; keep the column count tied to the imagery."
+    },
+    {
+      "id": "northwest-entry-block",
+      "wall": "Angular west low room and turn, (833.61,607.09) → (845.50,601.37) → (851.09,606.11) → (848.38,615.36)",
+      "directions": [
+        "N",
+        "NW",
+        "E"
+      ],
+      "sources": [
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp5.webp",
+        "https://commons.wikimedia.org/wiki/File:Varsity_Stadium_aerial_view.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "2026 north aerial shows the small orange-red brick terminal and the deep glazed or dark recessed space where it meets the canopy. The roof is low and flat with dark edge and canopy detaches visually. Build visible bay outlines and upper shape, using 4.52 m part 757 as first height check. East-side ground door count and accessibility hardware are fuzzy."
+    },
+    {
+      "id": "south-canopy-and-lane",
+      "wall": "Laneway-facing canopy X830–894, near Z621.5, and eastward pavement from Devonshire",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp5.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp2.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Use the 2026 west street frame’s left edge for the continuous slope/roof edge and repeated light supports. The top-down adjacent precinct image and City data retain the open pavement to the south of it. Current University access information confirms the public route from Devonshire. Fit west ramp and entrance gates with a current ground frame before credit."
+    },
+    {
+      "id": "southeast-rear-material",
+      "wall": "Partially visible south brick lower range east of angular box, approximate X898.5–947.2 at Z621.0",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp2.webp",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:Varsity_Stadium_aerial_view.jpg"
+      ],
+      "detail": "Overhead establishes the rear line, projecting trims, paved separation from the Lawson north wall and roof break. Doublespace elevated image registers the nominal south brick wall and short dark glazing fragment near the eastern part. Confine use to visible material, general window band and documented roof edge. Ground-level locations and width of doors remain unresolved."
+    },
+    {
+      "id": "roof-and-junctions",
+      "wall": "Angled box and small west roof to red east roof/adjacent grandstand edge",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://commons.wikimedia.org/wiki/File:Varsity_Stadium_aerial_view.jpg",
+        "https://wsmtp.cpci.ca/images/dir/potm___41/296.jpg"
+      ],
+      "detail": "Follow the 2025 overhead and 2026 oblique. Long roof over open colonnade, stepped grey/silver main volume, separate glass box and low red brick ends. Preserve the white/tan roof at east and limited visible raised rooftop box. Arena/grandstand roof is separate; roof-cover join detail at the east end is unresolved."
+    },
+    {
+      "id": "neighbours-and-lane",
+      "wall": "Varsity Arena north/east contact, Lawson Centre across south lane and Devonshire west",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp3.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp2.webp",
+        "https://www.e-architect.com/wp-content/uploads/2026/09/trinity-college-lawson-centre-sustainability-university-toronto-m170926-dp5.webp",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Use east corner near (947.06,604.37) as assigned footprint limit. Steel bleachers and arena roof are adjacent to its north and east. Lawson is separated by the approximately 10 m alley. Bloor ticketing is at the stadium’s north end and the Goldring Centre is across Devonshire. Keep as shot context only."
+    },
+    {
+      "id": "west-entry-gate-gap",
+      "wall": "Devonshire mouth at X830–845, Z607–622, including west wall and public passage",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "The public route and overall canopy are well sourced. Foliage, roof and background perspective obscure the west brick face, the gate arrangement and which door leaves are exposed to the lane.",
+      "searches": [
+        "University KPE and Athletics directions",
+        "CPCI 2010 photo gallery",
+        "Doublespace Devonshire and 2026 stadium aerial",
+        "early spring, winter dome, south lane and civic archives search",
+        "City 2025 plan and baked OSM street-map location"
+      ],
+      "fieldShot": "From the west Devonshire sidewalk at about (820,624), face E to the pavilion mouth and sign. Then step onto the public approach at (835,624), face E/NE under the canopy and frame the doors and curb, keeping clear of the lanes."
+    },
+    {
+      "id": "south-lane-masonry-gap",
+      "wall": "Ground-level south wall from X894 to 947 along Z621, especially door and raised wall breaks",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "Doublespace’s top-down Lawson photo gives partial material and line. Line of sight into openings is lost under the cap, behind the lane edge and to the Lawson volume. Exact entrance placement, service bays, glazing divisions and height datum remain open.",
+      "searches": [
+        "2026 Doublespace Lawson roof/campus reverse",
+        "2023–25 Trinity construction camera listing, including winter",
+        "2010 CPCI project and stadium field galleries",
+        "Toronto 2025 orthophoto, OSM service lane, leaf-off and sports event searches"
+      ],
+      "fieldShot": "From the public approach/service lane west of the main mass at roughly (872,624), face E/NE parallel to the south wall. Where public access is permitted, take a second frame from the Lawson-side path around (908,630), facing N with paving/grade and south parapet together."
+    },
+    {
+      "id": "east-seam-gap",
+      "wall": "East end of Pavilion and its Arena/service-lane connection X946–949, Z604–621",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "Roof photographs resolve the joint location. Stands and arena masonry hide the lower end wall and any door/steps from north, and the Lawson aerial is too steep to distinguish door leaves.",
+      "searches": [
+        "Doublespace 2026 stadium and Lawson reverse",
+        "CPCI 2010, 2012 and 2021 track angles",
+        "Varsity Arena access archives and campus map",
+        "2025 ortho"
+      ],
+      "fieldShot": "From Philosopher’s Walk or the accessible east end of the laneway near (965,625), face WNW. Include base, passage, both corner walls and arena junction. If gates close the approach, use a longer lens from the public path."
+    }
+  ]
+}
+

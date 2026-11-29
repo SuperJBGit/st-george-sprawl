@@ -1,0 +1,132 @@
+{
+  "facades": [
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 184 entrance pavilion",
+      "view": 0,
+      "a": [819.36, 1424.99],
+      "b": [837.54, 1424.99],
+      "note": "Y 0.035–15.33 m. Round 5 view 0 rechecks the existing three stone bays, inscription, balustrades, landing and stair. Trees limit the edges of the lower glazing. This is the existing shared record."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "St. George Street · west elevation",
+      "view": 2,
+      "a": [724.71, 1390.22],
+      "b": [724.72, 1394.6],
+      "note": "Y 6.42–14.00 m. Round 5 view 2 shows the north edge of the St. George face and the brick margin before the first main bay. Tree cover limits the base."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "St. George Street · west elevation",
+      "view": 2,
+      "a": [724.72, 1394.6],
+      "b": [724.78, 1423.84],
+      "note": "Y 2.12–14.00 m. Round 5 views 2 and 1 show the six window stacks and the continuous stone jambs of the southern stack. View 1 supplies the College corner clipped by view 2. Planting and rails obscure parts of the plinth."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · west recessed range",
+      "view": 1,
+      "a": [724.78, 1423.84],
+      "b": [747, 1423.84],
+      "note": "Y 1.10–15.375 m. Round 5 views 1 and 3 show the southwest stone stack, four regular bays and historic cap. Branches and street fixtures hide parts of the base."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · west recessed range",
+      "view": 3,
+      "a": [747, 1423.84],
+      "b": [752.9, 1423.84],
+      "note": "Y 10.70–15.375 m. Round 5 views 3 and 1 show the last upper bay and the setback to the 200 pavilion. Lower bays are foliage-obscured."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 200 pavilion west return",
+      "view": 3,
+      "a": [752.9, 1423.84],
+      "b": [752.9, 1425.22],
+      "note": "Y 10.50–15.30 m. Round 5 views 3 and 1 show the upper blank brick leg and the historic cornice. Foliage limits the base and the current record covers the original masonry."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 200 entrance pavilion",
+      "view": 1,
+      "a": [752.9, 1425.22],
+      "b": [771.21, 1425.22],
+      "note": "Y 6.35–15.30 m. Round 5 view 1 matches three deep stone recesses and two upper window rows. The broad stair follows the original plan and the shelter limits verification of current ground-level details."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 200 pavilion east return",
+      "view": 5,
+      "a": [771.21, 1425.22],
+      "b": [771.21, 1423.38],
+      "note": "Y 6.42–15.18 m. Round 5 view 5 shows the recessed joint and upper blank brick cheek against the circa-1949 perspective. Distance and plants limit the lower wall."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · range between 200 and 184",
+      "view": 5,
+      "a": [771.21, 1423.38],
+      "b": [787.26, 1423.375],
+      "note": "Y 2.27–15.18 m. Round 5 views 5 and 1 confirm the west end of the ten-column stone recess rhythm, including primary lower openings visible in the archival view. The shelter limits current sash and plinth verification."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · range between 200 and 184",
+      "view": 1,
+      "a": [787.26, 1423.375],
+      "b": [804.9, 1423.37],
+      "note": "Y 6.18–15.18 m. Round 5 views 1 and 5 confirm the middle and upper rows. Branches and street furniture screen the lower row in the modern view."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · range between 200 and 184",
+      "view": 5,
+      "a": [804.9, 1423.37],
+      "b": [819.36, 1423.37],
+      "note": "Y 2.27–15.18 m. Round 5 views 5 and 4 confirm the last stone recesses and the end at the 184 projection. The 1950 architect plan and archive photo resolve the main-floor masonry behind modern foliage. Basement and hardware remain outside this record."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 184 pavilion west return",
+      "view": 0,
+      "a": [819.36, 1424.45],
+      "b": [819.36, 1424.99],
+      "note": "Y 11.70–13.70 m. Round 5 view 0 confirms the visible blank brick strip through the corner. The 1950 entrance photograph supports the leg behind the crop. The camera and foliage limit its checked extent."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · 184 pavilion east return",
+      "view": 5,
+      "a": [837.55, 1424.99],
+      "b": [837.54, 1423.13],
+      "note": "Y 6.42–15.18 m. Round 5 views 5 and 4 match the shaded brick cheek and its setback to the east range. Branches and the viewing angle limit the base."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "College Street · east range to King’s College Road",
+      "view": 4,
+      "a": [837.54, 1423.13],
+      "b": [869.91, 1423.13],
+      "note": "Y 1.10–15.375 m. Round 5 views 4, 5 and 6 match seven bays, the terminal corner stack, wall panels and continuous cap. The archival view resolves primary masonry behind the 2018 trees. The corner was rechecked with deeper heads and sill bands. This interval includes the earlier short cornice record."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "King’s College Road · east elevation",
+      "view": 6,
+      "a": [869.93, 1423.21],
+      "b": [869.943, 1416.65],
+      "note": "Y 2.24–15.375 m. Round 5 view 6 and the existing masonry in the 2021 planning image support the southern corner bay and its stone planes. The gate and vegetation limit the base."
+    },
+    {
+      "building": "Wallberg Building",
+      "label": "King’s College Road · east elevation",
+      "view": 6,
+      "a": [869.943, 1416.65],
+      "b": [869.955, 1411.35],
+      "note": "Y 6.42–15.375 m. Round 5 view 6 confirms the second bay including the deeper upper head and sill. The gate pier and trees screen the lowest levels and the third bay."
+    }
+  ]
+}

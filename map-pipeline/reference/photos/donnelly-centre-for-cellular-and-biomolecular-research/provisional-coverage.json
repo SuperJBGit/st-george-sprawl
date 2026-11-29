@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "College forecourt \u00b7 glass tower and vestibule",
+      "a": [
+        999.37,
+        1388.81
+      ],
+      "b": [
+        1005.19,
+        1388.78
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Door and canopy, Y0.78\u20134.3 only. December 2025 image shows lit glazing but trees mask the jamb. Capture the leaf widths, reveal and neighbouring ramp from the College court."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "West \u00b7 fritted glass and projecting rooms",
+      "a": [
+        993.76,
+        1336.1
+      ],
+      "b": [
+        993.81,
+        1344.1
+      ],
+      "view": 3,
+      "note": "2026-11-26 \u00b7 Near room only, Y49\u201357. Its dark underside and subdivided glazed front are visible in Boake\u2019s oblique. A lateral view would establish projection depth and frit."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "College court \u00b7 glazed Rosebrugh atrium end",
+      "a": [
+        992.95,
+        1387.85
+      ],
+      "b": [
+        994.09,
+        1387.84
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Tower-side junction only. Paired reverse resolves the continuous trim. Obtain an oblique in daylight at lower-floor height with historic masonry and tower in the same frame."
+    }
+  ]
+}

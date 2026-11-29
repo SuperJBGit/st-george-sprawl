@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "The York Club",
+      "label": "North carriage porch",
+      "a": [
+        729.8,
+        356.83
+      ],
+      "b": [
+        729.8,
+        363.21
+      ],
+      "view": 1,
+      "note": "West opening and traversable passage beneath the revised carriage roof. The north corner and opposite mouth remain provisional."
+    }
+  ]
+}

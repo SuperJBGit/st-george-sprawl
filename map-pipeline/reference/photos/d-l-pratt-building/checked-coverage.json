@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "D. L. Pratt Building",
+      "label": "King\u2019s College Road straight frontage",
+      "a": [
+        869.23224,
+        1368.27
+      ],
+      "b": [
+        869.29808,
+        1384.41986
+      ],
+      "view": 0,
+      "note": "Three upper groups from Y 6.5 to 16 m, checked with the winter and southeast views. Fine jamb locations, low toe and glazing colours remain approximate."
+    },
+    {
+      "building": "D. L. Pratt Building",
+      "label": "Annex passage west brick fragment",
+      "a": [
+        816.98091,
+        1357.33
+      ],
+      "b": [
+        816.99506,
+        1362.77998
+      ],
+      "view": 3,
+      "note": "Lower brick and belt only, Y 0.3\u20134.9 m. No openings or upper facade credit."
+    }
+  ]
+}

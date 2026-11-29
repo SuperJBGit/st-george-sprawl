@@ -1,0 +1,263 @@
+{
+  "building": "Wilson Hall",
+  "walls": [
+    {
+      "id": "spadina-willcocks-corner",
+      "wall": "Upper southwest junction and near southwest street base, City X413–425, Z1019.9–1035.4",
+      "directions": [
+        "W",
+        "SW",
+        "S"
+      ],
+      "sources": [
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-03-toronto-society-architects-scott-norsworthy.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/NC2008-009-How-To-Apply.jpg",
+        "https://commons.wikimedia.org/wiki/File:Wilson_Hall,_New_College.JPG",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "The southwest obliques show a plain full-height brick pier separating short bands on the west from long Willcocks glazing to the east. Build upper profile, horizontal slab caps and the visible street openings, dark glass and concrete apron underneath. Confirm height transition between City 1071 and 1067 against the photo. Earlier photos predate the Willcocks plaza treatment."
+    },
+    {
+      "id": "willcocks-west-to-step",
+      "wall": "South wall along west range, (421.24,1035.24) to (468.50,1035.39), east step back to (468.42,1026.50)",
+      "directions": [
+        "S",
+        "SW",
+        "SE",
+        "E"
+      ],
+      "sources": [
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-03-toronto-society-architects-scott-norsworthy.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/NC2008-009-How-To-Apply.jpg",
+        "https://commons.wikimedia.org/wiki/File:Wilson_Hall,_New_College.JPG",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://www.toronto.ca/ext/digital_comm/pdfs/city-planning/2021-toronto-urban-design-awards-submissions.pdf#page=90",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Use long brick bands separated by narrow continuous windows and projecting pale concrete slab lines. At street grade retain the deeper column bays, lower dark glass, piers and the entrance recess visible near the west approach. Continue widths from City 1067 until the nine-metre step. Use elevation for original structure and current plaza photos for surfaces at grade."
+    },
+    {
+      "id": "willcocks-library-and-east-return",
+      "wall": "Setback Willcocks wing and east wrap, (468.42,1026.50) to (502.59,1026.53), then (502.82,1003.93)",
+      "directions": [
+        "S",
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWilson2.jpg",
+        "https://commons.wikimedia.org/wiki/File:New_College_Residence_(5769701907).jpg",
+        "https://commons.wikimedia.org/wiki/File:New_College_Residence_(5770240342).jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "ACO and April 2011 obliques show paired near elevations, extended upper ribbon glazing, concrete lintel band, inset glass lower wall and narrow upper veneer. The older 20 sign identifies the separate Ivey Library approach toward the eastern end. Roof/end and inner street face are strong, while exact base recess and present doors under the newer portal require field check."
+    },
+    {
+      "id": "willcocks-40-approach-and-plaza",
+      "wall": "Current 40 Willcocks entrance approach, stepped X425–503 street zone and thin freestanding roof near X473–511, Z1032–1039",
+      "directions": [
+        "S",
+        "SW",
+        "SE",
+        "E"
+      ],
+      "sources": [
+        "https://www.toronto.ca/ext/digital_comm/pdfs/city-planning/2021-toronto-urban-design-awards-submissions.pdf#page=90",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/New-College-Plaza-2.jpg",
+        "https://commons.wikimedia.org/wiki/File:New_College_New_College_New_College_New_College.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2018/09/NC2008-009-How-To-Apply.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "U of T directs residents to 40 Willcocks. The 2018–19 plaza adds a distinct flat canopy with tall rectangular pylons, lettered faces, integral wood seats, pavers and a planted curb. Use the current photos for canopy, open side clearances and visible base glazing behind. A 2025 plan shows the light canopy run south of the recessed eastern wing, separate from the upper City wall. Confirm precisely which signed door, current threshold and approach geometry are in the 40 entrance assembly."
+    },
+    {
+      "id": "court-south-curve",
+      "wall": "Wilson’s north-facing inner curve from around (433.66,1014.16) through (447.55,1021.44), (461.17,1011.81) to (484.36,1005.33)",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWilson3.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/2022/03/wilson.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Wilson-Hall-Quad-Side-View.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2012/10/IMG_0004.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-02-toronto-society-architects-scott-norsworthy.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Quad-from-above.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-04-toronto-society-architects-scott-norsworthy.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Photographs independently trace the deeply curving brick ribbons and narrow continuous window strips with white slab edges. Ground levels change, with a sequence of cylindrical posts and recessed glass along the raised berm and the lowered opening band beneath the deck where exposed. Use distinct upper curvature and rounded retaining wall. Grass and shadows obscure the low plinth where the retaining wall climbs. Tie mullions to the original room module as verified by the photo rather than treating the base as a brick ribbon."
+    },
+    {
+      "id": "court-west-middle",
+      "wall": "Wilson inner west arm (428.46,965.95) via (433.68,979.50), (436.59,991.25), (430.79,1007.62) to (433.66,1014.16)",
+      "directions": [
+        "E",
+        "NE",
+        "N",
+        "SE"
+      ],
+      "sources": [
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Quad-from-above.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Wilson-Hall-Quad-Side-View.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-01-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-02-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-04-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-06-toronto-society-architects-scott-norsworthy.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Align the connected upper ribbon/brick curve and exposed base portions to part 1079. The elevated view distinguishes the west and south Wilson curves from the opposite Wetmore ribbon. Ground photos follow overlapping sections but the canopy and the depth of the western arm limit one-to-one assignment of several lower bays. Stage continuous upper bands, use exposed concrete columns and glass only on the matched portion."
+    },
+    {
+      "id": "court-east-toe",
+      "wall": "Wilson’s court toe from (484.36,1005.33) through (490.25,999.50), (492.51,991.80) to (501.02,991.79) and toward the gap at Willcocks",
+      "directions": [
+        "NE",
+        "E",
+        "N",
+        "SE"
+      ],
+      "sources": [
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Quad-from-above.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWilson2.jpg",
+        "https://commons.wikimedia.org/wiki/File:New_College_Residence_(5769701907).jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-04-toronto-society-architects-scott-norsworthy.jpg",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Plan locks the north toe and short exterior return near X501–503. From court and library approaches, retain the rise of brick bands and the re-entrant pedestrian gap just east of this wing. Depth of ground-floor slit and thresholds is provisional because the return is filmed obliquely. Wetmore’s corresponding toe starts across the path around X514."
+    },
+    {
+      "id": "spadina-upper-and-service-fragments",
+      "wall": "West outer side above low Spadina backing, X411–424 over Z951–1015",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-03-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://commons.wikimedia.org/wiki/File:Wilson_Hall,_New_College.JPG",
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer"
+      ],
+      "detail": "Spadina/Willcocks view, original west elevation and current aerial establish blank brick sections, small window groups, layered low roof, concrete short projections and a different west face on this side. Continue confirmed plan masses through the tree-screened portion. Fit the opening pattern only where shown in current photographs. U of T history describes the Spadina edge as deliberately closed to street entry."
+    },
+    {
+      "id": "classic-low-north-end",
+      "wall": "Classic-facing north toe from (412.07,954.14) via (417.70,951.09) to (428.06,951.07), and west wing return to (431.56,966.88)",
+      "directions": [
+        "N",
+        "NW",
+        "E"
+      ],
+      "sources": [
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-04-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Quad-from-above.jpg"
+      ],
+      "detail": "Use City 1072 as a low wing prior and the overhead to locate the setback and continuity of the north cap. Original drawing and current roof establish height relationships. Grade-level Classic doors, ventilation screens and their trim lack a registered current frame. Keep the concealed base on shell."
+    },
+    {
+      "id": "roof-and-neighbour-seams",
+      "wall": "Continuous New College roof, stepped south lip and north Wilson/Wetmore contact",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2025_color_8cm/MapServer",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-04-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-06-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-07-toronto-society-architects-scott-norsworthy.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/Quad-from-above.jpg",
+        "https://www.newcollege.utoronto.ca/wp-content/uploads/UofT6579_20141030_NewCollege_003.jpg"
+      ],
+      "detail": "West/south serpentine Wilson roof ends against the separate Wetmore north/east wing around X427–432 and Z966–975. Follow City parts and the actual roof edge to maintain the long enclosed court. Academic and athletic buildings are across Classic or Willcocks. New College III at 45 Willcocks has independent rectangular orange/grey fins and is excluded. The original site plan is a geometric check. Use present 2025 separation at ground and roof."
+    },
+    {
+      "id": "classic-grade-and-wetmore-join-gap",
+      "wall": "North low frontage and exposed part of shared junction, X412–433, Z950–976",
+      "directions": [
+        "N",
+        "NW",
+        "E"
+      ],
+      "sources": [],
+      "detail": "The City plan and aerial place the geometry, but no current ground frame resolves the Wilson toe, exact division of brick/vent/service bays or joint toward Wetmore. A literal common-party wall is internal.",
+      "searches": [
+        "Toronto Society original plans and photos",
+        "owner architecture and move-in galleries",
+        "ACO and Classic Avenue winter or early spring reverse search",
+        "opposite Athletic Centre approach and City 2025 orthophoto"
+      ],
+      "fieldShot": "From the north public sidewalk on Classic Avenue near (420,938), face southeast with the first façade edge and paved grade in frame. From the shared court path near (442,1003), look northwest for the exposed joint around (432,970). Keep to public paving."
+    },
+    {
+      "id": "spadina-lower-gap",
+      "wall": "Spadina lower frontage and setbacks, X411–420, Z955–1018",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "Large trees interrupt the lower finishes, service recesses and plinth in the SW images. The historic west elevation is a check on bay sequence. It predates landscaping and current fixtures.",
+      "searches": [
+        "TSA Spadina photo and west historic sheet",
+        "U of T residence and design history",
+        "2015 snow, ACO and early April Commons",
+        "City 2025 overhead and Spadina transit/corner reverse searches"
+      ],
+      "fieldShot": "From the opposite public Spadina sidewalk near (369,996), face east in leaf-off light. Add orthogonal shots of both ends along the east public sidewalk at (400,960) and (400,1020) with grade, roof and full lower opening visibility."
+    },
+    {
+      "id": "courtyard-masked-plinth-gap",
+      "wall": "Lower west curve and inside of east toe, X431–435 / Z970–1006 and X490–502 / Z990–1005",
+      "directions": [
+        "E",
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "Tree trunks and deep soffit shadows conceal several lower bay matches. The Jan 2007 frame shows the shared court and some low brick slabs, but its snowy close fragment does not locate each screened Wilson opening. Older landscape changes and the elevated lawn obscure footing heights.",
+      "searches": [
+        "owner autumn and terrace frames",
+        "ACO court",
+        "Jan 2007 SimonP snow and 2015 U of T snow",
+        "TSA opposite perspectives and historical plan",
+        "2025 ortho and neighbour search"
+      ],
+      "fieldShot": "From the public court path near (470,994) face WNW toward the west run, and from near (475,985) face southeast toward the east toe. Aim under leaf-off branches with curb, columns and window heads together."
+    },
+    {
+      "id": "entry-thresholds-gap",
+      "wall": "Current 40 Willcocks vestibule and Ivey Library’s 20 Willcocks doorway",
+      "directions": [
+        "S",
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "The current canopy and campus door addresses are clear. A full view tying each exact glazed leaf, accessible approach, paving elevation and underside to sign and footprint is missing. The April 2011 photo establishes the older 20 door station.",
+      "searches": [
+        "City award entry 2021",
+        "U of T Summer Residence 40 and Ivey 20 instructions",
+        "December 2020 portico close-up",
+        "2011 number 20 photograph and 2025 plan"
+      ],
+      "fieldShot": "From the Willcocks public walk on the Wilson side near (434,1038), face north for the signed 40 vestibule and approach. Sweep east under the public canopy, then from around (509,1033) face northwest to include the separate 20 door, east return, sign and full sill grade."
+    }
+  ]
+}
+

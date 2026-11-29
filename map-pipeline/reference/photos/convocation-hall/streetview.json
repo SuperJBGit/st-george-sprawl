@@ -1,0 +1,106 @@
+[
+ {
+  "file": "st_2020-10_h281_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.66076,-79.3948501,108a,75y,281h,110t/data=!3m8!1e1!3m6!1s7urUVyy-53oDLQyp6QNl2Q!2e0!5s20201001T000000",
+  "pano_lat": 43.66076,
+  "pano_lon": -79.3948501,
+  "heading": 281.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2020-10",
+  "facades_visible": [
+   "E",
+   "SE"
+  ],
+  "frame_share": "E facade 14%/13%/11% and SE 12%/8% of frame (seen, 24-32 m; the curved colonnade counts as several short facets); Convocation Hall is the only building in frame",
+  "occlusion": "dates strip covers the bottom ~20% of frame (ground-level doors partly hidden); construction fencing at right; no tree cover on this side; leaf colour: autumn, trees low",
+  "usable": true,
+  "notes": "Oct 2020 (newest; also Aug 2017, Aug 2014 at this spot, all leaf-on/autumn, no winter date offered). Shows the colonnaded E/SE curve: free-standing columns (about 9) on tall plinths carrying a continuous entablature, arched doorways with wooden doors set in the wall behind, upper wall with small rectangular windows, stepped drum above with a copper-green dome, a round projecting bay at right with two windows."
+ },
+ {
+  "file": "st_2017-08_h281_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.66077,-79.3948225,108a,75y,281h,110t/data=!3m7!1e1!3m5!1sSoLTV0c7v3lCt0dvl7FB4A!2e0",
+  "pano_lat": 43.66077,
+  "pano_lon": -79.3948225,
+  "heading": 281.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2017-08",
+  "facades_visible": [
+   "E",
+   "SE"
+  ],
+  "frame_share": "same facets as the 2020 capture, from a nearby pano",
+  "occlusion": "grey light; road-closed sign and cones in foreground; no tree cover",
+  "usable": true,
+  "notes": "Aug 2017 older date at the same spot (construction signage; plaza surface differs: blue-painted paving). Same geometry as 2020-10; prefer 2020-10 for colour."
+ },
+ {
+  "file": "st_2016-02_h198_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6612535,-79.3950055,3a,75y,198h,110t/data=!3m7!1e1!3m5!1sCIHM0ogKEICAgIC4yrj_zgE!2e10",
+  "pano_lat": 43.6612535,
+  "pano_lon": -79.3950055,
+  "heading": 198.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2016-02",
+  "facades_visible": [
+   "NE",
+   "N"
+  ],
+  "frame_share": "NE facade facets 12%+11%+11%, N 9% (seen, ~40 m)",
+  "occlusion": "NOT official Street View: user photosphere (Feb 2016, 'No Street View imagery available here' banner) from the north lawn; bare trees, snow; building small in frame; the colonnade is in shade",
+  "usable": true,
+  "notes": "winter, leafless (Feb 2016, user-contributed photosphere). Convocation Hall from the N/NE across the lawn: curved colonnade of free-standing columns under a continuous entablature, with a row of square window-like panels (stone medallions) on the drum above, then a low green copper dome; a chimney-like steam plume behind. Soft and distant but unobstructed by leaves."
+ },
+ {
+  "file": "st_2021-05_h307_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6604595,-79.3949744,107a,75y,307h,110t/data=!3m8!1e1!3m6!1svFc8k2a__-4Vnmb-Vy1Ufw!2e0!5s20210501T000000",
+  "pano_lat": 43.6604595,
+  "pano_lon": -79.3949744,
+  "heading": 307.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2021-05",
+  "facades_visible": [
+   "SE",
+   "E"
+  ],
+  "frame_share": "SE 17% + E 9% + SE 5% (28-41 m), SFB E end 62% of frame",
+  "occlusion": "SFB corner wall fills the left; trees cover the lower middle; strip covers bottom 20%",
+  "usable": true,
+  "notes": "May 2021. Only the right third shows Convocation Hall: curved colonnade (about 4 columns), entablature, upper cornice, stepped drum, doors under the colonnade, a lamp post. Same colonnade as st_2020-10_h281 but from the SE."
+ },
+ {
+  "file": "st_2024-08_h307_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6604809,-79.3949771,107a,75y,307h,110t/data=!3m7!1e1!3m5!1scqXA0Sm474W7MR81FKrHkQ!2e0",
+  "pano_lat": 43.6604809,
+  "pano_lon": -79.3949771,
+  "heading": 307.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [],
+  "frame_share": "leaf-on tree covers 70% of the frame; the hall appears only at right",
+  "occlusion": "dense foliage",
+  "usable": false,
+  "notes": "Aug 2024, summer; replaced by the May 2021 date at the same spot. Not usable."
+ },
+ {
+  "file": "st_2021-05_h164_p20_2.jpg",
+  "final_url": "https://www.google.com/maps/@43.6611475,-79.3960088,109a,75y,164h,110t/data=!3m7!1e1!3m5!1s4GrrZd8UR1r9Z-OTMFAstA!2e0",
+  "pano_lat": 43.6611475,
+  "pano_lon": -79.3960088,
+  "heading": 164.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2021-05",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "N facade 22% (14.1 m edge, front-on 29 deg, 31 m); Simcoe Hall 25+18+11+11+7% (portico building in the middle)",
+  "occlusion": "Simcoe Hall's pedimented entrance block is the focus; a tree at upper right and construction hoarding at right edge; N face of the hall is the long wall at left, low trees at base",
+  "usable": true,
+  "notes": "May 2021 (See more dates not opened: no leaf blockage at left). Convocation Hall N facade (left): long buff/yellow stone-brick wall, 2 storeys of regular rectangular double-hung windows (6-over-6 look) with stone lintels and sills, a stone string course between floors, a plain cornice, a dark door at the left end of the ground floor, copper-green dome behind; windows appear in 7 bays on this stretch."
+ }
+]

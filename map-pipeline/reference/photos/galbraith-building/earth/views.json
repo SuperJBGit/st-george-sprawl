@@ -1,0 +1,104 @@
+[
+ {
+  "file": "pane_from-W_h73_t72.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,121.7a,155d,35y,73h,72t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 121.7,
+  "dist": 155.0,
+  "heading": 73.0,
+  "tilt": 72.0,
+  "imagery_date": null,
+  "facades_visible": [
+   "W"
+  ],
+  "occlusion": "a foreground solar-roofed building (W of Galbraith) fills the lower left; trees at lower right hide the base; only the upper storeys of the W face are clear",
+  "notes": "Looking ENE. W face: buff/tan brick-or-precast wall with paired vertical window strips running up ~8 storeys; flat roof with solar panels and a setback penthouse/upper block behind. Detail soft.",
+  "usable": true
+ },
+ {
+  "file": "pane_from-N_h162_t65.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,121.7a,230d,35y,162h,65t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 121.7,
+  "dist": 230.0,
+  "heading": 162.0,
+  "tilt": 65.0,
+  "imagery_date": null,
+  "usable": true,
+  "facades_visible": [
+   "N"
+  ],
+  "occlusion": "Myhal Centre (foreground, lower right) hides the NW part and base of Galbraith's N face; Galbraith central, not cut off; tiles loaded",
+  "notes": "RETAKE: original URL (155d,72t) put the camera against Myhal's blurry roof; changed d 155->230, tilt 72->65. Looking SSE: Galbraith N face = brick/buff wall with regular window grid, ~5 visible storeys, flat roof with solar strips, rooftop penthouses, internal courtyard visible behind. Wallberg and a tall tower behind."
+ },
+ {
+  "file": "pane_from-S_h355_t58.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,121.7a,330d,35y,355h,58t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 121.7,
+  "dist": 330.0,
+  "heading": 355.0,
+  "tilt": 58.0,
+  "imagery_date": null,
+  "usable": true,
+  "facades_visible": [
+   "S",
+   "W"
+  ],
+  "occlusion": "a dark glass tower (foreground lower right) is beside, not covering, Galbraith; Galbraith central and whole; tiles loaded",
+  "notes": "RETAKE: at 155-230d/342h the camera sat against a tall neighbour and the frame was mostly that tower; changed d->330, h 342->355, tilt 72->58. Looking N: S face = long brick/buff wall with regular window grid, ~5-6 storeys, parapet; rooftop solar strips, penthouses, courtyard hole; W end (left) shows a bit of W face. Cumberland House (green roof) in front. Window detail too small to count bays."
+ },
+ {
+  "file": "pane_from-E_h254_t60.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,121.7a,300d,35y,254h,60t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 121.7,
+  "dist": 300.0,
+  "heading": 254.0,
+  "tilt": 60.0,
+  "imagery_date": null,
+  "usable": false,
+  "facades_visible": [],
+  "occlusion": "Galbraith's E side is abutted by Sanford Fleming Building: the bottom-centre stone facade with the semicircular bay is Sanford Fleming's E end, NOT Galbraith. Galbraith E face is not visible.",
+  "notes": "RETAKE d 155->300, tilt 72->60. Not a Galbraith facade capture. Useful only for Galbraith ROOF (flat tar roof, solar strips along N/W side, rectangular courtyard void with trees, penthouses/plant, a long low rooftop lab strip across the courtyard) and for Sanford Fleming E end."
+ },
+ {
+  "file": "pane_from-NW_h134.999_t57.9987.jpg",
+  "final_url": "https://earth.google.com/web/@43.66005989,-79.39628271,131.28104103a,125.1585614d,35y,134.99912731h,57.9986666t,360r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.66005989,
+  "lon": -79.39628271,
+  "alt": 131.28104103,
+  "dist": 125.1585614,
+  "heading": 134.99912731,
+  "tilt": 57.9986666,
+  "imagery_date": null,
+  "usable": true,
+  "facades_visible": [
+   "N",
+   "W"
+  ],
+  "occlusion": "good: Galbraith fills frame, not cut off; tiles sharp; Cumberland House and trees at right edge only",
+  "notes": "Requested d155/t60 first; took d300/t58 (Earth settled at d125 after load; final URL recorded). Looking SE from NW. Left long face = W? NO: left wall (facing camera lower-left) is the N face with ~11+ narrow bays of tall paired vertical windows with brick/buff piers between, ~6-7 storeys; right wall (facing lower-right) is the W face, same vertical-window rhythm plus a ground-level recess/entrance at the corner. Top storey has a distinct upper stepped block with arched-window pavilion (solar roof). Taken before the 'tilt 82-86' instruction."
+ },
+ {
+  "file": "pane_from-NE_h225_t80.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,120.2a,140d,35y,225h,80t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 120.2,
+  "dist": 140.0,
+  "heading": 225.0,
+  "tilt": 80.0,
+  "imagery_date": null,
+  "usable": false,
+  "facades_visible": [
+   "N"
+  ],
+  "occlusion": "camera at roof level of neighbours: first try (d90,t84) was pushed up by Earth over the roof; second (d140,t80) is a glancing view across Galbraith's roof; cannot tell which walls belong to Galbraith vs Sanford Fleming/Engineering Annex; foreground right corner is another roof",
+  "notes": "Not trustworthy for facade work. Shows soft tall vertical window strips on a wall at right and a low 4-storey wall with arched/paired windows lower left; plus upper pavilion with ribbon windows on roof. 'Roof' info not needed."
+ }
+]

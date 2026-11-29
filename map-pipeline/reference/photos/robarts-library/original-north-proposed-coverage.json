@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · northwest carrels",
+      "a": [
+        618.1202,
+        713.6699
+      ],
+      "b": [
+        622.8506,
+        716.5247
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Only the visible upper folded panel and floor bands at Y=42.80–57.80 m in the right-hand crop (43–79% along the chord). The west continuation leaves the frame and the projecting fin masks the other end."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · between the two concrete fins",
+      "a": [
+        631.5592,
+        721.7676
+      ],
+      "b": [
+        652.408,
+        733.074
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper ribbed panels and horizontal bands between both smooth fins at Y=42.90–57.90 m (6–90% along the chord). The model simplifies the rhythm. Bissell and the displaced carrel lights limit the bottom of the comparison."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · eastern carrels",
+      "a": [
+        660.9116,
+        737.2464
+      ],
+      "b": [
+        666.674,
+        741.186
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper panel and band run at Y=42.90–57.90 m (28–70% along the chord). Excludes the fin edge and the area of oblique streaks in the render. Lower window positions remain unresolved."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · east prow, northeast cheek",
+      "a": [
+        677.9576,
+        750.6436
+      ],
+      "b": [
+        682.3828,
+        752.8858
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper northeast cheek of the east prow at Y=42.00–56.70 m (12–86% along the chord). The photo and render both show this face inside the left silhouette. Glass colour and band contrast differ. Hood, opposite cheek and roof excluded."
+    }
+  ]
+}

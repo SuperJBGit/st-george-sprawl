@@ -1,0 +1,56 @@
+{
+  "bounds": [
+    623,
+    -0.03,
+    1114,
+    642,
+    2.1,
+    1173
+  ],
+  "minArea": 0.02,
+  "walk": {
+    "label": "McLennan courtyard · walking the bend",
+    "cam": [
+      640.55,
+      1.65,
+      1162.1
+    ],
+    "look": [
+      632.8,
+      0.7,
+      1143
+    ],
+    "fov": 84,
+    "imageSize": [
+      1200,
+      800
+    ]
+  },
+  "batches": [
+    {
+      "name": "Hedge foliage mass",
+      "instances": 165,
+      "triangles": 13200,
+      "castsShadow": true
+    },
+    {
+      "name": "Hedge and perennial leaf sprays",
+      "instances": 464,
+      "triangles": 3712,
+      "castsShadow": false
+    },
+    {
+      "name": "Grass and perennial tufts",
+      "instances": 569,
+      "triangles": 25605,
+      "castsShadow": false
+    },
+    {
+      "name": "Summer flower heads",
+      "instances": 708,
+      "triangles": 14160,
+      "castsShadow": false
+    }
+  ],
+  "hits": []
+}

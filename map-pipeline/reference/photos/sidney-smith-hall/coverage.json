@@ -1,0 +1,116 @@
+{
+  "facades": [
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · recessed entrance and balcony",
+      "a": [
+        655.49,
+        970.2
+      ],
+      "b": [
+        655.44,
+        961.16
+      ],
+      "view": 0,
+      "note": "24 Nov 2026, revised ordinary view 0. Both pairs of doors, balcony, visible soffits, canopy and stair approach compared with Mutovkin. The two rail feet now fall near reference columns 416 and 1149. The canopy still ends short on the right; present-day hardware and lettering remain unconfirmed."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · low classroom wing",
+      "a": [
+        662.98,
+        1018.79
+      ],
+      "b": [
+        662.876,
+        999.35
+      ],
+      "view": 1,
+      "note": "24 Nov 2026, revised ordinary view 1. Southern two classroom modules, pale panels and narrow lights over the four-leaf service bank. Moffatt and Nat corroborate the glazing setback. Trees obscure individual lower panes and the retained City shell protrudes at the south return."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · low classroom wing",
+      "a": [
+        662.772,
+        979.91
+      ],
+      "b": [
+        662.72,
+        970.19
+      ],
+      "view": 0,
+      "note": "24 Nov 2026. Entrance-side upper classroom module and soffit seen in Mutovkin's close photograph and ordinary replay. The wall artwork and the planted foreground are outside the detail claim."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · office wing facing the entrance",
+      "a": [
+        655.44,
+        961.16
+      ],
+      "b": [
+        682.6,
+        961.8
+      ],
+      "view": 1,
+      "note": "24 Nov 2026. Five upper window ribbons and projecting fins checked at the southeast angle. The entrance-side lower bays have partial support from view 0; their interior and screened portions have no coverage."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · office wing east end",
+      "a": [
+        682.6,
+        961.8
+      ],
+      "b": [
+        682.6,
+        949.2
+      ],
+      "view": 1,
+      "note": "24 Nov 2026. Southern 12.60 m of the short end; ribbon levels and fine separators in the diagonal. Ground-level opening divisions and the northernmost bays remain uncertain."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · upper office bays above classroom wing",
+      "a": [
+        620.12,
+        961.43
+      ],
+      "b": [
+        655.44,
+        961.16
+      ],
+      "view": 1,
+      "note": "24 Nov 2026. Revised ordinary view 1 shows the change from three opaque upper modules to ribbon glazing. Nat and view 2 corroborate the exposed ends; a foreground trunk hides the middle in view 2. Credit is confined to the two upper rows and major divisions. Joint spacing and the lower wall are unverified."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · set-back mechanical screen",
+      "a": [
+        608.36,
+        959.76
+      ],
+      "b": [
+        649.7,
+        959.53
+      ],
+      "view": 1,
+      "note": "24 Nov 2026. Moffatt and revised ordinary view 1 show the south-facing mechanical screen above the office eave; SimonP and ordinary view 3 confirm its opposite perspective. Credit covers the visible screen and 32.44 m roof edge. The depth behind the screen and neighbouring City roof volumes remain unresolved."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Huron terrace · west classroom wing",
+      "a": [
+        597.67,
+        974.09
+      ],
+      "b": [
+        598.09,
+        1019.73
+      ],
+      "view": 3,
+      "note": "24 Nov 2026. SimonP and revised ordinary view 3 show five upper classroom panels, narrow lights, the projecting soffit and the south ground-floor louvre. The guard ends early in the render. Coverage excludes the terrace return, basement stair, western lobby and lower details screened by the guard or hedge."
+    }
+  ]
+}

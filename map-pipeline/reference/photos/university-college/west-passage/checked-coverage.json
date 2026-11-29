@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 7,
+      "a": [
+        829.963,
+        1001.35
+      ],
+      "b": [
+        829.98162,
+        1009.73
+      ],
+      "note": "Y 1.90–12.48 m. Figure 7 and round 2 view 7 confirm the northern single stack and the three lower arches nearer the passage. Planting covers the lower stonework in the source."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 6,
+      "a": [
+        829.98162,
+        1009.73
+      ],
+      "b": [
+        829.993,
+        1014.85
+      ],
+      "note": "Y 0.048–15.72 m. Figure 6 and round 2 view 6 show the threshold and moulded arch. Figure 7 and view 7 show both upper lights and the local gable peak. Coverage comprises the exterior stone opening and visible reveal."
+    },
+    {
+      "building": "University College",
+      "label": "West wing · quadrangle passage and flanking bays",
+      "view": 7,
+      "a": [
+        829.993,
+        1014.85
+      ],
+      "b": [
+        829.9996,
+        1017.82
+      ],
+      "note": "Y 1.81–12.48 m. Figure 7 and round 2 view 7 confirm the three sash openings and stone courses immediately south of the passage. The adjoining return, ground and equipment are excluded."
+    }
+  ]
+}

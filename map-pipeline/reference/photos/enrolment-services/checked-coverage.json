@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Enrolment Services",
+      "label": "St. George · north end and central entrance",
+      "a": [
+        677.25,
+        336.53
+      ],
+      "b": [
+        678.7,
+        347.59
+      ],
+      "view": 0,
+      "note": "Krawczyk winter elevation: floor divisions, upper bay rhythm and entrance placement. The roof and threshold depth remain approximate."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "St. George · south bay and glazed corner tower",
+      "a": [
+        678.7,
+        347.59
+      ],
+      "b": [
+        677.48,
+        355.21
+      ],
+      "view": 1,
+      "note": "SimonP winter 2010: turning glazed facets, spandrel levels and cap form only. Cap fit and the roof junction need revision."
+    }
+  ]
+}

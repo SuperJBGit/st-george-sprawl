@@ -1,0 +1,61 @@
+{
+  "facades": [
+    {
+      "building": "Physical Geography Building",
+      "label": "St. George Street · entrance front",
+      "view": 0,
+      "a": [
+        720.49,
+        1246.39
+      ],
+      "b": [
+        720.46,
+        1261.9
+      ],
+      "note": "Y 1.44–15.69 m. Round 2 view 0 confirms the three-bay front, central pediment and door, end quoins, cornice and open-panel parapet. Entuitive supplies an independent close view of the doorway. Trees and the viewing angle limit checks of the lowest side-window details and stair ends."
+    },
+    {
+      "building": "Physical Geography Building",
+      "label": "Galbraith Road · south elevation",
+      "view": 1,
+      "a": [
+        721.75,
+        1263.6
+      ],
+      "b": [
+        747.23,
+        1263.71
+      ],
+      "note": "Y 6.36–15.69 m. Round 2 view 1 confirms the six-bay rhythm, upper masonry and continuous projecting cornice at the southeast corner. The 2007 photo has dense ivy on the lower wall, so the plinth and lower windows carry no checked credit."
+    },
+    {
+      "building": "Physical Geography Building",
+      "label": "East elevation · documented upper masonry",
+      "view": 1,
+      "a": [
+        747.41,
+        1262.06
+      ],
+      "b": [
+        747.92,
+        1245.72
+      ],
+      "note": "Y 2.29–15.69 m. Round 2 view 1 confirms the three rows of five openings and the parapet over the City edge. The low roof hides the basement. The small City offsets beyond the registered edge are excluded."
+    },
+    {
+      "building": "Physical Geography Building",
+      "label": "Myhal passage · north elevation",
+      "view": 2,
+      "a": [
+        721.69,
+        1244.39
+      ],
+      "b": [
+        744.4,
+        1244.486
+      ],
+      "note": "Y 1.46–13.92 m. Round 2 view 2 confirms the receding window stacks, plinth and cornice. The modern service enclosure hides the approach to the east corner, and the parapet is clipped by the photograph."
+    }
+  ]
+}
+

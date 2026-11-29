@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Medical Sciences Building",
+      "label": "Circle entrance, public door bank and soffit",
+      "a": [
+        984.64,
+        1230.9522
+      ],
+      "b": [
+        962.12,
+        1231.1142
+      ],
+      "view": 8,
+      "note": "2025 City Figure 8 and Bahga 2018 show framed double doors, returns, lights and soffit. Model now includes these components. Door depth, terrace edges and shadow are approximate; compare a side view along the approach."
+    }
+  ]
+}

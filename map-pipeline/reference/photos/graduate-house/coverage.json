@@ -1,0 +1,242 @@
+{
+  "facades": [
+    {
+      "building": "Graduate House",
+      "label": "Spadina north precast bank",
+      "a": [
+        405.76,
+        766.26
+      ],
+      "b": [
+        405.77,
+        773.98
+      ],
+      "view": 3,
+      "note": "Y 4.14 to 20.38 m. The transparent vertical seam at the yellow end bounds the northern extent. Retail grade is partly behind street trees."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Spadina middle precast bank",
+      "a": [
+        406.82,
+        773.98
+      ],
+      "b": [
+        406.84,
+        800.46
+      ],
+      "view": 3,
+      "note": "Y 3.09 to 14.76 m. Shelf projections and recessed window bands extend to the north jamb of the cut. The cornice screens the upper wall to the south."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Spadina caf\u00e9 bank and glazed entry",
+      "a": [
+        406.84,
+        807.8
+      ],
+      "b": [
+        406.85,
+        825.85
+      ],
+      "view": 10,
+      "note": "Y 3.09 to 15.52 m along the bank. Glazing and the slatted caf\u00e9 rail below are visible toward the southern half. Door station Z 816.13\u2013817.36 is estimated. Furniture crosses its sill."
+    },
+    {
+      "building": "Graduate House",
+      "label": "South-facing yellow wall of the Spadina opening",
+      "a": [
+        406.84,
+        800.46
+      ],
+      "b": [
+        415.94,
+        800.47
+      ],
+      "view": 10,
+      "note": "Y 2.0 to 14.5 m. The bright wall turns from the precast bank into the cut and meets the enclosed bridge. The source crops its foot behind terrace furniture."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Signed Spadina glass and steel end",
+      "a": [
+        404.3,
+        777.92
+      ],
+      "b": [
+        404.3,
+        841.32
+      ],
+      "view": 0,
+      "note": "Y 14.8 to 20.63 m. Tilted thermal glass extends to Z 836.95, followed by the open frame and suspended O. The upper beam and glazing end are independently visible from east and west."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Harbord west precast ground and room bank",
+      "a": [
+        406.85,
+        825.85
+      ],
+      "b": [
+        421.3,
+        827.38
+      ],
+      "view": 7,
+      "note": "Y 3.09 to 15.52 m below the cantilever. Lower glazed corner and short soffit are visible behind poles and pedestrians. The wall above rises behind the sign."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Harbord corrugated screen, deep slot and landing",
+      "a": [
+        421.57,
+        830.13
+      ],
+      "b": [
+        436.19,
+        830.15
+      ],
+      "view": 1,
+      "note": "Y 2.84 to 27.91 m at the independent sheet. The long opening at X 430.28\u2013434.14 admits a view through to crossbeams. Four ground steps appear in v8. The tree and parked car hide portions of the threshold."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Harbord east screen above lower precast wing",
+      "a": [
+        436.19,
+        830.15
+      ],
+      "b": [
+        448.31,
+        830.17
+      ],
+      "view": 1,
+      "note": "Y 10.84 to 27.88 m. Narrow openings and the change of sill height are visible. The street pole crosses the middle. The east return is on a different plane."
+    },
+    {
+      "building": "Graduate House",
+      "label": "East lane upper screen south portion",
+      "a": [
+        448.31,
+        830.07
+      ],
+      "b": [
+        448.3,
+        808.02
+      ],
+      "view": 2,
+      "note": "Y 19.3 to 27.9 m. Narrow unequal lights and top of larger glazed field show between branches. The lower service bays are unverified. The window depths and spacing across the large field are provisional."
+    },
+    {
+      "building": "Graduate House",
+      "label": "East lane upper screen beyond first tree gap",
+      "a": [
+        448.3,
+        808.02
+      ],
+      "b": [
+        448.29,
+        799.07
+      ],
+      "view": 9,
+      "note": "Y 21.4 to 27.9 m. The last upper slit groups and roof edge show in the opening-era dusk frame. Branches cross the far end. Proposed as partial upper coverage only."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Glen Morris connector window beside west yellow return",
+      "a": [
+        410.63,
+        763.32
+      ],
+      "b": [
+        413.23,
+        763.23
+      ],
+      "view": 3,
+      "note": "Y 4.57 to 10.35 m. One stacked glazed field in the narrow gap beside the yellow wall. Its full sill and adjacent bays are behind trees. The overhanging metal fascia has separate evidence."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Glen Morris sloping outer canopy",
+      "a": [
+        405.84,
+        763.49
+      ],
+      "b": [
+        422.04,
+        762.93
+      ],
+      "view": 3,
+      "note": "Visible fascia and top plane at approximately Y 10.35 to 13.93 m. The canopy projects past the near City corner. Its far end and roof depth are estimated."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Tall slab north termination above low connector",
+      "a": [
+        434.69,
+        766.96
+      ],
+      "b": [
+        448.27,
+        766.97
+      ],
+      "view": 3,
+      "note": "Y 16.1 to 27.86 m. Blank end plane and top register beside the west-facing upper bays. Lower than this the low connector and tree screen intervene."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Court north connector",
+      "a": [
+        416.03,
+        778.93
+      ],
+      "b": [
+        434.7,
+        778.4
+      ],
+      "view": 4,
+      "note": "Y 1.39 to 10.32 m. Three stacks and the roof edge are visible around the planted bed. Y -2.38 to 1.39 is partial between the planters. White frames continue to the joint with the taller east bar."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Court east window wall near the connector",
+      "a": [
+        434.7,
+        778.4
+      ],
+      "b": [
+        434.71,
+        800.16
+      ],
+      "view": 5,
+      "note": "Y -1.16 to 10.32 m in visible central bays. Dark strip lights below paired upper openings. The uppermost east wall is outside the court crop."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Court west glass and opaque base",
+      "a": [
+        415.93,
+        778.65
+      ],
+      "b": [
+        415.95,
+        800.47
+      ],
+      "view": 4,
+      "note": "Y 1.39 to 13.46 m. The glazed strip and base are exposed to the connector, with interrupted lower windows. At the photographed near end the first upper white room frames are visible above the strip."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Glass bridge and lookout at western cut",
+      "a": [
+        415.95,
+        800.47
+      ],
+      "b": [
+        416.26,
+        808.5
+      ],
+      "view": 4,
+      "note": "Y 4.52 to 13.62 m on the enclosed glazed bridge. The grade-level overlook, guard and sunken wall below register separately. The accessible route from this overlook to the court floor is unverified."
+    }
+  ]
+}

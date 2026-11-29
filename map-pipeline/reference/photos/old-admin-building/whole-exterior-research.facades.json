@@ -1,0 +1,127 @@
+{
+  "building": "Old Admin Building",
+  "walls": [
+    {
+      "id": "north-colonnade",
+      "wall": "Historic ceremonial façade, (984.23,1499.18) to (1005.29,1498.99)",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/RXE0MaXEb2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardAdmin2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/TorontoBoardAdmin3.jpg",
+        "https://live.staticflickr.com/1887/43727592904_32e1862c66_b.jpg",
+        "https://digital.library.yorku.ca/sites/default/files/2023-11/1079582-Thumbnail%20Image.jpg",
+        "https://central.bac-lac.gc.ca/.item/?app=fonandcol&id=a069872-v8&op=img"
+      ],
+      "detail": "Four Ionic shafts, 3-by-2 recessed sash, cornice, raised ceremonial portal, ironwork and upper roof forms from roughly Y 0–26 m. The 1916 and move photographs establish identity and north orientation; use post-move photographs for facade grade. The current doorway has a raised sill and guard. West arrival is separate."
+    },
+    {
+      "id": "east-near-return",
+      "wall": "East historic wall, (1005.29,1498.99) to about (1005.47,1510.78)",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/RXE0MaXEb2.jpg"
+      ],
+      "detail": "The east return is at left in the ACO oblique, including several plain sash stacks, rough base, pale horizontal courses, cornice and green dormers, Y about 2–24 m. Vegetation and a modern adjoining enclosure mask the low and far panels."
+    },
+    {
+      "id": "east-far-offset",
+      "wall": "East projection and southern return near X 1004–1007.77, Z 1510.76–1526.58",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "The City offset is mapped. Camera fit has not tied the far east brick or adjacent modern volume to this wall.",
+      "searches": [
+        "ACO full northeast reverse",
+        "Orde contractor gallery",
+        "149 College development and school plans",
+        "Old Administration / 263 McCaul winter and late-autumn search",
+        "World/City and current campus lane photo"
+      ],
+      "fieldShot": "Seek an owner-authorized east-side courtyard frame aimed west near 43.658690, -79.392284. Stay outside construction or school property. An owner-provided elevation is the best route if the east yard is closed."
+    },
+    {
+      "id": "south-orde-wall",
+      "wall": "South wall, (984.52,1526.26) to (1004.09,1526.58)",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "No current photo gives a registered south wall. Orde views show the school or are screened by it. Retain City shell.",
+      "searches": [
+        "Orde restoration and TDSB plan",
+        "Post-relocation and winter search",
+        "AEC/ACO photos",
+        "Adjacent 149 College plans"
+      ],
+      "fieldShot": "Request an owner-provided view facing north to northwest from south of the building, near 43.658606, -79.392548 if authorized. No public access through school land is established."
+    },
+    {
+      "id": "west-access-approach",
+      "wall": "Upper arrival and west side path near (983.8,1504.5)",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://transportation.utoronto.ca/wp-content/uploads/parking-lot-155-college-st.png"
+      ],
+      "detail": "The McCaul lane photograph shows the signed 263 approach and raised route above lane grade. The foreground brick and windows belong to adjacent 263/Exams fabric. Exact west door, wall apertures and canopy remain unresolved."
+    },
+    {
+      "id": "west-body-exams-junction",
+      "wall": "West plane (984.23,1499.18)–(984.52,1526.26), beyond the photographed approach",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "The neighbour and the approach angle screen the exposed sections of the west body and their joint. Bridge, doorway and Central Exams facade cannot share opening positions without a reverse.",
+      "searches": [
+        "University 155 College parking frame",
+        "ACO public walking directions",
+        "2014 TDSB adjacency plan",
+        "Old Admin / 263 McCaul west angle and leaf-off",
+        "World/City footprint and road/path alignment"
+      ],
+      "fieldShot": "From the publicly open upper path around 43.658888, -79.392776, aim east-southeast toward the actual arrival and the original wall behind it. If closed, use the public McCaul sidewalk near 43.658760, -79.393113 and request a campus-supplied close view."
+    },
+    {
+      "id": "north-connector-lane",
+      "wall": "Rear approaches and north connector to Education Centre, world 737 near X 981",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://transportation.utoronto.ca/wp-content/uploads/parking-lot-155-college-st.png",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/12/Copy-of-59025-52.jpg"
+      ],
+      "detail": "Exterior bridge glazing and historical triangular rhythm are visible on the lane. The photos compress two crossings. Use the attributed link to set shape only after matching the axis; Health Sciences at image left and Central Exams toward the right of the westward station are separate."
+    },
+    {
+      "id": "roof-attic",
+      "wall": "Teal roof and dormers above historic block at north and east",
+      "directions": [
+        "N",
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/RXE0MaXEb2.jpg",
+        "https://live.staticflickr.com/1887/43727592904_32e1862c66_b.jpg",
+        "https://digital.library.yorku.ca/sites/default/files/2023-11/1079582-Thumbnail%20Image.jpg"
+      ],
+      "detail": "Register the dormer silhouette, cornice and visible attic treatment. Rooftop plan and rear dormers are not established."
+    }
+  ]
+}

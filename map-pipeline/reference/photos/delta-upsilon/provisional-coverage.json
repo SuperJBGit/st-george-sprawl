@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Delta Upsilon",
+      "label": "St. George \u00b7 twin limestone bows and central porch",
+      "a": [
+        677.24,
+        242.05
+      ],
+      "b": [
+        677.25,
+        244.31
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Central approach axis. Winter source supports the detached stair and two solid side cheeks. Verify width, grade, outer risers and intervening landing in a snow-free side view."
+    },
+    {
+      "building": "Delta Upsilon",
+      "label": "South \u00b7 first limestone return",
+      "a": [
+        677.24,
+        250.02
+      ],
+      "b": [
+        676.55,
+        250.02
+      ],
+      "view": 2,
+      "note": "2026-11-26 \u00b7 McCreath identifies a pale bow beyond the dark turret at 180. The short limestone turn and base need a closer gap view."
+    },
+    {
+      "building": "Delta Upsilon",
+      "label": "North \u00b7 first limestone return",
+      "a": [
+        677.18,
+        236.32
+      ],
+      "b": [
+        676.57,
+        236.29
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Chapter photograph shows the outer light and eave. A clear lane-mouth view must fix where the stone and downpipe turn."
+    }
+  ]
+}

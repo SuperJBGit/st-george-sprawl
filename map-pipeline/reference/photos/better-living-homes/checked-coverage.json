@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Better Living Homes",
+      "label": "East curtain wall and buff piers",
+      "a": [
+        672.81,
+        35.2
+      ],
+      "b": [
+        672.81,
+        45.9
+      ],
+      "view": 1,
+      "note": "Central upper curtain-wall field only, Y10\u201333.7. The flanking brick piers, slab corners and lower junction are outside this checked interval."
+    }
+  ]
+}

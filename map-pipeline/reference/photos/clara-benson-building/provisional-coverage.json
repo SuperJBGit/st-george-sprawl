@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Clara Benson Building",
+      "label": "Huron curtain, separate lights and fascia",
+      "a": [
+        546.35,
+        871.35
+      ],
+      "b": [
+        546.59,
+        929.7
+      ],
+      "note": "Straight head and coping visible in sections. Narrow paired apertures at Y 7.94\u201310.04 are estimates through reflections. No lower window sequence credited behind trees.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Classic Avenue gym and service fragment",
+      "a": [
+        501.07,
+        934.371
+      ],
+      "b": [
+        531.11,
+        934.132
+      ],
+      "note": "Five upper pale-framed banks, Y 7.86\u201311.42. Continuous brick field below in gaps between trunks. Bay divisions and east limit are provisional in plan.",
+      "view": 2
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Classic Avenue gym and service fragment",
+      "a": [
+        532.84,
+        934.119
+      ],
+      "b": [
+        534.05,
+        934.11
+      ],
+      "note": "Cropped grille, small hood and western strip of service leaf between Y 0.05 and 4.04. Full service opening width unknown.",
+      "view": 2
+    }
+  ]
+}

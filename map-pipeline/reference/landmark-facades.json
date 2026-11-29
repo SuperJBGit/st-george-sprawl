@@ -1,0 +1,286 @@
+{
+  "_note": "Photos were loaded from upload.wikimedia.org (image URL) with licence/author from the Commons API; source_page is the Commons File: page derived from the file name. Colours are eyeballed from the photos (hex = approximate). All 20 buildings have at least one viewed photo.",
+  "Convocation Hall": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Uoft_conhall.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Uoft_conhall.jpg", "licence": "CC BY-SA 3.0", "author": "Jphillips23", "view": "Distant view across King's College Circle lawn, entrance side with colonnade and dome"},
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Convocation_Hall_%28University_of_Toronto%29.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Convocation_Hall_(University_of_Toronto).jpg", "licence": "CC BY-SA 4.0", "author": "Carrie Groskopf", "view": "Looking up at the colonnade capitals and soffit"}
+    ],
+    "facade": {
+      "materials": ["dark brown-grey brick drum wall", "buff/grey sandstone-limestone base, entablature and cornices", "stone Ionic-style columns (capitals with volutes)", "green patinated copper dome"],
+      "colours": {"brick": "#6b5a4e", "stone_trim": "#b9ae98", "base_stone": "#a89f8a", "columns": "#a8a299", "dome_copper": "#6f9a84", "doors": "#8a5a30"},
+      "storeys": "1 tall hall volume (reads as ~2.5 storeys: stone plinth, tall brick drum with a frieze band of small square panels with round roundels, then dome)",
+      "windows": "Few and small: tall narrow rectangular windows (~1:2.5) in the brick between columns, 1 per bay, stone surrounds; a row of small square panels with round oculi in the attic frieze above the colonnade",
+      "features": "Circular (rotunda) plan. Front has a semicircular colonnade of ~6-8 free-standing tall columns (about 2 storeys high) carrying a projecting stone entablature/cornice; heavy modillion/stone brackets at the portico ends; wooden double doors (#8a5a30) behind the columns at ground level. Shallow stepped plinth. Cornice band above colonnade then recessed drum with panel frieze, then a second cornice at dome base.",
+      "roof": "Shallow low-pitch dome clad in standing-seam copper, verdigris green, small lantern/oculus cap at the top, with a raised ring at the base"
+    },
+    "uncertain": "Number of columns and exact frieze panel count; the building is on a rotunda with a square-ish wings attached behind (not clearly seen)."
+  },
+  "University College": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Toronto_University_College_1.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Toronto_University_College_1.jpg", "licence": "CC BY-SA 4.0", "author": "GoginkLobabi", "view": "South facade seen across the front campus lawn (Front Campus), central tower with entrance"}
+    ],
+    "facade": {
+      "materials": ["rough-faced grey-brown rubble stone (Credit Valley sandstone and rubble, mottled)", "lighter buff sandstone trim around arches, string courses and quoins"],
+      "colours": {"wall_stone": "#7d776c", "trim": "#a99f86", "slate_roof": "#7e8c88 with darker bands (#5e6c6a)", "tower_cap": "#4d5456"},
+      "storeys": "3 storeys plus attic/roof level; ~4 m floor-to-floor; central tower ~5 storeys",
+      "windows": "Round-arched Romanesque windows, ~1:2 (w:h), 1-3 per bay, stone arch heads with colonnettes; ground floor uses wider paired and triple arcaded windows; upper floor paired arches; small arched windows in tower; white/dark frames",
+      "features": "Asymmetrical Romanesque Revival. Central square battlemented tower (~3 storeys above the roofline) with triple arched belfry windows and a slim conical stone spire on a corner turret; projecting arched entrance porch (gabled, carved) at tower base. Horizontal string course between floors. Smaller turrets/pyramid spires with crosses (finials), tall chimneys, dormers, gabled end wings. Light stone voussoirs contrast with dark rubble.",
+      "roof": "Steep multi-pitch slate roofs with banded grey/dark-grey slate patterns, mansard-like corner pavilions, iron cresting and finials; conical turret spires"
+    },
+    "uncertain": "Exact number of bays across front (~11-13); stone is described from a distant photo so hex are approximate."
+  },
+  "Hart House (incl. Soldiers' Tower)": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/University_of_Toronto%2C_Hart_House_Tower_%283804912639%29.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Toronto,_Hart_House_Tower_(3804912639).jpg", "licence": "CC BY 2.0", "author": "Robert Taylor (Stirling, ON, Canada)", "view": "Soldiers' Tower from the south-west/west showing the arched passage and Gothic stonework (1974 slide)"},
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/The_Soldiers%E2%80%99_Tower_and_Hart_House%2C_UofT_%282001%29_%2850945688457%29.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:The_Soldiers%E2%80%99_Tower_and_Hart_House,_UofT_(2001)_(50945688457).jpg", "licence": "CC BY 2.0", "author": "Sergei Mutovkin (Irvine, California, USA)", "view": "Hart House ivy-covered east wing and Soldiers' Tower from the lawn (Back Campus side, from the south-east/east)"}
+    ],
+    "facade": {
+      "materials": ["dark grey-brown irregular coursed rubble/ashlar stone", "buff-pinkish limestone dressings (buttresses, window surrounds, tower crown)", "ivy cover on large parts of Hart House walls"],
+      "colours": {"wall": "#665e58", "dressing_limestone": "#b9a998", "slate_roof": "#8a9a90", "ivy": "#4f7d3a", "copper_cupola": "#68a595"},
+      "storeys": "Hart House: ~3 storeys plus roof dormers, ~4-4.5 m floor-to-floor. Soldiers' Tower: ~50 m, square, about 6 stages tall with arched passageway at base (street-level archway).",
+      "windows": "Hart House: Gothic mullioned stone-framed rectangular windows with leaded-glass lights, 2-4 lights per window, limestone surrounds, grouped in tall bays; some pointed-arched windows on lower levels. Tower: tall pointed-arch window with tracery above the arch, a gilt clock face on the upper stage, narrow slit windows.",
+      "features": "Collegiate Gothic. Soldiers' Tower: square tower, buttresses with set-backs, pointed-arch passage through its base, big pointed window, round clock (gold Roman numerals), openwork crenellated parapet with four slender pinnacles/spires at the corners; limestone trim contrasts with dark stone. Hart House: long courtyard-plan building, crenellated gable and stepped gables, chimneys, arched entrance.",
+      "roof": "Hart House: grey-green slate pitched roofs with dormers and tall chimneys; Soldiers' Tower: flat with crenellated parapet and pinnacles (stone)"
+    },
+    "uncertain": "Front (Hart House Circle) elevation was not viewed in a loaded photo (the Ken Lund Commons photos exceeded the fetch size limit); the Hart House facade details are from the east wing in the 2001 photo and general knowledge. Tower height ~43 m vs 50 m uncertain."
+  },
+  "Robarts Library": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/7/76/John_P._Robarts_Research_Library.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:John_P._Robarts_Research_Library.jpg", "licence": "CC BY-SA 4.0", "author": "Maksim Sokolov (maxergon.com)", "view": "Looking up the central tower at the St. George Street (east) entrance, B&W"},
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Exterior%2C_Thomas_Fisher_Rare_Book_Library.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Exterior,_Thomas_Fisher_Rare_Book_Library.jpg", "licence": "CC BY 2.0", "author": "Thomas Fisher Rare Book Library (via Flickr)", "view": "Vine-covered concrete podium and stair tower at the corner of Robarts/Fisher on St George St, with the high cantilever blocks above"}
+    ],
+    "facade": {
+      "materials": ["poured/cast concrete, horizontal board-formed stripes (light grey-beige)", "textured vertical-ribbed aggregate panels (darker) in spandrel/stack zones", "dark bronze/black aluminium window frames and tinted glass"],
+      "colours": {"concrete": "#b9b4a7", "concrete_dark_panels": "#8c8a80", "glass": "#3a4a52", "window_frames": "#232323", "vines": "#8c8574"},
+      "storeys": "Podium ~4-5 storeys; the central tower rises to 14 storeys (~ 45 m tall, stepped), flanked by two lower towers (~14 storeys / stacks). Floor-to-floor about 3 m in stacks, taller in podium.",
+      "windows": "Very few, narrow vertical slit windows (~1:8) in stack towers set between ribbed panels, 2-3 per bay; larger glazed 2x3 panels at entrances (bronze mullion grid); blind concrete elsewhere",
+      "features": "Brutalist 'peacock' plan; massive angular, stepped, chevron-shaped towers that taper upward; diagonal chamfers; heavy cantilevered concrete boxes (cantilevered reading floors) over the podium; deep triangular entrance canopy with ribbed underside at the centre; stair/service tower with open window at top; horizontal board-form grooves every ~0.3 m. Podium lower walls often covered in dormant vines/ivy.",
+      "roof": "Flat roofs, stepped tower crowns, mechanical penthouse and rooftop equipment; no visible pitched roofs"
+    },
+    "uncertain": "Fisher Library is housed inside the Robarts podium (west side); the Fisher 'exterior' photo shows the same Robarts concrete mass. Exact tower storey counts (14-ish) uncertain."
+  },
+  "Thomas Fisher Rare Book Library": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Exterior%2C_Thomas_Fisher_Rare_Book_Library.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Exterior,_Thomas_Fisher_Rare_Book_Library.jpg", "licence": "CC BY 2.0", "author": "Thomas Fisher Rare Book Library (via Flickr)", "view": "Street (St George St / Hart House Circle side) corner of the Robarts complex that contains Fisher: vine-covered concrete podium base, stair tower, cantilevered blocks"}
+    ],
+    "facade": {
+      "materials": ["board-formed concrete (light grey-beige)", "dark ribbed panels at upper levels", "vine/ivy covered lower walls"],
+      "colours": {"concrete": "#b4af9f", "vines_stems": "#8b8576", "glass": "#2f3a40"},
+      "storeys": "Podium ~3 storeys, with cantilevered blocks at 4-5 and a stack tower above (Fisher itself is inside the Robarts podium)",
+      "windows": "Narrow vertical slits (~1:8) in the tower-top blocks; a long ribbon glass strip at entrance level on the east; entrance bays 3x2 glazing with bronze frames",
+      "features": "Not a standalone building: Fisher is the north-west/west portion of Robarts. Massive blank vine-covered concrete wall panels with horizontal reveals every ~0.3 m; slim chamfered tower; overhanging boxes on top.",
+      "roof": "Flat"
+    },
+    "uncertain": "A separate Fisher building footprint likely overlaps Robarts footprint in the city data; treat its facade as Robarts-concrete."
+  },
+  "Sidney Smith Hall": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sidney_Smith_Hall%2C_University_of_Toronto%2C_John_B._Parkin_Associates.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Sidney_Smith_Hall,_University_of_Toronto,_John_B._Parkin_Associates.jpg", "licence": "CC BY-SA 2.0", "author": "Robert B. Moffatt", "view": "South-east corner at St George St and Willcocks St, with plaza steps in front"}
+    ],
+    "facade": {
+      "materials": ["light buff/cream limestone cladding on pier grid", "grey-buff Indiana limestone panels", "glass and dark grey aluminium mullion ribbon windows", "darker brown brick on the upper penthouse/auditorium block behind"],
+      "colours": {"limestone_piers": "#cfc3ab", "spandrels": "#8b8678", "glass": "#7a8f9c", "frames": "#4a4a4a", "upper_block_brick": "#6a5d52", "mullions": "#9aa0a0"},
+      "storeys": "~7 storeys at the tall wing (east), lower 2-3 storey podium/auditorium wing to the west; ~3.8 m floor-to-floor",
+      "windows": "Wide ribbon (horizontal) windows between stone piers: 2 sub-panes per bay, each bay ~2.5 m wide by ~1.5 m tall (about 5:3); spandrel strip of light panel beneath each window; piers continue unbroken top to bottom",
+      "features": "Mid-century modernist (1960s). Rectilinear stone piers every ~2.7 m running full height, projecting slightly; recessed glazed ground floor behind piers and a wide open plaza with broad concrete steps; blank cream-stone panel walls at the lower wing; flat parapet; a taller darker brick mechanical block set back at the top.",
+      "roof": "Flat roof with thin metal parapet cap; mechanical block"
+    },
+    "uncertain": "Number of piers across long front (~12-14); frame colour may be silver/aluminium rather than dark grey."
+  },
+  "Bahen Centre for Information Technology": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bahen_Front_View.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Bahen_Front_View.jpg", "licence": "CC BY-SA 3.0", "author": "Sabrerider", "view": "Front (St George St / Galbraith Rd corner) looking up-right at the stepped tower and brick podium"}
+    ],
+    "facade": {
+      "materials": ["pale cream/buff thin-brick cladding (large flat walls)", "precast concrete-framed grid in light grey", "glass curtain/double-glazed panels with aluminium frames", "green-tinted louvres"],
+      "colours": {"brick": "#d9cfb8", "concrete_frame": "#bfb9ab", "glass": "#7f9a9c", "frames": "#c8cfd0", "louvre_green": "#7d9a84"},
+      "storeys": "Podium 3 storeys; main tower up to ~8-9 storeys (stepped), floor-to-floor ~4 m",
+      "windows": "Tower: regular grid of rectangular windows (approx 2:3 w:h), 4-5 windows per grid bay row, concrete frames dividing them; window units are 2-light with tiny dark blue accent panels and operable vents; podium: horizontal ribbon windows grouped three together; a tall green-louvred rectangle at ground facing the street",
+      "features": "Large blank brick wall planes at the podium; the tower is set back with a concrete grid; cantilevered corner with an elevator/stair stack that has a square cut-out window near the top; ground floor on stilts with dark space beneath (food truck seen at street).",
+      "roof": "Flat roof, parapet, mechanical penthouse; no sloped roofs"
+    },
+    "uncertain": "Upper-tower window frame colour, grid spacing in the unseen far side; building is much larger (≈ full block) than the portion in the photo."
+  },
+  "Myhal Centre for Engineering Innovation and Entrepreneurship": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Myhal_Centre_south_facade%2C_October_2023.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Myhal_Centre_south_facade,_October_2023.jpg", "licence": "CC BY 4.0", "author": "Jason Zhang", "view": "St George Street (west-facing street frontage) looking up the corner entrance with the big canopy"}
+    ],
+    "facade": {
+      "materials": ["buff/light-tan brick (thin)", "pale grey precast concrete vertical fins and horizontal bands", "floor-to-ceiling glass with dark bronze/black mullions at ground", "glazing between fins, clear low-iron glass"],
+      "colours": {"brick": "#e6d3a8", "concrete_fins": "#cfcbc0", "glass_dark": "#2b3436", "ground_frames": "#171717", "timber_doors": "#b57b34"},
+      "storeys": "Main street block 6-7 storeys on St George St, ~4 m floor-to-floor; tower portion higher at rear; ground floor tall (~5.5 m)",
+      "windows": "Tall vertical slot windows (≈1:6) set between deep precast fins every ~1.2 m; fins repeat across the street facade as a rhythm of thin verticals; ground floor is full height glazing (black frames); small square clerestory panes",
+      "features": "Prominent horizontal canopy projecting over the street entrance at ground level, 2-storey high glazed entrance wall with timber double doors; alternating bays of buff brick panels and glass-and-fin lamellae; stepped horizontal projecting slab edges; ground-floor reveal with dark bronze reflective glass.",
+      "roof": "Flat roof with parapet; mechanical enclosures; terraces at upper levels"
+    },
+    "uncertain": "Height of the whole massing (varied wings); fin spacing approximate; north/west faces not seen."
+  },
+  "Sandford Fleming Building": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sandford_Fleming_Building_2011_Toronto.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Sandford_Fleming_Building_2011_Toronto.jpg", "licence": "CC BY 2.0", "author": "alexander.s.farley", "view": "North/King's College Road side showing the semicircular colonnaded rotunda bay, in snow (January 2011)"}
+    ],
+    "facade": {
+      "materials": ["warm yellow-buff brick", "pale grey-pink limestone for the rotunda pilasters, cornice, window surrounds and lower plinth", "stone belt courses and cornice"],
+      "colours": {"brick": "#b09468", "stone": "#c9c0b3", "plinth": "#8e8a82", "doors": "#6f3d28", "roof_flat": "#7a7a74"},
+      "storeys": "3 storeys + raised basement (~4-5 m floor-to-floor); rotunda bay about 3.5 storeys",
+      "windows": "Tall rectangular double-hung windows with white-painted multi-pane (6/6 or 12-pane) frames, ~1:2 (w:h), single per bay on the rotunda with stone pilasters between; flat-headed with simple stone architrave and sill; smaller squares at the attic; paired windows on the main wings",
+      "features": "Early 20th C classical (1907). A big semicircular projecting bay with giant Corinthian/composite pilasters (~2 storeys) carrying a heavy entablature and a moulded cornice; door arch at the lower plinth (heavy rusticated stone base with square-topped timber doors); pronounced string courses; the roofline has a tall brick attic over the cornice.",
+      "roof": "Flat/low hipped with parapet behind stone cornice (not much visible); bay topped with a shallow copper/low roof"
+    },
+    "uncertain": "Only one view loaded; the bay shown is on the north side and the rest of the building (long wings) matches buff brick but exact window rhythm not verified."
+  },
+  "Galbraith Building": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Galbraith_Building.JPG", "source_page": "https://commons.wikimedia.org/wiki/File:Galbraith_Building.JPG", "licence": "CC BY-SA 3.0", "author": "SimonP", "view": "West/ St George Street entrance elevation looking up at the facade with the pier/spandrel grid and a red steel sculpture in front"}
+    ],
+    "facade": {
+      "materials": ["buff-tan mixed brick panels (#a38b63 with darker patches)", "pale cream limestone piers and cornice bands", "black granite (polished) spandrel panels below each window", "aluminium white-framed windows"],
+      "colours": {"brick": "#a8916a", "limestone_piers": "#dbd1bc", "spandrel_black": "#1f1f22", "window_frame": "#e8e8e8", "glass": "#5f7f9c"},
+      "storeys": "7 storeys (~3.9 m floor-to-floor) plus raised ground floor open pilotis entrance",
+      "windows": "Tall narrow windows (~1:3.5), 2-3 vertical pairs between piers: each window is ~0.9 m wide, with black spandrel panel directly below, single casement units with small top vent; 1 window per brick bay; air conditioners in some",
+      "features": "1960s modernism: full height limestone pier grid (~2.4 m spacing) projecting, a horizontal string course every ~2 floors; ground floor is double height open arcade with dark glass and black granite; building number '35' at pier. Two-colour brick infill with large black granite lintel strips.",
+      "roof": "Flat with pale stone parapet coping"
+    },
+    "uncertain": "Total storey count (6-8); the modern engineering wing around it is not shown."
+  },
+  "Medical Sciences Building": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/MedicalSciencesBuildingUniversityOfTorontoCanada.JPG", "source_page": "https://commons.wikimedia.org/wiki/File:MedicalSciencesBuildingUniversityOfTorontoCanada.JPG", "licence": "CC BY-SA 3.0", "author": "Nanomed Dreams~commonswiki (assumed)", "view": "North-west view toward the main entrance with Ted Bieler's twisted concrete sculpture 'Helix of Life' in the foreground"}
+    ],
+    "facade": {
+      "materials": ["raw/bush-hammered concrete (light warm grey)", "patterned relief concrete screens with geometric rectangular cut-outs", "recessed dark glazing"],
+      "colours": {"concrete": "#aaa59a", "concrete_dark": "#8a867c", "glass": "#4a5a62", "shadow_recess": "#5d5a52"},
+      "storeys": "~7-8 storeys stepped in terraces, with a 2-storey podium and covered plaza; ~3.7 m floor-to-floor",
+      "windows": "Mostly small vertical slit/punched windows (~1:2) set in the relief panels, 2-4 in a group; bands of wider ribbon glazing at podium level behind a deep fascia; terraced open-sided recesses at upper levels",
+      "features": "Brutalist (1969). Heavily textured relief concrete with Greek-key-like grid pattern, deep horizontal fascia band across the podium, stepped terrace silhouette, a wide staircase entrance and open undercroft; sculptured concrete forms. Strong horizontals.",
+      "roof": "Flat, stepped roofs with mechanical penthouses"
+    },
+    "uncertain": "Overall height of the full building (much larger, with towers behind); number of terraces."
+  },
+  "Lash Miller Chemical Laboratories": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Lash_Miller_Building%2C_UofT_%282001%29_%2850945598236%29.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Lash_Miller_Building,_UofT_(2001)_(50945598236).jpg", "licence": "CC BY 2.0", "author": "Sergei Mutovkin", "view": "Main (south-west) facade from the Willcocks/St George plaza with entrance stairs, taken 2001"}
+    ],
+    "facade": {
+      "materials": ["warm brown/buff-brown brick infill panels", "light grey concrete frame/piers and spandrel slabs", "dark teal-green enamel spandrel panels below each window", "concrete wall with metal mural symbols at the podium"],
+      "colours": {"brick": "#8b7a5d", "concrete_frame": "#b2aea3", "spandrel_green": "#2a6a5e", "window_frames": "#8a9a9c", "podium_concrete": "#a9a69d", "rooftop_vents": "#b9bfc2"},
+      "storeys": "6 storeys on a 1-2 storey podium (≈7 storeys tall), ~3.6 m floor-to-floor",
+      "windows": "Regular rectangular punched grid of glazing, each ~1.2 m wide x 1.6 m tall (3:4) with a green spandrel panel below, 1 per bay at ~2.4 m spacing; storey-high repeating pattern; a wider glazed stair end at the left",
+      "features": "1960s lab block. Podium of board-formed concrete wall with alchemical-style black cast-metal symbols; central recessed double-door entry with green glass; across the roof a row of tall slender vertical vent/exhaust stacks (silver metal) in clusters, with diagonal bracing. Outdoor wide steps.",
+      "roof": "Flat roof with rooftop exhaust-stack field"
+    },
+    "uncertain": "Original (1920s) Lash Miller building is a separate stone structure on Willcocks; this brown brick block is the 1960s tower. Brick colour appears brown-tan, may be #8b7a5d - #a08c68."
+  },
+  "McLennan Physical Laboratories (Burton Tower)": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/McLennan_Physical_Laboratories_%285770247756%29.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:McLennan_Physical_Laboratories_(5770247756).jpg", "licence": "CC BY 2.0", "author": "B Sutherland", "view": "Tall tower seen from the south-west across St George St, bright blue sky"}
+    ],
+    "facade": {
+      "materials": ["dark chocolate/grey-brown brick-faced piers", "buff/limestone pier faces", "dark spandrels and tinted glass with aluminium frames"],
+      "colours": {"piers": "#9a9082", "spandrels": "#3a342f", "glass": "#4d7ea8", "frames": "#c0c5c8"},
+      "storeys": "About 16-18 storeys tower (~65 m) on a low 2-3 storey podium; ~3.5 m floor-to-floor",
+      "windows": "Narrow vertical ribbon: window pairs ~1:1.6 stacked at each floor, set in recesses between the continuous vertical piers; ~12 bays across a face, 2 windows per bay; dark spandrel band under each window",
+      "features": "Rectangular slab tower with rounded/chamfered corners, strong vertical emphasis from continuous piers; lower sections have glass entrance bays; small rooftop mechanical enclosure on the top with railing.",
+      "roof": "Flat with rooftop service box"
+    },
+    "uncertain": "Storey count and colours: the photo is a distant view of the tower; the 'Burton Tower' name refers to this high-rise; some doubt whether the pictured tower is McLennan (it is labelled so on Commons). Podium details not seen."
+  },
+  "Gerstein Science Information Centre": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/GersteinScienceInformationCentre5.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:GersteinScienceInformationCentre5.jpg", "licence": "CC0", "author": "Raysonho @ Open Grid Scheduler / Grid Engine", "view": "North entrance from Hart House Circle/Taddle Creek Road side; stone entrance block with banners"}
+    ],
+    "facade": {
+      "materials": ["buff-tan coursed limestone/sandstone ashlar (rock-faced with random ashlar)", "plain limestone surrounds and cornice", "steel-framed multi-pane glass"],
+      "colours": {"stone": "#b8a47a", "stone_trim": "#cdbd9b", "glass": "#4a5a66", "frames": "#2a2a2a", "roof_cap": "#8a8a82"},
+      "storeys": "2-3 storeys visible (central entrance block ~3 storeys; wings 2 storeys); ~5 m floor-to-floor on tall library floors",
+      "windows": "Large steel-sash multi-pane windows divided in a 4x4 or 3x4 grid with white mullions on the side wings, ~1:1.5; central entrance has a tall 4-wide x 6-high glazed grille set within a stone moulded surround; small vents",
+      "features": "Symmetrical Stripped Classical / modern Gothic. Projecting central block with stone surround window and broad steps; flat parapet with slightly projecting cornice; blue canvas awning on the left; lamp posts. Low parapet roofline.",
+      "roof": "Flat with stone coping"
+    },
+    "uncertain": "Earlier Commons photo labelled Gerstein (Sarbjit Bahga, north-west) appeared to show a different, Romanesque stone building and was not used. The 1970s part of Gerstein behind the entrance block is a larger concrete/glass mass not seen here."
+  },
+  "Simcoe Hall": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Simcoe_Hall.JPG", "source_page": "https://commons.wikimedia.org/wiki/File:Simcoe_Hall.JPG", "licence": "CC BY-SA 3.0", "author": "SimonP", "view": "Main entrance front facing King's College Circle, with ivy-covered walls"}
+    ],
+    "facade": {
+      "materials": ["buff/yellow-brown brick", "buff Indiana/Credit Valley sandstone trim, pilasters, arches and pediment", "thick Boston-ivy cover (#4f8a3a)"],
+      "colours": {"brick": "#9a8c6c", "stone": "#c0b49a", "ivy": "#4a7f34", "door": "#233c36", "window_frames": "#f0f0ec", "roof": "#6a6a64"},
+      "storeys": "2 storeys + raised basement; ~4.5 m floor-to-floor",
+      "windows": "Double-hung white-painted 6-over-6 / 9-over-9 sash windows, ~1:1.7 with stone surrounds and keystones; ground floor rectangular, upper floor on the wings arched (round-headed with stone voussoirs), central big arched window; 3 bays per wing",
+      "features": "Georgian/Neoclassical revival (1923). Central pedimented entrance projecting block (triangular pediment with arms crest, dentilled cornice), an arched fanlight over dark green double doors flanked by stone columns and a small arched hood; stone quoining; 5-step stoop; a 3-bay stone-trimmed central pavilion; ivy covers the brick wings.",
+      "roof": "Low hipped roof behind a plain brick parapet; slate/grey"
+    },
+    "uncertain": "Number of bays on wings; whether roof is slate or tar."
+  },
+  "Trinity College": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Trinity_College%2C_Toronto%2C_from_Hoskin.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Trinity_College,_Toronto,_from_Hoskin.jpg", "licence": "CC BY-SA 2.0", "author": "Ken Lund", "view": "From Hoskin Avenue (south/ east side), entrance gable and tower with spires"}
+    ],
+    "facade": {
+      "materials": ["grey-brown rubble/ashlar limestone", "buff Ohio sandstone dressings", "dark stone pinnacles", "slate roofs with copper flashing"],
+      "colours": {"stone": "#7a6e5c", "trim": "#bba982", "pinnacle_dark": "#3a3730", "roof_slate": "#5e655e", "copper_verdigris": "#70b5a0"},
+      "storeys": "3 storeys + attic (~4 m floor-to-floor); central tower ~5 storeys",
+      "windows": "Gothic: rectangular mullioned windows with leaded lights (2-4 lights, ~1:1.8), pointed arched on the entrance gable; stone surrounds; ground-floor windows larger",
+      "features": "Collegiate Gothic (Kivas Tully/Hoskin Ave façade). Central steep gabled entrance bay with arched door, flanked by octagonal turret pinnacles; a tall lantern tower with copper cupola; slender stone pinnacles with crosses along the roofline; buttresses; low stone retaining wall at street level.",
+      "roof": "Steep pitched grey-green slate, with copper-green dome/lantern cap with finial"
+    },
+    "uncertain": "Total building length and which wing is shown (appears to be the Hoskin Ave south front); copper cap may be a different tone."
+  },
+  "Victoria College (Old Vic)": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_Old_Vic%2C_Toronto.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:The_Old_Vic,_Toronto.jpg", "licence": "CC BY-SA 4.0", "author": "Maksim Sokolov (Maxergon)", "view": "Front elevation from Queen's Park Crescent / front campus side with two big conical towers"}
+    ],
+    "facade": {
+      "materials": ["rough-faced red-brown Credit Valley sandstone (base and bands)", "contrasting light grey-buff Ohio sandstone ashlar", "terracotta red tile roofs"],
+      "colours": {"base_brownstone": "#7a4a3c", "light_stone": "#b8ad98", "tile_roof": "#b44c3a", "slate": "#5b6770", "doors_frames": "#4a3a30"},
+      "storeys": "3 storeys + tall roof; two towers ~5-6 storeys; ~4 m floor-to-floor",
+      "windows": "Romanesque round-arched windows, 1:2, singles and grouped triples with stone mullions; ground floor small arched openings; tall arched window under gables; paired narrow windows in the towers",
+      "features": "Richardsonian Romanesque (1892). Two conical tower roofs with steep terracotta tiles; round turret on corner; strong banded stone, a recessed arched entrance with short columns on the ground; balcony/balustrade over entrance, carved panels; multiple gables with crow-steps; gabled dormer windows.",
+      "roof": "Steep red-orange terracotta tile cones on towers, slate on main roofs, copper flashing"
+    },
+    "uncertain": "Overall length and tower position in plan; colour of tile may be more terracotta-orange."
+  },
+  "Knox College": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Knox_College%2C_UofT.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:Knox_College,_UofT.jpg", "licence": "CC BY-SA 3.0", "author": "SimonP", "view": "Main St George St facade at the main entrance tower (low angle)"}
+    ],
+    "facade": {
+      "materials": ["dark grey-blue rock-faced limestone/field stone", "pale cream limestone trim and buttresses", "slate roofs with copper-green flashing"],
+      "colours": {"wall": "#4f4c4a", "trim": "#c6bca6", "slate": "#5e6a6a", "copper": "#6aa595"},
+      "storeys": "3-4 storeys + attic dormers; ~3.8 m floor-to-floor; entrance tower 5 storeys",
+      "windows": "Rectangular mullioned windows with stone surrounds (2-3 lights, ~1:1.4), lower floors paired; arched traceried windows in the chapel/ library wing; oriel window on the tower; dormers in roof",
+      "features": "Collegiate Gothic (1915). Central battlemented tower with stepped crenellations and slender corner buttresses with finials, oriel balcony window, shield crest; long symmetric wings, string courses; low stone base.",
+      "roof": "Pitched slate roof with dormers, tall chimneys, copper eaves"
+    },
+    "uncertain": "Roof colour may be greyish-green, and the extent of the buildings (the courtyard back portion) is unknown."
+  },
+  "University of Toronto Schools (371 Bloor St W)": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/University_of_Toronto_Schools.jpg", "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Toronto_Schools.jpg", "licence": "Public domain", "author": "Unknown author", "view": "Historic hand-coloured postcard of the south (Bloor Street) frontage"}
+    ],
+    "facade": {
+      "materials": ["red-orange brick", "pale buff stone/terracotta trim, bands and window surrounds"],
+      "colours": {"brick": "#b0583a", "trim_stone": "#d9d3c4", "roof": "#6b6a64", "window_frames": "#e6e4dd"},
+      "storeys": "4 storeys + attic (about 14-15 m to eaves; ~3.5 m floor-to-floor)",
+      "windows": "Tall rectangular windows with stone surrounds, grouped 2-4 per bay, ~1:1.8 each with multi-pane sashes; horizontal stone bands at each sill/lintel; corner towers with stacked paired windows",
+      "features": "Tudor/Jacobean-ish. Long symmetrical front with projecting end pavilions with crenellated parapets, taller central entry bay at ground with stone portico; vertical stone quoin strips; hipped roof behind parapet; chimneys.",
+      "roof": "Flat/low hip behind parapet, dark grey; end pavilions with stone-capped parapets"
+    },
+    "uncertain": "Postcard (c. 1910s), may not show present state of building (modern additions); colours from a tinted print."
+  },
+  "Wallberg Building": {
+    "photos": [
+      {"url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Wallberg_Building.JPG", "source_page": "https://commons.wikimedia.org/wiki/File:Wallberg_Building.JPG", "licence": "CC BY-SA 3.0", "author": "SimonP", "view": "Main entrance on the east/ College Street side looking up, with limestone steps"}
+    ],
+    "facade": {
+      "materials": ["red-brown pressed brick (#8a5042)", "pale buff limestone piers, window surrounds, cornice and base", "steel-framed multi-pane windows"],
+      "colours": {"brick": "#8a5042", "limestone": "#d6cdb4", "window_frames": "#f3f1ea", "doors": "#2b2b27", "base_stone": "#a6a396"},
+      "storeys": "4 storeys (3 above entrance level + raised base), ~4.2 m floor-to-floor",
+      "windows": "Tall vertical bays: each limestone-framed recess holds 2 stacked 8-over-8 or 12-pane steel windows, ~1:1.6, in 3 columns across the entrance; recess has deep stepped reveal; brick pilasters between bays",
+      "features": "Art Deco/Stripped classical (1930s). Three vertical limestone-framed window strips divided by brick pilasters; entrance with engraved 'WALLBERG MEMORIAL BUILDING' sign and Deco bronze glazed door; balustrade of stone balusters on each side at the first floor; broad stepped podium; plain cornice cap; flat roof.",
+      "roof": "Flat with stone parapet cap and projecting cornice"
+    },
+    "uncertain": "Brick colour could be darker (#7a4538) in shade."
+  }
+}

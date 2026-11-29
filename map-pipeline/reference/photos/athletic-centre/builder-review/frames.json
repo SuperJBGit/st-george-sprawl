@@ -1,0 +1,326 @@
+{
+  "name": "Athletic Centre",
+  "slug": "athletic-centre",
+  "modelSha256": "5251a688aec50db0b05e3744530607ff1e4f77a0f79c1db986e0b7c9f48a9a39",
+  "facadeLabels": [
+    "Harbord · arcade and recessed entrance",
+    "Spadina · slots and recessed west entry",
+    "Harbord and Spadina · splayed corner pier",
+    "Classic · east entrance bay",
+    "Classic · upper red band and fins",
+    "Classic junction · upper corner return"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "athletic-centre-v0.png",
+      "size": [
+        940,
+        626
+      ],
+      "view": {
+        "label": "Harbord and Spadina · northwest intersection",
+        "cam": [
+          385,
+          1.72,
+          833
+        ],
+        "look": [
+          430,
+          11.6,
+          875
+        ],
+        "fov": 60,
+        "imageSize": [
+          940,
+          626
+        ],
+        "ref": "https://blogs.studentlife.utoronto.ca/lifeatuoft/files/2019/03/AC-levett-24-940x626.jpg"
+      },
+      "sha256": "37d4f3d252e8b90cf09968ed950134089665e8b277112e5deae7091c9d455343",
+      "source": "https://blogs.studentlife.utoronto.ca/lifeatuoft/files/2019/03/AC-levett-24-940x626.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "athletic-centre-v1.png",
+      "size": [
+        900,
+        389
+      ],
+      "view": {
+        "label": "ACO · upper fins and lower arcades",
+        "cam": [
+          376,
+          1.75,
+          839
+        ],
+        "look": [
+          422,
+          11.5,
+          878
+        ],
+        "fov": 66,
+        "imageSize": [
+          900,
+          389
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/Mv9IVpCiUv.jpg"
+      },
+      "sha256": "239f29b744e1e6666bf0d233db6c49c3e90a3f38543563a7114a1126a70bf248",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/Mv9IVpCiUv.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "athletic-centre-v2.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Spadina · west entrance and louvres",
+        "cam": [
+          376.6,
+          1.72,
+          878
+        ],
+        "look": [
+          412,
+          10.4,
+          885.4
+        ],
+        "fov": 64,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Near_the_intersection_of_Harbord_and_Spadina,_2014_04_01_%284%29.JPG_-_panoramio.jpg"
+      },
+      "sha256": "6e91f1ade3b29ede1ca946bfc700b7e2f56a3f7c04967ea3f998e295204e3f1d",
+      "source": "https://commons.wikimedia.org/wiki/File:Near_the_intersection_of_Harbord_and_Spadina,_2014_04_01_%284%29.JPG_-_panoramio.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "athletic-centre-v3.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Spadina · south return of the louvre band",
+        "cam": [
+          377.4,
+          1.72,
+          902.8
+        ],
+        "look": [
+          412.4,
+          10.8,
+          905.9
+        ],
+        "fov": 68,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Near_the_intersection_of_Harbord_and_Spadina,_2014_04_01_%285%29.JPG_-_panoramio.jpg"
+      },
+      "sha256": "c227ab95913065945dbfce8138d16cfc2bead87d74edc1a94e37a06eee16ca14",
+      "source": "https://commons.wikimedia.org/wiki/File:Near_the_intersection_of_Harbord_and_Spadina,_2014_04_01_%285%29.JPG_-_panoramio.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "athletic-centre-v4.png",
+      "size": [
+        458,
+        387
+      ],
+      "view": {
+        "label": "Harbord · winter approach toward the café and entry",
+        "cam": [
+          447.7,
+          1.65,
+          853.8
+        ],
+        "look": [
+          433.5,
+          3.37,
+          860.7
+        ],
+        "fov": 69,
+        "imageSize": [
+          458,
+          387
+        ],
+        "ref": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+      },
+      "sha256": "370dbf4753b28e043a179d7fbf45e691a90799fe5adeec476e419fb846593a53",
+      "source": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+    },
+    {
+      "id": "v5",
+      "file": "athletic-centre-v5.png",
+      "size": [
+        458,
+        387
+      ],
+      "view": {
+        "label": "Classic Avenue · approach from the east",
+        "cam": [
+          510,
+          1.68,
+          940.8
+        ],
+        "look": [
+          479.4,
+          8,
+          930.2
+        ],
+        "fov": 65,
+        "imageSize": [
+          458,
+          387
+        ],
+        "ref": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+      },
+      "sha256": "3104a4d3e2820620816d385eaf704852a030cd8cdda06043f3da576c136d9c2f",
+      "source": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+    },
+    {
+      "id": "v6",
+      "file": "athletic-centre-v6.png",
+      "size": [
+        768,
+        574
+      ],
+      "view": {
+        "label": "Spadina · diagonal from Graduate House",
+        "cam": [
+          379.1,
+          1.78,
+          834.9
+        ],
+        "look": [
+          420.5,
+          9.5,
+          870.3
+        ],
+        "fov": 65,
+        "imageSize": [
+          768,
+          574
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Athletics_Centre_%285770380204%29.jpg"
+      },
+      "sha256": "304b3b5f4d7a6e19bd8c02fa60460cf259720bfde1fac939f7c1c36c27f86f6d",
+      "source": "https://commons.wikimedia.org/wiki/File:Athletics_Centre_%285770380204%29.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "athletic-centre-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          590.4098330689792,
+          92.21921655103277,
+          819.7521925019691
+        ],
+        "look": [
+          455.47999572753906,
+          10.3100004196167,
+          894.0824096679687
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8b4472aa2a9d17e682d26abd6f0e3b92a244243526cf4667a51a82f19814f7c9"
+    },
+    {
+      "id": "from-se",
+      "file": "athletic-centre-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          526.4345850638645,
+          88.49939653675096,
+          1022.8845518223227
+        ],
+        "look": [
+          455.47999572753906,
+          10.3100004196167,
+          894.0824096679687
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "132a8e89674a5c839ef31ea1a0ff56d9a75fe54797ab8776946fadf4d1d0e3ac"
+    },
+    {
+      "id": "from-sw",
+      "file": "athletic-centre-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          320.55015838609876,
+          92.21921655103286,
+          968.4126268339684
+        ],
+        "look": [
+          455.47999572753906,
+          10.3100004196167,
+          894.0824096679687
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "6fca2fe4c791222bf16b1ec20c2ab8db11b09e1c632f606079405fbf50082be3"
+    },
+    {
+      "id": "from-nw",
+      "file": "athletic-centre-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          384.5254063912137,
+          88.49939653675085,
+          765.280267513615
+        ],
+        "look": [
+          455.47999572753906,
+          10.3100004196167,
+          894.0824096679687
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "07546636a514172455cb8ae33c3994b049ab3aa68ede85522d2bb5d920e81860"
+    }
+  ]
+}

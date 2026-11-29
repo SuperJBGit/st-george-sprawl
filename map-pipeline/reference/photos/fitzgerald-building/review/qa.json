@@ -1,0 +1,12 @@
+{
+  "building": "Fitzgerald Building",
+  "triangles": 26853,
+  "materialGroups": 20,
+  "modelOverlapGroups": 0,
+  "sceneScanBounds": [1023,0.015,1354,1067.6,22.6,1413.2],
+  "sceneOverlapGroups": [],
+  "typeScript": "passed",
+  "registeredBeforeAfterPairs": 5,
+  "overviewViews": 4,
+  "limits": "Regional scene scan covers the street and courtyard facades, excluding the top 1.06 m of the set-back terrace. Model scan includes all geometry. Terrain and City 898 mask the lower open north court."
+}

@@ -1,0 +1,216 @@
+{
+  "facades": [
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.36,
+        231.2
+      ],
+      "b": [
+        677.46,
+        225.68
+      ],
+      "note": "The exposed south half of the east front, Y 4.76–8.32. Recess under the overhanging storey, two pairs of round columns, pale beam face, boarded blind panels and three glazed lights.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.36,
+        231.2
+      ],
+      "b": [
+        677.48,
+        224.21
+      ],
+      "note": "East gable silhouette and shingled face above Y 8.32, including exposed parts of the attic lights. Apex near Y 12.85. Upper right edge behind the spruce is excluded.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.47,
+        224.93
+      ],
+      "b": [
+        677.5,
+        223.44
+      ],
+      "note": "Tall sash on the north half of the street wall, Y 2.03–4.62, and visible upper companion at Y 6.19–7.88. Needles interrupt both openings at their northern jamb.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.43,
+        230.95
+      ],
+      "b": [
+        674.56,
+        230.89
+      ],
+      "note": "Porch cheek with address plaque, stone pier caps, paired shafts and the covered south side of the approach, Y .06–4.77. Hedge masks the lower eastern end.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.65,
+        229.29
+      ],
+      "b": [
+        675.25,
+        229.29
+      ],
+      "note": "East-to-west rise to the public porch. Stair span Z 227.88–230.69 and fitted deck Y 1.30. The source confirms the rise and direction, while the precise riser count remains provisional.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        670.42,
+        219
+      ],
+      "b": [
+        675.75,
+        219.11
+      ],
+      "note": "Eastern north gable. Two upper rectangular sash, belt and paired attic lights. Strongest Y 4.62–11.84. Blank lower brick is visible between trees and stair.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        659.71,
+        218.79
+      ],
+      "b": [
+        665.27,
+        218.9
+      ],
+      "note": "Western north gable and visible sash, including the lower slit near X 661.32. Y 1.98–8.49 on exposed parts and attic lights to a 13.05 m roof apex. The stair blocks the eastern jambs.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        665.22,
+        218.86
+      ],
+      "b": [
+        670.72,
+        218.97
+      ],
+      "note": "Exposed iron stair silhouette, open rails and landings visible between the two north gables. From the unblocked lower landing to the upper hood. Backing and lower treads are interrupted.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "Lower west wing facing north",
+      "a": [
+        652.91,
+        219.25
+      ],
+      "b": [
+        659.7,
+        219.39
+      ],
+      "note": "Lower west wing facing north. One horizontally paired sash around X 655.64–657.50, Y 3.70–4.77. The 6.36 m eave and visible upper wall down to the boundary lip are checked.",
+      "view": 1
+    }
+  ],
+  "uncertainFacades": [
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        671.8,
+        231.02
+      ],
+      "b": [
+        671.8,
+        229.55
+      ],
+      "note": "Provisional location of dark porch mouth, inner wall and closed threshold, Y 1.30–4.77. The brick edge is identifiable but neither the full leaf nor its profile is clear.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.53,
+        221.6
+      ],
+      "b": [
+        675.75,
+        219.11
+      ],
+      "note": "Front setback and short east-facing shoulder. Roof position and greenery are visible, lower masonry in gaps only. Hidden openings are left generic or blank.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        665.22,
+        218.86
+      ],
+      "b": [
+        670.72,
+        218.97
+      ],
+      "note": "Provisional iron stair depth, exact pitch, inset hood and backing. The far leg descends behind the first flight, and the boundary masks the foot.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "Lower west wing facing north",
+      "a": [
+        652.91,
+        219.25
+      ],
+      "b": [
+        652.86,
+        222.26
+      ],
+      "note": "Northwest roof return only, Y 6.31–8.12 at the near end. Its fall and junction with the original rear shell are approximate. No credit for the wall or lower openings of the farther extension at X 649.0.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "South-facing upper bay beside Delta Upsilon",
+      "a": [
+        672.28,
+        231.09
+      ],
+      "b": [
+        676.06,
+        231.16
+      ],
+      "note": "Partial upper bay on south wall behind the chapter house, Y 4.05–7.22 plus the small roof. One angled sash, one broad light, moulded skirt and sloped hood show at the far right. Its depth and ends depend on the oblique fit.",
+      "view": 2
+    },
+    {
+      "building": "Keystone School",
+      "label": "North site retaining cheek beside exterior stair",
+      "a": [
+        655.45,
+        216.63
+      ],
+      "b": [
+        670.43,
+        216.63
+      ],
+      "note": "Only the pale upper boundary cheek beside the school stair, rising from about .69 m at east to 2.36 m at west. Its lateral position is approximate. The lower ramp and opposite wall belong to a separate site context.",
+      "view": 1
+    }
+  ]
+}

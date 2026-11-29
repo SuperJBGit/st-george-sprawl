@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.32088,
+        861.14007
+      ],
+      "b": [
+        715.34144,
+        863.00996
+      ],
+      "note": "Y 3.10–5.90 m. Round head, exposed soffit and balustrade. The right jamb, leaves, stair and fence at grade are outside this claim. Checked in review-r2-v0.jpg.",
+      "view": 0
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.26779,
+        856.31037
+      ],
+      "b": [
+        715.2923,
+        858.54023
+      ],
+      "note": "Y 2.28–8.08 m. Clear bay immediately north of the portal, including the two sash openings and limestone course. Checked in review-r2-v0.jpg.",
+      "view": 0
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.19151,
+        849.37078
+      ],
+      "b": [
+        715.20338,
+        850.45072
+      ],
+      "note": "Y 6.29–8.08 m. Upper sash on the projecting bay only. Fine twigs cross the opening. The intervening bay toward the entrance is hidden by the game pole. Checked in review-r2-v0.jpg.",
+      "view": 0
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Hoskin east gable",
+      "a": [
+        765.72006,
+        826.91189
+      ],
+      "b": [
+        753.97075,
+        827.03886
+      ],
+      "note": "Y 2.06–7.89 m. Two occupied rows with four lower sashes around the central oculus and five upper sashes. Trees along the east edge, the grade and upper gable cap are outside this claim. Checked in first-v1.jpg at 30.231 degrees. The revised 43.784-degree image is occluded.",
+      "view": 1
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Hoskin recessed wing",
+      "a": [
+        751.76005,
+        829.0207
+      ],
+      "b": [
+        747.11023,
+        829.06215
+      ],
+      "note": "Y 2.16–7.94 m. Two eastern window axes and the course. The foreground Robarts mass masks the other axes in the first ordinary render. Checked in first-v1.jpg at 30.231 degrees. The revised 43.784-degree image is occluded.",
+      "view": 1
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Hoskin west gable at St George",
+      "a": [
+        720.66031,
+        827.34852
+      ],
+      "b": [
+        715.9105,
+        827.39134
+      ],
+      "note": "Y 7.14–7.89 m. Heads and upper panes of the western two sashes. Lower panes, lamp, branches, grade and gable roof are outside this claim. Checked in review-r2-v2.jpg.",
+      "view": 2
+    }
+  ]
+}

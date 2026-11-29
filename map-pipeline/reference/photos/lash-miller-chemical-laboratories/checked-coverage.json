@@ -1,0 +1,44 @@
+{
+  "facades": [
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Expansion, Willcocks curtain wall",
+      "a": [680.50, 1052.712],
+      "b": [649.00, 1052.947],
+      "view": 0,
+      "note": "2026-11-24. Compared with 14 August 2026 frontage photograph. Upper two glass levels and staggered bronze inserts at y = 10.59–21.04 m. Rooftop setback and ground entrances lie outside the check."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Expansion, Willcocks west corner return",
+      "a": [641.964, 1053.45],
+      "b": [642.080, 1065.60],
+      "view": 1,
+      "note": "2026-11-24. Matched oblique confirms the corner continuation, rail lines and upper glazing at y = 10.59–21.04 m. The final old-building joint and base are partly behind foreground foliage."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Expansion, St. George curtain wall",
+      "a": [683.713, 1081.60],
+      "b": [683.618, 1071.50],
+      "view": 2,
+      "note": "2026-11-24. The near St. George upper glass and vertical dark inserts are visible above the trees at y = 15.96–21.04 m. The far run and roof enclosure are outside this interval."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Expansion, St. George south return",
+      "a": [674.00, 1083.475],
+      "b": [683.20, 1083.404],
+      "view": 2,
+      "note": "2026-11-24. Two upper glass levels and the returned corner seam at y = 10.59–21.04 m. Scaffolding hides the lower release and entrance details."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Original laboratory, Willcocks upper bays",
+      "a": [636.80, 1071.890],
+      "b": [641.15, 1071.857],
+      "view": 1,
+      "note": "2026-11-24. The retained masonry and green lower sash panels immediately beyond the glass return are visible at y = 14.57–26.28 m. The 2001 image confirms the older bay pattern."
+    }
+  ]
+}

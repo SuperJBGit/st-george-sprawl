@@ -1,0 +1,174 @@
+{
+  "facades": [
+    {
+      "building": "Trinity College",
+      "label": "Quadrangle south range, west of portal",
+      "a": [
+        946.84,
+        760.89592
+      ],
+      "b": [
+        945.42,
+        760.90329
+      ],
+      "view": 3,
+      "note": "2026-11-25. First west Tudor window, visible paired opening and transom at Y 1.03–3.26 m. Foliage covers the tall upper station."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Quadrangle south range, west of portal",
+      "a": [
+        943.43,
+        760.91362
+      ],
+      "b": [
+        942.01,
+        760.92099
+      ],
+      "view": 3,
+      "note": "2026-11-25. Second west Tudor window, paired opening and transom at Y 1.03–3.26 m. Lower sill and tall upper station lie outside this check."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Quadrangle south range, west of portal",
+      "a": [
+        937.37,
+        760.94507
+      ],
+      "b": [
+        935.96,
+        760.95239
+      ],
+      "view": 3,
+      "note": "2026-11-25. Projecting west bay, central lower light at Y 1.07–3.31 m. Limits exclude the tree-screened upper bay, side cheeks and fine stone trim."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Quadrangle south range, east of portal",
+      "a": [
+        967.27,
+        759.7303
+      ],
+      "b": [
+        966.37,
+        759.75568
+      ],
+      "view": 3,
+      "note": "2026-11-25. Far east middle paired light at Y 4.73–6.50 m. Only the opening beside the courtyard corner is exposed in both frames."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin eastern entrance bay",
+      "a": [
+        987.25,
+        772.74401
+      ],
+      "b": [
+        989.53,
+        772.73076
+      ],
+      "view": 8,
+      "note": "2026-11-25. Reading Tom southeast oblique. Arch, exposed front and jambs, Y 0.30–3.00 m. Crenellations, east cheek depth and paving excluded."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard west bays",
+      "a": [
+        945.74,
+        705.26273
+      ],
+      "b": [
+        946.76,
+        705.26945
+      ],
+      "view": 9,
+      "note": "2026-11-25. Exposed paired middle opening at Y 4.46–5.75 m. Near center of the north-court photograph."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard west bays",
+      "a": [
+        949.16,
+        705.28525
+      ],
+      "b": [
+        950.17,
+        705.2919
+      ],
+      "view": 9,
+      "note": "2026-11-25. Exposed paired middle opening immediately west of the recessed door, Y 4.46–5.75 m. Gable and canopy excluded."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard east bays",
+      "a": [
+        956.91,
+        704.59375
+      ],
+      "b": [
+        962.85,
+        704.63226
+      ],
+      "view": 9,
+      "note": "2026-11-25. Three lower paired windows and intervening masonry on Cosgrave’s east bay run, Y 1.28–2.62 m. Near trees block upper courses."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard east entrance",
+      "a": [
+        951.99,
+        703.50513
+      ],
+      "b": [
+        954.2,
+        703.52469
+      ],
+      "view": 9,
+      "note": "2026-11-25. Exposed paired lower entry doors at Y 0.81–2.96 m. Upper grille and stair run are partly obscured or estimated."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Chapel south blank wall toward Hoskin",
+      "a": [
+        904.21,
+        798.96905
+      ],
+      "b": [
+        908.94,
+        798.94095
+      ],
+      "view": 10,
+      "note": "2026-11-25. Blank chapel masonry, sill course and base of parapet at Y 0.64–11.88 m. Outer roof and side junction excluded."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Chapel apse southwest return",
+      "a": [
+        909.77,
+        800.50697
+      ],
+      "b": [
+        910.84,
+        802.32273
+      ],
+      "view": 10,
+      "note": "2026-11-25. Exposed central portion of the west angled light, Y 3.08–9.95 m. Supports tall opening and major divisions. Tracery is simplified."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Chapel apse south window",
+      "a": [
+        912.11,
+        803.29396
+      ],
+      "b": [
+        914.7,
+        803.30862
+      ],
+      "view": 10,
+      "note": "2026-11-25. Exposed west portion of large south light, Y 1.48–10.58 m. Includes visible lower inset panel and vertical divisions. The game tree screens the east cheek."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

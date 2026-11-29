@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-24",
+  "route": "College Street eastbound from game X 752 at Z 1448.2",
+  "renderer": "City, cockpit, Edge/D3D11",
+  "viewport": [
+    800,
+    480
+  ],
+  "unit": "milliseconds",
+  "runs": {
+    "before": {
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 387,
+      "metres": 70.0931187473235,
+      "pose": [
+        822.0931187473235,
+        1448.2
+      ],
+      "median": 8.300000004470348,
+      "p95": 8.699999995529652,
+      "slowest": 43,
+      "maxPaint": 0,
+      "tileRepaints": 0,
+      "refresh": [],
+      "calls": 274,
+      "ratio": 1
+    },
+    "final": {
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 383,
+      "metres": 70.0931187473235,
+      "pose": [
+        822.0931187473235,
+        1448.2
+      ],
+      "median": 8.300000004470348,
+      "p95": 8.799999997019768,
+      "slowest": 44.600000001490116,
+      "maxPaint": 0.6000000014901161,
+      "tileRepaints": 6,
+      "refresh": [
+        [
+          32,
+          [
+            0.5
+          ],
+          8.899999998509884
+        ],
+        [
+          33,
+          [
+            0.6
+          ],
+          8.899999998509884
+        ],
+        [
+          170,
+          [
+            0.6
+          ],
+          8.699999995529652
+        ],
+        [
+          171,
+          [
+            0.6
+          ],
+          8.300000004470348
+        ],
+        [
+          297,
+          [
+            0.4
+          ],
+          8.799999997019768
+        ],
+        [
+          298,
+          [
+            0.5
+          ],
+          8.300000004470348
+        ]
+      ],
+      "calls": 273,
+      "ratio": 1
+    }
+  }
+}

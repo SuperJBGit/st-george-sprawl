@@ -1,0 +1,190 @@
+[
+  {
+    "label": "Willcocks wall during cladding, 14 August 2026",
+    "imageSize": [
+      1280,
+      960
+    ],
+    "cam": [
+      675.83,
+      1.35,
+      1019.73
+    ],
+    "look": [
+      669.89,
+      10.78,
+      1049.13
+    ],
+    "fov": 69.37,
+    "ref": "https://urbantoronto.ca/forum/attachments/20260814_182015-jpg.758423/"
+  },
+  {
+    "label": "Willcocks west return and original wing, 14 August 2026",
+    "imageSize": [
+      1280,
+      960
+    ],
+    "cam": [
+      633.29,
+      1.35,
+      1031.28
+    ],
+    "look": [
+      653.89,
+      11.3,
+      1053.09
+    ],
+    "fov": 71.36,
+    "ref": "https://urbantoronto.ca/forum/attachments/20260814_182119-jpg.758425/"
+  },
+  {
+    "label": "St. George southeast corner and joint, 14 August 2026",
+    "imageSize": [
+      960,
+      1280
+    ],
+    "cam": [
+      694.6,
+      1.35,
+      1097.25
+    ],
+    "look": [
+      674.24,
+      15.15,
+      1075.23
+    ],
+    "fov": 63.24,
+    "ref": "https://urbantoronto.ca/forum/attachments/20260814_181909-jpg.758422/"
+  },
+  {
+    "label": "Original wing before northeast expansion (Mutovkin, 2001)",
+    "imageSize": [
+      1024,
+      768
+    ],
+    "cam": [
+      695,
+      1.7,
+      1040.7
+    ],
+    "look": [
+      639,
+      11,
+      1073
+    ],
+    "fov": 72,
+    "ref": "../map-pipeline/reference/photos/lash-miller-chemical-laboratories/source-50945598236.jpg"
+  },
+  {
+    "id": 10,
+    "label": "Low-wing service approach (Matthew Gerry, Physics gallery)",
+    "cam": [
+      629.25,
+      1.28,
+      1209.18
+    ],
+    "look": [
+      630.09,
+      4.78,
+      1189.51
+    ],
+    "fov": 52.82,
+    "imageSize": [
+      2016,
+      1512
+    ],
+    "ref": "https://www.physics.utoronto.ca/media/images/Matthew_Gerry.original.jpg"
+  },
+  {
+    "id": 7,
+    "label": "Courtyard laboratory ribbons (Sheela Manek, Physics gallery)",
+    "imageSize": [
+      2016,
+      1512
+    ],
+    "cam": [
+      638.64,
+      1.67,
+      1167.28
+    ],
+    "look": [
+      622.25,
+      3.61,
+      1130.84
+    ],
+    "fov": 72.64,
+    "ref": "https://www.physics.utoronto.ca/media/images/Sheela_Manek_MP_UG_Wing_2.original.jpg"
+  },
+  {
+    "label": "From NE",
+    "cam": [
+      807.1450188798382,
+      124.92159820259306,
+      1006.5230109055673
+    ],
+    "look": [
+      627.3879638671875,
+      15.800000190734863,
+      1105.5476684570312
+    ],
+    "fov": 48,
+    "imageSize": [
+      840,
+      580
+    ]
+  },
+  {
+    "label": "From SE",
+    "cam": [
+      724.9422903953837,
+      123.30134649122502,
+      1282.6356672853776
+    ],
+    "look": [
+      627.3879638671875,
+      15.800000190734863,
+      1105.5476684570312
+    ],
+    "fov": 48,
+    "imageSize": [
+      840,
+      580
+    ]
+  },
+  {
+    "label": "From SW",
+    "cam": [
+      447.63090885453687,
+      124.92159820259307,
+      1204.572326008495
+    ],
+    "look": [
+      627.3879638671875,
+      15.800000190734863,
+      1105.5476684570312
+    ],
+    "fov": 48,
+    "imageSize": [
+      840,
+      580
+    ]
+  },
+  {
+    "label": "From NW",
+    "cam": [
+      529.8336373389914,
+      123.301346491225,
+      928.4596696286851
+    ],
+    "look": [
+      627.3879638671875,
+      15.800000190734863,
+      1105.5476684570312
+    ],
+    "fov": 48,
+    "imageSize": [
+      840,
+      580
+    ]
+  }
+]

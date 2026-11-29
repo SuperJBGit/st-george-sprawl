@@ -1,0 +1,54 @@
+{
+  "facades": [
+    {
+      "building": "McMurrich Building",
+      "label": "Queen’s Park Crescent West · Anatomy hall",
+      "a": [1046.7294, 1235.2],
+      "b": [1046.9838, 1267.45],
+      "view": 0,
+      "note": "Round 3 views 0, 1 and 2 support the five tall bays, paired sash rhythm, stone surrounds and slate line. The lower sash row is checked where visible south of Z 1247.0. Screened lower bays, fine trim and the complete roof silhouette remain open."
+    },
+    {
+      "building": "McMurrich Building",
+      "label": "Queen’s Park Crescent West · east entrance porch",
+      "a": [1046.9387, 1261.74],
+      "b": [1046.9754, 1266.4],
+      "view": 0,
+      "note": "Round 3 views 0 and 2 support the east portal from threshold to copper gable, including the recessed double door, nested stone profiles and visible roof underside. Depth, carving and hardware are simplified."
+    },
+    {
+      "building": "McMurrich Building",
+      "label": "Queen’s Park Crescent West · low north wing",
+      "a": [1046.5537, 1212.4],
+      "b": [1046.6017, 1218.7],
+      "view": 1,
+      "note": "Round 3 view 1 supports the two visible northern upper arched openings and low cornice, from the upper sills to the roof edge. Ground level, the isolated window toward the shoulder, the rounded end and the lantern remain open."
+    },
+    {
+      "building": "McMurrich Building",
+      "label": "Queen’s Park Crescent West · tall north shoulder",
+      "a": [1046.67, 1227.67],
+      "b": [1046.7243, 1234.55],
+      "view": 1,
+      "note": "Round 3 view 1 supports the east gable silhouette and the three upper arch heads. Lower rows, screened portions of the upper windows and the recessed roof-side face remain open."
+    },
+    {
+      "building": "McMurrich Building",
+      "label": "Queen’s Park Crescent West · southeast corner bay",
+      "a": [1046.9838, 1267.45],
+      "b": [1047.01, 1270.77],
+      "view": 2,
+      "note": "Round 3 view 2 supports the stacked narrow lights and masonry corner from the path to the highest light visible in the photograph. The top coping and cropped uppermost sash remain open."
+    },
+    {
+      "building": "McMurrich Building",
+      "label": "South return · east corner above the path",
+      "a": [1038.5, 1270.7976],
+      "b": [1047.01, 1270.77],
+      "view": 2,
+      "note": "Round 3 view 2 supports the exposed plain masonry and corner join above the path. The two openings farther west and the screened lower wall remain open."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

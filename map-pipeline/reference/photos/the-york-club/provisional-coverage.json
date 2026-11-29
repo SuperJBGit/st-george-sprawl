@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "The York Club",
+      "label": "North carriage porch",
+      "a": [
+        729.8,
+        356.84
+      ],
+      "b": [
+        729.8,
+        357.92
+      ],
+      "view": 3,
+      "note": "2026-11-26 \u00b7 Restored pierced parapet corner. Recheck coping depth, corner finial and carved capitals with a dimensioned return detail."
+    },
+    {
+      "building": "The York Club",
+      "label": "St George entrance and recessed arches",
+      "a": [
+        722.25,
+        371.8
+      ],
+      "b": [
+        722.21,
+        380.2
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 West portal and upper triplet are identifiable. Match the glazed door, arched transom, approach rails and deep right-hand recess with a leaf-off threshold frame."
+    },
+    {
+      "building": "The York Club",
+      "label": "East kitchen and glazed upper room",
+      "a": [
+        762.2,
+        367.55
+      ],
+      "b": [
+        762.2,
+        379.72
+      ],
+      "view": 5,
+      "note": "2026-11-26 \u00b7 C\u00f4t\u00e9 shows three grille openings and north door. Survey the 2026 corners, pilasters and terrace grade."
+    },
+    {
+      "building": "The York Club",
+      "label": "Garden pavilion and pergola",
+      "a": [
+        745.1,
+        385.4
+      ],
+      "b": [
+        753.7,
+        385.4
+      ],
+      "view": 8,
+      "note": "2026-11-26 \u00b7 Two support rows, path and white slats are evidenced. Match the post plinths, path extent and garden grades to a surveyed section."
+    }
+  ]
+}

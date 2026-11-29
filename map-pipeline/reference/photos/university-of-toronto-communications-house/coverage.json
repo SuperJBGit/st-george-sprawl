@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "University of Toronto Communications House",
+      "label": "College occupied floors and roofline",
+      "a": [
+        921.42,
+        1457.601
+      ],
+      "b": [
+        909.344,
+        1457.922
+      ],
+      "view": 0,
+      "note": "Y 2.53-4.31, 5.98-7.76 and 8.12-10.46 m. Four punched bays per level. Local street poles obscure a vertical strip. Basement divisions are provisional."
+    },
+    {
+      "building": "University of Toronto Communications House",
+      "label": "McCaul northern three bays",
+      "a": [
+        921.845,
+        1458.39
+      ],
+      "b": [
+        921.911,
+        1468.04
+      ],
+      "view": 0,
+      "note": "Y 2.53-4.31 and 5.98-7.76 m. Three separated punched bays per level. The game and source poles cross different bays."
+    },
+    {
+      "building": "University of Toronto Communications House",
+      "label": "McCaul central ribbon windows",
+      "a": [
+        921.913,
+        1468.33
+      ],
+      "b": [
+        922.044,
+        1487.499
+      ],
+      "view": 0,
+      "note": "Y 2.60-4.38 and 5.97-7.75 m. Both ribbons and outer jambs. The 2018 vehicle hides part of the lower ribbon, checked there against v1. Upper lights have simplified sash divisions."
+    },
+    {
+      "building": "University of Toronto Communications House",
+      "label": "McCaul southern three bays",
+      "a": [
+        922.045,
+        1487.729
+      ],
+      "b": [
+        922.103,
+        1496.189
+      ],
+      "view": 0,
+      "note": "Y 2.53-4.31 and 5.98-7.76 m. Three punched bays on each occupied floor. Parked cars obscure plinth and grade."
+    },
+    {
+      "building": "University of Toronto Communications House",
+      "label": "North stair pocket, street mouth",
+      "a": [
+        921.913,
+        1468.33
+      ],
+      "b": [
+        921.928,
+        1470.49
+      ],
+      "view": 1,
+      "note": "Y 0.17-2.54 m. Exposed side cheeks and lintel only, Amos, exposure date unknown. The pocket axis is provisional to about 0.8 m. Interior stair, leaf and pocket depth excluded."
+    },
+    {
+      "building": "University of Toronto Communications House",
+      "label": "South stair pocket, street mouth",
+      "a": [
+        922.029,
+        1485.339
+      ],
+      "b": [
+        922.044,
+        1487.499
+      ],
+      "view": 1,
+      "note": "Y 0.85-2.54 m. Inner jamb and soffit visible beside plinth. A van/curb activity hides the foot. Depth and stair excluded."
+    }
+  ]
+}

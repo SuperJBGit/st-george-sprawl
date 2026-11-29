@@ -1,0 +1,10 @@
+# Innis Residence
+
+World 91, OSM 20898043. City 565 establishes the stepped street podium and its curved nose around Z 614.9. The May 2002 photo spans the entrance, both flanking sash stacks and the curved glazed bay. Register the arch opening, the lower door lintel, the first curved spandrel, the second spandrel and the roof guard against the 12.80 m City body. City 564 and 566, together with parts 729–735, establish two separately stepped towers. The autumn reverse views resolve each projecting west bay, the two pitched red end bays and the short southwest return. [Photographs and source rights](../photos/innis-residence/exterior-source-research.md)
+# Built coverage and review
+
+The overlay follows the individual steps of City part 565 along the east sidewalk of St. George, approximately Z583.6–644.5 in game metres. The central portal at Z614.9 uses an estimated 4.98 m outside width and a 3.84 m clear opening. Its two glazed storeys follow the curved nose. The short southwest cheek ends near (721.2, 644.5). Above the 12.8 m podium, the exposed pale street faces follow the separate City tower steps up to about 24.7 m on the north and 25.9 m on the south. The deep wings and east-open Quad retain City geometry. Grade, opening widths and door-plane setbacks are approximate.
+
+The May 2002 reference by Nanomed Dreams is licensed CC BY-SA 3.0. Bob Krawczyk's ACO obliques establish the bay sequence and pitched ends. The University exterior published in October 2026 supports the continuing presence of the arch. The latter publishers' photographs are linked for comparison. All added geometry and materials were drawn in the model. [Source credits, links and rights](../photos/innis-residence/exterior-source-research.md)
+
+Five street cameras and four elevated corner cameras record the final revision. The ordinary City scene and the model checker both returned zero overlap groups. The authored model has 7,540 triangles across 14 material groups. [Gallery](../photos/innis-residence/builder-review/index.html) · [Per-view findings and comparisons](../photos/innis-residence/builder-review/findings.md)

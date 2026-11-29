@@ -1,0 +1,154 @@
+{
+  "building": "Jackman Law Building",
+  "walls": [
+    {
+      "id": "queens-park-crescent",
+      "wall": "Continuous Queen's Park Crescent elevation from north entrance tip to south end",
+      "directions": [
+        "E",
+        "SE",
+        "S"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/24ed52ff-bdf6-4f00-ad91-49ad3117d00d/scott-norsworthy-jackman-law-01.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/3eddce5f-0b4c-4122-bd8e-bded91a84072/scott-norsworthy-jackman-law-02.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/e5370109-7255-4ade-8d18-eed8c6549f56/scott-norsworthy-jackman-law-03.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jackman_Hall_Law_Building_%28cropped%29.jpg/500px-Jackman_Hall_Law_Building_%28cropped%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889718522%29.jpg/500px-University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889718522%29.jpg",
+        "https://images.adsttc.com/media/images/5832/5f60/e58e/ceb1/c100/02a0/large_jpg/E4.jpg?1479696220",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/68506317ccf0c0cc4c866017_1306_N138_jpg2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fragment_of_facade_of_Jackman_Law_Building%2C_University_of_Toronto.jpg/500px-Fragment_of_facade_of_Jackman_Law_Building%2C_University_of_Toronto.jpg"
+      ],
+      "detail": "City 780/788 running via vertices between (1133.51,729.01) and (1076.92,776.47), ~74.7 m. 2016 Patar Knight across street and Ken Lund's near oblique reveal undercroft and plinth before foliage densely covers them. 2023 Norsworthy across the Crescent and architect gallery confirm fin spacing changes through bend, narrow dark windows with alternating opaque panels, pale rough masonry base and clean parapet setback. Use architect east elevation to set repeat stations, keep curve rather than flattening to a single chord. City nominal roof height 16.05 m and raised band up to 20 m."
+    },
+    {
+      "id": "north-queens-park-door",
+      "wall": "Queen's Park public atrium entrance and sharp northeast tip",
+      "directions": [
+        "E",
+        "NE",
+        "N",
+        "SE"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-qpentrance-night-690-750x420.jpg",
+        "https://images.adsttc.com/media/images/5832/5fe2/e58e/ceb1/c100/02a7/large_jpg/Untitled12C__2.jpg?1479696346",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829709414420%29.jpg/500px-University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829709414420%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889717932%29.jpg/500px-University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889717932%29.jpg",
+        "https://images.adsttc.com/media/images/5832/5f34/e58e/cef8/7b00/0404/large_jpg/E2.jpg?1479696172"
+      ],
+      "detail": "Northern City 780 endpoint close to (1133.51,729.01) and City 779 low angled Forum behind it. Photos show dark recessed storefront under a deep inclined cantilever, smooth soffit with pin lights, stairs and curb/retaining ramps, slim sign above glass portal and separately lettered low stone boundary. Tip is a narrow glass terminal between full-height fins. Flavelle's door, portico and red masonry are independent. Set entry approach at real grade before deciding degree of rotation."
+    },
+    {
+      "id": "north-forum-glazed-join",
+      "wall": "Low northeast Forum link and glazed external north face toward Flavelle portico",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-qpentrance-night-690-750x420.jpg",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631d2014ec8130515069_1306_N232_jpg2.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://images.adsttc.com/media/images/5832/5f34/e58e/cef8/7b00/0404/large_jpg/E2.jpg?1479696172"
+      ],
+      "detail": "City 779/787, 8 m, angled between (1103.63,708.51) and roughly (1123.6,723.2), with old Flavelle 775 on the opposite edge. Leaf-on Norsworthy and 2016 dusk show the visible low glazed bridge/door group with narrow fascia below sky and the separate historic red wall. The view by Flavelle's north/courtyard approach records mirror joints near the shared Forum. Only credit street-exposed link pieces; exact wall partition follows plan and grade."
+    },
+    {
+      "id": "west-court-crescent",
+      "wall": "West and northwest court-facing crescent from southern tip to shared Forum",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/e428497c-3997-496e-8b62-70fe84ef099f/scott-norsworthy-jackman-law-09.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/ab3e4110-9fe7-4259-96ce-d9e546059404/scott-norsworthy-jackman-law-08.jpg",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850632201cc16abd22d3cc6_1306_N142_jpg2.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-pw-night-690.jpg",
+        "https://images.adsttc.com/media/images/5832/5f26/e58e/ceb1/c100/029e/large_jpg/E1.jpg?1479696161",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253"
+      ],
+      "detail": "City 780 from (1064.99,767.18) to (1084.25,742.51), ~31.3 m, then City 778/786 toward (1100.65,721.49). The 2023 reverse from Forum looks down the public passage, showing the crescent long wall at left with projecting pale fins and black bases above stacked pale stone, deep windows and undercut. Bora Laskin's tall bronze/grey boxed panels appear on right. 2016 SW approach shows entrance context. Fit grade at both ends and limit decorative bands in hidden areas to the drawings."
+    },
+    {
+      "id": "south-hoskin-tip",
+      "wall": "Short Hoskin-facing crescent end and both corners under the cantilever",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/d2352c97-8e01-4ff9-b8ca-26473b2f3e9c/scott-norsworthy-jackman-law-07.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/ab3e4110-9fe7-4259-96ce-d9e546059404/scott-norsworthy-jackman-law-08.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-pw-night-690.jpg",
+        "https://images.adsttc.com/media/images/5832/5f1c/e58e/cef8/7b00/0403/large_jpg/_TH_0601__2.jpg?1479696148",
+        "https://images.adsttc.com/media/images/5832/5f57/e58e/cef8/7b00/0406/large_jpg/E3.jpg?1479696209",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889718522%29.jpg/500px-University_of_Toronto_Faculty_of_Law%2C_Toronto%2C_Ontario_%2829889718522%29.jpg"
+      ],
+      "detail": "City 780 short slanted end from (1076.92,776.47) to (1064.99,767.18), 15.12 m, facing SW. Day/dusk show front fin schedule, lower deep two-stage glass band and warm-lit soffit over stone/sill. The closer 2023 oblique gives undersides and joint lines against the planted grade. Dark/raking masonry separates face from outer east curve."
+    },
+    {
+      "id": "west-forum-entry",
+      "wall": "Public campus entry from Philosopher's Walk through west passage to Forum",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-pw-night-690.jpg",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850632201cc16abd22d3cc6_1306_N142_jpg2.jpg",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/e428497c-3997-496e-8b62-70fe84ef099f/scott-norsworthy-jackman-law-09.jpg",
+        "https://images.adsttc.com/media/images/5832/5f84/e58e/ceb1/c100/02a2/large_jpg/SITE.jpg?1479696253",
+        "https://images.adsttc.com/media/images/5832/5f26/e58e/ceb1/c100/029e/large_jpg/E1.jpg?1479696161"
+      ],
+      "detail": "Following paths 2113 and 2114 from Hoskin via (1057.2,775) and (1070.4,757.5) to the Forum. The 2016 B+H daytime and evening photos show paved landing between library and crescent, lower door/wall at the end of the exposed corridor and illuminated glass beneath the side gallery. The reverse establishes adjacent walls and step direction; exact final doorway recess and near retaining-wall extent need the close field shot."
+    },
+    {
+      "id": "roof-fifth-band",
+      "wall": "Setback central rooftop glass band of the crescent",
+      "directions": [
+        "E",
+        "SE",
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/3eddce5f-0b4c-4122-bd8e-bded91a84072/scott-norsworthy-jackman-law-02.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jackman_Hall_Law_Building_%28cropped%29.jpg/500px-Jackman_Hall_Law_Building_%28cropped%29.jpg",
+        "https://images.adsttc.com/media/images/5832/5f26/e58e/ceb1/c100/029e/large_jpg/E1.jpg?1479696161",
+        "https://images.adsttc.com/media/images/5832/5f60/e58e/ceb1/c100/02a0/large_jpg/E4.jpg?1479696220",
+        "https://images.adsttc.com/media/images/5832/5f34/e58e/cef8/7b00/0404/large_jpg/E2.jpg?1479696172"
+      ],
+      "detail": "City 781/789 nominal 20 m, inboard of the long east curve from around x1081–1114 and z725–756. Present wide photo shows a slim rhythmic dark-glass roof band with metal-cap line behind the east fins; copy visible proportion and set back from front. Northern/western blind rooftop details remain implied by the elevation/City trace."
+    },
+    {
+      "id": "north-grade-gap",
+      "wall": "Short service-grade recesses behind Flavelle/crescent and precise Forum thresholds",
+      "directions": [
+        "N",
+        "NW",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Tree/old-building obstructions and shadow show clear corner form but hide some north low panes, frame seams, slope and return where City 779 meets Flavelle and City 778. City 2020 development illustrations are future project documents. The 2022 TTC composite is a public-realm concept, rather than proof of door or grade changes.",
+      "searches": [
+        "https://images.adsttc.com/media/images/5832/5f34/e58e/cef8/7b00/0404/large_jpg/E2.jpg?1479696172",
+        "https://images.squarespace-cdn.com/content/v1/660aece8bddffd25d391f3ae/5f944f3c-562e-4b0f-9ba2-c3293d42a065/scott-norsworthy-jackman-law-04.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/bh-qpentrance-night-690-750x420.jpg",
+        "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850631d2014ec8130515069_1306_N232_jpg2.jpg",
+        "https://bllreference.wordpress.com/wp-content/uploads/2016/02/2016-02-22-08-39-46.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2020/te/comm/communicationfile-121811.pdf",
+        "https://pw.ttc.ca/-/media/Museum-Station---Public-presentation---June-2022.pdf#page=6",
+        "https://bharchitects.com/en/project/university-of-toronto-faculty-of-law-landscape-public-realm-renewal/"
+      ],
+      "fieldShot": "From the publicly permitted Flavelle approach at (1119.3,738.5), face northwest for the glass connector, glass door jamb and two cheek walls. From north terrace near (1083.2,695.4), face southeast past Flavelle where visible. Add an unobstructed west approach close view at (1086.5,737.5) facing northeast into the Forum threshold, keeping any restricted service part off the survey."
+    }
+  ]
+}

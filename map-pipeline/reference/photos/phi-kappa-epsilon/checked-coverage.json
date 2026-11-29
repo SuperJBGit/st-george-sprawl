@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.99,
+        86.82
+      ],
+      "b": [
+        711.92,
+        92.72
+      ],
+      "note": "West ground bank. Visible stone to Y 1.58 and three sash, tilted lower lights and stained transoms through Y 4.33. Plants interrupt the lowest course.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.78,
+        86.76
+      ],
+      "b": [
+        711.72,
+        92.7
+      ],
+      "note": "Upper west gabled bay. Y 4.62\u20138.73, with paired attic lights and half timber above to the 12.11 m apex. Use v0 for the 2017 cream finish.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        713.37,
+        92.76
+      ],
+      "b": [
+        713.43,
+        97.66
+      ],
+      "note": "Recessed west wall, belts, letters, ground-floor pair and 163. Y 1.58\u20137.94 in the exposed parts. Tower conceals the backing above the pair.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        714.14,
+        86.8
+      ],
+      "b": [
+        723.4,
+        86.87
+      ],
+      "note": "North brick wall between west return and projecting oriel. Y 3.2\u20138.65 is clear in strips. Two long chimney breasts rise to caps at Y 15.30 and 14.55. Wiring, tree and car mask portions.",
+      "view": 1
+    }
+  ]
+}

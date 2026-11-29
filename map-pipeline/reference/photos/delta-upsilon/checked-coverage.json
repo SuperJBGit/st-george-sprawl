@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Delta Upsilon",
+      "label": "St. George \u00b7 twin limestone bows and central porch",
+      "a": [
+        677.21,
+        236.32
+      ],
+      "b": [
+        677.28,
+        250.02
+      ],
+      "view": 0,
+      "note": "Paired bows and central porch form from grade to eaves and dormer. The detached entrance stair fit is marked provisional."
+    }
+  ]
+}

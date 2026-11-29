@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "University College Union",
+      "label": "St George curved bay and balcony porch",
+      "a": [
+        719.6,
+        912.18
+      ],
+      "b": [
+        720.45,
+        917
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 SimonP shows a slatted open balcony under a pergola and a shaded porch below. Rafter spacing and post profile remain estimates. Obtain a second street oblique including the steps and entrance."
+    },
+    {
+      "building": "University College Union",
+      "label": "Whitney side gable",
+      "a": [
+        718.6,
+        905.7
+      ],
+      "b": [
+        721.6,
+        905.66
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Street photo establishes the near gable and sash group. Model tree hides much of it. A leaf-off street oblique would settle the sill and side projection."
+    },
+    {
+      "building": "University College Union",
+      "label": "Back Campus southern sash group",
+      "a": [
+        770.43,
+        915.3
+      ],
+      "b": [
+        770.51,
+        920.2
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 University field photograph shows two pale window groups and the hip beyond Morrison. The ivy pattern and lower sash subdivisions need a closer field-end frame."
+    }
+  ]
+}

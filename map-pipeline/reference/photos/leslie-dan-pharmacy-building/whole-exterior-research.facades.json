@@ -1,0 +1,120 @@
+{
+  "building": "Leslie Dan Pharmacy Building",
+  "walls": [
+    {
+      "id": "east-entrance",
+      "wall": "Queen’s Park east lobby and public entrance, bottom 0–20 m",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5806.jpg",
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5807.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/LeslieDan2.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT587_20091018_PharmacyBldg_025-746x420.jpg"
+      ],
+      "detail": "Two pairs of glass doors under a rectangular canopy in the first open bay north of the southeast column. Setback curtain wall, outer columns and path alignment. Exact door chainage and glazing offset need fit."
+    },
+    {
+      "id": "east-upper",
+      "wall": "Queen’s Park upper glass face between the southeast and northeast edges",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/LeslieDan1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/LeslieDan2.jpg",
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5805.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT586_20091018_PharmacyBldg_024-746x420.jpg"
+      ],
+      "detail": "Use facade-wide horizontal mullion rhythm and stepped frit density, grade Y≈20 m to architectural top about 56–57 m. These are upper envelope controls."
+    },
+    {
+      "id": "south-college",
+      "wall": "College Street façade, overhang and undercroft",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5801.jpg",
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5793.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/LeslieDan1.jpg",
+        "https://live.staticflickr.com/3172/2554889187_d35465370b.jpg"
+      ],
+      "detail": "Full upper wall width, exterior column row, black sectional soffit, dark lower glazing and visible pod. Foliage affects some feet and mullions. Current Discovery Pharmacy fit-out was internal and can alter what reads through the glass."
+    },
+    {
+      "id": "west-upper",
+      "wall": "FitzGerald-facing upper west face, City X≈1068 above Y≈20 m",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5793.jpg"
+      ],
+      "detail": "Substantial complete upper face from across College, with fritted grey bands and a different clear patch layout. Historic FitzGerald blocks part of the lower face at west and remains separate."
+    },
+    {
+      "id": "west-south-base",
+      "wall": "Exposed lower southwest corner and first west lower bays where visible",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/foster/5793.jpg",
+        "https://media.eraarch.ca/wp-content/uploads/2025/09/18103803/Fitzgerald_MG_2366_HDR_StevenEvans.jpg"
+      ],
+      "detail": "Visible glazed corner and outer columns south of FitzGerald, plus a courtyard-edge column/glazing fragment in the FitzGerald renovation photograph. No exact far endpoint or standalone lower west door proved."
+    },
+    {
+      "id": "west-court-gap",
+      "wall": "Lower west, deeper FitzGerald-facing passage and junction",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "Narrow gap and FitzGerald block an attributable primary source for most ground-to-soffit west wall. A visible isolated column supports local massing only. Keep undocumented service openings and decks on the current shell.",
+      "searches": [
+        "FitzGerald/Naylor courtyard and opposite College/Queen’s Park obliques",
+        "Leslie Dan Pharmacy, Taddle Creek, FitzGerald and Tanz with winter, snow, late autumn and early spring",
+        "U of T Planning gallery and tour, ACO, 2004 steel archive and City contextual aerial/plan",
+        "Baked City and world footprint comparison. No verified standalone current lane-level panorama."
+      ],
+      "fieldShot": "From the public FitzGerald court walk near 43.660003,-79.392134, face east at the Pharmacy west base. Walk south to the public College-side path mouth at 43.659812,-79.391967 for a reverse along the gap, including sill, service doors and soffit."
+    },
+    {
+      "id": "north-eastern-glimpse",
+      "wall": "North glass tower corner facing Naylor, nearest east part only",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/0/08/Leslie_L_Dan_Pharmacy_Building_in_Toronto.jpg",
+        "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT587_20091018_PharmacyBldg_025-746x420.jpg"
+      ],
+      "detail": "Oblique edge captures the east portion of the north return and suggests a clearer grid. The northern lower corner is obscured below about Y 20 m by perspective, tree and Naylor in the wide frame. Owner image verifies the adjoining east column geometry."
+    },
+    {
+      "id": "north-court-gap",
+      "wall": "Naylor-facing north lower façade and the deeper north upper grid",
+      "directions": [
+        "N",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "No direct grade-to-parapet image of the full north plane. Use the City/architecture envelope and omit specific speculative openings, portals or frit blocks.",
+      "searches": [
+        "FitzGerald/Naylor courtyard and opposite College/Queen’s Park obliques",
+        "Leslie Dan Pharmacy, Taddle Creek, FitzGerald and Tanz with winter, snow, late autumn and early spring",
+        "U of T Planning gallery and tour, ACO, 2004 steel archive and City contextual aerial/plan",
+        "Baked City and world footprint comparison. No verified standalone current lane-level panorama."
+      ],
+      "fieldShot": "On the public Pharmacy–Naylor path near 43.660125,-79.391911, face south toward the north curtain wall. Take a wide ground-to-soffit image with both ends and any doors, then move toward Queen's Park for the northeast oblique."
+    }
+  ]
+}

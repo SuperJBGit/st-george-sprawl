@@ -1,0 +1,23 @@
+{
+  "name": "st-george-sprawl",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "bake": "cd ../map-pipeline && python bake_world.py raw/osm_wide.json overrides.json ../game/public/world.json baked-preview.png"
+  },
+  "dependencies": {
+    "3d-tiles-renderer": "^0.5.4",
+    "phaser": "4.2.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  }
+}

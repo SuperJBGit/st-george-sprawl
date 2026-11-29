@@ -1,0 +1,212 @@
+{
+  "building": "Victoria College",
+  "walls": [
+    {
+      "id": "south-entry",
+      "wall": "South principal arched entrance near x1280–1292 z675–678",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEjdbSv7fEKhcoa57Rn9_3_36zPOGdGfYV7PslSukd-IYOPmCDEqmcinEsb5yzCzRsmgbDstL68ElJfv2tGik5eRo9mHJVccZqLzA9VDTxaidMEkCO8yaTetaPE08ayB2EDyrCbGqbEftUIveM5AbgGV6fGK6AB72Ib3MQz8pnn0ZL3g91IZlMx_X8Koi3rr=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEgFt_19jaNiND4r57BBxXTinXYJmuMtNOECzgxtsCLTgieOopPJiuRPDLOhO-CYdNDnl9cCWsxtJvew3SheGkYvEdRcPR8wfMSrIMulAaegCYX5cuGFFg0V-xh34-jPdJFM0VR-FambbBkQAK95SF0UsgN-3wZgExnd4GHpFYgMZXcke_ROhZ27kmsCaIlG=w1200",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege3.jpg",
+        "https://victorianweb.org/art/architecture/romanesque/1b.jpg",
+        "https://www.vic.utoronto.ca/assets/Images/Vic-Registrar/DSC_1942__ResizedImageWzcwMCw0NjVd.jpg"
+      ],
+      "detail": "Grade, broad nested round arch, stair rails, dressed stone, deep jamb returns and recessed doors. Lower flanks variably planted."
+    },
+    {
+      "id": "south-west-pavilion",
+      "wall": "South west gable and bay x1267–1283 z674.8–677.8",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Old_Victoria_College_UofT_DSCF2970.jpg/960px-Old_Victoria_College_UofT_DSCF2970.jpg",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhNXijT4pmVN1sf7RbUm1S_9nWod7JGkUm_s69wO9TGcQt2bAjbbQf5pGrkKwlj186aZPD-cUvFvKRWfUeSKxSDc--b3CcueNnDLG_BBsSRejn22bbOcXFRVALmCneCxLHpfdo3Yjres7wnxgSjixnLSckkMjDdkLFNypWsbvEzRkQHl5X_fdcnH8qds_VM=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEgc7EB-tv3wKb1Silyb_Mk7YKa8OG7bSPA7dcs8ApwEKWkkD2GfzFm7Tre8kpaXJeDEQJ5NwNKny144VLA46dVDafX0RYLaOA_0EKqWhkKlny6qOVucRrKvDEDjYbkLLlVu28UrNQJg4ZavtTLE3XTWlOmm55Q_WwQ0o92DTC-igjOc8Dnckuhr439GVLaO=w1200",
+        "https://victorianweb.org/art/architecture/romanesque/1.jpg",
+        "https://victorianweb.org/art/architecture/romanesque/1b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/b2AIFT3RL4.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege4.jpg"
+      ],
+      "detail": "Three wall tiers, deep projecting bay, corbels, lower rectangular windows and arched gable opening. Seasonal frames show more plinth, with local obstruction."
+    },
+    {
+      "id": "south-east-pavilion",
+      "wall": "South face east of tower x1298.7–1310.5 z675.3–677.4",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://victorianweb.org/art/architecture/romanesque/1b.jpg",
+        "https://www.vic.utoronto.ca/assets/Images/Vic-Registrar/DSC_1942__ResizedImageWzcwMCw0NjVd.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege5.jpg",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhaWEfy2om0v_QWffvep5G9RpJA0bblHaB-zjNIUal2i8M8awngf1JelIN9wlqKsevKDPorBmd6UxSnaVKgOl7lUC4uc-SGK6ToVPF5B6J-frR7XIjT-GsGFQKPDMmiTLRD-6JVYSpVCgjIjn0MqFHlH4rpV1HpdEZ94_U0MFGGPZBT7qqC7s0y1fnvjPWK=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhE5FbkCtDg7HF5OTire8uBm4e8nZwm-RNbd84tBBazJccCR7brdxYdhBeNSsWQoDHOQkwAWuhE_7Ga4NNrdrPk_pZ3l8_cf-iSlWVCVlC5XwZmmqXfb3dmOcdedmIdyS2Ijd3ZR2PG0M-DRUhFg6e8RLpLECBDkPH-dKv_8u3C6AaEP5TEaSHF22hjNxnE=w1200",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/2/8/2_852598cb8c093c0/282scr_wm_b3354de441da998.jpg?v=1281118040"
+      ],
+      "detail": "Tiered opening groups, broad top arch and rough-faced plinth. Leaves and shrubs cross the base. Use the modern images to align archive direction labels."
+    },
+    {
+      "id": "south-main-tower",
+      "wall": "Main spire and tower, City 1557 x1292.0–1301.14 z668.2–677.2",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.vic.utoronto.ca/assets/Images/Vic-Registrar/DSC_1942__ResizedImageWzcwMCw0NjVd.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege5.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege6.jpg",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEjdbSv7fEKhcoa57Rn9_3_36zPOGdGfYV7PslSukd-IYOPmCDEqmcinEsb5yzCzRsmgbDstL68ElJfv2tGik5eRo9mHJVccZqLzA9VDTxaidMEkCO8yaTetaPE08ayB2EDyrCbGqbEftUIveM5AbgGV6fGK6AB72Ib3MQz8pnn0ZL3g91IZlMx_X8Koi3rr=w1200",
+        "https://victorianweb.org/art/architecture/romanesque/1b.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/3_b1ce1d00c659b90/12543scr_wm_19c7dd8fbec837f.jpg?v=1528991306"
+      ],
+      "detail": "Upper shaft, changing arched opening sizes, corner turrets and stepped spire silhouette. City h27.43 and max41.34 m. Lower north rear largely hidden behind the roof main body."
+    },
+    {
+      "id": "east-round-entrance",
+      "wall": "East round tower and triple-arch entrance, City 1554 x1304.6–1315.0 z657.5–666.3",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEi8a7f_gTDlkTfQGJdUp2_HorcMCDZJ7tgG3u-Fy6SRRZzY9RrN-Z6fLKNYD-rnMIWGjNTOz0ZiAEHwkSqiorTw9UowYiy84pqYobHGt4xum1Nt2cZnSqE59FnSLkaxU-bO1hW8pskmI3sot6lZ0USCNfXfx0-2JTXfEG96qosks52EC_NakxNj_9NwFgRJ=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEiGirDx-U9Hjcs8lPKZFuaQE6zzaamavZHk2T4qjwqtoXdzuAQGrNqO_g7-5qBO6XqHNAkir_Or_ZultRgIRMg9C2LBLWJkze0b_SNqjZIefDfdekdHtNXmr4hiWoInqpXpX6UvAt-NSgVSkboDDAhHsECE8ePDDx_DUdNZlDzACD_ZBwF7iZY-H7FZyFKT=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhCXQvQvTM-igG6JljtWetoqltHGZxmdjkQ9NmIM_Fyiu1uDYfV3YvNfk0S-nn6A2YebR5N-hMUAGZ7BVdhFFxkyiHb1Ye7A1o080Wjnx3ELFf4ML2FUlzDoPtUUfQV8kFsIIO5BBurqdCKzSS_X-CartHxiRoqX_cQ55RcG1vSKMVlsldDJ6F-NQdSSxDL=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhE5FbkCtDg7HF5OTire8uBm4e8nZwm-RNbd84tBBazJccCR7brdxYdhBeNSsWQoDHOQkwAWuhE_7Ga4NNrdrPk_pZ3l8_cf-iSlWVCVlC5XwZmmqXfb3dmOcdedmIdyS2Ijd3ZR2PG0M-DRUhFg6e8RLpLECBDkPH-dKv_8u3C6AaEP5TEaSHF22hjNxnE=w1200",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/3_b1ce1d00c659b90/12543scr_wm_19c7dd8fbec837f.jpg?v=1528991306"
+      ],
+      "detail": "Broad steps, three round pale arches, cylindrical columns and shadowed doors/side passages, changing curved window band and pointed cap. Width and step heights require scale fitting. City h19.07 and max35.28 m."
+    },
+    {
+      "id": "east-south-return",
+      "wall": "East wall south of round entrance x1310.3–1310.5 z666.1–675.3",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEi8a7f_gTDlkTfQGJdUp2_HorcMCDZJ7tgG3u-Fy6SRRZzY9RrN-Z6fLKNYD-rnMIWGjNTOz0ZiAEHwkSqiorTw9UowYiy84pqYobHGt4xum1Nt2cZnSqE59FnSLkaxU-bO1hW8pskmI3sot6lZ0USCNfXfx0-2JTXfEG96qosks52EC_NakxNj_9NwFgRJ=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhE5FbkCtDg7HF5OTire8uBm4e8nZwm-RNbd84tBBazJccCR7brdxYdhBeNSsWQoDHOQkwAWuhE_7Ga4NNrdrPk_pZ3l8_cf-iSlWVCVlC5XwZmmqXfb3dmOcdedmIdyS2Ijd3ZR2PG0M-DRUhFg6e8RLpLECBDkPH-dKv_8u3C6AaEP5TEaSHF22hjNxnE=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhaWEfy2om0v_QWffvep5G9RpJA0bblHaB-zjNIUal2i8M8awngf1JelIN9wlqKsevKDPorBmd6UxSnaVKgOl7lUC4uc-SGK6ToVPF5B6J-frR7XIjT-GsGFQKPDMmiTLRD-6JVYSpVCgjIjn0MqFHlH4rpV1HpdEZ94_U0MFGGPZBT7qqC7s0y1fnvjPWK=w1200",
+        "https://www.acotoronto.ca/images/buildings/Large/VictoriaCollege5.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/2/8/2_852598cb8c093c0/282scr_wm_b3354de441da998.jpg?v=1281118040"
+      ],
+      "detail": "Squared lower windows and oriel above from the oblique reverses. Ground shrubs screen part of the southwest-to-east curve. Tie to the portal independently."
+    },
+    {
+      "id": "east-north-return",
+      "wall": "East wall north of round entry x1310.4–1310.6 z644.8–657.8",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEi8a7f_gTDlkTfQGJdUp2_HorcMCDZJ7tgG3u-Fy6SRRZzY9RrN-Z6fLKNYD-rnMIWGjNTOz0ZiAEHwkSqiorTw9UowYiy84pqYobHGt4xum1Nt2cZnSqE59FnSLkaxU-bO1hW8pskmI3sot6lZ0USCNfXfx0-2JTXfEG96qosks52EC_NakxNj_9NwFgRJ=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEiGirDx-U9Hjcs8lPKZFuaQE6zzaamavZHk2T4qjwqtoXdzuAQGrNqO_g7-5qBO6XqHNAkir_Or_ZultRgIRMg9C2LBLWJkze0b_SNqjZIefDfdekdHtNXmr4hiWoInqpXpX6UvAt-NSgVSkboDDAhHsECE8ePDDx_DUdNZlDzACD_ZBwF7iZY-H7FZyFKT=w1200",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/3_b1ce1d00c659b90/12543scr_wm_19c7dd8fbec837f.jpg?v=1528991306"
+      ],
+      "detail": "Multiple horizontal groups from plinth to parapet. Far NE corner and low continuation behind leaves or beyond crop. Historic elevated frame supplies older upper spire controls."
+    },
+    {
+      "id": "north-chapel-apse",
+      "wall": "Rounded north chapel projection x1282.0–1293.4 z639.15–644.68",
+      "directions": [
+        "N",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEjP31TIAbtclll497oB__F8skPDhMoHPLW4lRPv0rAs3KydT2dp60qbmqsTZ1SBofm0j52FjKWZD1A6F94ArOZZ27bGdsrr4W1B4P7ujUn0EyBly4YGyDywZ_if7pNTaIgGxRMBeERq4i-lJPPk0am2qpyIfQGhALC-cagVutjkycEmkfNf9zCW2EOgMjU-=w1200",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Old_Victoria_College_UofT_DSCF2991.jpg/960px-Old_Victoria_College_UofT_DSCF2991.jpg"
+      ],
+      "detail": "2025 exterior shows rough lower stone, curved upper windows and canopy, checkerboard dressed band and aperture rhythm. Pre-renovation interior photo verifies bay distribution. Base next to both seams remains partial."
+    },
+    {
+      "id": "north-apse-west-fragment",
+      "wall": "Rear west wing near x1268.1–1282.0 z644.1–644.5",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEjP31TIAbtclll497oB__F8skPDhMoHPLW4lRPv0rAs3KydT2dp60qbmqsTZ1SBofm0j52FjKWZD1A6F94ArOZZ27bGdsrr4W1B4P7ujUn0EyBly4YGyDywZ_if7pNTaIgGxRMBeERq4i-lJPPk0am2qpyIfQGhALC-cagVutjkycEmkfNf9zCW2EOgMjU-=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhmdtsIVkuJSLvAd9mki6zgi_Iu3Dh4dtgxx6tndXKb6ReEZv8bhd5Qab10gqVKvDi3y0HkVcng_HPkNyprtPXuoqlUjZhqq-n2pJTY01u_VyzuRDn2vzf4zr_fwU8bimNzyyBJsmUhT3kAh04tpXrvE0d1vjVNQg06-tzDjarRCfijwbVjr33lwCrpUPOv=w1200"
+      ],
+      "detail": "Only the flank immediately beside the chapel curve and corner roof have usable detail. Remaining wall needs a full north view."
+    },
+    {
+      "id": "north-main-flanks",
+      "wall": "Rear wall west/east of narrow apse-side fragments, along z644.1–644.8",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "The close photo cuts the broad flanks and the theatre interrupts other approaches. City and the historic aerial provide footprint and upper context. Ground opening rhythm unresolved.",
+      "searches": [
+        "Victoria University Archives historic elevations, 1913 Burwash reverse, 1925 seasonal photos and Isabel Bader Theatre images",
+        "August 2025 herr2ck detailed west/east/north and 2025 Healing Garden owner reverse",
+        "Front snow image from Philip V. Allingham, winter and shoulder season searches for Old Vic/Burwash and Isabel Bader",
+        "City theatre sightline report, World 734, City parts 1553–1557, owner campus map and Street View lead"
+      ],
+      "fieldShot": "From public Charles Street West, look south down the lane between Isabel Bader Theatre and Burwash. Move onto the signed campus path if open and photograph both lower north wings, the chapel apse plinth and ground-level returns. Repeat from the Healing Garden facing east at the Old Vic west exterior door and grade."
+    },
+    {
+      "id": "west-garden-wall",
+      "wall": "West facing Healing Garden wall x1267.3–1268.1 z644.1–677.4, canted bay near x1265.3",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhmdtsIVkuJSLvAd9mki6zgi_Iu3Dh4dtgxx6tndXKb6ReEZv8bhd5Qab10gqVKvDi3y0HkVcng_HPkNyprtPXuoqlUjZhqq-n2pJTY01u_VyzuRDn2vzf4zr_fwU8bimNzyyBJsmUhT3kAh04tpXrvE0d1vjVNQg06-tzDjarRCfijwbVjr33lwCrpUPOv=w1200",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEhxtEj2wTwuc7sc5KG1GUhckHjyPQODrrzubdaDAVYbDEpg-m_DU8t96QJjMSz6YDNLfyELMHnRNsSV_8p4WoEWmidwgpxQ4OUffWG5R_mxNcbWKqzXrgylGXthi2Km9asHQELcL1Br0oS57GMB9WbgYxN5F_OGl20YZUDyrllbobDy4RReWKdKbwJ91c36=w1200",
+        "https://emmanuel.utoronto.ca/assets/Uploads/Vic-U-News/healing-garden-emmanuel-1.jpeg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Old_Victoria_College_UofT_DSCF2970.jpg/960px-Old_Victoria_College_UofT_DSCF2970.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/b2AIFT3RL4.jpg"
+      ],
+      "detail": "2025 wide west view sets bay, varied gables and masonry/window tiers. The May 2025 garden reverse supplies visible grade and path fragments. Foliage and crops mask the door and selected lower wall segments."
+    },
+    {
+      "id": "west-door-and-grade",
+      "wall": "Western external threshold and ground connector toward Isabel Bader/Healing Garden",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Owner west stair photographs show interior risers. Garden and west facade images crop or obscure exterior recess, grade and landing.",
+      "searches": [
+        "Victoria University Archives historic elevations, 1913 Burwash reverse, 1925 seasonal photos and Isabel Bader Theatre images",
+        "August 2025 herr2ck detailed west/east/north and 2025 Healing Garden owner reverse",
+        "Front snow image from Philip V. Allingham, winter and shoulder season searches for Old Vic/Burwash and Isabel Bader",
+        "City theatre sightline report, World 734, City parts 1553–1557, owner campus map and Street View lead"
+      ],
+      "fieldShot": "Stand on the open Indigenous Healing Garden path west of Old Vic near 43.666803,-79.392355, face east and include full lower wall. Move north toward the theatre for a door/landing reverse."
+    },
+    {
+      "id": "ne-theatre-and-burwash-junction",
+      "wall": "Exposed northeast service-lane corner between the Isabel Bader and Burwash sightlines",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Three independent buildings. City confirms the sightline. The 1913 east photo gives roof context. Modern base and first bays around corner are undocumented.",
+      "searches": [
+        "Victoria University Archives historic elevations, 1913 Burwash reverse, 1925 seasonal photos and Isabel Bader Theatre images",
+        "August 2025 herr2ck detailed west/east/north and 2025 Healing Garden owner reverse",
+        "Front snow image from Philip V. Allingham, winter and shoulder season searches for Old Vic/Burwash and Isabel Bader",
+        "City theatre sightline report, World 734, City parts 1553–1557, owner campus map and Street View lead"
+      ],
+      "fieldShot": "From Charles Street south sidewalk at the theatre/Burwash gap, aim south-southwest. Repeat from the open path on the Burwash side near 43.667030,-79.391592, aiming west toward the exposed Old Vic corner."
+    }
+  ]
+}

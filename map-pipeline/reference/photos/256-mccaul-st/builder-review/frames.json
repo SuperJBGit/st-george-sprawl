@@ -1,0 +1,231 @@
+{
+  "name": "256 McCaul St",
+  "slug": "256-mccaul-st",
+  "modelSha256": "97d043790157a44ff50c182c2bcfe27279b27574d54a93f7f8c6f2a41b247a46",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "256-mccaul-st-v0.png",
+      "size": [
+        555,
+        740
+      ],
+      "view": {
+        "cam": [
+          937.781,
+          1.572,
+          1490.879
+        ],
+        "look": [
+          923.918,
+          7.724,
+          1503.916
+        ],
+        "fov": 48.615,
+        "imageSize": [
+          555,
+          740
+        ],
+        "label": "Northeast corner, Toronto Journey 2019",
+        "ref": "https://www.torontojourney416.com/wp-content/uploads/2025/06/ingram-bell-ghost-sign-2019-768x1024.jpg"
+      },
+      "sha256": "5e6ce434ad1d0897847d3111accfcab6a1223275f4582b40f428c3989d1d1094",
+      "source": "https://www.torontojourney416.com/wp-content/uploads/2025/06/ingram-bell-ghost-sign-2019-768x1024.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "256-mccaul-st-v1.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "cam": [
+          939.987,
+          1.739,
+          1547.158
+        ],
+        "look": [
+          927.321,
+          6.676,
+          1532.488
+        ],
+        "fov": 50.078,
+        "imageSize": [
+          800,
+          600
+        ],
+        "label": "Southeast workshop, SimonP 2009",
+        "ref": "map-pipeline/reference/photos/256-mccaul-st/simonp-south-2009.jpg"
+      },
+      "sha256": "7818cc2eb9e8f9c75963174baa98112395fc3a163c6b9dd3ef28bfd80b7f493c",
+      "source": "../simonp-south-2009.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "256-mccaul-st-v2.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "cam": [
+          938.579,
+          1.655,
+          1499.094
+        ],
+        "look": [
+          923.045,
+          8.275,
+          1509.812
+        ],
+        "fov": 74.957,
+        "imageSize": [
+          800,
+          533
+        ],
+        "label": "McCaul snow frontage, Muskan Sethi 2018",
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/a6f5487ee5e798eef90e9a648df8d2cc.jpg"
+      },
+      "sha256": "966ae4bde0b8802c98fea925a3d8bc923e6b898c559eabbb01fcdf1187993da5",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/a6f5487ee5e798eef90e9a648df8d2cc.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "256-mccaul-st-v3.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "cam": [
+          937.398,
+          1.677,
+          1465.173
+        ],
+        "look": [
+          928.449,
+          5.579,
+          1482.628
+        ],
+        "fov": 41.673,
+        "imageSize": [
+          800,
+          600
+        ],
+        "label": "Ghost sign above Communications House, Toronto Journey 2022",
+        "ref": "https://www.torontojourney416.com/wp-content/uploads/2025/06/ingram-bell-ghost-sign-2022-1024x768.jpg"
+      },
+      "sha256": "e00eb6a13a133437b09e0d3396c43a549bb603c4c53d311780db24ac7d62079a",
+      "source": "https://www.torontojourney416.com/wp-content/uploads/2025/06/ingram-bell-ghost-sign-2022-1024x768.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "256-mccaul-st-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          970.9441326934274,
+          52.03245847087196,
+          1475.4616374133027
+        ],
+        "look": [
+          903.4498095703125,
+          11.0600004196167,
+          1512.6429443359375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "ab07746abf7361e90403a2477b80511171fa469cb4283c9f4f8f036855430e54"
+    },
+    {
+      "id": "from-se",
+      "file": "256-mccaul-st-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          937.5948556131515,
+          48.68660858482704,
+          1574.6256168510354
+        ],
+        "look": [
+          903.4498095703125,
+          11.0600004196167,
+          1512.6429443359375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "f16d992e35f75fa0338c35a098e4412ce5f08b5dbacd36d980d85c6237ec581b"
+    },
+    {
+      "id": "from-sw",
+      "file": "256-mccaul-st-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          835.9554864471976,
+          52.03245847087196,
+          1549.8242512585723
+        ],
+        "look": [
+          903.4498095703125,
+          11.0600004196167,
+          1512.6429443359375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "45ddb40ad8bacff6cf47e921050897aaf46455f232bd736ccf0ee55dc721a7ba"
+    },
+    {
+      "id": "from-nw",
+      "file": "256-mccaul-st-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          869.3047635274735,
+          48.68660858482704,
+          1450.6602718208396
+        ],
+        "look": [
+          903.4498095703125,
+          11.0600004196167,
+          1512.6429443359375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "3d0a89a2fab72c10ec8b956eb78aacf674ae389f53995250d54f3a159c145d48"
+    }
+  ]
+}

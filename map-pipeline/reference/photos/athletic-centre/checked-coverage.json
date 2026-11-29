@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Athletic Centre",
+      "label": "Spadina \u00b7 slots and recessed west entry",
+      "a": [
+        411.546,
+        871
+      ],
+      "b": [
+        411.512,
+        924
+      ],
+      "view": 2,
+      "note": "Mid and upper interrupted louvre run and panel frame only, between the overlapping west views. The entry recess depth, grade and planting-screened base need a closer photo."
+    }
+  ]
+}

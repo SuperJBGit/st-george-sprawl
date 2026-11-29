@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "256 McCaul St",
+      "label": "McCaul upper street frontage",
+      "a": [
+        921.876,
+        1503.189
+      ],
+      "b": [
+        922.353,
+        1521.263
+      ],
+      "view": 2,
+      "note": "Y 5.16-6.94, 8.47-10.54, 12.03-14.10 and 15.66-17.73 m. Punched second row and three ribbon/single rows. Some panes crossed by branches, poles and flagstaff. Sethi 2018, Toronto Journey 2019 and 2022."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "North shop glazing",
+      "a": [
+        921.874,
+        1503.119
+      ],
+      "b": [
+        922.024,
+        1508.807
+      ],
+      "view": 0,
+      "note": "Y 0.95-3.82 m. Three panels and head. Cars hide the foot. Lower plinth and exact tint provisional."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "Middle entrance and shopfront",
+      "a": [
+        922.064,
+        1510.307
+      ],
+      "b": [
+        922.264,
+        1517.924
+      ],
+      "view": 0,
+      "note": "Y 1.45-3.82 m. Door mouth, head and shop group. Parked car conceals sill and threshold. Leaf and depth provisional."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "Southern recessed portal",
+      "a": [
+        922.304,
+        1519.423
+      ],
+      "b": [
+        922.368,
+        1521.853
+      ],
+      "view": 1,
+      "note": "Y 0.70-3.81 m. Recess, head and cheek; winter 2018 and 2019 frames corroborate SimonP. Threshold obscured."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "South brick street cheek",
+      "a": [
+        921.99,
+        1524.59
+      ],
+      "b": [
+        914.942,
+        1524.745
+      ],
+      "view": 1,
+      "note": "Y 3.25-19.24 m. Flat brick, downpipe and coping. Cars interrupt the base. Tower depth is provisional."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "South workshop frame",
+      "a": [
+        884.3,
+        1518.848
+      ],
+      "b": [
+        904.07,
+        1518.77
+      ],
+      "view": 1,
+      "note": "Y 5.12-7.04, 9.01-10.90, 12.96-14.35 and 16.66-17.93 m. Five bay groups and concrete grid. SimonP January 2009. Pole crosses two rows. Grade and hidden east end excluded."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "North ghost-sign panel",
+      "a": [
+        921.56,
+        1500.692
+      ],
+      "b": [
+        916.16,
+        1500.73
+      ],
+      "view": 3,
+      "note": "Y 13.0-18.95 m. Sign field, monogram and upper lettering only. Foreground roof blocks lower sign, independent 2019 frame confirms extents. Weathering approximate."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "North upper arched window",
+      "a": [
+        915.13,
+        1500.737
+      ],
+      "b": [
+        913.93,
+        1500.746
+      ],
+      "view": 3,
+      "note": "Y 16.13-17.81 m. First window above adjacent roof. Second upper opening is only partial in render and has no credit."
+    },
+    {
+      "building": "256 McCaul St",
+      "label": "North lane recess mouth",
+      "a": [
+        921.32,
+        1500.693
+      ],
+      "b": [
+        919.05,
+        1500.71
+      ],
+      "view": 0,
+      "note": "Y 0.75-3.51 m. Dark recess at corner. Lower threshold and return depth unresolved."
+    }
+  ]
+}

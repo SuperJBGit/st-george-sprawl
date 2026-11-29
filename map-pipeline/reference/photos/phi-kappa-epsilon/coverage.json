@@ -1,0 +1,258 @@
+{
+  "facades": [
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.99,
+        86.82
+      ],
+      "b": [
+        711.92,
+        92.72
+      ],
+      "note": "West ground bank. Visible stone to Y 1.58 and three sash, tilted lower lights and stained transoms through Y 4.33. Plants interrupt the lowest course.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.78,
+        86.76
+      ],
+      "b": [
+        711.72,
+        92.7
+      ],
+      "note": "Upper west gabled bay. Y 4.62–8.73, with paired attic lights and half timber above to the 12.11 m apex. Use v0 for the 2017 cream finish.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.72,
+        92.7
+      ],
+      "b": [
+        713.4,
+        92.75
+      ],
+      "note": "South cheek of gabled bay, Y 4.62–8.73, one tall sash and bracketed base.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "St George gabled bay",
+      "a": [
+        711.78,
+        86.76
+      ],
+      "b": [
+        714.01,
+        86.76
+      ],
+      "note": "North shingled cheek, sill and single sash. Approximately Y 4.62–8.73. The wire and leaves interrupt the head.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        713.37,
+        92.76
+      ],
+      "b": [
+        713.43,
+        97.66
+      ],
+      "note": "Recessed west wall, belts, letters, ground-floor pair and 163. Y 1.58–7.94 in the exposed parts. Tower conceals the backing above the pair.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        712.63,
+        95.19
+      ],
+      "b": [
+        712.57,
+        96.65
+      ],
+      "note": "West tower facet, two glazed registers, brackets and shingle bands, Y 4.63–11.30. The two measured eave corners also control the roof.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        712.57,
+        96.65
+      ],
+      "b": [
+        713.86,
+        97.99
+      ],
+      "note": "Southwest facet, two sash tiers and emblem panel, Y 4.63–11.30. Apex estimated at Y 16.31. Fine heraldry simplified.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        713.86,
+        97.99
+      ],
+      "b": [
+        715.54,
+        98
+      ],
+      "note": "South facet. Lower and upper sash and supporting cornice, Y 4.63–11.30, 2011 shape with 2017 colour.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South return and elevated entrance",
+      "a": [
+        713.43,
+        97.66
+      ],
+      "b": [
+        720.13,
+        97.63
+      ],
+      "note": "South brick footing and stone base, Y 1.58–4.62 strongest. In the upper exposed section, dark stepped brick panel at X 716.39–717.86 and narrow sash at X 718.72–719.35. Trees, tower and porch divide the visible interval.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South return and elevated entrance",
+      "a": [
+        720.11,
+        97.45
+      ],
+      "b": [
+        720.13,
+        98.94
+      ],
+      "note": "West-facing return beyond tower. One vertical sash at Y 5.15–7.25 and projecting shingled band Y 7.67–8.73.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South return and elevated entrance",
+      "a": [
+        716.93,
+        97.71
+      ],
+      "b": [
+        720.46,
+        97.71
+      ],
+      "note": "Western approach to recessed door, six risers, .966 m landing and low roof/underside. The interval describes the walk, not the entire wall behind it.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        714.14,
+        86.8
+      ],
+      "b": [
+        723.4,
+        86.87
+      ],
+      "note": "North brick wall between west return and projecting oriel. Y 3.2–8.65 is clear in strips. Two long chimney breasts rise to caps at Y 15.30 and 14.55. Wiring, tree and car mask portions.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        723.7,
+        86.29
+      ],
+      "b": [
+        726.48,
+        86.31
+      ],
+      "note": "Projecting north oriel and console brackets, Y 4.06–8.62. Only one north-facing sash is traceable. Foliage masks the upper edge.",
+      "view": 1
+    }
+  ],
+  "uncertainFacades": [
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Lettered brick front and polygonal tower",
+      "a": [
+        713.97,
+        94.22
+      ],
+      "b": [
+        712.63,
+        95.19
+      ],
+      "note": "Provisional NW tower cheek and partly seen bevels. Cross-section fitted jointly; attachment under the roof and interior faces hidden.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South return and elevated entrance",
+      "a": [
+        720.46,
+        97.6
+      ],
+      "b": [
+        720.46,
+        101.03
+      ],
+      "note": "Provisional entrance recess, door/light, vestibule screen and rail, Y .97–3.91. Stair width, setback and rail pitch partly hidden.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South return and elevated entrance",
+      "a": [
+        720.13,
+        98.94
+      ],
+      "b": [
+        725.55,
+        98.86
+      ],
+      "note": "Provisional side gable and roof join Y 7.7–11.48. Tree masks face and east end. No openings assigned on concealed wall.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        725.5,
+        86.9
+      ],
+      "b": [
+        727.23,
+        86.92
+      ],
+      "note": "Provisional low north service canopy, curved brackets and dark doorway, Y 0.08–3.00. Sign, tree and vehicle conceal jamb and threshold.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway wall, oriel and service canopy",
+      "a": [
+        727.81,
+        86.92
+      ],
+      "b": [
+        735.56,
+        86.98
+      ],
+      "note": "Provisional north narrow openings Y 1.95–3.26 and partial cellar lights Y .41–.97. Perspective and cars prevent exact centres/count at far end. No credit beyond X 735.56.",
+      "view": 1
+    }
+  ]
+}

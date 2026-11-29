@@ -1,0 +1,454 @@
+{
+  "name": "Max Gluskin House",
+  "slug": "max-gluskin-house",
+  "modelSha256": "2e53e373862f4515a83ead3da2375d12ab6dfa5430120cd1d24fd17fb1903a78",
+  "facadeLabels": [
+    "St. George · glazed addition",
+    "Glazed addition · south reveal",
+    "St. George · Crowther bay, balcony and porch",
+    "St. George · glazed link",
+    "St. George link · north cheek",
+    "St. George link · south cheek",
+    "Courtyard · glazed link threshold",
+    "St. George · south range three-axis face",
+    "South garden · outer brick wall",
+    "North boundary · brick and vertical glazing",
+    "Court · east face of west wing",
+    "Court · south face of north wing",
+    "Crowther rear · garden-facing brick",
+    "Crowther rear · west face",
+    "Crowther rear · stepped brick returns",
+    "South range · court-facing north wall",
+    "South range · west garden entrance",
+    "Garden mouth · west wing end blade"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "max-gluskin-house-v0.png",
+      "size": [
+        900,
+        485
+      ],
+      "view": {
+        "label": "ACO · south street range and Crowther House",
+        "cam": [
+          697.3,
+          2,
+          601.5
+        ],
+        "look": [
+          675.2,
+          6.3,
+          579.1
+        ],
+        "fov": 66,
+        "imageSize": [
+          900,
+          485
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin3.jpg"
+      },
+      "sha256": "9ba0af32d1d0c29fcab6f3911eaaa52f680005754f34db0c7580f8d6228bbf52",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin3.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "max-gluskin-house-v1.png",
+      "size": [
+        590,
+        790
+      ],
+      "view": {
+        "label": "ERA · Crowther porch",
+        "cam": [
+          685.1,
+          1.65,
+          568.18
+        ],
+        "look": [
+          678.9,
+          3,
+          568.2
+        ],
+        "fov": 43,
+        "imageSize": [
+          590,
+          790
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145813/uoft-economics-3.png"
+      },
+      "sha256": "595f57cc990fc939c5373607d90d2c781fc6bca9e46eb9677ae29ee1cfbe9b61",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145813/uoft-economics-3.png"
+    },
+    {
+      "id": "v2",
+      "file": "max-gluskin-house-v2.png",
+      "size": [
+        1060,
+        531
+      ],
+      "view": {
+        "label": "HPA · completed glass addition and house",
+        "cam": [
+          701.5,
+          2,
+          545
+        ],
+        "look": [
+          675.2,
+          6.4,
+          569.4
+        ],
+        "fov": 65,
+        "imageSize": [
+          1060,
+          531
+        ],
+        "ref": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/688299715e3db6688efaf9fd_e5c9dd7a21968b510dc14a859aa5d67f_0604_header_image.avif"
+      },
+      "sha256": "f1aaf895b6229a71796295a2ad4301c01bd9f4a382fb405b159698f451a69030",
+      "source": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/688299715e3db6688efaf9fd_e5c9dd7a21968b510dc14a859aa5d67f_0604_header_image.avif"
+    },
+    {
+      "id": "v3",
+      "file": "max-gluskin-house-v3.png",
+      "size": [
+        840,
+        640
+      ],
+      "view": {
+        "label": "Dewees · north parking area, June 2008",
+        "cam": [
+          641,
+          1.9,
+          551.4
+        ],
+        "look": [
+          652.4,
+          6.35,
+          558.8
+        ],
+        "fov": 75,
+        "imageSize": [
+          840,
+          640
+        ],
+        "ref": "https://www.economics.utoronto.ca/public/index/EconomicsRenovationProject.pdf#page=13"
+      },
+      "sha256": "d9172b35c52635eaed39ffc354a8ba30502686f657025975269fa8103ca49c04",
+      "source": "https://www.economics.utoronto.ca/public/index/EconomicsRenovationProject.pdf#page=13"
+    },
+    {
+      "id": "v4",
+      "file": "max-gluskin-house-v4.png",
+      "size": [
+        900,
+        675
+      ],
+      "view": {
+        "label": "ACO · inside corner of weathering-steel wings",
+        "cam": [
+          650.6,
+          1.65,
+          578.2
+        ],
+        "look": [
+          641.9,
+          7.3,
+          570.2
+        ],
+        "fov": 84,
+        "imageSize": [
+          900,
+          675
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin6.jpg"
+      },
+      "sha256": "9c567fc8cd5b236226c572f4a5be12d136b2aee50f3766cc65d8077f86606c68",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin6.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "max-gluskin-house-v5.png",
+      "size": [
+        880,
+        640
+      ],
+      "view": {
+        "label": "ERA · court toward Crowther rear and 1960 range",
+        "cam": [
+          649.4,
+          1.65,
+          588.4
+        ],
+        "look": [
+          655.8,
+          5.4,
+          574.9
+        ],
+        "fov": 71,
+        "imageSize": [
+          880,
+          640
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145949/uoft-economics-5.png"
+      },
+      "sha256": "d5d969d497afc85efad08118b7a921ed263fa0b3624cf27d3410cb99cee8a46e",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145949/uoft-economics-5.png"
+    },
+    {
+      "id": "v6",
+      "file": "max-gluskin-house-v6.png",
+      "size": [
+        570,
+        760
+      ],
+      "view": {
+        "label": "HPA · court face of the glazed link",
+        "cam": [
+          657.1,
+          1.65,
+          579.7
+        ],
+        "look": [
+          669,
+          4.5,
+          579.3
+        ],
+        "fov": 53,
+        "imageSize": [
+          570,
+          760
+        ],
+        "ref": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850791d9805dbf1017270ef_6dce484e5e582228f49f753729e9c7a1_0604_N731_jpg2.avif"
+      },
+      "sha256": "16bca895f7205fcf19e19fc94b40149c0c9e6375867eebf6feff37ad9d46b100",
+      "source": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/6850791d9805dbf1017270ef_6dce484e5e582228f49f753729e9c7a1_0604_N731_jpg2.avif"
+    },
+    {
+      "id": "v7",
+      "file": "max-gluskin-house-v7.png",
+      "size": [
+        560,
+        770
+      ],
+      "view": {
+        "label": "ERA · south garden mouth looking north",
+        "cam": [
+          651.28,
+          1.65,
+          596.7
+        ],
+        "look": [
+          655.57,
+          3.92,
+          576.11
+        ],
+        "fov": 48,
+        "imageSize": [
+          560,
+          770
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145851/uoft-economics-4.png"
+      },
+      "sha256": "e7dddb21d8caf37073e09271940a6504a893c1a26b9941ec25556938eb2c9cd4",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2007/09/30145851/uoft-economics-4.png"
+    },
+    {
+      "id": "v8",
+      "file": "max-gluskin-house-v8.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "ACO · west-wing blade at garden mouth",
+        "cam": [
+          649.7,
+          1.65,
+          597.9
+        ],
+        "look": [
+          641.06,
+          6.62,
+          589.54
+        ],
+        "fov": 62,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin7.jpg"
+      },
+      "sha256": "10f468f4f79c56032c5ec6cc78bab30989bcd34b91083777917dfe08c97da007",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/MaxGluskin7.jpg"
+    },
+    {
+      "id": "v9",
+      "file": "max-gluskin-house-v9.png",
+      "size": [
+        840,
+        650
+      ],
+      "view": {
+        "label": "Dewees · October 2008 completed east front",
+        "cam": [
+          699.9,
+          1.9,
+          568.2
+        ],
+        "look": [
+          676.95,
+          7.4,
+          567
+        ],
+        "fov": 49,
+        "imageSize": [
+          840,
+          650
+        ],
+        "ref": "https://www.economics.utoronto.ca/public/index/EconomicsRenovationProject.pdf#page=14"
+      },
+      "sha256": "1dd1cbcca591f22069e096461045f5b523c95a32ddbb67bd77d93242ea711d54",
+      "source": "https://www.economics.utoronto.ca/public/index/EconomicsRenovationProject.pdf#page=14"
+    },
+    {
+      "id": "v10",
+      "file": "max-gluskin-house-v10.png",
+      "size": [
+        560,
+        840
+      ],
+      "view": {
+        "label": "HPA · operable leaf and steel reveals",
+        "cam": [
+          644.65,
+          1.82,
+          573.6
+        ],
+        "look": [
+          641.56,
+          6.3,
+          574.81
+        ],
+        "fov": 33,
+        "imageSize": [
+          560,
+          840
+        ],
+        "ref": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/686e9ab7c8ea4b6fe9b2fb2a_e5a734a47a18f8e9da8d6cc1d1707bc5_MaxGluskinHouse_Row5A_xl.avif"
+      },
+      "sha256": "5841f96018049d3b0109b1d1caf8892c6a7e5c8b7c47159925e9846ec4a374a3",
+      "source": "https://cdn.prod.website-files.com/67dad124930e6770d64e9036/686e9ab7c8ea4b6fe9b2fb2a_e5a734a47a18f8e9da8d6cc1d1707bc5_MaxGluskinHouse_Row5A_xl.avif"
+    },
+    {
+      "id": "from-ne",
+      "file": "max-gluskin-house-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          732.2095064058378,
+          54.00101030308231,
+          533.8732000898742
+        ],
+        "look": [
+          656.0939025878906,
+          7.795000076293945,
+          575.8038024902344
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "f6a3092bd27c794fba4351a1a99cfa9cd6191ffe915c26e64ec3988081bc194e"
+    },
+    {
+      "id": "from-se",
+      "file": "max-gluskin-house-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          694.8099339737079,
+          50.4586690852172,
+          646.0840736446684
+        ],
+        "look": [
+          656.0939025878906,
+          7.795000076293945,
+          575.8038024902344
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "87411f0e01cb68d6ca140040d2db1f5421b52dba9e8d976fad6156a93ac12b55"
+    },
+    {
+      "id": "from-sw",
+      "file": "max-gluskin-house-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          579.9782987699434,
+          54.001010303082325,
+          617.7344048905945
+        ],
+        "look": [
+          656.0939025878906,
+          7.795000076293945,
+          575.8038024902344
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "6ad361c3191cb221cc460f7071210e8e67a99882da8537c1b2f1773a85476469"
+    },
+    {
+      "id": "from-nw",
+      "file": "max-gluskin-house-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          617.3778712020734,
+          50.4586690852172,
+          505.52353133580044
+        ],
+        "look": [
+          656.0939025878906,
+          7.795000076293945,
+          575.8038024902344
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d2e20439aa702cbbdb767e12bd54e07a6d81bcc2363d9b2746ac12ea0fb99fa1"
+    }
+  ]
+}

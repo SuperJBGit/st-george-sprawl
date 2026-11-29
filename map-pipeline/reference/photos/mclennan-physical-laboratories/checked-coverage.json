@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Burton Tower, east over the St. George entrance",
+      "a": [
+        596.386,
+        1208.0
+      ],
+      "b": [
+        596.341,
+        1184.45
+      ],
+      "view": 2,
+      "note": "2026-11-24. Four paired modules and concrete band rhythm, y = 22.4–56.09 m. The lower shaded face and rooftop enclosure lie outside this comparison."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Burton Tower, north upper return",
+      "a": [
+        595.4,
+        1183.806
+      ],
+      "b": [
+        573.4,
+        1183.721
+      ],
+      "view": 3,
+      "note": "2026-11-24. Mutovkin oblique. Paired lights, narrow piers and contrasting courses, y = 23.0–56.09 m. Trees and the podium obscure lower floors."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "St. George laboratory wing, four ribbon bays",
+      "a": [
+        620.756,
+        1169.9
+      ],
+      "b": [
+        620.646,
+        1146.9
+      ],
+      "view": 2,
+      "note": "2026-11-24. Three fully identified bays within the four-bay overlay. Upper two ribbons, dark masonry infill and pale lintel courses at y = 5.55–13.19 m. Foliage and the foreground building limit the other intervals."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "St. George forecourt entrance glazing",
+      "a": [
+        612.359,
+        1184.9
+      ],
+      "b": [
+        612.475,
+        1174.0
+      ],
+      "view": 2,
+      "note": "2026-11-24. Recessed forecourt glazing, pale mullions and horizontal dividers at y = 4.94–10.95 m. Compared in the matched diagnostic with vegetation hidden."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "St. George forecourt vestibule",
+      "a": [
+        615.355,
+        1180.6
+      ],
+      "b": [
+        615.35,
+        1175.95
+      ],
+      "view": 2,
+      "note": "2026-11-24. Four glazed door leaves and projecting canopy on City 992 at y = 0.57–3.46 m. Step rise is approximate and excluded from this interval."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Burton Tower, south toward Ursula Franklin",
+      "a": [
+        576.7,
+        1210.034
+      ],
+      "b": [
+        586.4,
+        1210.071
+      ],
+      "view": 4,
+      "note": "2026-11-24. Sutherland street corner, one inner group of dark ground glazing, narrow frames and header at y = 0.62–4.08 m. Deck and lower plaza edge are outside this check."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Burton Tower, Huron Street return",
+      "a": [
+        570.586,
+        1201.6
+      ],
+      "b": [
+        570.575,
+        1207.5
+      ],
+      "view": 4,
+      "note": "2026-11-24. Sutherland oblique, visible corner group of lower glass and mullions y = 0.62–4.08 m. The plaza slab and obscured far bays lie outside this interval."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Courtyard laboratory wing, north ribbon bays",
+      "a": [
+        620.61,
+        1139.44
+      ],
+      "b": [
+        620.5,
+        1114.73
+      ],
+      "view": 7,
+      "note": "Manek’s courtyard photograph and the refit ordinary game view support the upper dark infill, pale piers, two continuous ribbon rows and coping, Y 3.12–13.31 m. The hedge screens the base. Roof plant and the end return are outside this interval."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "St. George laboratory wing, south corner return",
+      "a": [
+        612.52,
+        1170.67
+      ],
+      "b": [
+        620.76,
+        1170.64
+      ],
+      "view": 5,
+      "note": "The MP137 approach and registered render show both upper ribbons, pale bands and dark infill continuing around the corner toward the entrance, Y 3.12–11.22 m. The lower recess is partly occluded, and the outer parapet runs out of frame."
+    }
+  ]
+}

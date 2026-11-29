@@ -1,0 +1,229 @@
+{
+  "building": "Lawson Centre for Sustainability",
+  "walls": [
+    {
+      "id": "devonshire-main",
+      "wall": "West entry and four-level Arthur Scace block at x838.7, z631.2–647.6",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_07.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_23.jpg"
+      ],
+      "detail": "Full as-built grade to parapet. Large recessed glazed panels, stone plinth, canopy soffit, main door opening, stone sign/walls and separate sloped and stepped paths are visible. Match ramp grade and sill from site control."
+    },
+    {
+      "id": "devonshire-larkin-link",
+      "wall": "West-facing low entrance and walkway link, World high corner x838.7 z647.6; Level 1 extends to about z669",
+      "directions": [
+        "W",
+        "S",
+        "E"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_07.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_23.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_26.jpg"
+      ],
+      "detail": "2026 frontal view shows repeated glazing behind limestone posts and a flat top. First-floor plan shows the dogleg to existing building and supported approximately 21 m of continued west edge past the World corner. Report it as part-specific ground footprint, with slight plan-scale uncertainty. Keep Larkin above/right independent."
+    },
+    {
+      "id": "larkin-theatre-junction",
+      "wall": "South corridor and loading-side junction to Gerald Larkin and George Ignatieff Theatre, about x839–865 z650–670",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Owner confirms direct interior connection. Photos show the west low Link but the inside return to the older wing and physical door, wall and overhang on the south/east faces are screened. City part 751 intersects the theatre vicinity and needs its own identity check before relying on it.",
+      "searches": [
+        "September 2026 Trinity opening and Doublespace exterior series from Mecanoo/RDHA",
+        "Varsity Stadium reverse aerials and stadium-side public route on the architect's site plan",
+        "November 2026 article and late autumn/winter leaf-off search yielded no finished-building ground-level north/east reverse",
+        "Map/Street View approach lead, game World2351 and architect Level 1 and elevations"
+      ],
+      "fieldShot": "From the Devonshire sidewalk at the switch from Lawson's low glazing to the theatre, near 43.665760,-79.397434, look northeast. Repeat from the signed academic courtyard walk facing west toward the junction if it is open to visitors."
+    },
+    {
+      "id": "academic-court-north-wall",
+      "wall": "South-facing west wing by the large maple between Devonshire and centre, x838.7–891.4 along z647.3–647.6",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_09.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_33.jpg"
+      ],
+      "detail": "As-built aerial and courtyard photo establish plan and fragmentary low glazing. Photograph primarily sets the stem at right in the site plan and the large maple. Much of the west bar's lower south face is outside the frame or behind vegetation. Published south elevation provides schematic repeats where photo only partly corroborates."
+    },
+    {
+      "id": "academic-court-centre-west",
+      "wall": "West face of the south-running centre wing, x891.4 z647.3–681.6",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_09.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_33.jpg"
+      ],
+      "detail": "Recessed square limestone grade-level openings, two flatter light-brick rows and raised sheet-clad pavilion with wide horizontal glass to around 18–19 m. Tree hides the northern centre of the wall. Visible west court paving/low retaining wall are independent of the Larkin facade at right."
+    },
+    {
+      "id": "centre-south-cap",
+      "wall": "South terminal of centre wing, x891.4–910.9 z681.6–681.8",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_01.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_26.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_33.jpg"
+      ],
+      "detail": "One clean south end face shows a tall vertical divided glazed inset, broad blank masonry above its overhang and a recessed glazed ground threshold. Stepped paving visible. Require present threshold details from path before treating dimensions as matched."
+    },
+    {
+      "id": "garden-court-centre-east",
+      "wall": "East-facing Nevil Thomas stem x910.8–910.9, z655.0–681.8",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_06.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_32.jpg"
+      ],
+      "detail": "Strong frontal photo from east lawn covers deeply lined lower apertures/door and limestone pier run, two light brick levels above and the north set-back of the sheet-clad upper pavilion. Historic Trinity remains to the left; right wall is east wing south face. Corner and base behind young planting only provisional."
+    },
+    {
+      "id": "whiteside-south-inner",
+      "wall": "South-facing inside wing x910.8–949.9 z654.9–655.3",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_06.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_08.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_10.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_22.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_33.jpg"
+      ],
+      "detail": "Matched day and dusk photos support staggered punched residential windows above warm deep lower jambs plus landscape tie-in at the middle cross-path. Ground shadow and vegetation cover isolated thresholds. Verify exact bay-to-plane assignment using both ends of the drawn step."
+    },
+    {
+      "id": "whiteside-south-outer",
+      "wall": "South-facing stepped east wing x949.9–990.3 z652.5–652.8",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_08.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_10.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_22.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_33.jpg"
+      ],
+      "detail": "South-court obliques document the four-tier landing-elevation rhythm in parts and the east lawn path below. Aerial and south elevation align the jog near x949.9. Tree-canopy and perspective conceal the far terminal lower stations; no nominal repeat past the last matched visible one."
+    },
+    {
+      "id": "whiteside-east-terminal",
+      "wall": "East terminal x990.1–990.3 z635.1–652.8 and small east return at x977.8 z635.0–638.3",
+      "directions": [
+        "E",
+        "S",
+        "N"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_04.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_05.jpg",
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_32.jpg"
+      ],
+      "detail": "Aerials and published east elevation support outline, parapets and upper pattern at the east terminal. The drawing represents foreground terminal and deeper pavilion as different planes. Grade, jambs and low apertures have no useful straight public photo."
+    },
+    {
+      "id": "north-whiteside-stadium",
+      "wall": "North-facing Whiteside wall, x909.3–977.8 z638.1–638.3 plus raised terminal z635.0–635.1",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_05.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_04.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_32.jpg"
+      ],
+      "detail": "2026 stadium reverse locates the three upper window tiers, parapet and orientation of corner windows. Varsity stands and trees interrupt ground and part of the next tier. Architect elevation is a plan-to-wall control, with lower finish and door status pending."
+    },
+    {
+      "id": "north-central-stadium-recess",
+      "wall": "Stadium-facing centre connection at x901.9–909.3, z638.1–641.5 and short east/west cheeks",
+      "directions": [
+        "N",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_05.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_04.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_31.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_32.jpg"
+      ],
+      "detail": "Upper core return projects above the adjoining bars. Stadium screens most of the lower drop and ground approach. Roof break and visible upper cladding can be authored from full-size photo and elevation."
+    },
+    {
+      "id": "north-scace-stadium",
+      "wall": "North-facing Arthur Scace wall x838.7–901.9 z631.2–631.4",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_05.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_04.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_32.jpg"
+      ],
+      "detail": "The stadium aerial supports an extensive built upper strip and distinct west corner. Stands, low roofs and service access hide the base. Drawing carries expected bands and transparent ground bays as design geometry only."
+    },
+    {
+      "id": "north-grade-door-gaps",
+      "wall": "North lower entrance, grade and service strips behind Varsity Centre along both wings",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "Coverage near ground is interrupted by stadium foreground, no verified street-height view after opening. Use the aerial and architect sheet for scale and upper rhythm only.",
+      "searches": [
+        "September 2026 Trinity opening and Doublespace exterior series from Mecanoo/RDHA",
+        "Varsity Stadium reverse aerials and stadium-side public route on the architect's site plan",
+        "November 2026 article and late autumn/winter leaf-off search yielded no finished-building ground-level north/east reverse",
+        "Map/Street View approach lead, game World2351 and architect Level 1 and elevations"
+      ],
+      "fieldShot": "From Devonshire Place at the north Lawson corner, start at the public sidewalk and face east along the Varsity-facing strip to catch the lower slot, doors and grade. From Philosopher's Walk near 43.666318,-79.395458, face west at the full Whiteside terminal and the base return."
+    },
+    {
+      "id": "roofsetbacks",
+      "wall": "West roof, middle pavilion and long planted east roof of the T",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.metalocus.es/sites/default/files/styles/max_2600x2600/public/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_02_0.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_03.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_04.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_05.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_06.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_09.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_30.jpg",
+        "https://www.metalocus.es/sites/default/files/2026-09/metalocus_mecanoo-rdha_centro-de-sostenibilidad-lawson-de-trinity-college_31.jpg"
+      ],
+      "detail": "2026 aerials show independent roofs, north and central step, ventilator/heights and terraces at top. Use them to shape volume. No wall-adjacent access or roof gameplay claim."
+    }
+  ]
+}

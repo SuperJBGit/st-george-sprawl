@@ -1,0 +1,115 @@
+{
+  "view": 0,
+  "sourceSize": [
+    1200,
+    1600
+  ],
+  "pickedFrame": [
+    420,
+    560
+  ],
+  "reviewSize": [
+    600,
+    800
+  ],
+  "eyeHeightAssumed": 1.57,
+  "rmsPixels": 11.293239064997888,
+  "controls": [
+    {
+      "feature": "sign apex",
+      "world": [
+        742.0538156737825,
+        6.55,
+        972.6399068661307
+      ],
+      "sourcePixel": [
+        217,
+        21
+      ]
+    },
+    {
+      "feature": "sill left",
+      "world": [
+        740.6726455538749,
+        5.26,
+        972.6807614848911
+      ],
+      "sourcePixel": [
+        117,
+        113
+      ]
+    },
+    {
+      "feature": "sill right",
+      "world": [
+        743.4320305981577,
+        5.26,
+        972.7390210539644
+      ],
+      "sourcePixel": [
+        310,
+        123
+      ]
+    },
+    {
+      "feature": "arch crown",
+      "world": [
+        742.0575096681985,
+        4.62,
+        972.4649458578881
+      ],
+      "sourcePixel": [
+        214,
+        171
+      ]
+    },
+    {
+      "feature": "left threshold",
+      "world": [
+        741.1226373993463,
+        0.8,
+        972.2121557454799
+      ],
+      "sourcePixel": [
+        133,
+        460
+      ]
+    },
+    {
+      "feature": "right threshold",
+      "world": [
+        743.0022185164665,
+        0.8,
+        972.2518397997761
+      ],
+      "sourcePixel": [
+        265,
+        463
+      ]
+    },
+    {
+      "feature": "left lantern",
+      "world": [
+        740.4320657720996,
+        3.02,
+        972.7056887511052
+      ],
+      "sourcePixel": [
+        79,
+        282
+      ]
+    },
+    {
+      "feature": "right lantern",
+      "world": [
+        743.6713438675619,
+        3.02,
+        972.7740804191476
+      ],
+      "sourcePixel": [
+        346,
+        296
+      ]
+    }
+  ]
+}

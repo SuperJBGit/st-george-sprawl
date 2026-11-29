@@ -1,0 +1,56 @@
+{
+  "bounds": [
+    623,
+    -0.06,
+    1114,
+    642,
+    2.2,
+    1173
+  ],
+  "minArea": 0.02,
+  "walk": {
+    "label": "McLennan courtyard · walking the bend",
+    "cam": [
+      640.55,
+      1.65,
+      1162.1
+    ],
+    "look": [
+      632.8,
+      0.7,
+      1143
+    ],
+    "fov": 84,
+    "imageSize": [
+      1200,
+      800
+    ]
+  },
+  "batches": [
+    {
+      "name": "Foreground bed soil and turf edges",
+      "instances": 1,
+      "triangles": 120,
+      "castsShadow": false
+    },
+    {
+      "name": "Hedge and perennial leaf sprays",
+      "instances": 1204,
+      "triangles": 9632,
+      "castsShadow": true
+    },
+    {
+      "name": "Grass and perennial tufts",
+      "instances": 621,
+      "triangles": 40365,
+      "castsShadow": false
+    },
+    {
+      "name": "Summer flower heads",
+      "instances": 741,
+      "triangles": 4446,
+      "castsShadow": false
+    }
+  ],
+  "hits": []
+}

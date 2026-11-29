@@ -1,0 +1,237 @@
+{
+  "name": "Better Living Homes",
+  "slug": "better-living-homes",
+  "modelSha256": "e510c9ec935660957ee72d389683f6cae3f78e8ec82d5c7e0f169041b66553e2",
+  "facadeLabels": [
+    "East curtain wall and buff piers",
+    "East lobby and approach",
+    "South balcony stack",
+    "North balcony ends"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "better-living-homes-v0.png",
+      "size": [
+        768,
+        512
+      ],
+      "view": {
+        "label": "Lobby from sidewalk",
+        "imageSize": [
+          768,
+          512
+        ],
+        "cam": [
+          693,
+          1.65,
+          38.3
+        ],
+        "look": [
+          674,
+          1.68,
+          38.5
+        ],
+        "fov": 40,
+        "ref": "../map-pipeline/reference/photos/better-living-homes/1427213908_315.JPG"
+      },
+      "sha256": "cd139fa365adc2333445fd6fafa8989a45e977b55406f8c7f07d832649c93d1b",
+      "source": "../1427213908_315.JPG"
+    },
+    {
+      "id": "v1",
+      "file": "better-living-homes-v1.png",
+      "size": [
+        512,
+        768
+      ],
+      "view": {
+        "label": "Owner street elevation",
+        "imageSize": [
+          512,
+          768
+        ],
+        "cam": [
+          711,
+          1.65,
+          39
+        ],
+        "look": [
+          673,
+          14,
+          40.6
+        ],
+        "fov": 43,
+        "ref": "../map-pipeline/reference/photos/better-living-homes/1427213914_314.JPG"
+      },
+      "sha256": "e70c6760097a9c3ee11f619421664c5e4c2a3dc026c4c395172848511d42bfd4",
+      "source": "../1427213914_314.JPG"
+    },
+    {
+      "id": "v2",
+      "file": "better-living-homes-v2.png",
+      "size": [
+        512,
+        768
+      ],
+      "view": {
+        "label": "Garden and retaining edge",
+        "imageSize": [
+          512,
+          768
+        ],
+        "cam": [
+          686,
+          1.62,
+          51.1
+        ],
+        "look": [
+          681,
+          2.45,
+          43
+        ],
+        "fov": 52,
+        "ref": "../map-pipeline/reference/photos/better-living-homes/1427214203_309.JPG"
+      },
+      "sha256": "25a234f30a9f6a1d20789c81f8eb5a125753a6e97977599a4c0bba0cb2ae12b7",
+      "source": "../1427214203_309.JPG"
+    },
+    {
+      "id": "v3",
+      "file": "better-living-homes-v3.png",
+      "size": [
+        640,
+        480
+      ],
+      "view": {
+        "label": "Southeast approach",
+        "imageSize": [
+          640,
+          480
+        ],
+        "cam": [
+          718,
+          1.75,
+          64
+        ],
+        "look": [
+          667,
+          16,
+          44
+        ],
+        "fov": 62,
+        "ref": "../map-pipeline/reference/photos/better-living-homes/sherwood-towers-206-st-george-st-normal-6511bc888e0aa9.08341425.jpg"
+      },
+      "sha256": "a54b238f59690d7a341fc1f36a1dfe8d468f8e7c218660b7b071cbda70bd4000",
+      "source": "../sherwood-towers-206-st-george-st-normal-6511bc888e0aa9.08341425.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "better-living-homes-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          753.3676826717882,
+          77.06609119516372,
+          -10.619629785238615
+        ],
+        "look": [
+          660.6800109863282,
+          20.8,
+          40.44020175933838
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "e10852bf38174a6a374b6527fff602ad3e172bd810a53b60a28e7a522d7cb868"
+    },
+    {
+      "id": "from-se",
+      "file": "better-living-homes-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          707.5046018207596,
+          72.39900881706238,
+          125.43974388040397
+        ],
+        "look": [
+          660.6800109863282,
+          20.8,
+          40.44020175933838
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "3951f1893f6bf6175ebacaffe25a7bdb15566bcedc538c5a0626bb5f5ba7a954"
+    },
+    {
+      "id": "from-sw",
+      "file": "better-living-homes-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          567.9923393008679,
+          77.06609119516384,
+          91.5000333039155
+        ],
+        "look": [
+          660.6800109863282,
+          20.8,
+          40.44020175933838
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8afbc5b86554408f4953b415707b3758ef4f11eeb41c01005765387a20695271"
+    },
+    {
+      "id": "from-nw",
+      "file": "better-living-homes-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          613.8554201518966,
+          72.39900881706245,
+          -44.55934036172731
+        ],
+        "look": [
+          660.6800109863282,
+          20.8,
+          40.44020175933838
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1fbd773b20bb575f7cbd8a47eaaa261c4e17f8582e045ff792da871ea41150f9"
+    }
+  ]
+}

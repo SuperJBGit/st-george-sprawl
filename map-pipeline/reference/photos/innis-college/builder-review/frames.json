@@ -1,0 +1,357 @@
+{
+  "name": "Innis College",
+  "slug": "innis-college",
+  "modelSha256": "d748b76128ae273c16d8b26b321ce3a7106e568b44785b597fada156f2bf7ad7",
+  "facadeLabels": [
+    "St. George east range",
+    "Sussex arcade and southeast return",
+    "Victorian house front",
+    "Sussex glazed link",
+    "bpNichol Lane extension",
+    "North end of western addition",
+    "Innis Green west wing",
+    "North face of courtyard link"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "innis-college-v0.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "Eriksson winter east elevation",
+        "cam": [
+          707,
+          1.65,
+          628
+        ],
+        "look": [
+          678,
+          5.5,
+          626.8
+        ],
+        "fov": 78,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Innis_College_%2850737694691%29.jpg"
+      },
+      "sha256": "4343e3d72b172767d62f300608bc6ba543b9054218ebefdfe8c0e68b11e0e5fa",
+      "source": "https://commons.wikimedia.org/wiki/File:Innis_College_%2850737694691%29.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "innis-college-v1.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "SimonP southeast corner",
+        "cam": [
+          691,
+          1.65,
+          660
+        ],
+        "look": [
+          676.1,
+          5.68,
+          644.9
+        ],
+        "fov": 61,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Innis_College.JPG"
+      },
+      "sha256": "e1bf35c14aff3322e9ffc6757561ee931a111df3fc6149084e7a09dc9fe222c1",
+      "source": "https://commons.wikimedia.org/wiki/File:Innis_College.JPG"
+    },
+    {
+      "id": "v2",
+      "file": "innis-college-v2.png",
+      "size": [
+        1000,
+        562
+      ],
+      "view": {
+        "label": "September overview from residence",
+        "cam": [
+          727,
+          26,
+          624
+        ],
+        "look": [
+          653,
+          9.6,
+          620
+        ],
+        "fov": 61,
+        "imageSize": [
+          1000,
+          562
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/2026-09-18-2-Sussex-Birds-Eye-from-Residence.jpg"
+      },
+      "sha256": "79a9c25ea54b9a112d868a77e1b1a272db36648a58974f4139b309980a74fcee",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/2026-09-18-2-Sussex-Birds-Eye-from-Residence.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "innis-college-v3.png",
+      "size": [
+        1000,
+        563
+      ],
+      "view": {
+        "label": "October Sussex arcade",
+        "cam": [
+          646,
+          1.68,
+          654.3
+        ],
+        "look": [
+          666,
+          3.4,
+          649.3
+        ],
+        "fov": 82,
+        "imageSize": [
+          1000,
+          563
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-Sussex-Avenue.jpg"
+      },
+      "sha256": "c396204e46efbcff1edae9cf6f9d5f7b5d7f7b7e69e74edfd8dbb5fc8f37f140",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-Sussex-Avenue.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "innis-college-v4.png",
+      "size": [
+        1000,
+        667
+      ],
+      "view": {
+        "label": "Sussex heritage front",
+        "cam": [
+          649.5,
+          1.7,
+          662.5
+        ],
+        "look": [
+          639.7,
+          5.36,
+          649.8
+        ],
+        "fov": 77,
+        "imageSize": [
+          1000,
+          667
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/About-Innis-College-Feature-1.jpg"
+      },
+      "sha256": "0c19296c5d12cf419b6466a38d0eeb400f5597ed6996fc0ea2a386863803dfa8",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/About-Innis-College-Feature-1.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "innis-college-v5.png",
+      "size": [
+        1000,
+        667
+      ],
+      "view": {
+        "label": "East entrance sidewalk",
+        "cam": [
+          684.2,
+          1.67,
+          645.6
+        ],
+        "look": [
+          678.2,
+          3.49,
+          631.1
+        ],
+        "fov": 81,
+        "imageSize": [
+          1000,
+          667
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/Find-Us.jpg"
+      },
+      "sha256": "925e23bf2f158af7dd00c853a1ff61cb5d8d80a22ab036cebbb9859645904d4c",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/Find-Us.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "innis-college-v6.png",
+      "size": [
+        1000,
+        563
+      ],
+      "view": {
+        "label": "bpNichol northwest corner",
+        "cam": [
+          619.1,
+          1.7,
+          588.3
+        ],
+        "look": [
+          634.1,
+          8.25,
+          604.3
+        ],
+        "fov": 85,
+        "imageSize": [
+          1000,
+          563
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-bpNichol-Lane.jpg"
+      },
+      "sha256": "58b8e23f7ba992ed73f2daa1a3a09e31eb197325cb6d0f1af22cb395c5e3fecd",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-bpNichol-Lane.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "innis-college-v7.png",
+      "size": [
+        1000,
+        563
+      ],
+      "view": {
+        "label": "October court and connecting range",
+        "cam": [
+          658,
+          1.7,
+          596.6
+        ],
+        "look": [
+          650.4,
+          7.38,
+          616.4
+        ],
+        "fov": 87,
+        "imageSize": [
+          1000,
+          563
+        ],
+        "ref": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-Green.jpg"
+      },
+      "sha256": "88fce2a3ab7b14c3b54ec701e3941c54a285f4d61d9b49141331ee79b148ee95",
+      "source": "https://innis.utoronto.ca/wp-content/uploads/2026-10-22-Construction-Site-Green.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "innis-college-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          738.1855969427314,
+          59.79965154980398,
+          579.8496133204308
+        ],
+        "look": [
+          654.2804565429688,
+          8.864999771118164,
+          626.0713195800781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d9950fa52e7932fa1c56c279f2ad6f961869cc8eca537cb47e12c656695759e5"
+    },
+    {
+      "id": "from-se",
+      "file": "innis-college-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          701.2509532179863,
+          60.62479155757117,
+          711.3357210287235
+        ],
+        "look": [
+          654.2804565429688,
+          8.864999771118164,
+          626.0713195800781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d45d142a70e19530015b515a0e019e4922aabccd4cd0b3128b873aa87f930095"
+    },
+    {
+      "id": "from-sw",
+      "file": "innis-college-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          570.3753161432061,
+          59.79965154980398,
+          672.2930258397255
+        ],
+        "look": [
+          654.2804565429688,
+          8.864999771118164,
+          626.0713195800781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "91e44a4b4534b9b740b5a9172522366591e8c295a36eb1e51da200d68d89db0b"
+    },
+    {
+      "id": "from-nw",
+      "file": "innis-college-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          607.3099598679512,
+          60.62479155757117,
+          540.8069181314328
+        ],
+        "look": [
+          654.2804565429688,
+          8.864999771118164,
+          626.0713195800781
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "6330149b88ca128e8841ab27cf9139dbdf625e48ab6e6d8b6670dff6cc6f665f"
+    }
+  ]
+}

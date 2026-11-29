@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Knox College",
+      "label": "South court, west-facing academic wing",
+      "a": [
+        763.509,
+        1147.65
+      ],
+      "b": [
+        763.626,
+        1161.689
+      ],
+      "view": 12,
+      "note": "Academic inner wall, middle and south bays. Y 1.10-4.75 and 5.50-7.40 m. Deep lower arches and rectangular upper windows. Hitchcock 2015, corroborated by v6. Buttress depths approximate. The photographed low arches are narrower; check their springing in a perpendicular court view."
+    },
+    {
+      "building": "Knox College",
+      "label": "South court, central projecting bay",
+      "a": [
+        746.49,
+        1164.759
+      ],
+      "b": [
+        749.09,
+        1164.741
+      ],
+      "view": 12,
+      "note": "South court projecting window face. Y 5.15-7.02 and 8.96-10.83 m. Two rows of glazing on front facet. Measured along backing City edge. Projection depth and door farther east provisional. Confirm projection depth from the side."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George oriel tower",
+      "a": [
+        720.224,
+        1136.789
+      ],
+      "b": [
+        720.296,
+        1140.489
+      ],
+      "view": 7,
+      "note": "St George lower entrance. Y 1.16-5.51 m. Door reveal, stone arch, landing and lower oriel soffit. December 2023 and v13 December 2008. This lies below the earlier v2 upper tower interval. Check stair spread, rail height and the landing edge from eye level."
+    }
+  ]
+}

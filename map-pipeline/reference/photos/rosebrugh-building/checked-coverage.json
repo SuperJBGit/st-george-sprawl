@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court · signed entrance tower",
+      "a": [
+        967.05,
+        1393.26
+      ],
+      "b": [
+        972.75,
+        1393.3
+      ],
+      "view": 0,
+      "note": "Door, fanlight, narrow sash stack, columns, canopy underside and upper brick piers. Foreground cap around Y 16.5; higher brick behind rises to about 22 m."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "College court · triplet bay",
+      "a": [
+        972.7,
+        1395.56
+      ],
+      "b": [
+        979.05,
+        1395.52
+      ],
+      "view": 1,
+      "note": "Below the stepped coping around Y 19.5. Paired lower rows and upper triplet with blind middle from the court and the archive. The east attachment is masked by glass in the contemporary view."
+    },
+    {
+      "building": "Rosebrugh Building",
+      "label": "Haultain court · exposed west arch heads",
+      "a": [
+        966.79,
+        1376.16
+      ],
+      "b": [
+        966.9,
+        1383.88
+      ],
+      "view": 3,
+      "note": "Y approximately 13.7–19.4. Two partial segmental heads and layered cornice in SimonP’s background. Revised positions projected through the existing registered Haultain camera; see model log."
+    }
+  ]
+}

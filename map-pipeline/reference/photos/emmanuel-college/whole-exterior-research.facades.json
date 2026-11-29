@@ -1,0 +1,162 @@
+{
+  "building": "Emmanuel College",
+  "walls": [
+    {
+      "id": "west-north-wing",
+      "wall": "Queen's Park main wall north of portal to Birge junction, City x1213.3–1213.5 z639.0–659.0",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emmanuel_College%2C_University_of_Toronto.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c2/Emmanuel_College%2C_University_of_Toronto_%285770371150%29.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/0/2/4/7_b985fc9f1945124/10247scr_wm_41f3d207f9f2b12.jpg?v=1507645460",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/2_f07f094a1fe4f6d/12542scr_wm_4fcd6e4d638265e.jpg?v=1528990521"
+      ],
+      "detail": "Street garden grade through window bands and parapet, with narrow multi-light windows and stone verticals. Assign the farther low doorway/wing of Birge independently. Branches still cover local lower fragments."
+    },
+    {
+      "id": "west-main-portal",
+      "wall": "Projecting west entrance, City x1210.9 z658.9–665.3, World west tip x1207.8",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4511/37284563590_d127254caa_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emmanuel_College%2C_University_of_Toronto.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/2_f07f094a1fe4f6d/12542scr_wm_4fcd6e4d638265e.jpg?v=1528990521",
+        "https://dalspace.library.dal.ca/bitstreams/0f9b896c-07d3-4b72-ae05-4ceaeb728505/download"
+      ],
+      "detail": "Steps, recessed pointed porch, visible door, stone jamb returns, large tracery opening and higher parapet. Layout from plan and local photos. Reconcile World versus City projection before placing step and door threshold; do not derive precise grade from the single City shell."
+    },
+    {
+      "id": "west-library-wing",
+      "wall": "Queen's Park west wall south of the entrance, City x1213.6–1213.9 z665.3–689.95",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4511/37284563590_d127254caa_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emmanuel_College%2C_University_of_Toronto.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/2_f07f094a1fe4f6d/12542scr_wm_4fcd6e4d638265e.jpg?v=1528990521",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/0/2/4/7_b985fc9f1945124/10247scr_wm_41f3d207f9f2b12.jpg?v=1507645460"
+      ],
+      "detail": "Main repeated lower mullioned windows and upper pointed openings, with local foliage at southwest terminal. Strongest depth cues at entrance and first window bays. Full-scale roof and exposure require common ground datum."
+    },
+    {
+      "id": "north-birge-abutment",
+      "wall": "North party junction at z639.0 x1213.5–1228.7 against Birge-Carnegie",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "World rings share a north contact across their span. A nineteenth-century-looking doorway on the west angle belongs to Birge where beyond the contact line. No free-standing full north elevation established. Exposed upper joint or short cheek may need a local reference.",
+      "searches": [
+        "Victoria archives Michael Burns 1990 south/east/northeast records and digitized ca. 1931/1960 scans",
+        "Arbron September 2017 west and garden views and SimonP February 2007 leaf-off",
+        "Neil Gaikwad May 2025 garden opening, campus access map, RAIC 1932 first-floor plan, Queen's Park map/Street View lead"
+      ],
+      "fieldShot": "Use the public path east of the Birge–Emmanuel seam near 43.666985,-79.392608 facing west, then its Queen's Park-side reverse. Where the buildings share wall there is no external standing position."
+    },
+    {
+      "id": "east-garden-long",
+      "wall": "East garden longitudinal wall, City x1228.4–1229.0 z639.1–678.5 apart from projections",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833098894_e7e6fbaa14_b.jpg",
+        "https://emmanuel.utoronto.ca/assets/Uploads/Vic-U-News/healing-garden-emmanuel-2.jpeg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/6_f41934b51761f12/12546scr_wm_b77a99f81c97a40.jpg?v=1528992856",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/2/7/2/7_f6dbb3efc0c5a5d/2727scr_wm_c13b3f85a30e1d4.jpg?v=1336167097"
+      ],
+      "detail": "Tall lower rectangular grids and continuous upper rhythm, at least one gable/chimney accent and visible wall run behind the garden. Recent framing loses parts behind trunks, crowd and rail. North end by Birge and base behind large shrub require field confirmation."
+    },
+    {
+      "id": "east-garden-projections",
+      "wall": "East wall projections at x1231.4 z658.6–664.8 and x1227.7–1228.7 z665–680.5",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833098894_e7e6fbaa14_b.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/6_f41934b51761f12/12546scr_wm_b77a99f81c97a40.jpg?v=1528992856",
+        "https://emmanuel.utoronto.ca/assets/Uploads/Vic-U-News/healing-garden-emmanuel-2.jpeg"
+      ],
+      "detail": "Use the photographed stone gable/setback and visible side cheeks only where their outlines can be matched to the City jogs. Exact depth and which minor offset corresponds to which garden doorway are provisional."
+    },
+    {
+      "id": "east-access-thresholds-current",
+      "wall": "Two east doors and accessible approach in the Healing Garden between main east wall and chapel wing",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "2017 shows a wooden arched door and an earlier ramp. May 2025 photos show the remodeled paths and railing fragments and the operator reports work to east doors. Present latch-side jamb, threshold/landing extents and whether both historical door faces changed need a straight-on current image.",
+      "searches": [
+        "Victoria archives Michael Burns 1990 south/east/northeast records and digitized ca. 1931/1960 scans",
+        "Arbron September 2017 west and garden views and SimonP February 2007 leaf-off",
+        "Neil Gaikwad May 2025 garden opening, campus access map, RAIC 1932 first-floor plan, Queen's Park map/Street View lead"
+      ],
+      "fieldShot": "Stand on the public Indigenous Healing Garden path east of Emmanuel near 43.666812,-79.392448, face west and include both east thresholds, new ramp, rail and lower east bays. Take a second frame from the south pedestrian path facing north at the chapel return."
+    },
+    {
+      "id": "chapel-wing-north",
+      "wall": "Long north face of projecting chapel wing facing the Healing Garden, City z680.5–680.9 x1228.5–1243.7",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833098894_e7e6fbaa14_b.jpg",
+        "https://emmanuel.utoronto.ca/assets/Uploads/Vic-U-News/healing-garden-emmanuel-2.jpeg"
+      ],
+      "detail": "2017 oblique exposes a continuous row of tall narrow paired level openings and stone jamb rhythm up to stepped coping. Shrub and ivy conceal portions of the lower band near the root. Use May 2025 for forecourt changes."
+    },
+    {
+      "id": "chapel-wing-east",
+      "wall": "East terminal of chapel wing, City x1243.5–1243.8 z681.6–690.3",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/4470/36833098894_e7e6fbaa14_b.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/6_f41934b51761f12/12546scr_wm_b77a99f81c97a40.jpg?v=1528992856"
+      ],
+      "detail": "Narrow stepped terminal and tall slit over masonry door recess with base steps seen in close oblique. Do not infer current entry hardware or exact threshold slope."
+    },
+    {
+      "id": "chapel-wing-south",
+      "wall": "South side below chapel and lower terminal, City z689.9–690.4 x1213.6–1243.5",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/6_f41934b51761f12/12546scr_wm_b77a99f81c97a40.jpg?v=1528992856",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/2_f07f094a1fe4f6d/12542scr_wm_4fcd6e4d638265e.jpg?v=1528990521",
+        "https://dalspace.library.dal.ca/bitstreams/0f9b896c-07d3-4b72-ae05-4ceaeb728505/download"
+      ],
+      "detail": "Circa 1931 SE winter scan shows the south-facing chapel-side wall with tall openings at the return and terminal. Branches cover part of the main wall; original plan fixes the L end and door projection. Use historic structural cues provisionally, with its modern south grade and all openings beneath the obscured part left pending."
+    },
+    {
+      "id": "south-door-current",
+      "wall": "South projection x1221.0–1224.8 z690.4–692.6 and low path toward Northrop Frye Hall",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Original first-floor plan gives a small door/step projection and the City ring preserves a jog. The modern recess, sill and pavement tie-in are obscured or too distant in retrieved images.",
+      "searches": [
+        "Victoria archives Michael Burns 1990 south/east/northeast records and digitized ca. 1931/1960 scans",
+        "Arbron September 2017 west and garden views and SimonP February 2007 leaf-off",
+        "Neil Gaikwad May 2025 garden opening, campus access map, RAIC 1932 first-floor plan, Queen's Park map/Street View lead"
+      ],
+      "fieldShot": "From the public path between Emmanuel and Northrop Frye near 43.666380,-79.392574, face north and include the whole southern wall, the doorway projection, landing and east corner."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "name": "Ramsay Wright Building",
+  "slug": "ramsay-wright-building",
+  "modelSha256": "7862f04feb83ad973928a4b6dc62aa44b88736ea3e0f49181b43680ad7d61ae0",
+  "facadeLabels": [
+    "Harbord plaza and entry",
+    "Plaza cross-wing return",
+    "St. George tall end",
+    "North return of street bar",
+    "Recessed east entrance link",
+    "Auditorium east wall",
+    "Huron cross-wing",
+    "Blind south shoulder"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "ramsay-wright-building-v0.png",
+      "size": [
+        1000,
+        667
+      ],
+      "view": {
+        "label": "DIALOG renewed Harbord landing",
+        "cam": [
+          601.1,
+          1.7,
+          870.7
+        ],
+        "look": [
+          601.8,
+          7.52,
+          893.4
+        ],
+        "fov": 69,
+        "imageSize": [
+          1000,
+          667
+        ],
+        "ref": "https://dialogdesign.ca/wp-content/uploads/projects/Ramsay-Wright-Image3-2600x1734.jpg"
+      },
+      "sha256": "d7094d9f3337bc63884c9417b302e49034e483ba8c73f3179596439a7e6a6eb2",
+      "source": "https://dialogdesign.ca/wp-content/uploads/projects/Ramsay-Wright-Image3-2600x1734.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "ramsay-wright-building-v1.png",
+      "size": [
+        940,
+        627
+      ],
+      "view": {
+        "label": "HRCx east end, auditorium and recessed link",
+        "cam": [
+          699.4,
+          1.67,
+          888.2
+        ],
+        "look": [
+          675,
+          10.6,
+          885.6
+        ],
+        "fov": 96,
+        "imageSize": [
+          940,
+          627
+        ],
+        "ref": "https://images.squarespace-cdn.com/content/v1/5685cc770ab377ae44d74ccc/1592576381711-57GKNWC267BN3XUE26VP/Abaco-Glass-Ramsay-Wright-Labs-Reno-3.jpg"
+      },
+      "sha256": "076e48962036f8342024a40ea9f170587b93f0a02a4b2705fe16781395f230db",
+      "source": "https://images.squarespace-cdn.com/content/v1/5685cc770ab377ae44d74ccc/1592576381711-57GKNWC267BN3XUE26VP/Abaco-Glass-Ramsay-Wright-Labs-Reno-3.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "ramsay-wright-building-v2.png",
+      "size": [
+        960,
+        720
+      ],
+      "view": {
+        "label": "SimonP Huron southwest approach",
+        "cam": [
+          549,
+          1.66,
+          941
+        ],
+        "look": [
+          571,
+          12.3,
+          907.2
+        ],
+        "fov": 70,
+        "imageSize": [
+          960,
+          720
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:Ramsay_Wright_Laboratories.JPG"
+      },
+      "sha256": "da5ae264857770a428324f83ecf9c1e6ecf2014e999ea689406956f75953c4fc",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramsay_Wright_Laboratories.JPG"
+    },
+    {
+      "id": "from-ne",
+      "file": "ramsay-wright-building-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          791.9850433671583,
+          118.41468099744708,
+          797.4317767744585
+        ],
+        "look": [
+          625.945,
+          17.6200008392334,
+          888.9
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "20dbd42f452ac767b7418611efa6f63e5c20c86b3319b2d1b2778776d891e3b8"
+    },
+    {
+      "id": "from-se",
+      "file": "ramsay-wright-building-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          708.6624387937591,
+          108.77163244100926,
+          1039.0549569916739
+        ],
+        "look": [
+          625.945,
+          17.6200008392334,
+          888.9
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "61417383c273561c284833acf30be1e49c3fb6edd1debaef63a8e203fe94b702"
+    },
+    {
+      "id": "from-sw",
+      "file": "ramsay-wright-building-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          459.90495663284185,
+          118.41468099744708,
+          980.3682232255414
+        ],
+        "look": [
+          625.945,
+          17.6200008392334,
+          888.9
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "f9de8710a7226683040f3138cf4627edc70c2bd0b714cadc535be7c05ee9fd62"
+    },
+    {
+      "id": "from-nw",
+      "file": "ramsay-wright-building-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          543.227561206241,
+          108.77163244100926,
+          738.7450430083262
+        ],
+        "look": [
+          625.945,
+          17.6200008392334,
+          888.9
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "b315a2c1ec86adc629ac3d0a4192d0a7a9f898d731923aef301cfae0f18c7fb1"
+    }
+  ]
+}

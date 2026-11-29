@@ -1,0 +1,62 @@
+{
+  "facades": [
+    {
+      "building": "Lassonde Mining Building",
+      "label": "King’s College Road · approach beside the west entrance",
+      "a": [903.91, 1393.6],
+      "b": [903.99, 1405.69],
+      "view": 1,
+      "note": "Round 2 views 1 and 2 support the last two paired window groups and brick pilasters; the lower plinth and farther north wall remain open."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "King’s College Road · west entrance pavilion",
+      "a": [902.8, 1405.7],
+      "b": [902.89, 1420.25],
+      "view": 2,
+      "note": "Round 2 view 2 supports the stairs, fanlight, recessed secondary doorway, separate accessible door and brick pilaster and sash pattern through the eave. Attic, ramp detail and the visible pediment rake slit remain open."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "King’s College Road · south end of west pavilion",
+      "a": [904.1, 1420.25],
+      "b": [904.14, 1426.04],
+      "view": 1,
+      "note": "Round 2 view 1 supports only the visible upper wall, paired windows and eave approaching the College corner. Foliage hides the ground level."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "College Street · west cheek of central pavilion",
+      "a": [935.82, 1421.44],
+      "b": [935.84, 1424.62],
+      "view": 4,
+      "note": "Round 2 view 4 confirms the blind brick setback from the west range to the projecting pavilion, above the ivy-screened base."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "College Street · east recessed range",
+      "a": [952.99, 1421.79],
+      "b": [966.63, 1421.73],
+      "view": 3,
+      "note": "Round 2 view 3 and the original Sutherland wide view support the three upper arches and common cornice. Tree crowns and the signal screen parts of the level below."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "College Street · west cheek of east pavilion",
+      "a": [966.63, 1421.73],
+      "b": [966.65, 1425.82],
+      "view": 4,
+      "note": "Round 2 views 4 and 3 support the upper plain brick return at the step into the east pavilion. Trees and a lamp obscure the lower portion."
+    },
+    {
+      "building": "Lassonde Mining Building",
+      "label": "College Street · arched entrance and stair",
+      "a": [940.7, 1424.60019],
+      "b": [948.15, 1424.56981],
+      "view": 3,
+      "note": "Round 2 views 3 and 4 support the central stair, exposed cheek walls, round-headed surround and glazed wood door pattern. Grade and depth are estimates. The pre-renovation opening below the stair and flanking lower windows remain open."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

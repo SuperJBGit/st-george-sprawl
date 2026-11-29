@@ -1,0 +1,52 @@
+{
+  "name": "Medical Sciences Building",
+  "views": [
+    {
+      "label": "entrance-final-v1",
+      "cam": [
+        958.85,
+        1.71,
+        1208.43
+      ],
+      "look": [
+        984.58,
+        -1.24,
+        1262.55
+      ],
+      "fov": 75.46,
+      "ref": "../map-pipeline/reference/photos/medical-sciences-building/web/bahga-plaza.jpg",
+      "imageSize": [
+        960,
+        640
+      ]
+    },
+    {
+      "label": "entrance-final-v8",
+      "cam": [
+        947.455,
+        2.168,
+        1187
+      ],
+      "look": [
+        955.59,
+        5.604,
+        1204.945
+      ],
+      "fov": 47.457,
+      "ref": "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-259202.pdf#page=34",
+      "imageSize": [
+        887,
+        636
+      ]
+    }
+  ],
+  "bounds": [
+    960,
+    -0.1,
+    1226,
+    987,
+    11,
+    1236
+  ],
+  "liveOverlapHits": []
+}

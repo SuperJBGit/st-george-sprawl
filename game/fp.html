@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>St. George Sprawl 3D</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #9fb6cc; overflow: hidden; font-family: system-ui, 'Segoe UI', sans-serif; }
+      canvas#view { display: block; width: 100vw; height: 100vh; }
+      .hud { position: fixed; color: #fff; text-shadow: 0 1px 3px #000; pointer-events: none; }
+      #loc { left: 16px; bottom: 236px; font-weight: 700; font-size: 17px; }
+      #street { left: 16px; bottom: 216px; font-size: 14px; color: #dde3ec; }
+      #mini { position: fixed; left: 16px; bottom: 16px; width: 190px; height: 190px; border: 3px solid #0e1014; border-radius: 6px; }
+      #speed { right: 70px; bottom: 18px; font-size: 44px; font-weight: 700; }
+      #unit { right: 22px; bottom: 28px; font-size: 14px; }
+      #prompt { left: 50%; bottom: 40px; transform: translateX(-50%); background: #000a; padding: 6px 12px; border-radius: 4px; font-size: 16px; }
+      #help { left: 16px; top: 14px; background: #0008; padding: 8px 12px; font-size: 13px; line-height: 1.5; border-radius: 4px; }
+      #attrib { right: 6px; bottom: 4px; font-size: 10px; background: #0006; padding: 2px 5px; max-width: 60vw; text-align: right; }
+      #cross { left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: #fffc; box-shadow: 0 0 2px #000; }
+      #start { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #0e1014dd; color: #eee; z-index: 10; }
+      #start .card { max-width: 460px; padding: 24px 28px; background: #1d2027; border-radius: 10px; line-height: 1.5; }
+      #start h1 { margin: 0 0 8px; font-size: 22px; }
+      #start input { width: 100%; box-sizing: border-box; padding: 8px; margin: 10px 0; background: #111; color: #eee; border: 1px solid #444; border-radius: 4px; }
+      #start button { padding: 9px 14px; margin-right: 8px; border: 0; border-radius: 5px; cursor: pointer; font-weight: 600; }
+      #go-google { background: #4c8bf5; color: #fff; }
+      #go-osm { background: #3a3f4a; color: #eee; }
+      #start small { color: #9aa; }
+      .progress-link { color: #b8e1fb; pointer-events: auto; }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="cross" class="hud"></div>
+    <div id="help" class="hud">Click to look around · WASD move / drive · E car in/out<br />Space handbrake · Shift sprint · C camera · M mute · R respawn · H hide<br />While driving, the mouse looks around the car · <a class="progress-link" href="./coverage.html" target="_blank" rel="noopener">Campus progress map</a></div>
+    <div id="loc" class="hud"></div>
+    <div id="street" class="hud"></div>
+    <canvas id="mini" width="190" height="190"></canvas>
+    <div id="speed" class="hud"></div>
+    <div id="unit" class="hud">km/h</div>
+    <div id="prompt" class="hud"></div>
+    <div id="attrib" class="hud"></div>
+    <div id="start">
+      <div class="card">
+        <h1>St. George Sprawl: 3D</h1>
+        <div>For real photo-textured buildings, paste a Google Maps Platform key with the <b>Map Tiles API</b> enabled. It stays in this browser only.</div>
+        <input id="key" placeholder="Google Map Tiles API key" autocomplete="off" />
+        <button id="go-google">Play with real buildings</button>
+        <button id="go-osm">Play with the City 3D model (free)</button>
+        <p><a class="progress-link" href="./coverage.html" target="_blank" rel="noopener">Explore the campus progress map</a></p>
+        <div><small>The free mode uses the City of Toronto 3D Massing (every building, lidar heights) with generated facades. No key needed.</small></div>
+      </div>
+    </div>
+    <script type="module" src="/src/fp/main.ts"></script>
+  </body>
+</html>

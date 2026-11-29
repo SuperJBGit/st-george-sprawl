@@ -1,0 +1,12 @@
+{
+  "facades": [
+    {
+      "building": "Convocation Hall",
+      "label": "North infill wing · doorway beside Simcoe",
+      "a": [811.44, 1211.773],
+      "b": [808.78, 1211.822],
+      "view": 5,
+      "note": "ERA 2025 and Hitchcock 2015, door, stone cap and short sash at Y 0.12–5.07 m. Adjacent planted bases, roof, access and reveal depth excluded."
+    }
+  ]
+}

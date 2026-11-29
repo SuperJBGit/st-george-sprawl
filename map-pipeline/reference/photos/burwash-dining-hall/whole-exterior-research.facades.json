@@ -1,0 +1,164 @@
+{
+  "building": "Burwash Dining Hall",
+  "walls": [
+    {
+      "id": "south-great-hall",
+      "wall": "Tall quad-facing hall window wall, x1316.5–1349.1 around z615.1–615.6",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/514/18215566258_251afc2e64_b.jpg",
+        "https://dalspace.library.dal.ca/bitstreams/c658d6c2-51c7-4fba-987e-8e9d02682c69/download",
+        "https://live.staticflickr.com/447/18215610868_04241b91fc_b.jpg",
+        "https://live.staticflickr.com/2316/2129115340_539c84f9f9_b.jpg"
+      ],
+      "detail": "Six large high pointed glazed stations with buttresses, cap and traced arch rhythm, over continuous lower stone kitchen screen. Both photographs match most grade-to-coping profile. The inside images repeat the window spacing independently. Local tree cover masks the far west edge."
+    },
+    {
+      "id": "south-kitchen-screen",
+      "wall": "Low quad-facing slab and ventilation/opening zone x1312.6–1352.5 roughly z619.6–622.8",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/514/18215566258_251afc2e64_b.jpg",
+        "https://dalspace.library.dal.ca/bitstreams/c658d6c2-51c7-4fba-987e-8e9d02682c69/download"
+      ],
+      "detail": "Two levels of shallow lower grouped windows, center coping step and buttress pattern. Near-frontal image confirms low long stone base. Historic angle shows the earlier central tree-free wall and reveals which service face sits in front. Study exact offsets with the lower City ring."
+    },
+    {
+      "id": "south-west-oriel",
+      "wall": "West edge of hall to guest wing x1311.7–1318.3 z615.6–620.7",
+      "directions": [
+        "S",
+        "W",
+        "E"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/514/18215566258_251afc2e64_b.jpg",
+        "https://dalspace.library.dal.ca/bitstreams/c658d6c2-51c7-4fba-987e-8e9d02682c69/download"
+      ],
+      "detail": "Shallow stepped/projecting tall end, grouped vertical windows and visible west shoulder. Historical photo has clear form, modern view loses some glass in foliage. Use visible eaves and windows as evidence, with exact grade and cheeks provisional."
+    },
+    {
+      "id": "south-east-hall-return",
+      "wall": "Short east end of raised main hall and lower connector, near x1344.9–1352.5 from z605 to z619.7",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/514/18215566258_251afc2e64_b.jpg",
+        "https://dalspace.library.dal.ca/bitstreams/c658d6c2-51c7-4fba-987e-8e9d02682c69/download"
+      ],
+      "detail": "Projected gable edge and narrower adjacent arched light above the lower block. Modern outside east end and shadowed connection base are not fully visible from either south source."
+    },
+    {
+      "id": "east-north-house-joint",
+      "wall": "Shared dining/North House connector between x1348.5 and x1357 along z604.8–611.8",
+      "directions": [
+        "E",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "World 71 ends at x1348.8 before World 43. City has a connecting band that continues to x1369, shared between dining and the residence end. South photo sees eastward fragments only. Exact exposed entrance and ownership seam require the field frame.",
+      "searches": [
+        "Sproatt and Rolph historical accounts, 1911–13 archive stereo, 1963 and 1990 archive catalogue",
+        "Zug55 2015 dining exterior, Loozrboy April 2009 leaf-off, ACO north-west and opposite quad photos",
+        "Isabel Bader lane, Goldring reverse, 2024 project notices and winter/late autumn keyword searches",
+        "World 71/43 and City 1544–1552, public campus plan, map and Street View location lead"
+      ],
+      "fieldShot": "From the east end of Charles near 43.667658,-79.391427, face southwest across the connector. From the public quad at about 43.667378,-79.391459 aim northeast along the same seam. Keep the Gate House route as a separate wall."
+    },
+    {
+      "id": "north-great-hall",
+      "wall": "Charles-facing tall dining hall, x1317–1348.4 z601.9–605.1",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/9_0939460a40eff48/12549scr_wm_2ad4b2d8a1803c9.jpg?v=1528994176",
+        "https://www.acotoronto.ca/images/buildings/Large/BurwashHall1.jpg",
+        "https://live.staticflickr.com/3656/3455124742_5c47193620_b.jpg"
+      ],
+      "detail": "Stereograph and ACO northwest oblique show projecting piers, tall window positions, gable break and street relation. April leaf-off close view resolves three north-row traceries and masonry joints through bare ivy. Use current image to match exact stations. The strongest current photo of the tall row still has uneven foliage."
+    },
+    {
+      "id": "north-doors-and-plinth",
+      "wall": "Charles-facing dining thresholds and grade below the tall row, x1317–1348 z602–605",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "1911–13 image locates at least one opening. ACO oblique and plaque image are foliage-heavy and one passage belongs to the residence/guest connection. Neither verifies the modern full lower doorway sequence and threshold grades.",
+      "searches": [
+        "Sproatt and Rolph historical accounts, 1911–13 archive stereo, 1963 and 1990 archive catalogue",
+        "Zug55 2015 dining exterior, Loozrboy April 2009 leaf-off, ACO north-west and opposite quad photos",
+        "Isabel Bader lane, Goldring reverse, 2024 project notices and winter/late autumn keyword searches",
+        "World 71/43 and City 1544–1552, public campus plan, map and Street View location lead"
+      ],
+      "fieldShot": "From the north Charles Street sidewalk opposite dining, near 43.667589,-79.391801, face south for the current full north bay row and doors. Then from the quad end of the Bader lane, face east at the west gable and lower doorway."
+    },
+    {
+      "id": "north-west-guest-wing",
+      "wall": "Separate low guest/common-room portion of dining-side L, x1294.9–1311.8 z604.9–605.1",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BurwashHall1.jpg",
+        "https://digitalcollections.vicu.utoronto.ca/rsfilestore/1/2/5/4/9_0939460a40eff48/12549scr_wm_2ad4b2d8a1803c9.jpg?v=1528994176"
+      ],
+      "detail": "Low roof line, taller bay rhythm and threshold shadow. Dense ivy prevents confident reconstruction of individual ground jambs. Tree at west end masks corner detail."
+    },
+    {
+      "id": "west-guest-gable",
+      "wall": "West terminal facing Bader lane x1294.86–1295.06 z604.9–616.5",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BurwashHall1.jpg"
+      ],
+      "detail": "Stone gabled end, visible left upper window/roof and depth of the recessed lower corner. Tree and bush hide most of the ground threshold. Roof and west end are separable from theatre."
+    },
+    {
+      "id": "west-guest-entry-grade",
+      "wall": "West lobby/service approach beside Isabel Bader / western dining-lane mouth",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Current side grade, threshold and lateral recess are under tree cover in the main image. The broader historic south opening is visible but lacks a modern match.",
+      "searches": [
+        "Sproatt and Rolph historical accounts, 1911–13 archive stereo, 1963 and 1990 archive catalogue",
+        "Zug55 2015 dining exterior, Loozrboy April 2009 leaf-off, ACO north-west and opposite quad photos",
+        "Isabel Bader lane, Goldring reverse, 2024 project notices and winter/late autumn keyword searches",
+        "World 71/43 and City 1544–1552, public campus plan, map and Street View location lead"
+      ],
+      "fieldShot": "From the public Old Vic end of the Bader–Burwash lane near 43.667378,-79.392131, face east and slightly north. Frame the gable base and door with the path edge. Return to Charles to cover the front-facing cheek."
+    },
+    {
+      "id": "roof-terminal-parapets",
+      "wall": "Main hall, low guest wing and connector upper roof profiles",
+      "directions": [
+        "N",
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/2316/2129115340_539c84f9f9_b.jpg",
+        "https://live.staticflickr.com/514/18215566258_251afc2e64_b.jpg",
+        "https://dalspace.library.dal.ca/bitstreams/c658d6c2-51c7-4fba-987e-8e9d02682c69/download",
+        "https://www.acotoronto.ca/images/buildings/Large/BurwashHall1.jpg"
+      ],
+      "detail": "Use both historic and 2015 evidence for hall roof and parapet rhythm. Owner documented roof work in 2024 and separate works on the Upper Burwash residence tower, so avoid importing residence roof changes into the dining hall."
+    }
+  ]
+}

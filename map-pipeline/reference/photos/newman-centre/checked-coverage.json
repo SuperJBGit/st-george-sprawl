@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin gabled bay",
+      "a": [
+        727.25,
+        795.985
+      ],
+      "b": [
+        729.73,
+        796.01
+      ],
+      "view": 1,
+      "note": "Y10.12–11.12. Three visible attic lights in the amended Hoskin plane. Muntins and verge depth remain provisional."
+    }
+  ]
+}

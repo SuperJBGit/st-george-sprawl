@@ -1,0 +1,20 @@
+{
+  "building": "Woodsworth College Residence",
+  "date": "2026-11-26",
+  "triangles": 23880,
+  "materialGroups": 11,
+  "modelOverlapGroups": 0,
+  "sceneScanBounds": [
+    713,
+    0,
+    438,
+    768.9,
+    54.7,
+    486.5
+  ],
+  "sceneOverlapGroups": [],
+  "typeScript": "passed",
+  "registeredBeforeAfterPairs": 4,
+  "overviewViews": 4,
+  "limits": "Bloor east, exterior service lane, north sector of east tower and most south wing ends unresolved. Court camera approximates the source roll."
+}

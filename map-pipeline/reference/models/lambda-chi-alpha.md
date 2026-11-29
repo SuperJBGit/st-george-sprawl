@@ -1,0 +1,3 @@
+# Lambda Chi Alpha · 152 St. George Street
+
+Curie, 26 November 2026. World 101, OSM way 22372211, City 113. The 9.72 m east frontage anchors the porch, south canted bay and attic. Side offsets and west spur follow the source packet coordinates. Main ridge 15.36 m and stack 15.70 m are estimates relative to the City maximum of 15.72 m. All seven views register an original source crop and angle. See [gallery](../photos/lambda-chi-alpha/builder-review/index.html), [comparison and revision log](../photos/lambda-chi-alpha/builder-review/findings.md), [sources](../photos/lambda-chi-alpha/sources.md) and [provisional intervals](../photos/lambda-chi-alpha/provisional-coverage.json).

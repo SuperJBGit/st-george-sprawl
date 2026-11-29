@@ -1,0 +1,256 @@
+{
+  "facades": [
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [
+        902.1,
+        1324.91
+      ],
+      "b": [
+        902.39,
+        1357.96
+      ],
+      "view": 2,
+      "note": "Round 2 views 2 and 0 support the three upper ribbons and the separate punched stack, Y 5.55–14.93 m. View 5 confirms the gap between the long bands and punched windows. Ground floor is credited at the public entrance only."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [
+        902.342,
+        1352.63
+      ],
+      "b": [
+        902.387,
+        1357.78
+      ],
+      "view": 5,
+      "note": "Round 2 views 5 and 0 support the canopy and underside, both stone posts, recessed door bank, sidelights, transom and threshold from grade to canopy cap. View 5 clears the foreground lamp that covers the north door jamb in view 0. Depth is an estimate."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road northwest corner pier",
+      "a": [
+        902.91,
+        1320.85
+      ],
+      "b": [
+        902.95,
+        1324.9
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 shows the full-height plain stone pier and the step down to the recessed west wall plane. The exposed procedural glazing in the first render is gone."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road clock tower",
+      "a": [
+        900.31,
+        1358.09
+      ],
+      "b": [
+        900.38,
+        1365.77
+      ],
+      "view": 0,
+      "note": "Round 2 view 0 supports the upper stone face, coping and clock. The visible shaft of the stair glazing is in place, with the hood height and tree-screened lower face still pending."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Clock tower north return above the ribbon",
+      "a": [
+        900.31,
+        1358.09
+      ],
+      "b": [
+        902.8,
+        1358.0834
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 and the supplementary ACO front photograph support the exposed upper return above the roof line near the west corner. The rearward continuation is pending."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Clock tower south return above the ribbon",
+      "a": [
+        900.38,
+        1365.77
+      ],
+      "b": [
+        905.5,
+        1366.09
+      ],
+      "view": 1,
+      "note": "Round 2 view 1 shows the stone and coping above the south ribbon roof. The tree-screened lower return is outside this credit."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road south ribbon",
+      "a": [
+        902.918,
+        1377.0
+      ],
+      "b": [
+        902.96,
+        1381.72
+      ],
+      "view": 1,
+      "note": "Round 2 view 1 supports the exposed south end of the high glazing and the plain stone field against the supplementary ACO front photograph. Foliage screens the run toward the clock. The exact corner mullion and wrap remain pending."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        902.91,
+        1320.85
+      ],
+      "b": [
+        916.8,
+        1320.7482
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 supports the west corner and the three long upper strips, Y 5.55–14.93 m. The join between the long and short groups and most of the ground-level wall remain pending."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        918.55,
+        1320.7354
+      ],
+      "b": [
+        920.8,
+        1320.7189
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 supports the short upper window group, Y 5.55–14.93 m. The vertical wall step to its west and the ground level remain pending."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        902.96,
+        1381.72
+      ],
+      "b": [
+        909.34,
+        1381.6742
+      ],
+      "view": 4,
+      "note": "Round 2 view 4 supports the MC wall at grade through the second service door, including the intervening grille and raised thresholds. The opposite wall, bridge underside, deep alley and upper ribbon are outside this credit."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        929.7,
+        1316.7
+      ],
+      "b": [
+        938.3,
+        1316.6
+      ],
+      "view": 3,
+      "note": "Round 5 clearance-adjusted view 3 shows the historic gable, stone quoins, oculus, stacked central openings and projecting doorway hood compared with Bob Krawczyk’s ACO photograph. The barrier screens the source threshold and the lowest masonry."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics portal west return",
+      "a": [
+        929.7,
+        1319.7
+      ],
+      "b": [
+        929.7,
+        1316.7
+      ],
+      "view": 3,
+      "note": "Round 5 view 3 supports the visible upper brick cheek, eave and downpipe over the short plan return. The site trailer screens the base in the source."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics arched laboratory",
+      "a": [
+        943.33,
+        1318.33465
+      ],
+      "b": [
+        967.47,
+        1318.16945
+      ],
+      "view": 3,
+      "note": "Round 5 view 3 supports the upper wall and arch heads of the five middle bays. The portal screens part of the nearest bay, the far bay is foreshortened, and cars conceal portions of the base."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics west of portal",
+      "a": [
+        923.3,
+        1319.79
+      ],
+      "b": [
+        929.08,
+        1319.70872
+      ],
+      "view": 3,
+      "note": "Round 5 view 3 supports the visible historic brick face from the eave to the upper part of the lower opening row, including the sashes and horizontal brick course. The trailer hides the base, and the west end and last junction sliver remain open."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [
+        902.263558,
+        1343.55
+      ],
+      "b": [
+        902.343231,
+        1352.63
+      ],
+      "view": 7,
+      "note": "Round 6 view 7 and view 5 support the two visible recessed ground-floor bays immediately north of No. 5, their dark lower panels and the closed fascia underside, roughly Y 0.85–3.37 m. Planting masks portions of the base and the next bays north. The entrance itself is covered by the earlier view 5 interval."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        916.8,
+        1320.7482
+      ],
+      "b": [
+        918.55,
+        1320.7354
+      ],
+      "view": 2,
+      "note": "Round 6 view 2 supports the vertical stone step and break between the long and short ribbon groups above the screened ground level. The step depth and top closure are photo estimates."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        930.4,
+        1316.69186
+      ],
+      "b": [
+        937.56,
+        1316.608605
+      ],
+      "view": 6,
+      "note": "Round 6 view 6 and the 1928 archive cross-check support the previously screened ashlar base, threshold, recessed double door and side-sash surrounds, from the pavement through the hood at about Y 3.89 m. The exact depth and removable equipment remain outside the credit."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        909.34,
+        1381.6742
+      ],
+      "b": [
+        910.9,
+        1381.663009
+      ],
+      "view": 4,
+      "note": "Round 6 view 4 supports the short continuation of the plain stone wall on the Mechanical Engineering side beyond the second service door, from the curb to about Y 3 m. The deeper alley, connector underside and opposite building remain open."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Original Robarts Library, Harbord entrance
+
+The south approach between the original library stacks and Thomas Fisher is a staircase. The baked path previously rendered flat up to the repeated windows of City part 1035. The lower stair uses OpenStreetMap way 395458834, a concrete stair tagged with a handrail. Its 13.8 m run connects the Harbord footpath to the upper walk (395459003). The upper walk meets the glazed wall below the Fisher link. [Mapped staircase](https://www.openstreetmap.org/way/395458834) · [Upper walk](https://www.openstreetmap.org/way/395459003)
+
+Lunchcase's January 2026 Harbord panorama shows the risers, intermediate landing, rails, recessed glazing and horizontal concrete band. The model fits a 4.35 m tread width and a 5.05 m rise to the public-side photo and the baked plan. The 30 risers, landing width, rail section, door hardware and glazing divisions are estimates. Snow and trunks obscure the lowest edges. The glass and concrete use independent game materials. [Source photo and CC0 dedication](../photos/robarts-library/references.md) · [Entrance geometry and pedestrian heights](../../../game/src/fp/robartsHarbordStair.ts)
+
+The southwest corner of City part 1035 sets the wall origin at game (631.36, 785.87). View 10 looks along the approach from (636.5, 1.65, 823.8). View 11 reproduces the panorama at 1280 × 524. The ordinary view retains the existing summer trees. A normal first-person walk from the sidewalk reached 6.82 m eye height on the upper walk and returned to 1.71 m at the foot. Use the Harbord start to repeat the check. [Street-level game start](http://127.0.0.1:5173/fp.html?mode=city&place=robarts-harbord)
+
+[Open the matched street-level comparison](robarts-ground-floor-comparison.jpg) · [Harbord side scene check](../photos/robarts-library/scene-check-harbord.json)

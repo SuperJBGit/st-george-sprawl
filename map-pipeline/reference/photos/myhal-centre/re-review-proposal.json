@@ -1,0 +1,54 @@
+{
+  "facades": [
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, St George (west) face",
+      "a": [721.6, 1190.2],
+      "b": [721.6, 1231.3],
+      "view": 6,
+      "note": "Re-review of the existing west label using the architects’ frontal photograph, supported by view 2. The lower colonnade, tall two-storey bank and repeated bands are visible from Y 4.36–31.54 m. The old coverage remains coordinator-owned."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, south passage upper face",
+      "a": [722.4, 1232.84841],
+      "b": [761.5, 1232.74292],
+      "view": 2,
+      "note": "The registered architectural crop shows the precast fin screen, double-height lower bank and upper floor bands wrapping the south face, Y 8.73–39.10 m. The far easterly turn and lowest arcade are outside this interval."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, south passage colonnade and glazing",
+      "a": [725.5, 1235.96010],
+      "b": [748.6, 1235.89776],
+      "view": 3,
+      "note": "Sokolov’s photograph and the pedestrian view show the dark glazed passage wall and continuous soffit with a pale edge, Y 0.12–4.90 m. The corner ends, timber-door jamb and exact canopy setback remain open."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, northeast upper panels",
+      "a": [766.08, 1188.57],
+      "b": [766.15, 1203.2],
+      "view": 4,
+      "note": "The east architectural image shows four paired buff-and-glass sections and the visible concrete bands, Y 18.80–39.10 m. The foreground building screens the base."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, east recessed glazing behind fins",
+      "a": [766.15, 1203.2],
+      "b": [766.17626, 1209.1],
+      "view": 4,
+      "note": "The same east photograph supports the narrower glazing and pale fins in the visible inset run, Y 18.80–34.35 m. The photograph crops the far opening, and the upper struts and depth remain unresolved."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, northwest upper return",
+      "a": [721.6, 1188.69],
+      "b": [729.0, 1188.67002],
+      "view": 5,
+      "note": "The elevated northwest photograph shows the corner and two near upper modules, Y 28.15–39.10 m. Trees and the crop limit the remaining north wall."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

@@ -1,0 +1,202 @@
+{
+  "name": "Transitional Year Programme",
+  "slug": "transitional-year-programme",
+  "modelSha256": "0d41954c0221b5754a1438f5a3a9552f8f3240ee7e0de3da83c4b3ad577e4aae",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "transitional-year-programme-v0.png",
+      "size": [
+        900,
+        675
+      ],
+      "view": {
+        "label": "Programme · street approach to 123",
+        "cam": [
+          698.6,
+          1.7,
+          493.2
+        ],
+        "look": [
+          716.3,
+          5.4,
+          500
+        ],
+        "fov": 61,
+        "imageSize": [
+          900,
+          675
+        ],
+        "ref": "https://typ.utoronto.ca/sites/default/files/2021-08/The%20front%20of%20the%20TYP%20building.jpg"
+      },
+      "sha256": "16f51c74164d54c1d8bfacbc71d6214608bfbda4c644b6bbe7794ca8233bd9ab",
+      "source": "https://typ.utoronto.ca/sites/default/files/2021-08/The%20front%20of%20the%20TYP%20building.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "transitional-year-programme-v1.png",
+      "size": [
+        720,
+        960
+      ],
+      "view": {
+        "label": "SimonP · west porch and upper bows",
+        "cam": [
+          710.3,
+          1.7,
+          492.4
+        ],
+        "look": [
+          716.2,
+          5.4,
+          497.3
+        ],
+        "fov": 68,
+        "imageSize": [
+          720,
+          960
+        ],
+        "ref": "simonp-harris-house.jpg"
+      },
+      "sha256": "a7a7b52481d0342cfba606a8bc64978491980488e5dccadf8ebfd701eaa08767",
+      "source": "../simonp-harris-house.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "transitional-year-programme-v2.png",
+      "size": [
+        1000,
+        753
+      ],
+      "view": {
+        "label": "Krawczyk · southwest sunroom and gables",
+        "cam": [
+          710.8,
+          1.7,
+          518.5
+        ],
+        "look": [
+          720.65,
+          5.35,
+          504.3
+        ],
+        "fov": 67,
+        "imageSize": [
+          1000,
+          753
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/TMHarrisHouse.jpg"
+      },
+      "sha256": "90441012fe8bc5af595e2cc02e86e0cfaab1092a2c54b63d4da7f70583550b88",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/TMHarrisHouse.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "transitional-year-programme-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          764.6170570884065,
+          30.496861900292238,
+          479.03705503163286
+        ],
+        "look": [
+          724.4937646484375,
+          6.139999866485596,
+          501.14019470214845
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "773633ccd2db4e522350520d448014315111cf4eb6ee4810ab9606866bcac36f"
+    },
+    {
+      "id": "from-se",
+      "file": "transitional-year-programme-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          745.9700534450129,
+          29.8060948653855,
+          540.1255799802267
+        ],
+        "look": [
+          724.4937646484375,
+          6.139999866485596,
+          501.14019470214845
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "27fb1a20f2d12a8274daaa5200eb2b958d697f6c7b62317a296dfd57bf46cd72"
+    },
+    {
+      "id": "from-sw",
+      "file": "transitional-year-programme-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          684.3704722084685,
+          30.496861900292238,
+          523.243334372664
+        ],
+        "look": [
+          724.4937646484375,
+          6.139999866485596,
+          501.14019470214845
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d4c3835b0c5d39288151cc8c934276287f596be1877f76bb7d89f1c7c16664ca"
+    },
+    {
+      "id": "from-nw",
+      "file": "transitional-year-programme-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          703.0174758518621,
+          29.8060948653855,
+          462.15480942407027
+        ],
+        "look": [
+          724.4937646484375,
+          6.139999866485596,
+          501.14019470214845
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7f6f94ef5b746706ea2449ad81d5bd96bffc7d71cc5a3e8e2b0ab82f359e556c"
+    }
+  ]
+}

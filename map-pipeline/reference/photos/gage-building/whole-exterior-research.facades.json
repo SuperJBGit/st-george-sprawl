@@ -1,0 +1,102 @@
+{
+  "building": "Gage Building",
+  "walls": [
+    {
+      "id": "north-college",
+      "wall": "Formal College Street wall (607.12,1458.11) to (624.66,1458.30)",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/7d4fc926.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/1/13/Gage_Building.JPG"
+      ],
+      "detail": "Three-bay classical front, lower tall arches, parapet, projecting cornice, stone band and ornate stair/door surround. Leaf-on tree hides some west masonry in the later ACO image; winter controls overlap."
+    },
+    {
+      "id": "north-portal",
+      "wall": "College formal central stair and projecting portal at X≈616",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/7d4fc926.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/1/13/Gage_Building.JPG"
+      ],
+      "detail": "Raised limestone approach, columns, transom and pediment/ornament above. Separate from the everyday Ross entry."
+    },
+    {
+      "id": "east-ross",
+      "wall": "Ross Street elevation (624.66,1458.30) to (624.46,1481.30)",
+      "directions": [
+        "E",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/992af69d.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/7d4fc926.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/1/13/Gage_Building.JPG"
+      ],
+      "detail": "Five broad vertical axes with stone-framed arches, upper sash, cornice and door mid-run. Sideon image shows mostly grade to roof with a local vehicle obstruction at the south sill."
+    },
+    {
+      "id": "east-portal",
+      "wall": "Ross Street active door on the central bay, approximately Z≈1470",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/992af69d.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/1/13/Gage_Building.JPG"
+      ],
+      "detail": "Stone surround and steps beneath a rectangular head. University occupant confirms functioning access on Ross. Fit depth and exact door position to the published normal photo."
+    },
+    {
+      "id": "west-north-oblique",
+      "wall": "West wall of 223 College visible around the intervening parking strip, X≈607.1–607.9",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/YdIO11zunG.jpg"
+      ],
+      "detail": "Snowy 229 College photo exposes a west segment of Gage at frame left. Two upper stacks and a partial lower arched opening are legible. The photographed wall ends in crop/occlusion and provides no precise full interval. The tall pale-trimmed façade at centre is 229."
+    },
+    {
+      "id": "west-south-gap",
+      "wall": "Undocumented southern portion of west wall, Z toward 1480.5",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "The independent snowy view gives a nearby west fragment. The rest, especially at grade by the western neighbour and east of 229, remains unregistered.",
+      "searches": [
+        "National Sanitarium Association, Gage Institute, 221/223 College and Ross with winter, early spring, and late autumn",
+        "Oddfellows Hall 229 reverse and adjoining Ross Street houses",
+        "ACO, University archival/owner and City heritage/street studies",
+        "City/baked world and street map. No rear panorama positively identified."
+      ],
+      "fieldShot": "From the public College sidewalk at the lot mouth west of No. 223 near 43.658256,-79.397334, face southeast down the west wall. Include the first exposed windows, sill line, and the screening boundary. Use public parking space only where signed open."
+    },
+    {
+      "id": "south-rear-gap",
+      "wall": "South exterior between (607.76,1480.53) and (624.46,1481.30), including small SE step",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "No positive ordinary-height rear photo. College and Ross sources terminate before the rear. A small separate red-brick volume to the south obscures sightlines and is outside the City 2689 ring.",
+      "searches": [
+        "National Sanitarium Association, Gage Institute, 221/223 College and Ross with winter, early spring, and late autumn",
+        "Oddfellows Hall 229 reverse and adjoining Ross Street houses",
+        "ACO, University archival/owner and City heritage/street studies",
+        "City/baked world and street map. No rear panorama positively identified."
+      ],
+      "fieldShot": "From the public west Ross Street sidewalk south of Gage near 43.658079,-79.396876, face northwest across the back corner. Include the short gap, basement, upper wall, and the separate red-brick building. If the neighbour still blocks it, ask U of T for a rear photograph from the permit lot."
+    }
+  ]
+}

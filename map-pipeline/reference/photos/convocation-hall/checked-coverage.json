@@ -1,0 +1,44 @@
+{
+  "facades": [
+    {
+      "building": "Convocation Hall",
+      "label": "Northeast portico · east-end timber door",
+      "a": [853.654, 1227.769],
+      "b": [853.092, 1226.143],
+      "view": 2,
+      "note": "Pavia 2011, plain timber leaf and rectangular stone head at Y 0.85–4.40 m. Lower threshold, reveal and access excluded."
+    },
+    {
+      "building": "Convocation Hall",
+      "label": "Northeast portico · north end bay",
+      "a": [833.55, 1206.40551],
+      "b": [831.60, 1206.17256],
+      "view": 2,
+      "note": "Pavia 2011 with Bahga 2018 cross-check. Sixth shaft, capital and cornice immediately above it at Y 1.03–13.35 m. Chord follows the curved bay's plan projection. Adjacent pavilion, backing and stair excluded."
+    },
+    {
+      "building": "Convocation Hall",
+      "label": "Northeast portico · north-end timber door",
+      "a": [832.804, 1209.230],
+      "b": [831.103, 1208.980],
+      "view": 2,
+      "note": "Pavia 2011, outer plain timber leaf and rectangular stone head at Y 0.85–4.40 m. Threshold, reveal and access excluded."
+    },
+    {
+      "building": "Convocation Hall",
+      "label": "North stair bay · exposed convex return",
+      "a": [829.25, 1209.99681],
+      "b": [826.94, 1209.67243],
+      "view": 4,
+      "note": "Sm 108, 2006. Chord projects the north-facing section around the stacked sashes. Checked upper sash and surround at Y 8.49–10.64 m and exposed lower sash at Y 4.60–7.40 m. Foliage screens lower corners. Full curved silhouette, parapet and junctions excluded."
+    },
+    {
+      "building": "Convocation Hall",
+      "label": "North wing · three sash bays east of the Simcoe junction",
+      "a": [819.95, 1211.61048],
+      "b": [809.55, 1211.80857],
+      "view": 4,
+      "note": "Sm 108, 2006, with University entrance detail. Three lower sash axes and corresponding upper openings, Y 2.98–6.04 and 8.16–10.63 m. Ivy screens much of the masonry. Roof, grade, blank spans and junction door excluded."
+    }
+  ]
+}

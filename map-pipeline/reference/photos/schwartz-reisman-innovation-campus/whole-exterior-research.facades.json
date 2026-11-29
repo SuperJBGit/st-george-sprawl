@@ -1,0 +1,152 @@
+{
+  "building": "Schwartz Reisman Innovation Campus",
+  "walls": [
+    {
+      "id": "college-lobby",
+      "wall": "College Street ground floor, x≈1262.9–1307, z≈1423–1426",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.weissmanfredi.com/images/874c.003.edit_sm_brightened.jpg",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-01.webp",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-10.jpg",
+        "https://teeplearch.com/wp-content/uploads/2022/10/sric-wes-wilson-2022-09-29.png_edit_7.jpg"
+      ],
+      "detail": "Continuous lobby curtain wall and its covered recess, door bank and columns; show the lit soffit, sidewalk planting and stairs in the foreground. The labelled section/plan measures the lobby cut and door stations. Exact grades and door reveals are provisional."
+    },
+    {
+      "id": "college-cladding",
+      "wall": "College Street tower, x≈1259.4–1317.7, z≈1426.4–1425.9",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [
+        "https://www.weissmanfredi.com/images/874c.003.edit_sm_brightened.jpg",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-01.webp",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-06.webp",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-11.jpg"
+      ],
+      "detail": "Street plinth and long panel rhythm up to roof, major glazed winter-garden cuts, deep sloped reveals and the east flying block underside. Nominal City levels 53.95 and 64.8 m apply to different volumes; windows between the cuts repeat but panel widths taper."
+    },
+    {
+      "id": "west-entry",
+      "wall": "Queen’s Park/University return; x≈1259.1–1262.9, z≈1395.8–1426.4",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-02.webp",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-10.jpg",
+        "https://teeplearch.com/wp-content/uploads/2022/10/sric-wes-wilson-2022-09-29.png_edit_7.jpg",
+        "https://images.squarespace-cdn.com/content/v1/644c4dac7fb1f64203753949/1719254647728-M3VC14OKBBQ5EEW0LBP3/Schwartz-Reisman-Innovation-Campus-Toronto-Walking.jpg"
+      ],
+      "detail": "Corner sidewalk/landscape, separate west entry labelled in the plan beside the projecting west façade, and glazed restaurant/opaque cladding split. Trees and angled views partly cover the grade. Fit the door station to the ground plan."
+    },
+    {
+      "id": "west-taper",
+      "wall": "Upper west short face and SW edge from z≈1395.8–1426.4",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-02.webp",
+        "https://images.squarespace-cdn.com/content/v1/644c4dac7fb1f64203753949/1719254645852-ZKQOC84VBSYAN4GRQK29/Schwartz-Reisman-Innovation-Campus-Toronto-Facade.jpg",
+        "https://images.squarespace-cdn.com/content/v1/644c4dac7fb1f64203753949/1719254648843-GOW2L4KPUN32EXKHAXR4/Schwartz-Reisman-Innovation-Campus-Toronto-Geometric-Design.jpg"
+      ],
+      "detail": "Narrow northwest winter-garden recess and overhanging bridge, short face window tiers and angle of inset glass. The photographed facade against the west approach confirms its taper. Match dark underside and simplify high repeats."
+    },
+    {
+      "id": "north-upper",
+      "wall": "North long slanted wall, (1259.05,1395.76)–(1317.28,1388.10)",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/644c4dac7fb1f64203753949/1719254648481-G46X7OEFN5S5KI6TDR19/Schwartz-Reisman-Innovation-Campus-Toronto-Side-View.jpg",
+        "https://images.squarespace-cdn.com/content/v1/644c4dac7fb1f64203753949/1719254648843-GOW2L4KPUN32EXKHAXR4/Schwartz-Reisman-Innovation-Campus-Toronto-Geometric-Design.jpg",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-11.jpg",
+        "https://toronto.skyrisecities.com/forum/attachments/20250717_154313-jpg.668028/",
+        "https://toronto.skyrisecities.com/forum/attachments/tempimagepuxkow-jpg.677849/"
+      ],
+      "detail": "West reverse and the level-10 plan register the northwest corner garden wrap and visible upper panel spacing. Parcel-clearing photos add the northeast silhouette and lower adjoining edge. Northeast upper continuation is less legible than the northwest; leave exact intermediate stations provisional."
+    },
+    {
+      "id": "north-base-gap",
+      "wall": "North mechanical/restaurant-grade wall and boundary strip, x≈1259–1317",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "West lawn trees, grade and Frost-side context obscure the north base. The drawing fixes the wall line and internal programme but not the present lower facade, grades and door recesses.",
+      "searches": [
+        "Weiss/Manfredi, Teeple, University and OAA galleries; published level-one and level-ten plans",
+        "Queen’s Park south lawn, Frost, Surrey Place and MaRS reverse-view searches",
+        "College Street and Queen’s Park with winter, snow, late autumn and early spring",
+        "July, August and December 2025 views after Banting demolition",
+        "Public Street View pin returned no inspectable panorama"
+      ],
+      "fieldShot": "On the public east Queen’s Park Crescent sidewalk north of the tower near 43.660497,-79.390016, face east-southeast from outside the landscaped strip. Include the northwest corner, the rear pavement and as much of the north base as visible. A second look from Surrey Place's public approach may be blocked by the provincial buildings; stay outside service areas."
+    },
+    {
+      "id": "east-lower",
+      "wall": "Former Banting side, x≈1317.3–1317.7, z≈1388.1–1425.9",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://toronto.skyrisecities.com/forum/attachments/20250717_154313-jpg.668028/",
+        "https://toronto.skyrisecities.com/forum/attachments/tempimagepuxkow-jpg.677849/",
+        "https://toronto.skyrisecities.com/forum/attachments/20251223_092928-jpg.704568/",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-10.jpg"
+      ],
+      "detail": "Post-demolition photographs give the lower east repeated panels, recessed end beneath the College corner soffit and ground opening at the Phase 2 edge. The drawing labels the east driveway/garage curve. Photographs do not resolve the exact curb profile or fully unobstructed threshold."
+    },
+    {
+      "id": "east-upper",
+      "wall": "East gable panels, taper and underside above original Banting side",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-06.webp",
+        "https://toronto.skyrisecities.com/forum/attachments/pxl_20250623_175109321-jpg.661144/",
+        "https://toronto.skyrisecities.com/forum/attachments/20250717_154313-jpg.668028/",
+        "https://toronto.skyrisecities.com/forum/attachments/tempimagepuxkow-jpg.677849/",
+        "https://www.architecturalrecord.com/ext/resources/Issues/2024/11-November/Schwartz-Reisman-Innovation-Campus-01.webp"
+      ],
+      "detail": "Elevated SE and demolition-angle overlays register the repeating short-side windows and the separate South winter-garden cut with exposed cantilever soffit. The pre-demolition red brick in the bottom of the photo was Banting."
+    },
+    {
+      "id": "phase-two-joint-gap",
+      "wall": "Grade conditions and future facade connection along the Phase 2 parcel",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "The June/August/December 2025 frames show demolition and later a cleared site. Future lobby splice and Phase 2 mass are proposal evidence. Current hoarding, ramp hardware and exact visible finished east seam remain a field check.",
+      "searches": [
+        "Weiss/Manfredi, Teeple, University and OAA galleries; published level-one and level-ten plans",
+        "Queen’s Park south lawn, Frost, Surrey Place and MaRS reverse-view searches",
+        "College Street and Queen’s Park with winter, snow, late autumn and early spring",
+        "July, August and December 2025 views after Banting demolition",
+        "Public Street View pin returned no inspectable panorama"
+      ],
+      "fieldShot": "From the public south College sidewalk near 43.660250,-79.388638, face west-northwest across the former Banting parcel. Keep the sidewalk, current ramp/hoarding, both tower corners and east wall in frame."
+    }
+  ]
+}

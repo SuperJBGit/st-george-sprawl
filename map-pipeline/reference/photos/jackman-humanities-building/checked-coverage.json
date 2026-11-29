@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor shopfronts and upper banks",
+      "a": [
+        642.03,
+        407.2
+      ],
+      "b": [
+        668.54,
+        407.29
+      ],
+      "view": 2,
+      "note": "Y1.05–4.37 m. Boyd corner and Krawczyk Bloor oblique support the lower opening and pier rhythm. Door, plinth and sign widths remain estimates."
+    }
+  ]
+}

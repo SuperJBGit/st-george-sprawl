@@ -1,0 +1,51 @@
+{
+  "batches": [
+    {
+      "name": "Foreground bed soil and turf edges",
+      "instances": 1,
+      "triangles": 120,
+      "castShadow": false,
+      "minimumPavedEdgeClearance": 0.13,
+      "minimumY": 0.014
+    },
+    {
+      "name": "Hedge and perennial leaf sprays",
+      "instances": 1204,
+      "triangles": 9632,
+      "castShadow": true,
+      "minimumPavedEdgeClearance": 0.394,
+      "minimumY": -0.045
+    },
+    {
+      "name": "Grass and perennial tufts",
+      "instances": 621,
+      "triangles": 40365,
+      "castShadow": false,
+      "minimumPavedEdgeClearance": 0.226,
+      "minimumY": 0.018
+    },
+    {
+      "name": "Summer flower heads",
+      "instances": 741,
+      "triangles": 4446,
+      "castShadow": false,
+      "minimumPavedEdgeClearance": 2.138,
+      "minimumY": 0.258
+    }
+  ],
+  "totalDrawBatches": 4,
+  "totalTriangles": 54563,
+  "bounds": [
+    625.222,
+    -0.045,
+    1115.796,
+    639.197,
+    2.148,
+    1172.397
+  ],
+  "checks": [
+    "all rendered vertices within baked lawn polygon",
+    "minimum clearance to baked path centreline buffered by half mapped width",
+    "flat courtyard terrain Y=0"
+  ]
+}

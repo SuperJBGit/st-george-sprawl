@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Bailey House porch and west gable",
+      "a": [
+        716.42,
+        518.55
+      ],
+      "b": [
+        716.42,
+        520.56
+      ],
+      "view": 0,
+      "note": "Krawczyk street photo establishes the opening. Inner jamb and soffit depth require a landing-height oblique."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "South passage cornice",
+      "a": [
+        720.86,
+        536.62
+      ],
+      "b": [
+        725.31,
+        536.62
+      ],
+      "view": 3,
+      "note": "City fig. 28 establishes the capped run. Verify projection and the far junction from the public courtyard facing west."
+    }
+  ]
+}

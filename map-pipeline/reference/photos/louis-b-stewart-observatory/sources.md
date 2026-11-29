@@ -1,0 +1,14 @@
+# Louis B. Stewart Observatory at 12 Hart House Circle
+
+The registered site is the building reconstructed here in 1908. The surviving early photographs of the original observatory beside Convocation Hall describe a different site and footprint. A 2001 University of Toronto account records that masonry from the demolished King's College Road observatory was used in the new building. The present university directory lists this address under Bicentennial House. [University history](https://magazine.utoronto.ca/campus/history/stewart-observatory-student-union-building/) · [University address](https://president.utoronto.ca/bicentennial-planning/)
+
+| Packet filename | Photographer, date and architectural evidence | Original file and terms |
+| --- | --- | --- |
+| west-northwest-2007.jpg | Maury Markowitz, 27 August 2007. West entrance, six lights, stair cheeks, north return, upper tower and closed shutter. | [WNW, public domain by the photographer](https://commons.wikimedia.org/wiki/File:Toronto_Magnetic_Observatory,_WNW.JPG) |
+| southwest-2007.jpg | Maury Markowitz, 27 August 2007. South tower door and small pair, single broad upper sash, adjacent low wing. Shrubs cross the tower foot. | [SW, public domain by the photographer](https://commons.wikimedia.org/wiki/File:Toronto_Meteorologic_Observatory_SW.JPG) |
+| north-2007.jpg | Maury Markowitz, 27 August 2007. Paired north lights, sign across second opening, dark ridge and square tower behind. Tree masks far bay. | [North, public domain by the photographer](https://commons.wikimedia.org/wiki/File:Toronto_Magnetic_Observatory,_N.JPG) |
+| entrance-2009.jpg | Raysonho @ Open Grid Scheduler / Grid Engine, 31 May 2009. Independent check of six west lights, arched blue door, center handrail, projecting cheeks and dome slit. | [2009 view, public domain by the photographer](https://commons.wikimedia.org/wiki/File:TorontoMagneticAndMeteorologicalObservatory.jpg) |
+
+All four local images are unmodified 960 × 720 Commons previews. The Markowitz originals are 2592 × 1944. The Raysonho original is 2816 × 2112. In comparison.jpg the three Markowitz photographs and six game images are uniformly scaled to half size. No lens warp or extra crop was applied. Materials and geometry were made independently. The light-coloured dome represents the 2007 geometric reference. Raysonho's 2009 dome is yellow. The current paint and the post-renovation entrance finish need a new dated exterior photograph.
+
+The University documented new gardens and paving around this building in November 2024. The 2007 stair and doorway inform architectural form only. The photographed lawn, noticeboard, signs and contemporary park works are outside the model review. [Landmark Project completion](https://defygravitycampaign.utoronto.ca/news-and-stories/landmark-project-realizes-a-bold-new-vision-for-one-of-u-of-ts-most-iconic-spaces-2/)

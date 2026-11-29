@@ -1,0 +1,430 @@
+[
+  {
+    "sourceSizeForControls": [
+      740,
+      555
+    ],
+    "pose": [
+      849.638655551495,
+      1.6530624646949346,
+      811.5539114268643,
+      64.66604805155534,
+      6.521992017071052,
+      -0.06985343516004025,
+      25.01682603844092
+    ],
+    "controls": [
+      [
+        927.46,
+        43.5,
+        943.36,
+        222,
+        15
+      ],
+      [
+        934.89,
+        43.5,
+        943.62,
+        152,
+        25
+      ],
+      [
+        934.53,
+        43.5,
+        949.87,
+        193,
+        45
+      ],
+      [
+        927.1,
+        43.5,
+        949.87,
+        260,
+        36
+      ],
+      [
+        931.04,
+        21.63,
+        942.93,
+        182,
+        257
+      ],
+      [
+        931.04,
+        31.29,
+        942.93,
+        184,
+        151
+      ],
+      [
+        931.04,
+        0,
+        942.93,
+        181,
+        483
+      ]
+    ],
+    "residual": [
+      [
+        -1.14,
+        3.62
+      ],
+      [
+        3.01,
+        3.26
+      ],
+      [
+        -0.56,
+        -2.23
+      ],
+      [
+        -1.84,
+        -1.61
+      ],
+      [
+        1.01,
+        -5.17
+      ],
+      [
+        0.2,
+        -1.63
+      ],
+      [
+        -0.71,
+        3.61
+      ]
+    ],
+    "view": 3,
+    "poseOrder": [
+      "x",
+      "y",
+      "z",
+      "yaw degrees from +x towards +z",
+      "pitch degrees",
+      "roll degrees",
+      "horizontal FOV degrees"
+    ],
+    "controlOrder": [
+      "x",
+      "y",
+      "z",
+      "image u",
+      "image v"
+    ],
+    "controlLabels": [
+      "Northwest finial",
+      "Northeast finial",
+      "Southeast finial",
+      "Southwest finial",
+      "North clock hub",
+      "North belfry crown",
+      "North portal centre at grade"
+    ],
+    "controlRmsPixels": 3.57,
+    "withheldFromCameraFit": [
+      {
+        "label": "outer portal crown",
+        "source": [
+          181,
+          414
+        ],
+        "projected": [
+          175.2,
+          408.8
+        ]
+      },
+      {
+        "label": "north chamber window crown",
+        "source": [
+          182,
+          319
+        ],
+        "projected": [
+          182.2,
+          317.8
+        ]
+      },
+      {
+        "label": "north chamber sill",
+        "source": [
+          182,
+          398
+        ],
+        "projected": [
+          181.3,
+          396.4
+        ]
+      }
+    ],
+    "withheldControlRmsPixelsFinal": 4.66
+  },
+  {
+    "sourceSizeForControls": [
+      602,
+      900
+    ],
+    "pose": [
+      877.823194731891,
+      35.122774545077235,
+      1040.44184476477,
+      -57.340711918736325,
+      -7.701242745982022,
+      -0.5724134816553863,
+      22.719660137124514
+    ],
+    "controls": [
+      [
+        927.46,
+        43.5,
+        943.36,
+        145,
+        131
+      ],
+      [
+        934.89,
+        43.5,
+        943.62,
+        234,
+        133
+      ],
+      [
+        927.1,
+        43.5,
+        949.87,
+        193,
+        121
+      ],
+      [
+        934.53,
+        43.5,
+        949.87,
+        287,
+        127
+      ],
+      [
+        931.04,
+        21.63,
+        950.4,
+        247,
+        441
+      ],
+      [
+        931.04,
+        31.29,
+        950.4,
+        244,
+        306
+      ],
+      [
+        931.04,
+        15.78,
+        950.4,
+        249,
+        522
+      ]
+    ],
+    "residual": [
+      [
+        3.55,
+        -1.11
+      ],
+      [
+        6.65,
+        0.03
+      ],
+      [
+        -5.13,
+        1.86
+      ],
+      [
+        -5.47,
+        -0.31
+      ],
+      [
+        0.07,
+        0.5
+      ],
+      [
+        1.02,
+        -2.38
+      ],
+      [
+        -0.71,
+        1.36
+      ]
+    ],
+    "view": 4,
+    "poseOrder": [
+      "x",
+      "y",
+      "z",
+      "yaw degrees from +x towards +z",
+      "pitch degrees",
+      "roll degrees",
+      "horizontal FOV degrees"
+    ],
+    "controlOrder": [
+      "x",
+      "y",
+      "z",
+      "image u",
+      "image v"
+    ],
+    "controlLabels": [
+      "Northwest finial",
+      "Northeast finial",
+      "Southwest finial",
+      "Southeast finial",
+      "South clock hub",
+      "South belfry crown",
+      "South memorial-window crown"
+    ],
+    "controlRmsPixels": 4.26
+  },
+  {
+    "sourceSizeForControls": [
+      672,
+      1038
+    ],
+    "pose": [
+      981.078023680784,
+      1.6537058138178753,
+      994.5283380110059,
+      -133.83039711578505,
+      -2.073472057639768,
+      2.4101234511956706,
+      33.421655097516286
+    ],
+    "principalPointOffset": [
+      23.678348111288877,
+      378.9086836890852
+    ],
+    "controls": [
+      [
+        934.53,
+        43.5,
+        949.87,
+        340,
+        110
+      ],
+      [
+        927.1,
+        43.5,
+        949.87,
+        256,
+        161
+      ],
+      [
+        934.89,
+        43.5,
+        943.62,
+        427,
+        165
+      ],
+      [
+        931.04,
+        31.29,
+        950.4,
+        285,
+        350
+      ],
+      [
+        931.04,
+        15.78,
+        950.4,
+        276,
+        612
+      ],
+      [
+        931.04,
+        0,
+        950.4,
+        267,
+        880
+      ],
+      [
+        934.55,
+        31.29,
+        946.72,
+        384,
+        351
+      ]
+    ],
+    "residual": [
+      [
+        5.56,
+        0.99
+      ],
+      [
+        2.67,
+        2.7
+      ],
+      [
+        -4.04,
+        -3.48
+      ],
+      [
+        3.02,
+        -3.83
+      ],
+      [
+        1.57,
+        1.74
+      ],
+      [
+        0.11,
+        1.33
+      ],
+      [
+        -9.12,
+        0.56
+      ]
+    ],
+    "view": 5,
+    "poseOrder": [
+      "x",
+      "y",
+      "z",
+      "yaw degrees from +x towards +z",
+      "pitch degrees",
+      "roll degrees",
+      "horizontal FOV degrees"
+    ],
+    "controlOrder": [
+      "x",
+      "y",
+      "z",
+      "image u",
+      "image v"
+    ],
+    "controlLabels": [
+      "Southeast finial",
+      "Southwest finial",
+      "Northeast finial",
+      "South belfry crown",
+      "South memorial-window crown",
+      "South portal centre at grade",
+      "East belfry crown"
+    ],
+    "controlRmsPixels": 5.2,
+    "firstFit": {
+      "cam": [
+        1018.4761,
+        1.6715,
+        1027.331
+      ],
+      "look": [
+        931,
+        22,
+        946.6
+      ],
+      "fov": 16.8,
+      "imageSize": [
+        440,
+        640
+      ],
+      "render": "r2-v5.jpg",
+      "note": "Centered optical principal point of first trial. Final baseline, final-v5 and pearson-1925 use the revised off-axis plate registration."
+    }
+  }
+]

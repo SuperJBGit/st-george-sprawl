@@ -1,0 +1,54 @@
+{
+  "facades": [
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "Stair tower, southeast cap and recess",
+      "a": [663.136, 818.68],
+      "b": [664.664, 817.73],
+      "view": 0,
+      "note": "Frontal Mutovkin comparison. Middle 8–92% of the surveyed nose chord. Solid shaft sill, deep central head and narrow lower opening at y = 36.65–44.35 m. The two long side cheeks and the background seen through the aperture are outside this interval."
+    },
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "St George pavilion bevel",
+      "a": [
+        674.916,
+        804.447
+      ],
+      "b": [
+        674.895,
+        797.831
+      ],
+      "view": 1,
+      "note": "Winter St George oblique. Middle 14–83% of the return, y = 18.12–27.26 m. The inclined soffit, concrete edges and vertical rib-and-slot band are visible above the bare branches."
+    },
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "Southeast pavilion east of tower",
+      "a": [
+        668.652,
+        809.56
+      ],
+      "b": [
+        673.404,
+        806.702
+      ],
+      "view": 1,
+      "note": "St George oblique, middle 38–85% of this run. The uppermost pedestal panels and shadow joint, inclined soffit, slits and cap are visible at y = 17.0–27.26 m. The lower wall and the tower junction are outside the interval."
+    },
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "Harbord pavilion bevel",
+      "a": [
+        640.173,
+        817.307
+      ],
+      "b": [
+        646.173,
+        820.992
+      ],
+      "view": 2,
+      "note": "Harbord winter oblique, 14–85% of the shorter bevel. The upper concrete bands, fluted panels and sloped underside are visible at y = 18.12–27.26 m. The trees obscure the lower pedestal."
+    }
+  ]
+}

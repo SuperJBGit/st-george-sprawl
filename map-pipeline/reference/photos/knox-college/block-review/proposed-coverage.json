@@ -1,0 +1,228 @@
+{
+  "facades": [
+    {
+      "building": "Knox College",
+      "label": "Circle entrance, traceried portal and stair",
+      "a": [
+        781.31,
+        1142.51
+      ],
+      "b": [
+        781.15,
+        1133.72
+      ],
+      "view": 0,
+      "note": "Final view 0 compared with Sokolov: the stair, door, five-light tracery and crest register to the City bay. Sky clears the notches on both sides. Foliage partly covers the left pier and a bench obscures the lower right stair. Pre-construction exterior."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George oriel tower",
+      "a": [
+        720.15,
+        1132.94
+      ],
+      "b": [
+        720.37,
+        1144.34
+      ],
+      "view": 2,
+      "note": "Saved SimonP comparison supports the upper west face, including the canted oriel and corner piers from 7.65 m to the crown. Tree cover limits the lower doorway. Excludes both adjoining wings."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Caven central reading-room bays",
+      "a": [
+        781.672,
+        1105.769
+      ],
+      "b": [
+        781.838,
+        1114.467
+      ],
+      "view": 5,
+      "note": "Y 1.45-4.22 and 5.65-10.17 m. Rectangular lower lights, vertical upper groups and projecting centre. Guignard, February 2025. Game trees cross the south and north ends."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Chapel east bank, near upper section",
+      "a": [
+        781.948,
+        1152.52
+      ],
+      "b": [
+        782.019,
+        1156.219
+      ],
+      "view": 4,
+      "note": "Y 10.2-14.6 m. Near lancet head, stone pier and cornice only. Sutherland 2011 and period plate v14. Vehicles, trees and acute projection rule out sill and far-bay credit."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Academic inner wall, middle and south bays",
+      "a": [
+        763.509,
+        1147.65
+      ],
+      "b": [
+        763.626,
+        1161.689
+      ],
+      "view": 12,
+      "note": "Y 1.10-4.75 and 5.50-7.40 m. Deep lower arches and rectangular upper windows. Hitchcock 2015, corroborated by v6. Buttress depths approximate."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Chapel upper court lights",
+      "a": [
+        769.365,
+        1153.75
+      ],
+      "b": [
+        769.295,
+        1163.75
+      ],
+      "view": 12,
+      "note": "Y 9.10-12.44 m. Upper window rhythm visible above academic range. Lower chapel is hidden from the court."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Belfry north louvres",
+      "a": [
+        774.215,
+        1165.2
+      ],
+      "b": [
+        780.315,
+        1165.2
+      ],
+      "view": 6,
+      "note": "Y 18.78-24.82 m. Paired louvres and upper cornice visible in the U of T gallery and Hitchcock 2015. Their cut depth and tracery remain simplified."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / Belfry west louvres",
+      "a": [
+        772.115,
+        1167.0
+      ],
+      "b": [
+        772.115,
+        1171.5
+      ],
+      "view": 6,
+      "note": "Y 18.78-24.82 m. Second illuminated face above court roof. Pier feet and south belfry face excluded."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / South court projecting window face",
+      "a": [
+        746.49,
+        1164.759
+      ],
+      "b": [
+        749.09,
+        1164.741
+      ],
+      "view": 12,
+      "note": "Y 5.15-7.02 and 8.96-10.83 m. Two rows of glazing on front facet. Measured along backing City edge. Projection depth and door farther east provisional."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / South cloister, residence end",
+      "a": [
+        736.51,
+        1140.828
+      ],
+      "b": [
+        751.55,
+        1140.729
+      ],
+      "view": 9,
+      "note": "Y 0.80-5.13 m. Western passage, adjacent tracery and coping. Hernandez 2008. Snow conceals threshold."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / South cloister, academic end",
+      "a": [
+        751.55,
+        1140.729
+      ],
+      "b": [
+        763.249,
+        1140.651
+      ],
+      "view": 8,
+      "note": "Y 0.80-5.13 m. Eastern passage, traceried openings and coping. Hernandez 2008. Snow masks pavement."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / North cloister, residence end",
+      "a": [
+        736.31,
+        1136.726
+      ],
+      "b": [
+        748.058,
+        1136.524
+      ],
+      "view": 11,
+      "note": "Y 1.80-5.13 m. Western opening sequence seen independently from north court. Bushes screen bottoms."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / North court residence upper windows",
+      "a": [
+        736.07,
+        1131.03
+      ],
+      "b": [
+        736.08,
+        1125.63
+      ],
+      "view": 11,
+      "note": "Y 4.67-6.19 m. Two upper window groups nearest the tower. Hedges conceal bases. Tower return and more northern rooms provisional."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / St George lower entrance",
+      "a": [
+        720.224,
+        1136.789
+      ],
+      "b": [
+        720.296,
+        1140.489
+      ],
+      "view": 7,
+      "note": "Y 1.16-5.51 m. Door reveal, stone arch, landing and lower oriel soffit. December 2023 and v13 December 2008. This lies below the earlier v2 upper tower interval."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / St George south flank by tower",
+      "a": [
+        720.396,
+        1145.74
+      ],
+      "b": [
+        720.478,
+        1150.239
+      ],
+      "view": 2,
+      "note": "Y 1.82-3.64 and 8.59-10.48 m. Two sash axes from SimonP 2005. Branches cross upper lights. Dormer widths approximate."
+    },
+    {
+      "building": "Knox College",
+      "label": "Block review / St George south flank beyond jog",
+      "a": [
+        720.989,
+        1152.95
+      ],
+      "b": [
+        721.093,
+        1158.249
+      ],
+      "view": 2,
+      "note": "Y 1.82-3.64 and 8.59-10.48 m. Two nearest groups beyond the jog. Farther return and shaded basement excluded."
+    }
+  ]
+}

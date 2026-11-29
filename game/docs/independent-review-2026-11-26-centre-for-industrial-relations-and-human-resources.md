@@ -1,0 +1,27 @@
+# Centre for Industrial Relations and Human Resources · Bailey House · 26 November 2026
+
+Parent `centre-for-industrial-relations-and-human-resources-20261126T172556713835Z.zip`. City 713, 121 St. George Street. **Recommend provisional integration of the porch approach, west massing, lower polygonal window facets and near southern cornice. Hold the eight proposed map rows.** I checked each label in the archive’s `coverage.json` against the model’s five registered wall labels. None matches. Several rows also occupy different physical planes. The 24.59 m distinct frontage total cannot be entered as checked coverage in this state.
+
+## Matched ordinary views and photographs
+
+All render names below are relative to `map-pipeline/reference/photos/centre-for-industrial-relations-and-human-resources/builder-review/` inside the named ZIP. Each starts with `centre-for-industrial-relations-and-human-resources-`. `frames.json` gives exact cameras and PNG hashes. Photo credits and locations are in `../credits.md` and `../sources.md`. Four corner overviews use suffixes `from-ne.png`, `from-se.png`, `from-sw.png` and `from-nw.png`.
+
+- **V0, `v0.png`, 900 × 653.** Bob Krawczyk, ACO, undated leaf-off street view, cached `%TEMP%/beau-bailey-aco.jpg`. The straight header, dark recessed opening below it, broad upper sash beneath the paired attic lights, lower front window group and distinct cap of the polygonal bay are recognizable. The current tree covers much of the third ground light. The photo also shows a slimmer projecting roof edge and richer stone lintel than the render. Do not infer a continuous grade-level wall from the open lawn in the game. [ACO photograph](https://www.acotoronto.ca/images/buildings/Large/8a9gRK5ttj.jpg)
+- **V1, `v1.png`, 637 × 850.** SimonP, 12 September 2009, archived `../simonp-sw.jpg`, CC BY-SA 3.0. The three street windows, lower polygonal facets and first tall light in the low addition have identifiable sills. The game trunk cuts across the upper bay. The photograph’s hedge hides the low windows and footing which appear fully exposed in the render. The retained controls give 19.9 px withheld lower-sash RMS. Another side-on street photograph with the tree trunk clear of the bay would settle the join and corner relief. [SimonP photograph](https://commons.wikimedia.org/wiki/File:John_R._Bailey_House.JPG)
+- **V2, `v2.png`, 1060 × 616.** City report fig. 29, 2019 Street View, cached `%TEMP%/beau-bailey-p49-0.jpg`. Harris’s sunroom to the left and Bailey’s steps to the right locate the public passage. The game tree covers the north windows and porch column. The recessed lower window and projected upper cheek cannot be credited from a 5.6 px numerical fit through that tree. A reverse from the passage would resolve the near north wall. [City plate, p. 49](https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=49)
+- **V3, `v3.png`, 558 × 746.** City report fig. 28, cached `%TEMP%/beau-bailey-p48-0.jpg`. The low cornice steps into the passage with a slender capped chimney behind. The photograph shows a paved path narrowing between plantings; the render has an open grey strip and a generic neighbour. Support the exposed cornice and chimney outline. The photo gives no footing control beneath the hedge. [City plate, p. 48](https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=48)
+
+## Coverage disposition
+
+The archive’s `../coverage.json` is the exact endpoint register. Support the following photographed features at their stated heights, subject to map registration:
+
+| Proposed face | Limits in game metres | Evidence limit |
+| --- | --- | --- |
+| Porch header and stone window group | X716.42; header Z518.65–522.34, Y4.71–5.60; sash Z521.12–525.64, Y2.11–4.45 | Placement and group. Jamb station, recess and basement detail remain approximate. |
+| Projecting upper sash and recessed gable | Sash X716.91, Z521.36–523.29, Y5.82–8.24; gable X717.49, Z518.30–526.46, Y8.96–14.08 | One broad front light, paired attic windows and verge. Register the two actual wall planes. |
+| Polygonal lower lights | West (717.205,527.442)–(717.216,526.422); diagonal (718.153,529.398)–(717.468,528.642); Y2.15–4.73 | These individual facets need separate registered lines. |
+| Low appendage and southern cornice | First sash X719.81, Z530.14–531.16, Y2.08–4.29; cornice Z536.62, X720.86–725.31, Y5.29–5.68 | First visible sash and cornice run only. |
+
+Proposed `uncertainFacades` for this building are **Bailey House porch and west gable**, (716.42,518.55)–(716.42,520.56), v0, for the inner jamb and soffit depth; and **South passage cornice**, (720.86,536.62)–(725.31,536.62), v3, for the projection and farther junction. A landing-height oblique and a westward view from Bronfman Courtyard showing both passage mouths would resolve them. Return the eight submitted rows for exact label and plane mapping, then run the coverage checker before release.
+
+The builder recorded 3,453 triangles, 26 materials, a TypeScript pass and zero overlap groups in the isolated model and ordinary City region X706.55–743.5, Y0.032–15.9, Z514.9–537.05. The archived entry checks reached the 1.19 m landing over seven steps and hit the door, stone and fence on their blocked traces. Keep the checkpoint’s City height profile and shared stair collision data with the model. This review proposes coverage corrections and carries no amended model.

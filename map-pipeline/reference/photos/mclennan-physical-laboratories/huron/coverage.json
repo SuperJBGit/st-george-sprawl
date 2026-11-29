@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Lower beam, north glimpse",
+      "a": [
+        576.7986,
+        1118.85
+      ],
+      "b": [
+        576.8311,
+        1125.8499
+      ],
+      "note": "Fascia and west pier head near station 8 at y3.12-4.10.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Lower beam and four pier heads",
+      "a": [
+        576.8823,
+        1136.8498
+      ],
+      "b": [
+        577.0171,
+        1165.8494
+      ],
+      "note": "Fascia/soffit and supports around stations 24, 32, 40 and 48. Railings hide the feet.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, first opening",
+      "a": [
+        576.8116,
+        1121.6499
+      ],
+      "b": [
+        576.8237,
+        1124.2499
+      ],
+      "note": "Grade backing at y1.25-2.70, dark light and solid cheek.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, second opening",
+      "a": [
+        576.8414,
+        1128.0499
+      ],
+      "b": [
+        576.8502,
+        1129.9498
+      ],
+      "note": "Inset light and slim frame at y1.25-2.70, before the large trunk.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, fourth opening",
+      "a": [
+        576.9172,
+        1144.3497
+      ],
+      "b": [
+        576.9269,
+        1146.4497
+      ],
+      "note": "Inset light and jamb only, y1.25-2.70.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, fifth opening",
+      "a": [
+        576.9567,
+        1152.8496
+      ],
+      "b": [
+        576.965,
+        1154.6496
+      ],
+      "note": "Inset light and jamb only, y1.25-2.70.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, sixth opening",
+      "a": [
+        576.9939,
+        1160.8495
+      ],
+      "b": [
+        577.0013,
+        1162.4495
+      ],
+      "note": "Upper portion of dark inset, y1.85-2.70; person/rail below.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Recess, southern opening",
+      "a": [
+        577.0315,
+        1168.9494
+      ],
+      "b": [
+        577.0376,
+        1170.2494
+      ],
+      "note": "Dark head only at y2.42-2.88, before sign and Burton junction.",
+      "view": 8
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Two upper ribbon tiers, mid-south section",
+      "a": [
+        576.939,
+        1149.0496
+      ],
+      "b": [
+        576.9627,
+        1154.1496
+      ],
+      "note": "Masonry and sash near x374-399 in view 8. Branches interrupt individual lights; sash counts remain approximate. Lower sill y5.86 and upper sill y9.61.",
+      "view": 8
+    }
+  ]
+}

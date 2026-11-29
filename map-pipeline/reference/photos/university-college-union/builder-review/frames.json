@@ -1,0 +1,207 @@
+{
+  "name": "University College Union",
+  "slug": "university-college-union",
+  "modelSha256": "52714014f98fb1665a8ea4fd3ee6df96be1f3c1a1cf0b8cd2b337d66c3cb572e",
+  "facadeLabels": [
+    "St George curved bay and balcony porch",
+    "Whitney side gable",
+    "Back Campus southern sash group"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "university-college-union-v0.png",
+      "size": [
+        2304,
+        3072
+      ],
+      "view": {
+        "label": "SimonP St George porch and curved bay",
+        "cam": [
+          706.7,
+          1.62,
+          915.4
+        ],
+        "look": [
+          718.82,
+          5.66,
+          910.35
+        ],
+        "fov": 54,
+        "imageSize": [
+          2304,
+          3072
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/0/00/University_College_Union.JPG"
+      },
+      "sha256": "0ba761c115aef2d72bee42ee9b3ab5326c55994dc1e8b361a2063bafd208ae68",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/University_College_Union.JPG"
+    },
+    {
+      "id": "v1",
+      "file": "university-college-union-v1.png",
+      "size": [
+        750,
+        420
+      ],
+      "view": {
+        "label": "Back Campus across Morrison garden",
+        "cam": [
+          800,
+          1.65,
+          947.7
+        ],
+        "look": [
+          777,
+          6.1,
+          939
+        ],
+        "fov": 76,
+        "imageSize": [
+          750,
+          420
+        ],
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT546_20050923_MorrisonHallResidence_017.jpg"
+      },
+      "sha256": "e6eef026583ddec2c49383321799133087b311544947df6c4fafeacf22ea2898",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT546_20050923_MorrisonHallResidence_017.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "university-college-union-v2.png",
+      "size": [
+        1800,
+        1342
+      ],
+      "view": {
+        "label": "Russell winter roofscape from Robarts",
+        "cam": [
+          680,
+          41,
+          837
+        ],
+        "look": [
+          731,
+          21,
+          942
+        ],
+        "fov": 76,
+        "imageSize": [
+          1800,
+          1342
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hart_house_uc_backyard_u_of_t.jpg"
+      },
+      "sha256": "ff916fe8d092620be9947ce15343fb2877bcfa54baafa88e60331088cc4f67e6",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hart_house_uc_backyard_u_of_t.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "university-college-union-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          814.7341787597978,
+          49.868912305860746,
+          870.6462270615013
+        ],
+        "look": [
+          743.7863464355469,
+          6.8,
+          909.7300048828125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1c8bc475dca6ea29de359d3e4797c982dec23be552fc0f136d63d64e8cfd4e67"
+    },
+    {
+      "id": "from-se",
+      "file": "university-college-union-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          776.5745819782971,
+          42.93145197250142,
+          969.2496922613101
+        ],
+        "look": [
+          743.7863464355469,
+          6.8,
+          909.7300048828125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1f15088a6f46e9c112604c613a0ac3d77e66a0d5310cd1ecb4a1965e7c58cb61"
+    },
+    {
+      "id": "from-sw",
+      "file": "university-college-union-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          672.8385141112959,
+          49.868912305860746,
+          948.8137827041237
+        ],
+        "look": [
+          743.7863464355469,
+          6.8,
+          909.7300048828125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4a753cc77d3c82d34ddc2ccb1d9b080aff48eebb875a3ed8a0a0e7f975453eaf"
+    },
+    {
+      "id": "from-nw",
+      "file": "university-college-union-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          710.9981108927966,
+          42.93145197250143,
+          850.210317504315
+        ],
+        "look": [
+          743.7863464355469,
+          6.8,
+          909.7300048828125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a23b68ebf7e1e23443951f0e83145852f1f43ca8a562e896ca588dac988d68ac"
+    }
+  ]
+}

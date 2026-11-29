@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.36,
+        231.11
+      ],
+      "b": [
+        677.37,
+        230.5
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Front face of address pier below y0.71. Brochure cover shows rough stone courses. A low, frontal view would fix their height and corner return."
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        665.22,
+        218.9
+      ],
+      "b": [
+        670.72,
+        219.01
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Iron stair projection only. Obtain a broadside at grade for the landings, return flight, lower supports and door plane."
+    },
+    {
+      "building": "Keystone School",
+      "label": "South-facing upper bay beside Delta Upsilon",
+      "a": [
+        673.15,
+        231.11
+      ],
+      "b": [
+        674.85,
+        231.14
+      ],
+      "view": 2,
+      "note": "2026-11-26 \u00b7 Exposed upper oriel light and skirt only. A northwest-looking winter view in the gap is needed for both ends and projection."
+    },
+    {
+      "building": "Keystone School",
+      "label": "North site retaining cheek beside exterior stair",
+      "a": [
+        659.7,
+        216.63
+      ],
+      "b": [
+        667,
+        216.63
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Pale upper edge visible under the stair. A level broadside would fix grade and the ends independent of the garage."
+    }
+  ]
+}

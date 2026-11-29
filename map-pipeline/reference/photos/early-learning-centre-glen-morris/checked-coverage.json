@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Early Learning Centre (Glen Morris)",
+      "label": "North street pavilion and terrace",
+      "a": [
+        478.41,
+        761.85
+      ],
+      "b": [
+        499.37,
+        761.97
+      ],
+      "view": 0,
+      "note": "Street elevation: dark base, two slit openings and timber end only. Terrace glass setback, backing and door depth need a side view."
+    }
+  ]
+}

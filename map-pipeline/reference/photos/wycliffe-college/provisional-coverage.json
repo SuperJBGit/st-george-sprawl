@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Wycliffe College",
+      "label": "Hoskin · raised terracotta portal",
+      "a": [
+        961.59,
+        839.3
+      ],
+      "b": [
+        965.41,
+        839.38
+      ],
+      "view": 1,
+      "note": "Wycliffe College, 30 August 2016, signed entrance. The sloped stone cheeks and black handrails are visible. Width, coping profile, stone colour and porch depth are estimated. A stair-side photograph with the bottom riser, cap, landing and jamb in one plane would resolve them."
+    },
+    {
+      "building": "Wycliffe College",
+      "label": "Founders’ Chapel · sign-side wall",
+      "a": [
+        1028.15,
+        851.3
+      ],
+      "b": [
+        1028.2,
+        854.14
+      ],
+      "view": 4,
+      "note": "Wycliffe College spring approach, 14 May 2018. The four-bay aisle leads toward a lower roof. The adjoining City wall rises above that roof in the render. Obtain an unobstructed south-east oblique showing the last buttress, roof abutment and footing together."
+    },
+    {
+      "building": "Wycliffe College",
+      "label": "Founders’ Chapel · gabled west bay and windows",
+      "a": [
+        1018.53,
+        849.4
+      ],
+      "b": [
+        1018.81,
+        851.51
+      ],
+      "view": 3,
+      "note": "Wycliffe College west chapel exterior, undated, reviewed 26 November 2026. The last west window and fall toward the low link are visible. The adjoining mass masks the junction in the render. A southern reverse oblique linking the last opening to both eaves would establish its height."
+    },
+    {
+      "building": "Wycliffe College",
+      "label": "Back Campus · west wall",
+      "a": [
+        934.26,
+        836.38
+      ],
+      "b": [
+        933.87,
+        858.59
+      ],
+      "view": 6,
+      "note": "The Back Campus field photograph (v6) supports the visible window groups. The roof-to-wall proportion is approximate. Refit the camera to the eaves before changing the roof pitch."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "MacArthur stone porch",
+      "a": [
+        717.14,
+        546.99
+      ],
+      "b": [
+        717.17,
+        550.64
+      ],
+      "view": 0,
+      "note": "The university archive locates the porch and raised balcony. Bearing stones, side-bay panels and door surround need a closer photo match from the sidewalk."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "St. George 1992 portal and stone bay",
+      "a": [
+        717.59,
+        566.64
+      ],
+      "b": [
+        717.62,
+        570.28
+      ],
+      "view": 1,
+      "note": "SimonP’s January 2009 view and the 2026 construction view establish the retained tower. Recheck pier depth, soffits and the lower lip; hoarding hides the current threshold."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Bronfman court west-facing spine",
+      "a": [
+        757.63,
+        508
+      ],
+      "b": [
+        757.75,
+        527
+      ],
+      "view": 2,
+      "note": "Historical reconstruction of the court from James Cook’s 1995 photo. A 2026 construction view obscures the lower wing. Verify the current upper setback, pane divisions and ends when visible."
+    }
+  ]
+}

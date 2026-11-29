@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "St George paired sash and canted bay",
+      "a": [
+        724.48,
+        1084.11
+      ],
+      "b": [
+        724.61,
+        1091.21
+      ],
+      "note": "Recessed half of the west front. Two window axes on each level. Y 1.56\u201312.94. The 2015 image clips the far north plinth; v3 confirms the corner above it.",
+      "view": 0
+    }
+  ]
+}

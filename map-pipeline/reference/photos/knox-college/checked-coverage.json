@@ -1,0 +1,200 @@
+{
+  "facades": [
+    {
+      "building": "Knox College",
+      "label": "Caven reading room, five Circle bays",
+      "a": [
+        781.672,
+        1105.769
+      ],
+      "b": [
+        781.838,
+        1114.467
+      ],
+      "view": 5,
+      "note": "Caven central reading-room bays. Y 1.45-4.22 and 5.65-10.17 m. Rectangular lower lights, vertical upper groups and projecting centre. Guignard, February 2025. Game trees cross the south and north ends."
+    },
+    {
+      "building": "Knox College",
+      "label": "Circle chapel, three lancets",
+      "a": [
+        781.948,
+        1152.52
+      ],
+      "b": [
+        782.019,
+        1156.219
+      ],
+      "view": 4,
+      "note": "Chapel east bank, near upper section. Y 10.2-14.6 m. Near lancet head, stone pier and cornice only. Sutherland 2011 and period plate v14. Vehicles, trees and acute projection rule out sill and far-bay credit."
+    },
+    {
+      "building": "Knox College",
+      "label": "South court, west-facing academic wing",
+      "a": [
+        763.509,
+        1147.65
+      ],
+      "b": [
+        763.626,
+        1161.689
+      ],
+      "view": 12,
+      "note": "Academic inner wall, middle and south bays. Y 1.10-4.75 and 5.50-7.40 m. Deep lower arches and rectangular upper windows. Hitchcock 2015, corroborated by v6. Buttress depths approximate."
+    },
+    {
+      "building": "Knox College",
+      "label": "Chapel upper court lancets",
+      "a": [
+        769.365,
+        1153.75
+      ],
+      "b": [
+        769.295,
+        1163.75
+      ],
+      "view": 12,
+      "note": "Chapel upper court lights. Y 9.10-12.44 m. Upper window rhythm visible above academic range. Lower chapel is hidden from the court."
+    },
+    {
+      "building": "Knox College",
+      "label": "Belfry, north louvres",
+      "a": [
+        774.215,
+        1165.2
+      ],
+      "b": [
+        780.315,
+        1165.2
+      ],
+      "view": 6,
+      "note": "Belfry north louvres. Y 18.78-24.82 m. Paired louvres and upper cornice visible in the U of T gallery and Hitchcock 2015. Their cut depth and tracery remain simplified."
+    },
+    {
+      "building": "Knox College",
+      "label": "Belfry, west louvres",
+      "a": [
+        772.115,
+        1167.0
+      ],
+      "b": [
+        772.115,
+        1171.5
+      ],
+      "view": 6,
+      "note": "Belfry west louvres. Y 18.78-24.82 m. Second illuminated face above court roof. Pier feet and south belfry face excluded."
+    },
+    {
+      "building": "Knox College",
+      "label": "South court, central projecting bay",
+      "a": [
+        746.49,
+        1164.759
+      ],
+      "b": [
+        749.09,
+        1164.741
+      ],
+      "view": 12,
+      "note": "South court projecting window face. Y 5.15-7.02 and 8.96-10.83 m. Two rows of glazing on front facet. Measured along backing City edge. Projection depth and door farther east provisional."
+    },
+    {
+      "building": "Knox College",
+      "label": "Connecting cloister, south arcade",
+      "a": [
+        736.51,
+        1140.828
+      ],
+      "b": [
+        751.55,
+        1140.729
+      ],
+      "view": 9,
+      "note": "South cloister, residence end. Y 0.80-5.13 m. Western passage, adjacent tracery and coping. Hernandez 2008. Snow conceals threshold."
+    },
+    {
+      "building": "Knox College",
+      "label": "Connecting cloister, south arcade",
+      "a": [
+        751.55,
+        1140.729
+      ],
+      "b": [
+        763.249,
+        1140.651
+      ],
+      "view": 8,
+      "note": "South cloister, academic end. Y 0.80-5.13 m. Eastern passage, traceried openings and coping. Hernandez 2008. Snow masks pavement."
+    },
+    {
+      "building": "Knox College",
+      "label": "Connecting cloister, north arcade",
+      "a": [
+        736.31,
+        1136.726
+      ],
+      "b": [
+        748.058,
+        1136.524
+      ],
+      "view": 11,
+      "note": "North cloister, residence end. Y 1.80-5.13 m. Western opening sequence seen independently from north court. Bushes screen bottoms."
+    },
+    {
+      "building": "Knox College",
+      "label": "North court, east-facing residence",
+      "a": [
+        736.07,
+        1131.03
+      ],
+      "b": [
+        736.08,
+        1125.63
+      ],
+      "view": 11,
+      "note": "North court residence upper windows. Y 4.67-6.19 m. Two upper window groups nearest the tower. Hedges conceal bases. Tower return and more northern rooms provisional."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George oriel tower",
+      "a": [
+        720.224,
+        1136.789
+      ],
+      "b": [
+        720.296,
+        1140.489
+      ],
+      "view": 7,
+      "note": "St George lower entrance. Y 1.16-5.51 m. Door reveal, stone arch, landing and lower oriel soffit. December 2023 and v13 December 2008. This lies below the earlier v2 upper tower interval."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George residence south near flank",
+      "a": [
+        720.396,
+        1145.74
+      ],
+      "b": [
+        720.478,
+        1150.239
+      ],
+      "view": 2,
+      "note": "St George south flank by tower. Y 1.82-3.64 and 8.59-10.48 m. Two sash axes from SimonP 2005. Branches cross upper lights. Dormer widths approximate."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George residence south range",
+      "a": [
+        720.989,
+        1152.95
+      ],
+      "b": [
+        721.093,
+        1158.249
+      ],
+      "view": 2,
+      "note": "St George south flank beyond jog. Y 1.82-3.64 and 8.59-10.48 m. Two nearest groups beyond the jog. Farther return and shaded basement excluded."
+    }
+  ]
+}

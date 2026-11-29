@@ -1,0 +1,100 @@
+{
+  "name": "Gerstein Science Information Centre",
+  "views": [
+    {
+      "label": "portal-1125-v1",
+      "cam": [
+        926.515,
+        1.65,
+        1106.198
+      ],
+      "look": [
+        939.919,
+        4.548,
+        1121.041
+      ],
+      "fov": 34.129,
+      "imageSize": [
+        960,
+        735
+      ],
+      "ref": "../map-pipeline/reference/photos/gerstein-science-information-centre/simonp-winter.jpg"
+    },
+    {
+      "label": "portal-1125-v2",
+      "cam": [
+        949.6,
+        1.67,
+        1150.5
+      ],
+      "look": [
+        978,
+        10.6,
+        1155
+      ],
+      "fov": 62,
+      "imageSize": [
+        960,
+        720
+      ]
+    },
+    {
+      "label": "portal-1125-v4",
+      "cam": [
+        967.5,
+        1.67,
+        1152.4
+      ],
+      "look": [
+        975.3,
+        3.5,
+        1150.56
+      ],
+      "fov": 60,
+      "imageSize": [
+        960,
+        720
+      ]
+    },
+    {
+      "label": "portal-1125-v8",
+      "cam": [
+        968.52,
+        1.69,
+        1149.98
+      ],
+      "look": [
+        983.03,
+        12.32,
+        1150.69
+      ],
+      "fov": 50.01,
+      "imageSize": [
+        640,
+        960
+      ],
+      "ref": "../map-pipeline/reference/photos/gerstein-science-information-centre/side-returns/bahga-tower-door.jpg"
+    }
+  ],
+  "bounds": [
+    973,
+    -0.1,
+    1076,
+    1048,
+    28,
+    1196
+  ],
+  "liveOverlapHits": [
+    {
+      "a": "mesh#1e26d9",
+      "b": "mesh#b7d373",
+      "count": 1,
+      "area": 0.02,
+      "at": [
+        1046.5,
+        13.3,
+        1168.5
+      ]
+    }
+  ]
+}

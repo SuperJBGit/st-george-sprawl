@@ -1,0 +1,102 @@
+{
+  "facades": [
+    {
+      "building": "University College",
+      "label": "East wing · southeast return",
+      "a": [
+        924.53303,
+        1037.25
+      ],
+      "b": [
+        924.5789,
+        1034.75
+      ],
+      "note": "Y 2.16–9.25 m. North group of the return, including the paired lower lights. Tree crosses the southern group.",
+      "view": 4
+    },
+    {
+      "building": "University College",
+      "label": "East wing · octagonal stair, east facet",
+      "a": [
+        926.5,
+        1032.55
+      ],
+      "b": [
+        926.5,
+        1030.07
+      ],
+      "note": "Y 5.20–7.00 m. East facet and staggered narrow lower lights only. The crown and source-visible facets informed the silhouette.",
+      "view": 4
+    },
+    {
+      "building": "University College",
+      "label": "East wing · stair pavilion gable",
+      "a": [
+        922.2,
+        1025.53
+      ],
+      "b": [
+        922.2,
+        1017.81
+      ],
+      "note": "Y 1.95–10.05 m. Both lower pairs and the three main arches. Local lamp occlusion. Attic silhouette assessed separately.",
+      "view": 4
+    },
+    {
+      "building": "University College",
+      "label": "East wing · Circle range south of Senate",
+      "a": [
+        921.7,
+        1014.75
+      ],
+      "b": [
+        921.7,
+        1002.65
+      ],
+      "note": "Y 7.55–10.65 m. Upper paired openings between the pavilion and Senate portal. Lower storey excluded.",
+      "view": 5
+    },
+    {
+      "building": "University College",
+      "label": "East wing · Senate entrance",
+      "a": [
+        921.85,
+        1001.4
+      ],
+      "b": [
+        921.85,
+        997.4
+      ],
+      "note": "Y 1.60–5.25 m. Upper part of the arch and its recessed door. Car masks the foot of the entrance.",
+      "view": 5
+    },
+    {
+      "building": "University College",
+      "label": "East wing · range north of Senate",
+      "a": [
+        919.46266,
+        987.1
+      ],
+      "b": [
+        919.36738,
+        979.7
+      ],
+      "note": "Y 7.40–10.10 m. Pair and single in the upper storey. Wall ends, lower storey and apse excluded.",
+      "view": 5
+    },
+    {
+      "building": "University College",
+      "label": "East wing · range north of Senate",
+      "a": [
+        919.30429,
+        974.8
+      ],
+      "b": [
+        919.2309,
+        969.1
+      ],
+      "note": "Y 7.40–10.10 m. Northern triple in the upper storey. Wall ends, lower storey and apse excluded.",
+      "view": 5
+    }
+  ]
+}

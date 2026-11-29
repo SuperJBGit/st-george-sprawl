@@ -1,0 +1,34 @@
+[
+ {
+  "file": "pane_from-E_galbraith-framing_h254_t60.jpg",
+  "final_url": "https://earth.google.com/web/@43.659959,-79.395968,121.7a,300d,35y,254h,60t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659959,
+  "lon": -79.395968,
+  "alt": 121.7,
+  "dist": 300.0,
+  "heading": 254.0,
+  "tilt": 60.0,
+  "imagery_date": null,
+  "usable": false,
+  "facades_visible": [
+   "E"
+  ],
+  "occlusion": "SFB at bottom of frame, partially under trees and close to the bottom edge; Galbraith occupies centre",
+  "notes": "Captured with the Galbraith camera (not centred on SFB). SFB E end: pale stone, classical, central semicircular bay with columns/arched windows on ground floor, flanking wings with pilasters, flat roof with parapet. Only usable as a rough E-end reference."
+ },
+ {
+  "file": "pane_from-S_h344_t80.jpg",
+  "final_url": "https://earth.google.com/web/@43.660124,-79.395204,120.2a,110d,35y,344h,80t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.660124,
+  "lon": -79.395204,
+  "alt": 120.2,
+  "dist": 110.0,
+  "heading": 344.0,
+  "tilt": 80.0,
+  "imagery_date": null,
+  "usable": false,
+  "facades_visible": [],
+  "occlusion": "camera sat at roof level of neighbours; frame shows rooftop plant, not SFB walls; useless",
+  "notes": "Mostly roofs of Galbraith/Engineering Annex; SFB's S face not visible. Dropped in favour of Street View."
+ }
+]

@@ -1,0 +1,8 @@
+# Newman Centre · 26 November 2026
+
+First model of Matthews House and the 1901 ballroom. World 96, OSM 22201015 and City 746 establish the stepped footprint. The 17.21 m peak controls the southwest finial. The lower ballroom follows the baked bow to Z 802.57. Separate open and solid tower crowns follow the Hoskin and St. George photographs.
+
+Review the west porch and bay on X 717.74–717.77, Z 780.12–789.35, from the steps through the upper sash. The roughly 2.3 m visual recess and shaft positions are photo estimates. On the south, the bay spans X 725.73–730.79 near Z 796. The lower addition is separately roofed and its curved windows and stone base turn onto the return. The east cheek and projecting bay are supported over approximately the southernmost 3 m of the X 749 wall. Hold the screened north and northeastern ground-level openings, rear access, basement depths and sunken terrace grade for the field stations in the packet. The city collision footprint remains in use.
+
+Files include game/src/fp/buildings/newman-centre.model.ts, the photo folder, render manifest and per-view findings. Local source images are proportional resized copies. Thomas1313 (2020), GoginkLobabi (2017) and Pjposullivan (2015) use CC BY-SA 4.0, and abdallahh (2011) uses CC BY 2.0. Good Old Pete's 2023 southwest view is credited on its Commons source page. ACO/OHT and the Arban reverse are linked sources. [Source links and licence details](../photos/newman-centre/exterior-source-research.md) · [Final gallery](../photos/newman-centre/builder-review/index.html) · [View verdicts](../photos/newman-centre/builder-review/findings.md).
+

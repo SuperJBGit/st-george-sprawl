@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Morrison Hall",
+      "label": "St. George entrance projection",
+      "a": [
+        717.27557,
+        938.51997
+      ],
+      "b": [
+        717.33325,
+        943.90966
+      ],
+      "view": 1,
+      "note": "Threshold to the lintel, Y about 0.16\u20134.1 m. Central glazed bay and soffit. Reveal depth and inscription spacing are estimates."
+    },
+    {
+      "building": "Morrison Hall",
+      "label": "Back Campus projecting glass front",
+      "a": [
+        781.80206,
+        932.58999
+      ],
+      "b": [
+        781.8765,
+        939.82961
+      ],
+      "view": 4,
+      "note": "Back Campus plinth, projecting end and two broad horizontal divisions, Y 0.61\u201310.47. Pane-by-pane pitch, cheek depth and the hidden threshold remain open."
+    }
+  ]
+}

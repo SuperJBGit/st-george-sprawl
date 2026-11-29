@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, west courtyard glass and ribbon",
+      "a": [
+        645.335,
+        1118
+      ],
+      "b": [
+        645.577,
+        1144
+      ],
+      "view": 4,
+      "note": "Gerry and Manek. Y 2.5–16.5 m on the straight west wall. Low ribbon, tan panels, clerestory and silver-framed upper glass. The rail screens the base and the glass extends beyond the image at the near end. The bronze curved projection is outside the interval."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Original laboratory, courtyard south window grid",
+      "a": [
+        620,
+        1090.29
+      ],
+      "b": [
+        643,
+        1090.12
+      ],
+      "view": 5,
+      "note": "Gerry and Manek. Y 6–25 m on the south wall of the older cross-wing. Five window/spandrel rows, repeated louvre and concrete grid. Credit applies to the arrangement; foliage and fountain mask individual lower lights. Roof plant and ground entries remain unresolved."
+    }
+  ]
+}

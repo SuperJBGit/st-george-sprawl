@@ -1,0 +1,237 @@
+{
+  "name": "Phi Kappa Epsilon",
+  "slug": "phi-kappa-epsilon",
+  "modelSha256": "eb7de6661cde00eedb6738b32152f2babcfb772236f28f442121e3d2814ced40",
+  "facadeLabels": [
+    "St George gabled bay",
+    "Lettered brick front and polygonal tower",
+    "South return and elevated entrance",
+    "North driveway wall, oriel and service canopy"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "phi-kappa-epsilon-v0.png",
+      "size": [
+        1000,
+        663
+      ],
+      "view": {
+        "cam": [
+          702.8113,
+          1.6844,
+          100.9118
+        ],
+        "look": [
+          719.3958,
+          8.4702,
+          92.0289
+        ],
+        "imageSize": [
+          1000,
+          663
+        ],
+        "fov": 89.9832,
+        "label": "St George west front and entry, Hitchcock 2017",
+        "ref": "map-pipeline/reference/photos/phi-kappa-epsilon/hitchcock-front-2017.jpg"
+      },
+      "sha256": "0ef245ac21d8a88f9253382742a7c3009c0833c33bebd07f90906e5e84431586",
+      "source": "../hitchcock-front-2017.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "phi-kappa-epsilon-v1.png",
+      "size": [
+        1000,
+        664
+      ],
+      "view": {
+        "cam": [
+          705.1843,
+          1.568,
+          81.7729
+        ],
+        "look": [
+          719.6616,
+          9.198,
+          93.2703
+        ],
+        "imageSize": [
+          1000,
+          664
+        ],
+        "fov": 83.4412,
+        "label": "North drive looking southeast, Hitchcock 2017",
+        "ref": "map-pipeline/reference/photos/phi-kappa-epsilon/hitchcock-north-2017.jpg"
+      },
+      "sha256": "a752632ef6c6b844e7ce0ceae7c6f2ace80c3b081538125b86b76408bc1822c3",
+      "source": "../hitchcock-north-2017.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "phi-kappa-epsilon-v2.png",
+      "size": [
+        993,
+        840
+      ],
+      "view": {
+        "cam": [
+          702.0341,
+          1.4357,
+          102.5747
+        ],
+        "look": [
+          718.1769,
+          8.0359,
+          92.7846
+        ],
+        "imageSize": [
+          993,
+          840
+        ],
+        "fov": 59.12,
+        "label": "St George west front before repainting, Snuffy 2012",
+        "ref": "https://live.staticflickr.com/7121/7732886962_8afbd23a5d_b.jpg"
+      },
+      "sha256": "9ecef21a9b983f67bf7e19e0fd9efcac73aa060cf0a84608a2f5b86061c9cded",
+      "source": "https://live.staticflickr.com/7121/7732886962_8afbd23a5d_b.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "phi-kappa-epsilon-v3.png",
+      "size": [
+        630,
+        840
+      ],
+      "view": {
+        "cam": [
+          700.3707,
+          1.6432,
+          109.5589
+        ],
+        "look": [
+          715.2879,
+          4.44,
+          96.5338
+        ],
+        "imageSize": [
+          630,
+          840
+        ],
+        "fov": 52.7818,
+        "label": "Southwest approach to porch, jonfholl 2011",
+        "ref": "https://live.staticflickr.com/6220/6326574226_ec49c69405_b.jpg"
+      },
+      "sha256": "03294e495967eeafebb965a890fc2a1e0e3d388ef1fd301edb72d06164338b71",
+      "source": "https://live.staticflickr.com/6220/6326574226_ec49c69405_b.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "phi-kappa-epsilon-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          774.124990273462,
+          37.67405684013737,
+          66.51327996846702
+        ],
+        "look": [
+          725.6544592285156,
+          8.25,
+          93.21475067138672
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "9dbca637e0ac06657763f77fa774a78433f0fa71b0b5a4261128faf9b8999d0b"
+    },
+    {
+      "id": "from-se",
+      "file": "phi-kappa-epsilon-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          749.6516907314661,
+          34.69408285988319,
+          136.7763419971163
+        ],
+        "look": [
+          725.6544592285156,
+          8.25,
+          93.21475067138672
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7f4e1d035927f0080573f92941f27bf32e48a52ad90eaaef673f6423973bd71a"
+    },
+    {
+      "id": "from-sw",
+      "file": "phi-kappa-epsilon-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          677.1839281835693,
+          37.674056840137354,
+          119.91622137430642
+        ],
+        "look": [
+          725.6544592285156,
+          8.25,
+          93.21475067138672
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "b2c50ef9db975106fdc68f71d0c09a32ef686a4874be852531342f8a840f3222"
+    },
+    {
+      "id": "from-nw",
+      "file": "phi-kappa-epsilon-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          701.657227725565,
+          34.6940828598832,
+          49.65315934565711
+        ],
+        "look": [
+          725.6544592285156,
+          8.25,
+          93.21475067138672
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8d47a16e6ccbe885a81bcc6c4944d81c993c77e24794beddafd87aeda12707ab"
+    }
+  ]
+}

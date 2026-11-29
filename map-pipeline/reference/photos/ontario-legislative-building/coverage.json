@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "Ontario Legislative Building",
+      "label": "South central arcade and unequal towers",
+      "view": 2,
+      "note": "South entrance, balustrade and gallery. West rose and east balcony checked against Lund and the 2007 porch detail.",
+      "a": [
+        1159.8,
+        1182.85
+      ],
+      "b": [
+        1194.03,
+        1184.99
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "South recessed west range",
+      "view": 0,
+      "note": "West range and three dormers visible between the west tower and the pavilion. The tree in the lawn view covers several lower bays.",
+      "a": [
+        1132.98,
+        1158.95
+      ],
+      "b": [
+        1159.72,
+        1159.15
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "West pavilion south gable",
+      "view": 0,
+      "note": "West pavilion gable, four rectangular clerestory openings below five small arches.",
+      "a": [
+        1117.17,
+        1172.75
+      ],
+      "b": [
+        1133.18,
+        1173.57
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "West pavilion inward return",
+      "view": 0,
+      "note": "East-facing inner wall of the west pavilion. Paired window stacks visible in the forecourt photograph.",
+      "a": [
+        1133.18,
+        1173.57
+      ],
+      "b": [
+        1132.98,
+        1158.95
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "South recessed east range",
+      "view": 0,
+      "note": "East range from the southeast tower to the step at the east pavilion. The trees in the 2016 view obscure several bays.",
+      "a": [
+        1193.48,
+        1158.7
+      ],
+      "b": [
+        1216.94,
+        1158.42
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "East pavilion south gable",
+      "view": 0,
+      "note": "East pavilion gable with three tall roundheads above the paired principal windows. Endpoints span the stepped south front.",
+      "a": [
+        1224.73,
+        1172.34
+      ],
+      "b": [
+        1241.68,
+        1168.85
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "East pavilion inward return",
+      "view": 0,
+      "note": "West-facing inner wall of the east pavilion, between its projecting gable and the lower setback.",
+      "a": [
+        1224.73,
+        1172.34
+      ],
+      "b": [
+        1224.62,
+        1164.61
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "East pavilion setback south face",
+      "view": 0,
+      "note": "South-facing part of the east recess between range and pavilion.",
+      "a": [
+        1217.89,
+        1164.69
+      ],
+      "b": [
+        1224.62,
+        1164.61
+      ]
+    },
+    {
+      "building": "Ontario Legislative Building",
+      "label": "East pavilion setback inward return",
+      "view": 0,
+      "note": "Short west-facing return to the east range. Openings behind tree cover are simplified.",
+      "a": [
+        1217.89,
+        1164.69
+      ],
+      "b": [
+        1217.8,
+        1157.81
+      ]
+    }
+  ]
+}

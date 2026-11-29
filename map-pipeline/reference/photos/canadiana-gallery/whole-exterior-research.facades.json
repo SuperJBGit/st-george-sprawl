@@ -1,0 +1,128 @@
+{
+  "building": "Canadiana Gallery",
+  "walls": [
+    {
+      "id": "east-main",
+      "wall": "Queen’s Park main wall, City X≈1066.7, Z 1145.8–1175",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery4.jpg",
+        "https://campusevents.utoronto.ca/wp-content/uploads/2025/08/Canadiana-Gallery-St-George-Campus-1080x720.jpg"
+      ],
+      "detail": "Main stone masses, sash and relief rhythm, spandrels and four dormers. Reuse repetitions where visible. Trees mask isolated plinth/ground details near the far end."
+    },
+    {
+      "id": "east-portal",
+      "wall": "Queen’s Park entrance just north of the southward jog, approximate centre Z 1172–1173",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery3.jpg",
+        "https://campusevents.utoronto.ca/wp-content/uploads/2025/08/Canadiana-Gallery-1080x720.jpg",
+        "https://campusevents.utoronto.ca/wp-content/uploads/2025/08/Canadiana-Gallery-U-of-T-1080x720.jpg",
+        "https://campusevents.utoronto.ca/wp-content/uploads/2025/08/Canadiana-Gallery-St-George-Campus-1080x720.jpg"
+      ],
+      "detail": "Stone surround, inset entry, exterior stair, rails and accessible route visible. Portal chainage provisional pending camera fit."
+    },
+    {
+      "id": "east-jog-and-wing",
+      "wall": "Two short southeast jog legs and lower eastern wing to (1064.75,1188.10)",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery2.jpg",
+        "https://campusevents.utoronto.ca/wp-content/uploads/2025/08/Canadiana-Gallery-1080x720.jpg"
+      ],
+      "detail": "Stepped front plane and visible face of lower hipped wing. Use City jog depths and avoid guessed recess or blind wrap detail."
+    },
+    {
+      "id": "south-near-wing",
+      "wall": "Anatomy Lane face, visible eastern part X≈1045–1064.75 at Z≈1188.10",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/CanadianaGallery1.jpg"
+      ],
+      "detail": "Snowy oblique shows upper sash band, stone face, part of raised plinth and roof profile. Approximate left endpoint. Shrub, evergreen and a trunk interrupt lower detail."
+    },
+    {
+      "id": "south-far-wing-gap",
+      "wall": "Anatomy Lane western end X≈1039.5–1045 and obscured lower panels of south wall",
+      "directions": [
+        "S"
+      ],
+      "sources": [],
+      "detail": "City carries the wall to the western corner. The leaf-off photo cannot establish the corner, full low opening sequence or grade.",
+      "searches": [
+        "Canadiana Gallery / Sigmund Samuel Building / Ontario Archives under the former name",
+        "Anatomy Lane and McMurrich reverse galleries",
+        "Queen’s Park late autumn, winter and early-spring searches",
+        "ACO and U of T owner galleries, Archives of Ontario and university archives indexes",
+        "Baked world/City and OSM outline. No usable lane-level panorama independently verified."
+      ],
+      "fieldShot": "At the Anatomy Lane mouth on Queen’s Park Crescent West, 43.661778, -79.392645, face northwest along the low south wing. If the lane is signed open, take a second frame at 43.661687, -79.392945 facing north, including the plinth and southwest corner."
+    },
+    {
+      "id": "north-end-gap",
+      "wall": "North short end, (1053.3,1145.69) to (1066.81,1145.8)",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "The east frontage images terminate at or before its edge. No face-level material, doors or sill sequence verified.",
+      "searches": [
+        "Canadiana Gallery / Sigmund Samuel Building / Ontario Archives under the former name",
+        "Anatomy Lane and McMurrich reverse galleries",
+        "Queen’s Park late autumn, winter and early-spring searches",
+        "ACO and U of T owner galleries, Archives of Ontario and university archives indexes",
+        "Baked world/City and OSM outline. No usable lane-level panorama independently verified."
+      ],
+      "fieldShot": "On the Queen’s Park Crescent West sidewalk north of No. 14 at 43.662198, -79.392799, face southwest across the full north end and include both corners, roof and ground."
+    },
+    {
+      "id": "west-north-run-gap",
+      "wall": "West side of the north wing, X≈1053.3 at Z≈1145.7–1164.9",
+      "directions": [
+        "W"
+      ],
+      "sources": [],
+      "detail": "City and mapped service access establish the shell. Tight sight line and neighboring mass prevent positive photo attribution.",
+      "searches": [
+        "Canadiana Gallery / Sigmund Samuel Building / Ontario Archives under the former name",
+        "Anatomy Lane and McMurrich reverse galleries",
+        "Queen’s Park late autumn, winter and early-spring searches",
+        "ACO and U of T owner galleries, Archives of Ontario and university archives indexes",
+        "Baked world/City and OSM outline. No usable lane-level panorama independently verified."
+      ],
+      "fieldShot": "From the same public Anatomy Lane approach, aim north toward the western gap. A complete west view requires permission if the service route is signed or gated."
+    },
+    {
+      "id": "west-court-gap",
+      "wall": "Stepped inner west court, short returns, and south wing west wall to (1039.5,1188.1)",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "City locates the offsets and junctions. Door locations, story transitions and court-facing bays are unverified. McMurrich’s winter rear is separate.",
+      "searches": [
+        "Canadiana Gallery / Sigmund Samuel Building / Ontario Archives under the former name",
+        "Anatomy Lane and McMurrich reverse galleries",
+        "Queen’s Park late autumn, winter and early-spring searches",
+        "ACO and U of T owner galleries, Archives of Ontario and university archives indexes",
+        "Baked world/City and OSM outline. No usable lane-level panorama independently verified."
+      ],
+      "fieldShot": "From the same public Anatomy Lane approach, aim north toward the western gap. A complete west view requires permission if the service route is signed or gated."
+    }
+  ]
+}

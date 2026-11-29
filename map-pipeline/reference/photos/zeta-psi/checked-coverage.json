@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Zeta Psi",
+      "label": "Prince Arthur portal and loggia",
+      "a": [
+        667.1,
+        266.59
+      ],
+      "b": [
+        669.99,
+        266.65
+      ],
+      "view": 1,
+      "note": "Portal arch opening, transom position and paired upper columns only; landing and bearing remain provisional."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "1907 wing paired arches",
+      "a": [
+        649.45,
+        268.23
+      ],
+      "b": [
+        656.78,
+        268.27
+      ],
+      "view": 2,
+      "note": "Three visible pairs of lights only. Moulding and window sill relief require a closer oblique."
+    }
+  ]
+}

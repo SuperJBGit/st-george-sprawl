@@ -1,0 +1,88 @@
+{
+  "building": "George Ignatieff Theatre",
+  "walls": [
+    {
+      "id": "west-public-lobby-link",
+      "wall": "Current west public entrance approach along Devonshire, low George Ignatieff lobby frontage tied to Lawson",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/6aad/ee70/8d91/7901/8920/593d/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_1.jpg?1789783703",
+        "https://images.adsttc.com/media/images/6aad/ee70/d8c8/8201/89ac/d70a/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_24.jpg?1789783713",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d702/large_jpg/site-plan-colour-11.jpg?1789783490",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d6fe/large_jpg/elevation-west-south-2.jpg?1789783486"
+      ],
+      "detail": "Doublespace 2026 images show the one-storey warm grey masonry and sequence of dark rectangular glazed openings with pale square piers, glazed entrance group, continuous lower fascia, ramp/steps and the sill-free threshold. Ground-to-roof for the current low west link, from the south side of the Scace academic wing toward the old Larkin west wall. The accessible lobby rides west of the historic City 751 edge; align to the architects’ level 1 plan and the opening photos, with coarse game placement around x839–842/z650–670. The entire photographed new glazed strip serves multiple spaces. Fix its boundary with Lawson/Larkin before any separate model."
+    },
+    {
+      "id": "west-historic-entry",
+      "wall": "Former west-facing theatre doors behind the current enclosed route",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://d1vlmco8ur52ud.cloudfront.net/06-26-2019-201359-7145.pdf#page=9",
+        "https://d1vlmco8ur52ud.cloudfront.net/06-26-2019-201359-7145.pdf#page=7",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489"
+      ],
+      "detail": "2019 Fringe confirms west doors reached via Devonshire stairs, showing dark full-height metal-framed glazing, grey textured masonry, engaged pale columns and projecting sign. This is the historical approach to the theatre end of Larkin. Current plan encloses this side in the adjacent lobby, so historical trees, signage and paving give alignment only. Visible old openings can serve the enclosed threshold if it is ever modelled; no exterior claim behind the new connector."
+    },
+    {
+      "id": "north-old-shell-and-connector",
+      "wall": "Historic north and northwest chamfer behind the new Lawson wrap",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489",
+        "https://i.ytimg.com/vi/mzNqlKsvr4E/hq2.jpg"
+      ],
+      "detail": "City 751 around (845.24,656)→(850.78,650.23)→(861.69,650.30) and small NE jogs. Level 1 plan shows the original raked auditorium walls and new public corridor wrapping the exterior north side. 2019 aerial supplies massing orientation before construction, with limited resolution. Current roof junction and old northern rear door condition remain uncertain; preserve the historic low block behind the enclosed circulation."
+    },
+    {
+      "id": "east-academic-court-gap",
+      "wall": "Court-facing east/NE return of low old theatre, between current lobby and north Larkin wall",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "City 751 east polygon runs around x863.9–867.2 between z653.7 and z670 and narrows toward the attachment. The current architect’s plan puts a mostly open courtyard east of the short east wall. Search found no current camera resolving the low wall, old door or glazing at present grade. Close 2026 courtyard photos chiefly show the new wing or taller Larkin face.",
+      "searches": [
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d702/large_jpg/site-plan-colour-11.jpg?1789783490",
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489",
+        "https://images.adsttc.com/media/images/6aad/ee6f/8d91/7941/9dd8/c0fb/large_jpg/trinity-college-lawson-centre-for-sustainability-mecanoo-plus-rdha_11.jpg?1789783705",
+        "https://www.trinity.utoronto.ca/lawson-centre-for-sustainability/view-our-progress/",
+        "https://www.trinity.utoronto.ca/home/catering-events/george-ignatieff-theatre/",
+        "https://www.toronto.ca/legdocs/mmis/2019/te/bgrd/backgroundfile-134009.pdf"
+      ],
+      "fieldShot": "In the public Academic Courtyard at about (874,660), face west-southwest at the low theatre wall and its parapet behind the maple. Overlap from (876,654) facing southwest to distinguish the northeast chamfer, ground doors and glass return onto the new lobby."
+    },
+    {
+      "id": "south-larkin-join",
+      "wall": "South shared join of George Ignatieff auditorium against Gerald Larkin",
+      "directions": [
+        "S",
+        "SE",
+        "SW"
+      ],
+      "sources": [],
+      "detail": "City 751 from (853.35,669.97) to (863.93,670.04) touches City 750. Corner recess toward x845.3 z667.8 now meets the connected west lobby or circulation. Published plan identifies this as a shared wall at the occupied levels. The 2019 south colonnade photographs look along actual Larkin circulation.",
+      "searches": [
+        "https://images.adsttc.com/media/images/6aad/ed93/d8c8/8201/89ac/d700/large_jpg/level-1-4.jpg?1789783489",
+        "https://www.toronto.ca/legdocs/mmis/2019/te/bgrd/backgroundfile-134009.pdf",
+        "https://d1vlmco8ur52ud.cloudfront.net/06-26-2019-201359-7145.pdf#page=5",
+        "https://www.trinity.utoronto.ca/campus-map/"
+      ],
+      "fieldShot": "Shared wall has no public exterior angle. At the southwest stair/landing near (841,695.8), face north along the public colonnade to the current GIT lobby seam. Use the east Academic Courtyard diagonal to capture the visible join from the other side."
+    }
+  ]
+}

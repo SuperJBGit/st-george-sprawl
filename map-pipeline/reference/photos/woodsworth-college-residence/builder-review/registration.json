@@ -1,0 +1,121 @@
+{
+  "v3": {
+    "cam": [
+      729.828,
+      13.096,
+      464.723
+    ],
+    "look": [
+      747.265,
+      5.506,
+      470.917
+    ],
+    "fov": 58.176
+  },
+  "roll": -16.31681142988664,
+  "jambs": [
+    463.858296917952,
+    464.8459434824363,
+    465.41302322467226,
+    466.00252057074005,
+    466.9701986697961,
+    468.00169614522895,
+    469.39783244414696,
+    471.4378665796012,
+    472.8620797470599,
+    474.30625770409904,
+    475.26891944777174,
+    476.45818834308284,
+    479.79648986958824,
+    481.6164178836012,
+    482.1735091942321
+  ],
+  "v4": {
+    "cam": [
+      688.653,
+      1.453,
+      508.337
+    ],
+    "look": [
+      700.606,
+      3.45,
+      492.427
+    ],
+    "fov": 40.114
+  },
+  "v0": {
+    "cam": [
+      693.834,
+      1.72,
+      399.333
+    ],
+    "look": [
+      703.477,
+      9.74,
+      414.912
+    ],
+    "fov": 41.69
+  },
+  "crop": [
+    0,
+    350,
+    540,
+    700
+  ],
+  "v5": {
+    "cam": [
+      741.45,
+      13.867,
+      455.123
+    ],
+    "look": [
+      742.455,
+      8.961,
+      474.486
+    ],
+    "fov": 74.191
+  },
+  "roll5": -5.491418336574232,
+  "worldUnits": "metres; X east, Z south; Y above local ground",
+  "courtY": {
+    "coping": 13.06,
+    "soffit": 3.14,
+    "sill": 4.5,
+    "lintel": 12.47
+  },
+  "courtWorldZ": [
+    [
+      462.7,
+      463.86
+    ],
+    [
+      464.85,
+      465.41
+    ],
+    [
+      466,
+      466.97
+    ],
+    [
+      468,
+      469.4
+    ],
+    [
+      471.44,
+      472.86
+    ],
+    [
+      474.31,
+      475.27
+    ],
+    [
+      476.46,
+      479.8
+    ],
+    [
+      481.62,
+      482.17
+    ]
+  ],
+  "note": "First pair starts inside a cropped window. Measured interval starts at its southern jamb. Rolls are clockwise source rotations in a down-positive image plane relative to the level renderer. For the photo comparison apply the recorded angle as a PIL counterclockwise image rotation. V4 crop pixels in the calibration are based on 540x720; distributed reference uses 960x1280 cropped to 960x622."
+}

@@ -1,0 +1,111 @@
+{
+  "building": "North Borden Building",
+  "walls": [
+    {
+      "id": "spadina-sw",
+      "wall": "Spadina street diagonal from approximately (431,1164) to (455.8,1189)",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg1.jpg",
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---1980s-1990s--City-of-Toronto-Archives-1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/26/Borden_Building.JPG",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsv41rOuZW4R_jW9pIqxYhNyZ0fKx2Ax8MyWoKH0Q6NXb_2TPf1T1C8tkq4DMTjZfo7yLZrbO4OprI-JZf-vUvA_kggyO1zmLPQn2kFlQoW0SVS_qGXenzlQlNIFLnGGLtub4p9-nGfaI/s1600/NorthBorden.jpg"
+      ],
+      "detail": "Main historic frontage: end pavilions, raised two-tier single sash, recessed central rhythm, red high fascia, dark stone plinth and grouped ground arches. Use leaf-off for pillar and lower center; most panes readable. Upper parapet about 12–16 m using City 567/568. First and last arch sills affected by street vegetation."
+    },
+    {
+      "id": "front-portal-563",
+      "wall": "Spadina recessed 563 entrance in middle of frontage, approximately X443–450 Z1174–1183",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsv41rOuZW4R_jW9pIqxYhNyZ0fKx2Ax8MyWoKH0Q6NXb_2TPf1T1C8tkq4DMTjZfo7yLZrbO4OprI-JZf-vUvA_kggyO1zmLPQn2kFlQoW0SVS_qGXenzlQlNIFLnGGLtub4p9-nGfaI/s1600/NorthBorden.jpg",
+        "https://cdn-s3.thevarsity.ca/2017/09/NEWS_OPIRG-MAX_XITHE_VARSITY-North_Borden_563_spadina_1080by720.jpg",
+        "https://static.wixstatic.com/media/0e195d_e9c7623e77ca46cdba4e87d7a8ef6e6c~mv2.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg1.jpg"
+      ],
+      "detail": "Photographs align on the three-arch entrance porch, pale soffit, cylindrical columns, green glass doors in the deep recess, side glazing, stairs and flanking arched windows. 2017 signs and 2025 close-up retain exterior attachment. Exact depth, stair rises and ramp integration require calibration."
+    },
+    {
+      "id": "north-bevel",
+      "wall": "Short historic terminal toward Bancroft and north/high wrap, historic City 567 approximately X431–456.5 at Z1157–1164",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---1980s-1990s--From-Behind--City-of-Toronto-Archives-1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg1.jpg",
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---2024-Aerial.png"
+      ],
+      "detail": "Archive view looking west ties the exposed two-bay near-street corner and an inner brick strip with paired arches, columns, pink band, stone rustication and lower arch openings. Current aerial and front source fix return silhouette. Historic openings away from the visible terminal and lower vegetation behind the tree remain provisional."
+    },
+    {
+      "id": "north-low-rear",
+      "wall": "Lower north return facing Bancroft, X456.5–480.1 at Z1155.5–1156.9",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [],
+      "detail": "The 9 m low wing is indicated by City and aerial and has an independently stepped entry projection, but frontage has no recent registered ground-level image.",
+      "searches": [
+        "Bancroft west archive and 2024 aerial",
+        "Koffler House 2022 east frame and student route",
+        "winter and shoulder-season reverse"
+      ],
+      "fieldShot": "From public Bancroft Avenue near X463 Z1144, face southwest toward 563 Spadina. Include the two-column north terminal, the full recessed base, the door or vents in the low wing and the Koffler House corner."
+    },
+    {
+      "id": "bridge-north-mouth",
+      "wall": "Historic south turn and North Borden support at bridge mouth near X455–459, Z1183–1189",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BordenBldg2.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/2026-07/UofT96673_2024-07-10-South-Borden-Building-Polina-Teif-52-scaled.jpg"
+      ],
+      "detail": "Visible upper short return, brick pier, arched openings and high-to-low shoulder. Bridge is above the through-pass and shared with South Borden. Coordinate one bridge definition across both models. Exterior opening roughly 3–4 m tall. Use direct view for brick span and deep underside, not as a floor-to-roof closed prism."
+    },
+    {
+      "id": "south-loading",
+      "wall": "North Borden's own south loading side under and east of the bridge, X459.5–480 at Z1184–1185",
+      "directions": [
+        "S"
+      ],
+      "sources": [],
+      "detail": "The underside is visible but the 2024 service stair and loading wall belong to South Borden on opposite side of the alley. No usable independent wall interval for the North Borden south base.",
+      "searches": [
+        "North and South ACO crossing photos",
+        "2024 Polina Teif underbridge oblique",
+        "Earth Sciences south side approach, Spadina and winter reverse"
+      ],
+      "fieldShot": "From the publicly walkable lane mouth near X475 Z1194, face north-northwest toward the North wall. Keep underbridge jamb, near grade and east junction together. Where access is restricted, use Spadina pavement and shoot diagonally through the open mouth."
+    },
+    {
+      "id": "east-abutment",
+      "wall": "Lower east Earth Sciences abutment, X479.4–480.1 from Z1157 to Z1185",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [],
+      "detail": "The neighbouring mass shares or overlaps portions of the baked outline. 2024 aerial documents the top and adjacent court. No safe assignment of apertures along the lower join.",
+      "searches": [
+        "City 1102 / Earth Sciences plan and 2024 aerial",
+        "Earth Sciences drum and 5 Bancroft gallery",
+        "One Spadina rooftop contraviews and winter map target"
+      ],
+      "fieldShot": "From public 5 Bancroft plaza, face west where the signed pavement allows the nearest corner to be seen. The abutting part is inaccessible, so keep the shared line in shot only if an exposed gap exists."
+    }
+  ]
+}
+

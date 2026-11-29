@@ -1,0 +1,9 @@
+# Simcoe Hall on King’s College Circle
+
+At 27 King’s College Circle the main entrance faces diagonally out of the angle between two perpendicular wings. In both registered views the wing on the left has rectangular upper sash. The wing on the right has taller round-headed upper lights. The neighbouring building continues the wall at the left edge of the wider photograph. [Photographs and individual licences](../photos/simcoe-hall/credits.md)
+
+Four broad, flat stone pilasters stand in two pairs on the pavilion. The tall central sash has a round head with a keystone and two narrow, square-headed sidelights. The entrance below has a separate segmental pediment carried on two round columns. Its recess contains a glazed fanlight over dark green double doors. Each leaf has three panels. The five-rise stone flight meets a wider landing with low cheek blocks, two lamps and a centre handrail.
+
+The main triangular pediment has raking cornices, a row of dentils, and a carved tablet over the centre. In 2015 the flagstaff stands behind the ridge and carries a blue flag. The available views show only the front portion of the sloping roof. Door mouldings, the fanlight bars and pane divisions are resolved more clearly than the crest or capital carvings.
+
+The east wing contributes three complete two-storey bays on the Simcoe part of the baked plan. Each upper sash is shorter than the sash below. On the north wing Hitchcock resolves four complete round-headed lights, their lower sash, and a blank brick pier ending under branches. The two wing parapets stand above their horizontal cornices. SimonP’s 2008 photograph has dense ivy. Hitchcock’s 2015 photograph exposes more brick and stone. The model uses warm yellow brick and bare masonry following the university’s account of the 2019 cleaning and ivy removal. [U of T restoration account](https://www.utoronto.ca/news/more-spring-cleaning-simcoe-hall-and-convocation-hall-undergo-delicate-restoration-work)

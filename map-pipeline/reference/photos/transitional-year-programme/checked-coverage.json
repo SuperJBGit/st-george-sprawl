@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Transitional Year Programme",
+      "label": "St. George · arched porch and shingled west elevation",
+      "a": [
+        716.04,
+        492.69
+      ],
+      "b": [
+        716.44,
+        505.99
+      ],
+      "view": 0,
+      "note": "Programme street photograph establishes the arch, bow axis and paired attic openings. Lower detail and carved surrounds need a closer comparison."
+    }
+  ]
+}

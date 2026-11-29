@@ -1,0 +1,152 @@
+{
+  "building": "Wetmore Hall",
+  "walls": [
+    {
+      "id": "classic-low-west",
+      "wall": "Classic Avenue low west wing and Wilson junction, X427–495 near Z950",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "City low parts and the shared wing establish footprint only. Street-level material, openings and transition to Wilson remain unregistered.",
+      "searches": [
+        "New College residence operator and fall move-in directions",
+        "TSA archive and ACO obliques",
+        "Athletic Centre reverse and Classic Avenue panorama lead"
+      ],
+      "fieldShot": "From the public north sidewalk of Classic Avenue near X464 Z938, face south for the low run, then southeast toward the taller hall and southwest toward the Wilson seam."
+    },
+    {
+      "id": "classic-northeast",
+      "wall": "Classic Avenue tall north wing from X495 to X532 near Z955 and X532–545 setback near Z962",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWetmore1.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2012/10/IMG_0015.jpg"
+      ],
+      "detail": "NE oblique shows three horizontal upper bands, brick corner riser, deep ground-level shadow and a concrete-trimmed glazed fragment. Long westward extent and threshold placement are provisional."
+    },
+    {
+      "id": "classic-residence-door",
+      "wall": "21 Classic Avenue residence and shuttle access on the north approach",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "Owner confirms access from Classic Avenue. Signed Wetmore threshold, vestibule and its position relative to the tower step are unresolved in the oblique photos.",
+      "searches": [
+        "University residence, fall move-in, accessibility and shuttle pages",
+        "ACO and owner Classic/Huron obliques",
+        "Classic Avenue Street View link and Athletic Centre winter reverse"
+      ],
+      "fieldShot": "Stand on the Athletic Centre side of Classic Avenue opposite the 21 Classic shuttle stop; face south at the signed Wetmore door, then sweep from Spadina toward Huron to include both setbacks."
+    },
+    {
+      "id": "huron-main",
+      "wall": "Huron east wall at X545–546, Z962.5–1009.1",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWetmore1.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWetmore2.jpg",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2012/10/IMG_0015.jpg"
+      ],
+      "detail": "Oblique and frontal views anchor the upper three window strips, concrete ledges, brick end panel, visible wood-toned door and stair with handrails toward the south part. Trees break ground-level continuity. Door station and exact grade are provisional."
+    },
+    {
+      "id": "huron-lower-obstructions",
+      "wall": "Huron east base behind the trees between the south public steps and Classic corner",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "The leafy frontal and corner photos conceal individual openings, parts of the ground-level brick panel and the grade behind shrubs.",
+      "searches": [
+        "ACO Huron frontal and NE summer corner",
+        "University snow and SimonP leaf-off records",
+        "Across-Huron Street View target"
+      ],
+      "fieldShot": "On the Huron east sidewalk at X563 Z980, face west and capture the base in two overlapping leaf-off frames, including the stair and Classic corner."
+    },
+    {
+      "id": "southeast-step",
+      "wall": "Southeast Huron-to-plaza shoulder, X532–545 Z998–1016",
+      "directions": [
+        "S",
+        "E"
+      ],
+      "sources": [],
+      "detail": "The separate City steps define this silhouette. Leaves, angle and forecourt obscure the connections at pedestrian height.",
+      "searches": [
+        "ACO Huron frontal",
+        "TSA winter and courtyard",
+        "New College III reverse and Vertechs Willcocks plaza",
+        "University winter Huron feature"
+      ],
+      "fieldShot": "On Wetmore side of Huron just north of Willcocks near X550 Z1031, face northwest across the south approach and include the east end in the same frame."
+    },
+    {
+      "id": "south-toe",
+      "wall": "Court wing south toe and west shoulder, X514–533 near Z1005–1027",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/50/Wetmore_Hall.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWetmore4.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-01-toronto-society-architects-scott-norsworthy.jpg"
+      ],
+      "detail": "Leaf-off corner and overlapping courtyard panel rhythm support an overhanging upper corner, brick riser, concrete vertical fins and tall recessed base panels. The exact southern nib and door setbacks are provisional."
+    },
+    {
+      "id": "curved-court-east-wing",
+      "wall": "Court-facing west flank of east wing, X514–533 from Z1026 around Z982 to the head",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-01-toronto-society-architects-scott-norsworthy.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/NewCollegeWetmore4.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/50/Wetmore_Hall.JPG"
+      ],
+      "detail": "Brick ribbons run above tall narrow concrete frame bays, some solid brick panels, inset lower glazing and a projecting toe. Summer foliage and deep shadows leave isolated base infills unresolved. Continue the verified rhythm around the curve only where the curtain is visible."
+    },
+    {
+      "id": "court-head",
+      "wall": "South-facing north court head from X460–526 at Z966–977",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-01-toronto-society-architects-scott-norsworthy.jpg",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/wetmore-wilson-hall-university-toronto-02-toronto-society-architects-scott-norsworthy.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/0/04/New_College%2C_Toronto.JPG",
+        "https://ncsummer.utoronto.ca/wp-content/uploads/2012/10/IMG_0023.jpg"
+      ],
+      "detail": "The two court obliques and dated leaf-off concave view show continuous upper brick ribbon heads, walkway-grade changes, short ground-level recesses, doors and glazing where visible. Perspective across the continuous court leaves short seam attribution and door offsets provisional."
+    },
+    {
+      "id": "court-northwest-junction",
+      "wall": "Court head west end to Wilson connection at X431–460, Z967–975",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [],
+      "detail": "The two buildings form a shared serpentine enclosure. The exact junction and which low infill bays fall on each side are unresolved.",
+      "searches": [
+        "TSA combined court gallery and archive footprint",
+        "Owner Quad and Wilson Hall gallery",
+        "SimonP 2007 court snow and ACO court reverse"
+      ],
+      "fieldShot": "On the court path near X437 Z978, face north to northeast and include the shared corner, north court head and first bays of the Wilson side. Stay on public paving."
+    }
+  ]
+}

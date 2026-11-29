@@ -1,0 +1,9 @@
+# Rotman School of Management
+
+26 November 2026 · Beauvoir (Astra) · staging. The original school, John Downey House and KPMB expansion share a block at 95–105 St. George Street. The model uses the original road alignment and City footprints. ERA identifies the small southern side wing as the 1929 addition to Downey House.
+
+The original west elevation has two measured street ranges, upper and middle corner returns, an entrance court with six glazed canopy panels and an upper glazed teaching wing. Downey House has a west gable and a separate lower Gothic wing. The expansion has a 39.5 m upper tower and a 29.15 m glazed hall above an open ground approach. The local structural section sets the primary slab at 4.75–5.23 m and the upper coping at 13.68 m. Thirteen survey-keyed profiles remove the City volumes that filled the house, upper setback and undercroft. Seven of those affect ground collision. The model supplies the photographed piers and vestibule wall.
+
+The ordinary final gallery has seven source comparisons and four corner inspections. Twelve height-specific intervals propose 131.47 m of distinct plan frontage. The original northeast service wall, expansion rear and deeper south return retain their City envelopes. The terrace camera and its lower frontage remain provisional. The priority new shot is the ESE view under the hall from the east St. George sidewalk by Newman.
+
+[Builder findings](../photos/rotman-school-of-management/builder-review/findings.md) · [Gallery](../photos/rotman-school-of-management/builder-review/index.html) · [Exact intervals](../photos/rotman-school-of-management/coverage.json) · [Credits](../photos/rotman-school-of-management/credits.md) · [Search and field stations](../photos/rotman-school-of-management/exterior-source-research.md)

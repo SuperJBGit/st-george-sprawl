@@ -1,0 +1,296 @@
+{
+  "name": "Early Learning Centre (Glen Morris)",
+  "slug": "early-learning-centre-glen-morris",
+  "modelSha256": "dfdb33058c523f529c1b5bf44e2e393725fd6d62fc12ed4ba9e9cabd3d1f1fed",
+  "facadeLabels": [
+    "North street pavilion and terrace",
+    "North stair, lobby and silver bays",
+    "East parking edge",
+    "East stepped return",
+    "Rear glazed pavilions and stair"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "early-learning-centre-glen-morris-v0.png",
+      "size": [
+        1000,
+        491
+      ],
+      "view": {
+        "label": "Arban north street elevation",
+        "cam": [
+          481.9,
+          1.62,
+          738.7
+        ],
+        "look": [
+          482.4,
+          4.54,
+          764
+        ],
+        "fov": 76,
+        "imageSize": [
+          1000,
+          491
+        ],
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-01-toronto-society-architects-tom-arban-scaled.jpg"
+      },
+      "sha256": "82715b764e774194c09238d91c01b7b52b70fb0e23671eb6df33189f104d6c58",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-01-toronto-society-architects-tom-arban-scaled.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "early-learning-centre-glen-morris-v1.png",
+      "size": [
+        1000,
+        760
+      ],
+      "view": {
+        "label": "Krawczyk north entry",
+        "cam": [
+          470.6,
+          1.66,
+          749.4
+        ],
+        "look": [
+          475.2,
+          4.98,
+          764.3
+        ],
+        "fov": 66,
+        "imageSize": [
+          1000,
+          760
+        ],
+        "ref": "https://acotoronto.ca/images/buildings/Large/EarlyLearningCentre1.jpg"
+      },
+      "sha256": "f336e4d43a10417311adfdf4784d461f7b0167d0b909b00912b543c124f7a3a5",
+      "source": "https://acotoronto.ca/images/buildings/Large/EarlyLearningCentre1.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "early-learning-centre-glen-morris-v2.png",
+      "size": [
+        1000,
+        494
+      ],
+      "view": {
+        "label": "Arban east parking elevation",
+        "cam": [
+          515.4,
+          1.66,
+          773.2
+        ],
+        "look": [
+          497.8,
+          4.7,
+          773.4
+        ],
+        "fov": 79,
+        "imageSize": [
+          1000,
+          494
+        ],
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-02-toronto-society-architects-tom-arban-scaled.jpg"
+      },
+      "sha256": "f28ac5753ec480deaa9d9adfd8ce2d1a0ad68c987f9772d5c3bb1dcf5578c76c",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-02-toronto-society-architects-tom-arban-scaled.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "early-learning-centre-glen-morris-v3.png",
+      "size": [
+        1000,
+        486
+      ],
+      "view": {
+        "label": "Arban southeast oblique",
+        "cam": [
+          509.2,
+          1.67,
+          793.6
+        ],
+        "look": [
+          493.2,
+          4.91,
+          777.8
+        ],
+        "fov": 78,
+        "imageSize": [
+          1000,
+          486
+        ],
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-03-toronto-society-architects-tom-arban-scaled.jpg"
+      },
+      "sha256": "080c73e95afdd42690f36c143fc3a12d2d3e440329b029fe7fcd9d18d05443de",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-03-toronto-society-architects-tom-arban-scaled.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "early-learning-centre-glen-morris-v4.png",
+      "size": [
+        1000,
+        647
+      ],
+      "view": {
+        "label": "Arban south dusk elevation",
+        "cam": [
+          481,
+          1.67,
+          804.7
+        ],
+        "look": [
+          481.6,
+          4.82,
+          780
+        ],
+        "fov": 77,
+        "imageSize": [
+          1000,
+          647
+        ],
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-09-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "86e8d6d89756ed4dcc4dd8b54d63c18f33f7138fc1c8769e32b6c75df207e2ef",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-09-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "early-learning-centre-glen-morris-v5.png",
+      "size": [
+        625,
+        800
+      ],
+      "view": {
+        "label": "Arban exterior stair",
+        "cam": [
+          469.88,
+          1.68,
+          790.6
+        ],
+        "look": [
+          475.66,
+          3.88,
+          782.6
+        ],
+        "fov": 59,
+        "imageSize": [
+          625,
+          800
+        ],
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-04-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "4df39f0fa000d274210781a89a737b0c9c069fa7e020dbe4bb4d76028a6fe093",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/early-learning-centre-university-toronto-04-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "early-learning-centre-glen-morris-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          535.8543964259857,
+          37.41551577922796,
+          743.4557576974985
+        ],
+        "look": [
+          483.5349945068359,
+          5.65500020980835,
+          772.2774963378906
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "de0c835c67d6d5e9a8909060906fffbc9ebf573bcd4e205f828912947d2a1efe"
+    },
+    {
+      "id": "from-se",
+      "file": "early-learning-centre-glen-morris-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          509.6433291912905,
+          34.42544256872759,
+          819.6713219789754
+        ],
+        "look": [
+          483.5349945068359,
+          5.65500020980835,
+          772.2774963378906
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "874207f17ea7286c28689de83f53324d072b3864fddeb8d7aadcfaf99ffa157e"
+    },
+    {
+      "id": "from-sw",
+      "file": "early-learning-centre-glen-morris-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          431.2155925876862,
+          37.415515779227896,
+          801.0992349782828
+        ],
+        "look": [
+          483.5349945068359,
+          5.65500020980835,
+          772.2774963378906
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1a38e438eb69cf2f850f1b8a64e5ba156e49c50dff871e09dfa888a5611788f0"
+    },
+    {
+      "id": "from-nw",
+      "file": "early-learning-centre-glen-morris-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          457.42665982238134,
+          34.42544256872756,
+          724.883670696806
+        ],
+        "look": [
+          483.5349945068359,
+          5.65500020980835,
+          772.2774963378906
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "c6614758cf0db8f853e5b74375146aff6f7d89a9bfb482bed763182d9c7dea2b"
+    }
+  ]
+}

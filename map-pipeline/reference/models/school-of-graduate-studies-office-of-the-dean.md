@@ -1,0 +1,10 @@
+# School of Graduate Studies – Office of the Dean
+
+The university's existing-site plan identifies 65 St. George as the northern of the two houses on the shared walk. The model covers the John Kay Jr. House (D. B. Dick, 1891), world 110 and City parts 819–821. The eastern neighbour is Prichard Alumni House. The packet records the plan coordinates and the credits. [Source packet](../photos/school-of-graduate-studies-office-of-the-dean/sources.md) · [University site plan, page 29](https://governingcouncil.utoronto.ca/system/files/ogc/agendas/a1021-5i-2015-2016ex.pdf#page=29)
+
+The 9.48 m main City body and 11.64 m upper part constrain the roof. The overlay places the main eave at 9.53 m, front ridge at about 15.0 m and highest chimney head at about 16.3 m. The porch upper enclosure begins around 3.8 m and its cross-gable rises to 8.95 m. The plan locates the front projection and southern setbacks. The porch depth, roof slopes and opening profiles are estimates from the two exterior views. The 3.98 m rear block and unseen north and east openings retain their City treatment.
+
+Bob Krawczyk's leaf-off ACO photo is linked for study. SimonP's September 2009 photograph is published on Wikimedia Commons under CC BY-SA 3.0. The game renders use original geometry and generated surface materials. Each gallery camera links to its corresponding photographic source. [ACO reference](https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg) · [SimonP's source and terms](https://commons.wikimedia.org/wiki/File:School_of_Graduate_Studies.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+The first render revealed that the main ridge ran across the facade and the porch showed two gable ends. Corrected both roof orientations, closed the inner soffit, moved the visible south-side stack, added a shallow attic light and checked the final model from all registered views. [Gallery](../photos/school-of-graduate-studies-office-of-the-dean/builder-review/index.html) · [Per-wall and per-view verdicts](../photos/school-of-graduate-studies-office-of-the-dean/builder-review/findings.md)
+

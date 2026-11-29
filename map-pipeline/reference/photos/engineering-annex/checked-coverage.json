@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Engineering Annex",
+      "label": "King’s College Road upper arches",
+      "a": [810.6948, 1351.964],
+      "b": [810.70518, 1355.7354],
+      "view": 0,
+      "note": "Y 9.13–11.03 m. Three arched sashes over the entrance bay, compared with Sutherland and the closer Sethi view. The bay coping screens part of the lowest panes. Fine muntin details are estimates."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "King’s College Road upper arches",
+      "a": [810.70989, 1357.4467],
+      "b": [810.71706, 1360.0518],
+      "view": 0,
+      "note": "Y 9.13–11.03 m. The two arches legible between the projecting bay and the connector. The third historic arch farther south is outside this check."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "King’s College Road upper arches",
+      "a": [810.7002, 1353.926],
+      "b": [810.71844, 1360.5532],
+      "view": 0,
+      "note": "Y 11.73–12.86 m. The repeated shallow brick arches and green coping along the clear part of the east photo. Individual corbel shapes and the cropped corner are outside this check."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "King’s College Road visible industrial window bank",
+      "a": [810.653, 1356.84875],
+      "b": [810.68692, 1360.45275],
+      "view": 1,
+      "note": "Y 1.70–7.78 m. Two narrow lower lights and the broad upper industrial sash. Sutherland’s van hides the lower row, visible behind the fence in the Sethi view. Connector, adjacent doorway and glass subdivisions are outside this check."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "King’s College Road projecting entrance",
+      "a": [812.33464, 1353.13755],
+      "b": [812.26536, 1355.43245],
+      "view": 1,
+      "note": "Y 0.18–9.14 m. Steps, door and transom, stone surround, blue address plaque, second-floor sash and lower bay coping. Tread depth, hardware and sign typography are estimates."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "Projecting entrance north splay",
+      "a": [810.8312, 1352.1596],
+      "b": [812.1924, 1352.8817],
+      "view": 1,
+      "note": "Y 1.39–9.14 m. North-facing oblique return, glazing above the plinth and two coping courses. Refuse bins screen the base, and the opposite splay is outside this check."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "North lane, exposed main range",
+      "a": [807.98856, 1350.23764],
+      "b": [804.9012, 1350.2578],
+      "view": 0,
+      "note": "Y 1.17–7.82 m. Nearest north louvre, factory window above and the surrounding brick. The oblique camera and lane shadow limit the claim to the first opening axis. The farther bays and upper parapet end are outside this check."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "building": "Bancroft Hall",
+  "walls": [
+    {
+      "id": "brown-south",
+      "wall": "Robert Brown House south at Bancroft, X512–521 near Z1136",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BancroftHall.jpg",
+        "https://live.staticflickr.com/4048/4360585230_b85875e296_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f6/Robert_Brown_House.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/3S94cvnf7x.jpg"
+      ],
+      "detail": "Full south street face from the porch corner to east edge: stair, open arch, paired round-headed stone windows, two stone-framed second-floor sashes, shingled turret, dormer and hip. City 1095 is 14.1 m. Door recess and bay radius estimated. Move frame is historical ornament evidence."
+    },
+    {
+      "id": "brown-west-return",
+      "wall": "Exposed Brown House west return and southwest curved bay, X≈512, Z≈1126.7–1136",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BancroftHall.jpg",
+        "https://live.staticflickr.com/4048/4360585230_b85875e296_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f6/Robert_Brown_House.JPG"
+      ],
+      "detail": "The winter oblique exposes basement arch heads, tall lower sash group, projecting pale upper bay, short upper row below tile-clad gable, and two west porch arches. Stops at the modern mass. Junction and hidden footing provisional."
+    },
+    {
+      "id": "brown-east",
+      "wall": "Brown House east turn, X519–521 near Z1127–1136",
+      "directions": [
+        "E"
+      ],
+      "sources": [],
+      "detail": "The street photos crop the east wall. Foliage and the higher Earth Sciences wing obscure the recess. Adjacent brick above the photograph is context.",
+      "searches": [
+        "ACO and Snuffy SW photos",
+        "Earth Sciences 5 Bancroft reverse and Huron",
+        "2025 street study and Street View target"
+      ],
+      "fieldShot": "Use the public Bancroft/Huron approach near X528 Z1140, face northwest, and use the open signed path if permitted to show the east eave, stone base and near corner."
+    },
+    {
+      "id": "brown-north-join",
+      "wall": "Brown House north edge near Z1126.7 and tie to larger hall",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "The relocated frontage section is joined into the later volume. Any small open reveal is unresolved.",
+      "searches": [
+        "ACO move archive",
+        "City 1086/1095 and baked plan",
+        "Earth Sciences reverse"
+      ],
+      "fieldShot": "Use the Bancroft east mouth facing northwest for a glimpse of the edge. The shared wall is inaccessible."
+    },
+    {
+      "id": "modern-south-east",
+      "wall": "Larger Bancroft Hall front east of the broad center, X≈486–512 at Z≈1136",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/Bancroft_Building.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/BancroftHall.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f6/Robert_Brown_House.JPG",
+        "https://static1.squarespace.com/static/605934e3f850364a947588b4/t/629246dd24e4a65727cdaadd/1653753566108/21%2B-%2Bc%2Bfall.pdf#page=2"
+      ],
+      "detail": "One full and parts of adjacent broad stacks, taller pilaster and pale-trim panel below, vented spandrels, stone ground frame and shaded recess. Nearby house gable ties the wall to City 1086/1096. The western portion is cropped."
+    },
+    {
+      "id": "modern-tower-east",
+      "wall": "Tall brick and metal return over the Brown House join, around X512, Z1127–1136",
+      "directions": [
+        "E",
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/BancroftHall.jpg",
+        "https://live.staticflickr.com/4048/4360585230_b85875e296_b.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/f6/Robert_Brown_House.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/Bancroft_Building.JPG"
+      ],
+      "detail": "Street obliques support upper east cladding, parapet step and tall south light slots above the house. Lower seam is hidden. City tower approximately 19.1 m."
+    },
+    {
+      "id": "modern-south-west",
+      "wall": "Main Bancroft west street wall X462–486 near Z1136, low piece X470–478 at Z1139",
+      "directions": [
+        "S"
+      ],
+      "sources": [],
+      "detail": "Photos clip the broad south wing. The operating modern entry, vestibule and planting around the low projection are unresolved.",
+      "searches": [
+        "SimonP front crop",
+        "Coptic Museum sign and department address",
+        "GSU reverse, campus paths and 2025 study"
+      ],
+      "fieldShot": "From the public south side of Bancroft Avenue near X484 Z1149, face north. Sweep from the Graduate Students Union seam to the Brown House porch, with the signed Bancroft entrance, western window bays and stair or ramp grade in frame."
+    },
+    {
+      "id": "modern-west-gsu",
+      "wall": "West Bancroft boundary to Graduate Students’ Union, X460–462, Z1109–1136",
+      "directions": [
+        "W",
+        "S"
+      ],
+      "sources": [],
+      "detail": "World joins the outlines and City shows a narrow offset. Addresses and entry photos identify separate buildings. Hidden joint and narrow turn are unresolved.",
+      "searches": [
+        "City 1092/1106 and world footprints 86/218",
+        "16 Bancroft owner and The Varsity 2026 photos",
+        "ACO and campus walk"
+      ],
+      "fieldShot": "On the public south side of Bancroft around X459 Z1149, face north-northeast at the exposed joint. The common wall is inaccessible."
+    },
+    {
+      "id": "modern-northwest-esc",
+      "wall": "Northwest Bancroft and Earth Sciences abutment, X≈462–486, Z1109",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "City 1085 partly abuts the wall. Some upper edge may be visible above it. No wall plane is registered here.",
+      "searches": [
+        "Earth Sciences north court and Willcocks photographs",
+        "City and world footprints",
+        "campus route / foliage searches"
+      ],
+      "fieldShot": "From the signed public Earth Sciences east passage, photograph west-northwest only where both building corners are visible. The attachment is inaccessible."
+    },
+    {
+      "id": "modern-north-rear",
+      "wall": "Bancroft north rear, X486–511 near Z1102.5, and steps at Earth Sciences court",
+      "directions": [
+        "N",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Plan controls the stepped mass. No photo locates rear apertures, vents or grade. Earth Sciences screens part of the court.",
+      "searches": [
+        "Earth Sciences north court and street gallery",
+        "2020 route lead and public-space study",
+        "winter reverse and municipal map"
+      ],
+      "fieldShot": "From signed public east circulation near X529 Z1095, face west toward the court opening. If the recess is closed, use the closest public paved vantage."
+    },
+    {
+      "id": "modern-east-lane",
+      "wall": "Inner eastern offsets X509–519 at Z1109–1127 and pockets behind the house",
+      "directions": [
+        "E",
+        "S",
+        "N"
+      ],
+      "sources": [],
+      "detail": "The neighbouring wing obstructs the recessed east side. Existing footage metadata and opposite front photos fail to register the lower wall.",
+      "searches": [
+        "Huron and 5 Bancroft reverse",
+        "student and owner walking directions",
+        "late-autumn/early-spring and map panorama"
+      ],
+      "fieldShot": "Start from the public Bancroft mouth near X528 Z1138 facing northwest. Where signs permit, move along paved access and reverse west toward the rear offset."
+    }
+  ]
+}

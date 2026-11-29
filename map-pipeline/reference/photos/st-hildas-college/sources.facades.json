@@ -1,0 +1,166 @@
+{
+  "building": "St. Hilda's College",
+  "walls": [
+    {
+      "id": "east-original-principal",
+      "wall": "Original Devonshire Georgian composition, central bays and entrance between its taller end pavilions",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg",
+        "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg",
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/d3d3e54b-71ba-49e8-8c3e-52e4603d1c03/content#page=11",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg"
+      ],
+      "detail": "The 1938 street ensemble follows City 742 around x802–805.7, z627.66–683.29, about 56 m overall in steps. Winter ACO overlap and RAIC 1940 from the reverse end show grade through ridge. Main middle near x802/z≈655 from the driveway, with two pale columns and curved stone canopy, recessed timber/dark doors, side lamps and steps. Above are the tripartite arched window, curving gable, symmetrical sash and dormer rhythm; end pavilions use their own single arched tall windows and stone bands. Register foundation and driveway at each recess."
+    },
+    {
+      "id": "east-original-returns",
+      "wall": "Projecting north and south shoulders at both ends of the original entrance range",
+      "directions": [
+        "N",
+        "S",
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/d3d3e54b-71ba-49e8-8c3e-52e4603d1c03/content#page=11",
+        "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg",
+        "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg"
+      ],
+      "detail": "East-facing terminal piers at (803.96,627.66) to z641.37 and x≈805.7/z670.14–683.29. RAIC before later wings shows the north turn from road, a largely plain upper red-brick side with pale quoins and the transition from arched end-pavilion windows. ACO/Snuffy support south terminal shoulder and approach, and overhead identifies which later roof lines begin at each join. Model only clearly visible local side faces; grade of post-1960 junctions remains provisional."
+    },
+    {
+      "id": "east-kirkwood-north-wing",
+      "wall": "Kirkwood north wing, east flank across the North Meadow and recessed junction into the older front",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4a/St._Hilda%27s_in_Winter.jpg",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege3.jpg"
+      ],
+      "detail": "City 742 east range is x≈786.3–787.5, z≈598.06–627.69. Kirkwood opened in 1960. Broadly match red brick, dormers, paired ground alignment and regular rectangular lights using snow diagonal and aerial. The ACO undated straight-on wing shows several very clear matching three-tier sash bays behind leafless trunks, but attribution of the full close-up remains provisional between the extensions. Verify door gable and final bay count at this north end before setting repeats."
+    },
+    {
+      "id": "east-rowlinson-south-wing",
+      "wall": "Rowlinson addition on the Massey College side, facing Devonshire",
+      "directions": [
+        "E",
+        "SE",
+        "NE"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege3.jpg"
+      ],
+      "detail": "City 736/737 and 742 separate east and west strips near x≈791–804, z≈686.82–711.55. In Snuffy's 2015 southwest image the south addition is at far left, behind the old south pavilion; current Trinity aerial confirms roof break and visible tiers. Author clear red brick, pale bands/sills, rectangular sash and dormer positions at the seam. Separate 8.87/11.45 m City strips and resolve last bays in a front-on survey. The close ACO 3 wing photo shows typical elevations, but exact wing assignment remains provisional."
+    },
+    {
+      "id": "north-kirkwood-terminal",
+      "wall": "Far north end of Kirkwood and two short corner jogs near Innis",
+      "directions": [
+        "N",
+        "NW",
+        "NE"
+      ],
+      "sources": [],
+      "detail": "Northern controls from (773.22,598.09) to (786.29,598.06), then shorter face offset south to z601.98 and z605.14. The tour aerial clips this wall and the snow oblique screens its far end. The neighbour is Innis Residence across the northwest lane, with separate red brick.",
+      "searches": [
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/4a/St._Hilda%27s_in_Winter.jpg",
+        "https://www.acotoronto.ca/building.php?ID=3720",
+        "https://www.acotoronto.ca/building.php?ID=4115",
+        "https://www.kpmb.com/project/the-joseph-l-rotman-school-of-management-expansion-university-of-toronto/",
+        "https://www.trinity.utoronto.ca/campus-map/take-a-tour/"
+      ],
+      "fieldShot": "From path 106 near (799,587.4), face southwest for the entire north cap, grade openings and roof. Follow the available campus path near (791.5,594) and look west/southwest at the north stair or end jamb, then turn south along the east wing."
+    },
+    {
+      "id": "west-kirkwood-lane",
+      "wall": "Kirkwood west flank along lane and north backyard edge",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "City 742 west x≈773.2–773.4, z≈598.1–640.6. Innis and Rotman screens block street reverse. Aerial at library tour faces the east elevation, not opposite flank. West-facing openings and current grade on this run are unseen.",
+      "searches": [
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://www.trinity.utoronto.ca/campus-map/take-a-tour/",
+        "https://www.acotoronto.ca/building.php?ID=3720",
+        "https://www.kpmb.com/project/the-joseph-l-rotman-school-of-management-expansion-university-of-toronto/",
+        "https://www.trinity.utoronto.ca/2024/08/28/garden-drop-in-sessions-august-september-2024/",
+        "https://www.acotoronto.ca/building.php?ID=4115"
+      ],
+      "fieldShot": "From the public or permitted west campus lane 292 near (765.7,615), face east for (773.2,598)–(773.4,640.6). Shift south to (765.6,637) and face northeast for stair junction and plinth. Use Devonshire north approach if the west lane is gated."
+    },
+    {
+      "id": "west-original-yards-roof",
+      "wall": "Original back yard arms and west roof/upper recess beside the service wing",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/d3d3e54b-71ba-49e8-8c3e-52e4603d1c03/content#page=11",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg"
+      ],
+      "detail": "Back of the 1938 spine around x≈787–791, z≈640–672. Low West outshoot at x771.54–788.9, z≈649.24–661.92, and deeper 1938 wing near (771.66,680.97) and City 742 southwest court. The RAIC plans fix original room/wing perimeter and the owner’s east oblique lets the upper brick and window rhythm on the inner arm show above the garden. It supports the visible corner/roof-height changes and isolated upper lights only."
+    },
+    {
+      "id": "west-backyard-and-courts-gap",
+      "wall": "Lower rear courts, west cap of the projecting wings, service door and garden level",
+      "directions": [
+        "W",
+        "N",
+        "SW",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Two local west-facing recesses around x≈773–790 across z≈641–672, and the longer projecting rear wing x≈770/z670–685. Photographed aerial is shaded/overlaid; current garden and service openings have no grade-level wall photo. 1940 plans predate later roof and path changes.",
+      "searches": [
+        "https://dalspace.library.dal.ca/server/api/core/bitstreams/d3d3e54b-71ba-49e8-8c3e-52e4603d1c03/content#page=11",
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://www.trinity.utoronto.ca/2024/08/28/garden-drop-in-sessions-august-september-2024/",
+        "https://www.trinity.utoronto.ca/2024/09/13/trinitys-integrated-sustainability-initiatives-food-and-agriculture-events/",
+        "https://www.kpmb.com/project/the-joseph-l-rotman-school-of-management-expansion-university-of-toronto/",
+        "https://www.acotoronto.ca/building.php?ID=3720",
+        "https://discoverarchives.library.utoronto.ca/downloads/ottca-f2182.pdf"
+      ],
+      "fieldShot": "From the west lane near (765.6,649.7), face east into the St. Hilda’s backyard for service door, first-floor sash and canopy. If permitted on the garden path, move to (779,666), take NNE and SSE views to both inward court walls. From (766.6,684) face northeast into the west arm’s return."
+    },
+    {
+      "id": "south-massey-end-and-west-rowlinson",
+      "wall": "Rowlinson south cap and west side facing the Massey cross-path and Rotman",
+      "directions": [
+        "S",
+        "SW",
+        "W"
+      ],
+      "sources": [],
+      "detail": "City south cap (789.26,711.55)–(804.09,711.52), roughly 14.8 m, and west line x≈789.2, z686.4–711.6. Aerial and winter primary façade photos resolve some east-side roof and z-axis extension; the low outer south and west faces at grade remain unseen. The slightly separated Massey College is across path 224.",
+      "searches": [
+        "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg",
+        "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg",
+        "https://www.acotoronto.ca/building.php?ID=4115",
+        "https://www.kpmb.com/project/the-joseph-l-rotman-school-of-management-expansion-university-of-toronto/",
+        "https://www.toronto.ca/legdocs/mmis/2020/pb/bgrd/backgroundfile-155614.pdf#page=58"
+      ],
+      "fieldShot": "From path 224 near (799.5,710.5) move safely to the south side of its junction, then face north. From the same path at (782.8,709.3), face northeast at the south cap and west flank. If too close for roof/grade, take the public east sidewalk at (819.9,717.5) facing northwest."
+    }
+  ]
+}

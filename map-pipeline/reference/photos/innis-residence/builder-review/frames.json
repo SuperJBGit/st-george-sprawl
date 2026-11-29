@@ -1,0 +1,260 @@
+{
+  "name": "Innis Residence",
+  "slug": "innis-residence",
+  "modelSha256": "a145dd7b2155cca8c6564453ff286e7cd4b2d4fbefffbb98999a1ac85028a8f7",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "innis-residence-v0.png",
+      "size": [
+        1062,
+        1051
+      ],
+      "view": {
+        "label": "Nanomed Dreams · May 2002 centre",
+        "cam": [
+          694.2,
+          3.4,
+          614.5
+        ],
+        "look": [
+          715.2,
+          6.8,
+          614.8
+        ],
+        "fov": 45,
+        "imageSize": [
+          1062,
+          1051
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:UniversityOfTorontoInnisCollegeResidence.jpg"
+      },
+      "sha256": "b60c27d3a48d732745c83e3a75dcf5c0b3bdfa0b03d451c0f6785a26f3769591",
+      "source": "https://commons.wikimedia.org/wiki/File:UniversityOfTorontoInnisCollegeResidence.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "innis-residence-v1.png",
+      "size": [
+        1000,
+        672
+      ],
+      "view": {
+        "label": "Krawczyk · south oblique",
+        "cam": [
+          688,
+          2.3,
+          653
+        ],
+        "look": [
+          718.8,
+          10.6,
+          620.5
+        ],
+        "fov": 72,
+        "imageSize": [
+          1000,
+          672
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence1.jpg"
+      },
+      "sha256": "037248155b6506050909d8c9d83fe89e179c45a3a5864154c63536a54cf6d8fe",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence1.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "innis-residence-v2.png",
+      "size": [
+        900,
+        1552
+      ],
+      "view": {
+        "label": "Krawczyk · portal walking view",
+        "cam": [
+          699.4,
+          1.7,
+          613.7
+        ],
+        "look": [
+          715,
+          6.5,
+          614.8
+        ],
+        "fov": 29,
+        "imageSize": [
+          900,
+          1552
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence2.jpg"
+      },
+      "sha256": "90a0336e9a9db2ab4fe4b869bc5210a4b2c448fcf5ceb5422f5c43e13abb2afe",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence2.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "innis-residence-v3.png",
+      "size": [
+        900,
+        738
+      ],
+      "view": {
+        "label": "Krawczyk · northern gable and flanking bays",
+        "cam": [
+          696.8,
+          2.15,
+          604.7
+        ],
+        "look": [
+          717.1,
+          9.4,
+          600.1
+        ],
+        "fov": 74,
+        "imageSize": [
+          900,
+          738
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence3.jpg"
+      },
+      "sha256": "13512a9ba08c227a0584d3d9ab443245b5af5c08048a1260252f845d3f39502e",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/InnisCollegeResidence3.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "innis-residence-v4.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "University · low oblique past the entrance",
+        "cam": [
+          702,
+          1.72,
+          622.1
+        ],
+        "look": [
+          715.8,
+          3.4,
+          615.6
+        ],
+        "fov": 48,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "https://ot.utoronto.ca/sites/default/files/styles/portrait_3_4_600/public/assets/images/innis-college-2.png?itok=9UjiaswZ"
+      },
+      "sha256": "6d29c045f122e4521a361ac51a7f0fd6fa7ab40089e68af25798b12a39f7559d",
+      "source": "https://ot.utoronto.ca/sites/default/files/styles/portrait_3_4_600/public/assets/images/innis-college-2.png?itok=9UjiaswZ"
+    },
+    {
+      "id": "from-ne",
+      "file": "innis-residence-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          835.3235565449478,
+          71.93334756459163,
+          561.3042258762865
+        ],
+        "look": [
+          738.1350134277343,
+          12.9350004196167,
+          614.8434997558594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "dd07147e612a5d47e8218414157cc1ff1c656df4e62f882374cfd27609d650f3"
+    },
+    {
+      "id": "from-se",
+      "file": "innis-residence-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          794.7740826682973,
+          75.34921015543364,
+          717.6590260812084
+        ],
+        "look": [
+          738.1350134277343,
+          12.9350004196167,
+          614.8434997558594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "cc8f3c753d4fb30db2cedbd8e2e76ec5259f70e793974bcd4c1c417a930cf713"
+    },
+    {
+      "id": "from-sw",
+      "file": "innis-residence-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          640.946470310521,
+          71.93334756459151,
+          668.3827736354322
+        ],
+        "look": [
+          738.1350134277343,
+          12.9350004196167,
+          614.8434997558594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "ca70333ff344b6b74105da9fac7425e2245f63910f258b75ecb2168b0f409676"
+    },
+    {
+      "id": "from-nw",
+      "file": "innis-residence-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          681.4959441871714,
+          75.34921015543355,
+          512.0279734305105
+        ],
+        "look": [
+          738.1350134277343,
+          12.9350004196167,
+          614.8434997558594
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8eb37a11149d9e1275dd5bead47b8af384ea09d4f72a1e72cbcead26194fb825"
+    }
+  ]
+}

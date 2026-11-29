@@ -1,0 +1,34 @@
+{
+  "building": "Soldiers' Tower",
+  "worldIndex": 173,
+  "footprint": "e1611ed9393e5fbf2cde",
+  "osmWay": 28822997,
+  "cityPart": 790,
+  "citySourceRecordZeroBased": 138587,
+  "views": [
+    {
+      "label": "Front Campus side, Gatorfan252525, 11 July 2024",
+      "ref": "../map-pipeline/reference/photos/soldiers-tower/south-july-2024.jpg",
+      "imageSize": [960, 1280],
+      "cam": [929.699, 1.648, 1010.530],
+      "look": [931.047, 17.505, 950.400],
+      "fov": 32.690
+    },
+    {
+      "label": "South approach, Robert Taylor, May 1974",
+      "ref": "../map-pipeline/reference/photos/soldiers-tower/taylor-1974.jpg",
+      "imageSize": [960, 1463],
+      "cam": [934.228, 1.617, 1005.556],
+      "look": [935.726, 18.361, 950.400],
+      "fov": 31.308
+    },
+    {
+      "label": "Southeast approach, Sarbjit Bahga, June 2018",
+      "ref": "../map-pipeline/reference/photos/soldiers-tower/bahga-southeast.jpg",
+      "imageSize": [960, 1344],
+      "cam": [931.704, 1.622, 1005.139],
+      "look": [931.955, 9.671, 950.400],
+      "fov": 46.162
+    }
+  ]
+}

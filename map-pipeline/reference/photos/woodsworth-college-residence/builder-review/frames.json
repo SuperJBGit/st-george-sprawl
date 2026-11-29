@@ -1,0 +1,301 @@
+{
+  "name": "Woodsworth College Residence",
+  "slug": "woodsworth-college-residence",
+  "modelSha256": "90a63a48eff73358c4150c43960c49bc970e4dd9130626c00b763e8d4ae3a41a",
+  "facadeLabels": [
+    "St. George · buff brick over glazed base",
+    "Bloor · west storefront and window stacks",
+    "Southwest · single wide return light",
+    "Southwest · recessed wing to southern tip",
+    "South · three exposed lights at St. George end",
+    "Court · inner face of east wing",
+    "Court · visible west glass return",
+    "Tower · Bloor patterned bays",
+    "Tower · St. George horizontal ribbons",
+    "Tower · south patterned bays"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "woodsworth-college-residence-v0.png",
+      "size": [
+        635,
+        850
+      ],
+      "view": {
+        "label": "ACO · northwest corner at Bloor",
+        "ref": "https://acotoronto.ca/images/buildings/Large/PUOFfANdTD.jpg",
+        "cam": [
+          693.834,
+          1.72,
+          399.333
+        ],
+        "look": [
+          703.477,
+          9.74,
+          414.912
+        ],
+        "fov": 41.69,
+        "imageSize": [
+          635,
+          850
+        ]
+      },
+      "sha256": "64f8eded6d6ebc0024c5ee125bccb4694424a731369b878c85ab8cd6fceab025",
+      "source": "https://acotoronto.ca/images/buildings/Large/PUOFfANdTD.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "woodsworth-college-residence-v1.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "ACO · southwest from St. George",
+        "ref": "https://acotoronto.ca/images/buildings/Large/Woodsworth2.jpg",
+        "cam": [
+          690,
+          1.73,
+          492.8
+        ],
+        "look": [
+          719.6,
+          22.7,
+          461
+        ],
+        "fov": 46,
+        "imageSize": [
+          600,
+          800
+        ]
+      },
+      "sha256": "f2766dd0ab6d23868924d4439f50f731d91fa39d65b112ff88d27ad9a16e7250",
+      "source": "https://acotoronto.ca/images/buildings/Large/Woodsworth2.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "woodsworth-college-residence-v2.png",
+      "size": [
+        570,
+        850
+      ],
+      "view": {
+        "label": "Tom Arban · podium and west tower",
+        "ref": "https://images.squarespace-cdn.com/content/v1/58811ba703596e4e5107e3a4/1559942356251-2RD9Q9N4UZ6GQK9E9V0Q/gh3-Woodsworth-Corner.jpg",
+        "cam": [
+          682.2,
+          2.1,
+          425.6
+        ],
+        "look": [
+          719,
+          20.2,
+          454.3
+        ],
+        "fov": 51,
+        "imageSize": [
+          570,
+          850
+        ]
+      },
+      "sha256": "4cf3ddbb8b14098cddc7e96c15594efcb448ff10af7c68b9a70624e36f3c1062",
+      "source": "https://images.squarespace-cdn.com/content/v1/58811ba703596e4e5107e3a4/1559942356251-2RD9Q9N4UZ6GQK9E9V0Q/gh3-Woodsworth-Corner.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "woodsworth-college-residence-v3.png",
+      "size": [
+        533,
+        800
+      ],
+      "view": {
+        "label": "University archive · courtyard wing",
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/2bb4f3f125832ee75be2b4c839b1657a.jpg",
+        "cam": [
+          729.828,
+          13.096,
+          464.723
+        ],
+        "look": [
+          747.265,
+          5.506,
+          470.917
+        ],
+        "fov": 58.176,
+        "imageSize": [
+          533,
+          800
+        ]
+      },
+      "sha256": "a3ea04781af39725dcc5631be49521f2e6432f8e2b0f98029e4e045b48208e84",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/2bb4f3f125832ee75be2b4c839b1657a.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "woodsworth-college-residence-v4.png",
+      "size": [
+        960,
+        622
+      ],
+      "view": {
+        "label": "Frederika Eilers, 2004 - sidewalk podium crop",
+        "ref": "eilers-2004-southwest-podium.jpg",
+        "cam": [
+          688.653,
+          1.453,
+          508.337
+        ],
+        "look": [
+          700.606,
+          3.45,
+          492.427
+        ],
+        "fov": 40.114,
+        "imageSize": [
+          960,
+          622
+        ]
+      },
+      "sha256": "67b7fa0cbdbe970622b55583ce40768153dc636cb21f720f1992d77b13968700",
+      "source": "../eilers-2004-southwest-podium.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "woodsworth-college-residence-v5.png",
+      "size": [
+        746,
+        420
+      ],
+      "view": {
+        "label": "University Planning - court terminal pier",
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT736_20010505_WoodsworthCollegeResidence_4228-746x420.jpg",
+        "cam": [
+          741.45,
+          13.867,
+          455.123
+        ],
+        "look": [
+          742.455,
+          8.961,
+          474.486
+        ],
+        "fov": 74.191,
+        "imageSize": [
+          746,
+          420
+        ]
+      },
+      "sha256": "36c6427f4041fb1da55e3e996efb28076878c10a044d4e89a913b4047d8fefe4",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT736_20010505_WoodsworthCollegeResidence_4228-746x420.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "woodsworth-college-residence-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          865.5847573265457,
+          102.53479005344226,
+          393.6762426540753
+        ],
+        "look": [
+          741.3450134277343,
+          27.114999771118164,
+          462.11749572753905
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d89213d7c6d0e35f37d9130767e2e120ca71185a2cd82981afd8788df70b277e"
+    },
+    {
+      "id": "from-se",
+      "file": "woodsworth-college-residence-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          808.3995167444538,
+          101.00664188065154,
+          583.8399064845285
+        ],
+        "look": [
+          741.3450134277343,
+          27.114999771118164,
+          462.11749572753905
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7066a69ac79a7177b5431180b3e9917d29fa509cd6dddeef1b824f115a84653d"
+    },
+    {
+      "id": "from-sw",
+      "file": "woodsworth-college-residence-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          617.1052695289231,
+          102.53479005344217,
+          530.5587488010028
+        ],
+        "look": [
+          741.3450134277343,
+          27.114999771118164,
+          462.11749572753905
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "b1883fa2930633012e5d22775a60bd2fbab6380f7a28bfbfdd8d82ec902fc271"
+    },
+    {
+      "id": "from-nw",
+      "file": "woodsworth-college-residence-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          674.2905101110149,
+          101.00664188065147,
+          340.39508497054976
+        ],
+        "look": [
+          741.3450134277343,
+          27.114999771118164,
+          462.11749572753905
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "18080f8837a5aefc75d624f595aa2883dc73c97542407d3c191601f6c34d5969"
+    }
+  ]
+}

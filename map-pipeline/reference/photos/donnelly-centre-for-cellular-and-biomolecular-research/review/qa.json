@@ -1,0 +1,13 @@
+{
+  "building": "Donnelly Centre for Cellular and Biomolecular Research",
+  "date": "2026-11-25",
+  "triangles": 19052,
+  "materialGroups": 21,
+  "modelOverlapGroups": 0,
+  "sceneScanBounds": [985.8, 0.015, 1329.4, 1017.5, 67.8, 1392.7],
+  "sceneOverlapGroups": [],
+  "typeScript": "passed",
+  "registeredBeforeAfterPairs": 5,
+  "overviewViews": 4,
+  "limitations": "Daytime views approximate source perspective. Bridge masking, night interior lighting and fine frit pattern differ. Regional geometry scan covers the tower and the south atrium end."
+}

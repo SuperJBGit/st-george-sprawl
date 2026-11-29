@@ -1,0 +1,38 @@
+{
+  "facades": [
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Courtyard laboratory wing, north ribbon bays",
+      "a": [620.61, 1139.44],
+      "b": [620.5, 1114.73],
+      "view": 7,
+      "note": "Manek’s courtyard photograph and the refit ordinary game view support the upper dark infill, pale piers, two continuous ribbon rows and coping, Y 3.12–13.31 m. The hedge screens the base. Roof plant and the end return are outside this interval."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "St. George laboratory wing, south corner return",
+      "a": [612.52, 1170.67],
+      "b": [620.76, 1170.64],
+      "view": 5,
+      "note": "The MP137 approach and registered render show both upper ribbons, pale bands and dark infill continuing around the corner toward the entrance, Y 3.12–11.22 m. The lower recess is partly occluded, and the outer parapet runs out of frame."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Ursula Franklin recessed lobby",
+      "a": [596.85, 1203.03174],
+      "b": [603.72, 1203.05893],
+      "view": 6,
+      "note": "The MP102 approach supports the recessed glazed wall, landing, upper transom and doorway, Y 1.40–13.04 m, between the tower cheek and podium turn. Stair run, exact door hardware, and both vertical junctions remain outside this credit."
+    },
+    {
+      "building": "McLennan Physical Laboratories",
+      "label": "Ursula Franklin entrance court, glazed podium return",
+      "a": [603.98059, 1208],
+      "b": [603.96058, 1218.5],
+      "view": 6,
+      "note": "The MP102 photo and sidewalk view show the lower repeated glazing, piers and short intermediate lights across the middle of this return, Y 1.50–5.68 m. The tall upper panes are partly cropped. The stair-side and lobby-side joins are excluded."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

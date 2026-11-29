@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "School of Graduate Studies - Office of the Dean",
+      "label": "Front bay \u00b7 south cheek",
+      "a": [
+        718.55,
+        1072.01
+      ],
+      "b": [
+        720.9,
+        1071.99
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 The slender stone-level sash has a high transom in both street views. Its head and sill profiles need a closer square-on measurement."
+    },
+    {
+      "building": "School of Graduate Studies - Office of the Dean",
+      "label": "Shared approach \u00b7 arched porch and glazed upper bay",
+      "a": [
+        721.88,
+        1071.9
+      ],
+      "b": [
+        721.88,
+        1074.93
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 The western arch and stair are visible. The recess, threshold and soffit depth need a walk-level photograph from the landing."
+    },
+    {
+      "building": "School of Graduate Studies - Office of the Dean",
+      "label": "South wall \u00b7 masonry and projecting sash bays",
+      "a": [
+        727.6,
+        1072.49
+      ],
+      "b": [
+        730.8,
+        1072.77
+      ],
+      "view": 2,
+      "note": "2026-11-26 \u00b7 The source shows the near projecting upper bay and lower lights. Recheck sill and reveal heights from the shared walk."
+    }
+  ]
+}

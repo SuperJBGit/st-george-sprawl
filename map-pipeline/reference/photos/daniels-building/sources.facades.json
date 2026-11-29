@@ -1,0 +1,201 @@
+{
+  "building": "Daniels Building",
+  "walls": [
+    {
+      "id": "heritage-south-tower-and-main",
+      "wall": "South ceremonial frontage facing College/Spadina and its tower",
+      "directions": [
+        "S",
+        "SW",
+        "SE"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/south_face-web_0.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-6.dan-163-9.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_Spadina_Crescent%2C_full_view.jpg/960px-1_Spadina_Crescent%2C_full_view.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Knox_College_by_Micklethwaite.jpg/960px-Knox_College_by_Micklethwaite.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=13"
+      ],
+      "detail": "City 1154/1155 main south frontage around x363.68–405.10/z1265.4, with projecting wings to x≈355.4 and 413.4 and the tower (x381.42–387.37/z1263.88–1269.80) under City 1157's 37.7 m nominal. Complete 2017 restoration photo, 2016 clear SW, historic documentation and 2023 snow agree on current buff masonry and stone band order, paired lancets, gabled bays, drip moulds, recessed central doors and tall open louvred/openwork voids below the spire. Fit plinth/sash where foliage hides the outside bays."
+    },
+    {
+      "id": "heritage-west-outer",
+      "wall": "West exterior from southwestern shoulder to west dining hall gable",
+      "directions": [
+        "W",
+        "SW",
+        "NW"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-5.dan-164-1a.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-6.dan-163-9.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.018_0.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=40",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "City 1158 historic west strip x≈355.3/z1242.06–1267.74, plus western gable x≈347.75/z1233.53–1242.08. MacCallum November/December 2016 restored masonry across southwest and full-west frames gives grade to eaves, blinds/single/pair pointed sash, projecting ground door surround at the residence wing, then terminal gable with colour stone bands and three ordered pointed window registers. 2017 west plaza confirms gable and lower join. Ignore construction fences, unfinished modern skins and historic removed kitchen."
+    },
+    {
+      "id": "heritage-east-outer",
+      "wall": "East heritage elevation and lecture hall gable, from south corner to entrance court",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/news/22_daniels_exterior_jh_copy.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.007_edit-web.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/East_Side_of_1_Spadina_Crescent.jpg/960px-East_Side_of_1_Spadina_Crescent.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_Spadina_Crescent%2C_full_view.jpg/960px-1_Spadina_Crescent%2C_full_view.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-2.dan-164-12.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=39"
+      ],
+      "detail": "City 1150/1151 east wall steps from x≈413.3/z1243.9–1267.6 to the east lecture hall gable x≈422.75/z1232.35–1243.9. The distinctive pointed gable with round oculus, flanking narrow pinnacles, pairs of lancets and tall buttress-like stone piers is readable in 2017 and 2020. Snow 2023 identifies southern gable, pointed sash/sills and secondary turret; 2016 photograph is restored historic stone with construction below. Use current extents and row alterations in photos."
+    },
+    {
+      "id": "east-main-entry-court",
+      "wall": "East public entrance and reentrant sides between the old lecture wing and new cladding",
+      "directions": [
+        "E",
+        "N",
+        "S",
+        "NE"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/news/22_daniels_exterior_jh_copy.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.007_edit-web.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/East_Side_of_1_Spadina_Crescent.jpg/960px-East_Side_of_1_Spadina_Crescent.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-3.dan-164-9.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "From near (419.7,1224.2) into the east-west passage at x≈414.7, z≈1224–1231, just north of the old lecture hall gable at z1232.35. John Horner north-east approach and square later daylight view resolve wide low pale angled canopy, underside, transparent recessed lobby doors, panel/roof wedge higher up and the exposed historic north-facing return. Refine exact glass and sidewall depth against the present threshold."
+    },
+    {
+      "id": "west-main-entry-court",
+      "wall": "West public portal, folded wedge and dining wing return",
+      "directions": [
+        "W",
+        "N",
+        "S",
+        "NW"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.018_0.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-5.dan-164-1a.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "Near x≈358.5/z≈1228.1 at path 1168, before the old dining gable z≈1233.5. Post-completion photo shows glazed dark fins in vertical tapered wedge, pale angular threshold enclosure/soffit, old buff masonry north-facing return with pointed windows, and ramp as it turns toward the north base. 2016 west photo confirms panel divisions before cladding. Farthest shadowed joints are provisional."
+    },
+    {
+      "id": "addition-east-panel-wall",
+      "wall": "Contemporary eastern panel/slot elevation and northeast corner",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/news/22_daniels_exterior_jh_copy.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.007_edit-web.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/East_Side_of_1_Spadina_Crescent.jpg/960px-East_Side_of_1_Spadina_Crescent.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_Spadina_Crescent%2C_full_view.jpg/960px-1_Spadina_Crescent%2C_full_view.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg/960px-Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "World 12 east line around x414.7, z1206.8–1216.8 then a shoulder angling toward x421/z1226 and the court entry. Completed frames support black framed slot glazing, tall dark ribbed precast fields with horizontal floor joints, base segment at glass canopy, and upturned north roof profile. Structure is continuous down to the exposed grade in the plaza; berm/trees hide low north tip in a few views. Fit height to modern photos/elevations because City interior blocks do not trace the whole new exterior."
+    },
+    {
+      "id": "addition-west-panel-wall",
+      "wall": "Contemporary western façade and northwest return over planted ramp/drive",
+      "directions": [
+        "W",
+        "NW",
+        "SW"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/750.018_0.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/galleries/nov-16-5.dan-164-1a.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1_Spadina_Crescent%2C_North_Side.jpg/960px-1_Spadina_Crescent%2C_North_Side.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "World x≈358.5, z1207.1–1229.9. Current west plaza scene and north photograph support dark ribbed grey panels, slit glazing, division lines and swept roof. Original construction west gives full wall extent and the true old/new transition before grey panels were installed. Match exposed floor band to the berm and ramp. Exact western service door shape remains unverified."
+    },
+    {
+      "id": "addition-north-glass-and-gallery",
+      "wall": "Entire contemporary north elevation, returned corner fins and recessed lower level",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [
+        "https://www.daniels.utoronto.ca/sites/default/files/programs/750.138.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1_Spadina_Crescent%2C_North_Side.jpg/960px-1_Spadina_Crescent%2C_North_Side.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_Spadina_Crescent%2C_full_view.jpg/960px-1_Spadina_Crescent%2C_full_view.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg/960px-Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=13"
+      ],
+      "detail": "World 12 north frontage near (358.7,1207.1)–(414.7,1206.8), about 56 m. Current 2020 nearly front-on and 2017 dusk show transparent continuous gridded curtain wall, end piers rising beyond roof, high roofline at both ends, dark floor bands and lowered glass entrance/grade at centre between planted berms. Path 1185/1186 meets in front near (390.2,1206.9). Exposed frames at grade are direct; the extents below the berm are obscured."
+    },
+    {
+      "id": "addition-angled-roof-gables",
+      "wall": "Modern clerestory forms and roof seam behind restored masonry",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1_Spadina_Crescent%2C_full_view.jpg/960px-1_Spadina_Crescent%2C_full_view.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg/960px-Daniels_Building_at_One_Spadina_Crescent_Toronto_May_27_2023.jpg",
+        "https://www.daniels.utoronto.ca/sites/default/files/news/michaelmuraz-facultyofarchitecture01-1102px_0.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=13",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14"
+      ],
+      "detail": "The 2023 snowy and clear aerials looking west from across Spadina show actual sweeps, repeated shallow rising roof/folded skylight forms, backs of the side panels and setback above stone wings. Use existing photographs to distinguish the built roofs from undulation in proposal sheets. Match upper outline and use tempered detail in hidden roof planes."
+    },
+    {
+      "id": "northwest-service-gap",
+      "wall": "Low west service door/ramp and buried northwest end under landscape",
+      "directions": [
+        "W",
+        "NW",
+        "N"
+      ],
+      "sources": [],
+      "detail": "World road 678 approaches (358.5,1213.5). Lawn and the panel form hide local service recess from the published frontal courtyard and glass views. The approach is referenced in the 2014 planning and drawings; current leaves/vents or retaining base heights have no clear direct photo.",
+      "searches": [
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=14",
+        "https://www.daniels.utoronto.ca/news/wed-aug-30-2017-12am/new-daniels-building-one-spadina-crescent",
+        "https://canadianarchitect.com/turning-full-circle-daniels/",
+        "https://www.daniels.utoronto.ca/news/tue-jan-3-2017-12am/new-one-spadina-construction-photos-peter-maccallum",
+        "https://publicwork.ca/projects/dfald-at-one-spadina-crescent",
+        "https://www.nadaaa.com/blog/wp-content/uploads/2019/11/Blueprint_Daniels-Building_September-2019.pdf"
+      ],
+      "fieldShot": "From the public inner northwest path around (348.5,1203.1), face southeast and photograph the north/west transition, base and any retaining walls. From the sidewalk/road crossing at around (339.7,1212), face east along the loading approach, remaining outside any signed service zone."
+    },
+    {
+      "id": "heritage-modern-inner-joints",
+      "wall": "Hidden internal U-court walls and inaccessible first-floor splice behind west/east portals",
+      "directions": [
+        "N",
+        "E",
+        "W",
+        "S"
+      ],
+      "sources": [],
+      "detail": "The 2017 addition occupies the old northern courtyard. Some old wall is legible at the two public approaches already registered; interior contact walls behind those portals are not exterior, and the 1873 design or historical north photos show removed wings and former exterior fabric. Do not add exterior rows internal to the current block.",
+      "searches": [
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=11",
+        "https://www.toronto.ca/legdocs/mmis/2014/te/bgrd/backgroundfile-69672.pdf#page=41",
+        "https://www.eraarch.ca/projects/1-spadina-crescent/",
+        "https://www.daniels.utoronto.ca/news/tue-jan-3-2017-12am/new-one-spadina-construction-photos-peter-maccallum",
+        "https://canadianarchitect.com/turning-full-circle-daniels/",
+        "https://www.daniels.utoronto.ca/news/wed-aug-30-2017-12am/new-daniels-building-one-spadina-crescent"
+      ],
+      "fieldShot": "No exterior viewpoint for walls inside the linked structure. From the current east plaza at (430.5,1223.7) look WSW along the old/new seam, and from the west plaza at (347.9,1226.2) look ESE at the local door throat and roof flashing only."
+    }
+  ]
+}

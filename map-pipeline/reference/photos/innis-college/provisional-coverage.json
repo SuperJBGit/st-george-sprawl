@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Innis College",
+      "label": "Sussex glazed link",
+      "a": [
+        645.09,
+        649.489
+      ],
+      "b": [
+        647.36,
+        649.462
+      ],
+      "view": 4,
+      "note": "College heritage photo, exposure undated. Two glazed leaves and lower panels are visible beneath the canopy. Door setback and threshold need a straight lower-level view after reopening."
+    },
+    {
+      "building": "Innis College",
+      "label": "bpNichol Lane extension",
+      "a": [
+        631.1,
+        613.5
+      ],
+      "b": [
+        631.18,
+        624.31
+      ],
+      "view": 6,
+      "note": "College, 22 Oct 2026. Tall openings recede toward glazing. Base cladding and the last opening are unfinished. Compare an as-built view south from the lane bend."
+    },
+    {
+      "building": "Innis College",
+      "label": "North end of western addition",
+      "a": [
+        631,
+        600
+      ],
+      "b": [
+        647,
+        602.7
+      ],
+      "view": 6,
+      "note": "College lane photograph, 22 Oct 2026 and September aerial. End plane, glass edge and roof enclosure are diagram-registered to about two metres. Survey the corners and inspect final base cladding."
+    },
+    {
+      "building": "Innis College",
+      "label": "Innis Green west wing",
+      "a": [
+        647,
+        602.7
+      ],
+      "b": [
+        647,
+        619.25
+      ],
+      "view": 7,
+      "note": "College court photograph, 22 Oct 2026. Blue construction wrap and opening bands are visible. Foliage masks the near end in the game. Repeat from the public court after completion."
+    },
+    {
+      "building": "Innis College",
+      "label": "North face of courtyard link",
+      "a": [
+        647.1,
+        619.24
+      ],
+      "b": [
+        663,
+        619.06
+      ],
+      "view": 7,
+      "note": "College, 22 Oct 2026 and September aerial. The broad opening bands turn the corner; a silo obscures portions of the lower wall. A reverse court view is needed for the ground entrance and final soffit."
+    },
+    {
+      "building": "Innis College",
+      "label": "Victorian house front",
+      "a": [
+        630.16,
+        650.06
+      ],
+      "b": [
+        643.43,
+        650.88
+      ],
+      "view": 4,
+      "note": "College heritage photograph establishes the arch, stair, projecting upper bay and gable. Timber cornice relief and tree-screened lights need a clear street view."
+    }
+  ]
+}

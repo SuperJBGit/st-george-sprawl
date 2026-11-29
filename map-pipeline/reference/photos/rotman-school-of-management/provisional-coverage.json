@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Rotman School of Management",
+      "label": "Original entrance, canopy and glazed court",
+      "a": [
+        722.78,
+        660.73
+      ],
+      "b": [
+        723.21,
+        665.28
+      ],
+      "view": 1,
+      "note": "B Sutherland, 12 April 2011. Sloping glass canopy, dark ribs and multi-leaf opening. A cabinet conceals a jamb. Obtain the opposite approach to establish canopy roll, fascia depth and clear door width."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Event Hall street and sheltered approach",
+      "a": [
+        716.33,
+        742.8
+      ],
+      "b": [
+        716.35,
+        744.45
+      ],
+      "view": 5,
+      "note": "Tom Arban, 2014. Twin leaves sit beneath the lit north corner. Threshold controls were used in the final fit. A side view showing recess, jamb, plinth and first pier would settle the setback."
+    }
+  ]
+}

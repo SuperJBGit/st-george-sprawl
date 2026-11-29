@@ -1,0 +1,144 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Max Gluskin House",
+      "label": "Glazed addition · south reveal",
+      "a": [
+        674,
+        565.32
+      ],
+      "b": [
+        676.1,
+        565.31
+      ],
+      "view": 9,
+      "note": "2026-11-26 · Street oblique shows a receding glazed edge. Obtain the corner from the south for its depth and divisions."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "St. George · Crowther bay, balcony and porch",
+      "a": [
+        676.6,
+        565.8
+      ],
+      "b": [
+        676.8,
+        569.2
+      ],
+      "view": 1,
+      "note": "2026-11-26 · ERA porch has an inner turned post, deeper arch, narrow panelled timber leaf and stair pickets. Obtain a square threshold survey."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "St. George link · north cheek",
+      "a": [
+        674.6,
+        575.49
+      ],
+      "b": [
+        676.8,
+        575.46
+      ],
+      "view": 0,
+      "note": "2026-11-26 · Recess visible, sash and reveal depth estimated. Photograph from inside recess facing north."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "St. George link · south cheek",
+      "a": [
+        674.8,
+        582.24
+      ],
+      "b": [
+        677.5,
+        582.22
+      ],
+      "view": 2,
+      "note": "2026-11-26 · Forward brick edge visible. Obtain square cheek view beside the landing."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "North boundary · brick and vertical glazing",
+      "a": [
+        645,
+        558.77
+      ],
+      "b": [
+        664,
+        558.65
+      ],
+      "view": 3,
+      "note": "2026-11-26 · Repeated narrow upper lights supported by 2008 construction image. Finished grade and spacing need a completed parking-side photograph."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "South garden · outer brick wall",
+      "a": [
+        671,
+        591.96
+      ],
+      "b": [
+        677.98,
+        591.98
+      ],
+      "view": 0,
+      "note": "2026-11-26 · Oblique controls eastern return. Photograph parallel to garden to establish lower openings."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Crowther rear · west face",
+      "a": [
+        652.5,
+        574.8
+      ],
+      "b": [
+        652.5,
+        576.2
+      ],
+      "view": 5,
+      "note": "2026-11-26 · Return visible behind planting. Check sash storey on a leaf-off court oblique."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Crowther rear · stepped brick returns",
+      "a": [
+        663.6,
+        577.07
+      ],
+      "b": [
+        669,
+        577.08
+      ],
+      "view": 6,
+      "note": "2026-11-26 · Oblique controls brick, low openings and setbacks. Need offset-by-offset photographs for window and plinth alignment."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "South range · court-facing north wall",
+      "a": [
+        664,
+        581.45
+      ],
+      "b": [
+        669.29,
+        581.43
+      ],
+      "view": 6,
+      "note": "2026-11-26 · Near-bridge sash evidenced. Obtain a side-on court view for pitch and far bays."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Court · south face of north wing",
+      "a": [
+        652.5,
+        568.06
+      ],
+      "b": [
+        655.8,
+        568.04
+      ],
+      "view": 5,
+      "note": "2026-11-26 · Historic house masks terminal modules. Photograph rust-to-brick junction square-on."
+    }
+  ]
+}

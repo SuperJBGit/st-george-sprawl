@@ -1,0 +1,52 @@
+{
+  "facades": [
+    {
+      "building": "Cumberland House",
+      "label": "St. George upper sash and cornice",
+      "a": [741.06772, 1359.70],
+      "b": [741.14806, 1372.30],
+      "view": 1,
+      "note": "Y 5.55–9.84 m. Four legible shuttered sashes and the bracketed cornice, compared with SimonP. The game tree screens the fifth sash and south end. Roof and chimney offsets are outside this interval."
+    },
+    {
+      "building": "Cumberland House",
+      "label": "St. George bay, north splay",
+      "a": [738.39093, 1358.625],
+      "b": [737.51907, 1359.725],
+      "view": 1,
+      "note": "Y 1.39–5.20 m. Narrow splay sash and bracketed canopy. Hedges screen the historic foundation and the porch beyond."
+    },
+    {
+      "building": "Cumberland House",
+      "label": "St. George bay, straight front",
+      "a": [736.84857, 1360.03],
+      "b": [737.05143, 1364.29],
+      "view": 0,
+      "note": "Y 1.39–5.22 m. Two legible tall sashes and green-edged projecting canopy. The 2023 plaque masks some lower glazing, confirmed from view 1. Exact ornament, stone base and ruled joints are outside this interval."
+    },
+    {
+      "building": "Cumberland House",
+      "label": "St. George entrance and steps",
+      "a": [738.61980, 1366.34],
+      "b": [738.65069, 1369.49],
+      "view": 1,
+      "note": "Y 0.15–4.33 m. Short stair, two rails, door surround, transom and sidelights. The winter street view corroborates the layout. Tread dimensions, hardware and threshold grade are estimates."
+    },
+    {
+      "building": "Cumberland House",
+      "label": "St. George south veranda",
+      "a": [739.62010, 1371.35],
+      "b": [739.67147, 1376.03],
+      "view": 1,
+      "note": "Y 0.77–3.75 m. Near open veranda, slim posts, low pitched canopy edge and balustrade. Branches and the source plaque limit the far end and its return."
+    },
+    {
+      "building": "Cumberland House",
+      "label": "North shoulder of the street block",
+      "a": [741.32, 1358.49],
+      "b": [744.50, 1358.49],
+      "view": 1,
+      "note": "Y 5.30–9.75 m. Exposed blank north shoulder above the low north porch, including the cornice profile. The farther return and recessed wing stay outside this check."
+    }
+  ]
+}

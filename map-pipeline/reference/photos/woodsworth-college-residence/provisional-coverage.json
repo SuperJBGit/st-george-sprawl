@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.25,
+        453.73
+      ],
+      "b": [
+        754.31,
+        485.41
+      ],
+      "view": 3,
+      "note": "The university courtyard photo supports the three-level brick-and-glass group. The two terminal jambs and blind end pier are unresolved. Refit the oblique before marking the bay count checked."
+    }
+  ]
+}

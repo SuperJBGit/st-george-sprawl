@@ -1,0 +1,139 @@
+{
+  "building": "Faculty Club",
+  "walls": [
+    {
+      "id": "willcocks-front",
+      "wall": "North Georgian front on Willcocks from X438.2 to X457.8 near Z1063.8–1064.0",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/HD1sRifuAz.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/UofTFacultyClub2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/University_of_Toronto_Faculty_Club.JPG"
+      ],
+      "detail": "Whole seven-bay rhythm with three upper round heads, transomed windows, brick garden plinth, stepped portico/balcony, bracketed eave and small parapet groups. Two seasonally complementary views. The hedge and spruce hide portions of the basement and individual sills."
+    },
+    {
+      "id": "main-colonnade",
+      "wall": "Centered north entrance portico and east side door on the same north plane",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/HD1sRifuAz.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/University_of_Toronto_Faculty_Club.JPG",
+        "https://facultyclub.utoronto.ca/wp-content/uploads/2025/03/FC-1.png",
+        "https://www.utoronto.ca/sites/default/files/2018-09-21-faculty-club-exterior-resized.jpg"
+      ],
+      "detail": "Central freestanding columns, projecting cornice/soffit, upper balcony and short stair. Secondary door sits in first east bay, with simple trim and its own stair. Use leaf-off to register the sidewalk and taller thresholds. Floor heights and projection remain approximate."
+    },
+    {
+      "id": "northwest-return",
+      "wall": "Exposed west turn of historic front around X438.1–439.2 and Z1064–1079",
+      "directions": [
+        "W",
+        "N"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/University_of_Toronto_Faculty_Club.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/UofTFacultyClub2.jpg"
+      ],
+      "detail": "Winter view resolves two upper rectangular sashes, near lower sash and portions of the second, brick belt, return cornice and chimney. Further upper opening and base are obscured. Only carry the confirmed opening groups."
+    },
+    {
+      "id": "northeast-return",
+      "wall": "Northeast brick cheek at X457.8 facing Earth Sciences, beginning near Z1064",
+      "directions": [
+        "E",
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/HD1sRifuAz.jpg",
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---2024-Aerial.png"
+      ],
+      "detail": "Side glimpse supports exposed red brick and long high shadow line for the near segment. Tiny service grille and their trim visible. No whole lower east run credited."
+    },
+    {
+      "id": "east-accessible-door",
+      "wall": "East lane accessible door and transition from high house to lower 1105 wing, X≈457 and Z1067–1100",
+      "directions": [
+        "E",
+        "S",
+        "N"
+      ],
+      "sources": [],
+      "detail": "2025 event wayfinding confirms an east-side accessible entrance. Northeast photo stops before a resolved door and grade. The ramp length and jamb position have no matched source.",
+      "searches": [
+        "Club owner and 2025 event directions",
+        "Earth Sciences street oblique and west wing",
+        "winter/shoulder season and street map"
+      ],
+      "fieldShot": "Stand on the public Willcocks sidewalk at the east mouth of 41 Willcocks near X459 Z1060. Face south down the Faculty Club and Earth Sciences gap to include the signed accessible entrance, jambs, full ramp or steps, and neighbour corner."
+    },
+    {
+      "id": "west-patio",
+      "wall": "West brick wall and covered patio frame, approximate X431–439 and Z1081–1103",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://facultyclub.utoronto.ca/wp-content/uploads/2025/02/120829_source_01-1024x683.jpg",
+        "https://pbs.twimg.com/media/FWci2LuXkAIsUHW?format=jpg&name=large",
+        "https://facultyclub.clubhouseonline-e3.com/getmedia/b3eddaa0-5b13-4a04-96d7-c5ccb00062fd/5_1;.aspx?ext=.jpg"
+      ],
+      "detail": "Independent views down the covered patio identify the existing club wall with slim pale sash, sill, brick divisions and raised greenery. Steel lean-to, retractable canopy, glazed/panel edges and north end are partly visible. This supports a patio enclosure and selected window fragments. Exact footprint, lower apertures and south endpoint are estimates."
+    },
+    {
+      "id": "west-rear-step",
+      "wall": "West rear shoulder, X431–439 between Z1081 and Z1103",
+      "directions": [
+        "W",
+        "S",
+        "N"
+      ],
+      "sources": [],
+      "detail": "World and City differ on the covered patio envelope. The patio photos resolve part of the western club wall above planters, but further rear base, sill and door stations are hidden.",
+      "searches": [
+        "Winter historical turn and owner gallery",
+        "New College III architectural gallery",
+        "2024 aerial / roof and patio sources"
+      ],
+      "fieldShot": "From public Willcocks near X434 Z1064 face southeast into the corridor. Continue only if visitor access is signed and use the closest public point near X434 Z1080 to look east at the lower west wing."
+    },
+    {
+      "id": "rear-south",
+      "wall": "Rear south termination and two lower sections, X431–457 near Z1098–1103",
+      "directions": [
+        "S",
+        "W",
+        "E"
+      ],
+      "sources": [],
+      "detail": "Aerial and City show separate roof masses. The rear wall, terrace opening locations, grade and near-party conditions remain unregistered at eye height.",
+      "searches": [
+        "Owner rooms and 2018 renovation releases",
+        "Patio and roof garden images",
+        "Koffler/GSA reverse and aerial",
+        "historical Primrose Club and map"
+      ],
+      "fieldShot": "From the nearest open rear campus path around X438 Z1106 look north-northeast into the rear. If it is a club service area, ask the owner for a ground-to-eave photo from the patio."
+    },
+    {
+      "id": "roof-plan",
+      "wall": "Primrose main roof and low rear roofs",
+      "directions": [
+        "N",
+        "S"
+      ],
+      "sources": [
+        "https://storage.ghost.io/c/f4/a5/f4a5a653-a539-47a1-bf04-7772bfe5a812/content/images/2025/08/Spadina-Crescent---2024-Aerial.png",
+        "https://upload.wikimedia.org/wikipedia/commons/9/9e/University_of_Toronto_Faculty_Club.JPG",
+        "https://www.acotoronto.ca/images/buildings/Large/HD1sRifuAz.jpg"
+      ],
+      "detail": "Roof top and different parapet/roof outlines are visible. City 1104 and 1105 give different height samples. Aerial is plan support only and no hidden façade credit."
+    }
+  ]
+}

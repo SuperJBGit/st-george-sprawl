@@ -1,0 +1,86 @@
+[
+ {
+  "file": "st_2024-08_h344_p22_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6596264,-79.3951614,106a,75y,344h,112t/data=!3m7!1e1!3m5!1sArnLM6wP5qm7vozMSH1VrQ!2e0",
+  "pano_lat": 43.6596264,
+  "pano_lon": -79.3951614,
+  "heading": 344.0,
+  "pitch": 22.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [],
+  "frame_share": "SFB not the main building: seen = Engineering Annex 58%, Pratt 28%",
+  "occlusion": "narrow lane; walls of Annex and Pratt fill the frame",
+  "usable": false,
+  "notes": "Aug 2024. Wrong building (SFB S face is blocked by the Annex and Pratt; no clear street view of it from this lane). Not usable for SFB."
+ },
+ {
+  "file": "st_2020-10_h164_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.660489,-79.3954075,108a,75y,164h,115t/data=!3m7!1e1!3m5!1s1YJrAQwNANCsuMI_G9DKVg!2e0",
+  "pano_lat": 43.660489,
+  "pano_lon": -79.3954075,
+  "heading": 164.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2020-10",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "100% N face (walk_tools seen: N facade of SFB 38.2 m edge, front-on 19 deg, 13 m)",
+  "occlusion": "no trees; lamp post and bike-share rack at the base; info card covers the top-left; roof line/top cornice just fits",
+  "usable": true,
+  "notes": "Oct 2020 (newest offered). Close view of the N face: buff/yellow brick, 4 floors visible: ground floor with tall round-arched windows (two-light with transom, white frames, 2-3 pane rows), a heavy horizontal stone string course above it, 1st floor round-arched windows (two-light), 2nd and 3rd floors rectangular windows with segmental/flat heads grouped in pairs and separated by brick pilasters, stone dentilled cornice and frieze at the top, parapet above. Left ground-floor has a large arched opening with a roll-up door. Solar-powered signboard on right."
+ },
+ {
+  "file": "st_2020-10_h74_p20_2.jpg",
+  "final_url": "https://www.google.com/maps/@43.6603741,-79.3958836,108a,75y,74h,110t/data=!3m7!1e1!3m5!1swKThr4kLHvsL2kd9SXe2HQ!2e0",
+  "pano_lat": 43.6603741,
+  "pano_lon": -79.3958836,
+  "heading": 74.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2020-10",
+  "facades_visible": [
+   "N"
+  ],
+  "frame_share": "24% SFB N face raking 70 deg at 33 m; Simcoe Hall 17%, Galbraith N 12%",
+  "occlusion": "looks east along Galbraith Rd; parked cars lower right; foliage mid-left; whole upper wall is oblique",
+  "usable": true,
+  "notes": "Oct 2020. Oblique run of SFB's N face along the lane (buff brick, 4 storeys, round-arched windows on the lower two floors with stone string course, flat-headed on upper, dentilled cornice), with a small canopy/porch structure at its east end (dark steel canopy over entrance steps). Galbraith N face (brown brick, tall vertical windows) on the right. Used with st_2020-10_h164_p25_1 for the SFB N face."
+ },
+ {
+  "file": "st_2024-08_h256_p25_2.jpg",
+  "final_url": "https://www.google.com/maps/@43.660402,-79.3946948,107a,75y,256h,115t/data=!3m7!1e1!3m5!1shFxXY5nt2nEWfhzgNeZVoA!2e0",
+  "pano_lat": 43.660402,
+  "pano_lon": -79.3946948,
+  "heading": 256.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2024-08",
+  "facades_visible": [
+   "E",
+   "N"
+  ],
+  "frame_share": "39%+33% two SFB E-end wings (seen: E facade 16.4 m and 11.2 m edges at 26-28 m), N facade oblique 16%",
+  "occlusion": "dense leaf-on oak and lamp post cover the left 55% and the base; E end seen across a plaza; Aug 2024 only date with May 2021 (also leaf-on); no winter date offered",
+  "usable": true,
+  "notes": "Aug 2024. Visible: SFB's NE/E end in pale yellow brick with wide pilasters, small square windows high up under a stone cornice with parapet, a doorway with steps (dark wooden door) and a blue plaque, light stone plinth; a lower stone-trimmed block at right; Convocation Hall's green dome at the right edge."
+ },
+ {
+  "file": "st_2021-05_h307_p20_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6604595,-79.3949744,107a,75y,307h,110t/data=!3m8!1e1!3m6!1svFc8k2a__-4Vnmb-Vy1Ufw!2e0!5s20210501T000000",
+  "pano_lat": 43.6604595,
+  "pano_lon": -79.3949744,
+  "heading": 307.0,
+  "pitch": 20.0,
+  "fov": 75.0,
+  "date": "2021-05",
+  "facades_visible": [
+   "E"
+  ],
+  "frame_share": "62% SFB E facade oblique 39 deg at 6 m (very close, upper corner); Convocation Hall 17+9+5% at right",
+  "occlusion": "flowering dogwood and a red maple cover the lower middle; dates strip covers bottom ~20%; spring (May) light leaf",
+  "usable": true,
+  "notes": "May 2021 (Aug 2024 is leaf-on and blocks it entirely; no winter date at this pano). SFB E end close-up: buff brick wall with horizontal stone string courses (about every storey pair), stone sills, big square-headed windows with stone surrounds, projecting stone cornice with dentils at the top corner, rusticated stone base at the left."
+ }
+]

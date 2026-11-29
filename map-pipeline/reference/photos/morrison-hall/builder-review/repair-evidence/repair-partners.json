@@ -1,0 +1,14 @@
+{
+  "names": [
+    "Morrison Hall",
+    "Howard Ferguson Dining Hall"
+  ],
+  "visible": [
+    true,
+    true
+  ],
+  "hashes": {
+    "morrison-hall": "e01af7afa1aab046e2528fbc5d5a147b88f17589893129328deafbc93a78c3a1",
+    "howard-ferguson-dining-hall": "e38166ead3573b8ea55af8f67ab86c5afc0aa80a014a3fe00f1648d446144e00"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "St. Hilda's College",
+      "label": "Devonshire original entrance range",
+      "a": [
+        802.07,
+        657.3
+      ],
+      "b": [
+        802.08,
+        654
+      ],
+      "view": 9,
+      "note": "2026-11-26 \u00b7 Portico head between the column centres. SimonP establishes a recessed pale panel and central opening. A close frontal and upward photograph would resolve the relief, lamp and beam depths."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "Kirkwood east meadow frontage",
+      "a": [
+        786.47,
+        617.8
+      ],
+      "b": [
+        786.53,
+        624.3
+      ],
+      "view": 4,
+      "note": "2026-11-26 \u00b7 Meadow-side wall plane and upper opening rhythm only. A current view including the pavilion corner and the north wing door would fix bay and threshold positions."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "Rowlinson east frontage",
+      "a": [
+        804,
+        687.3
+      ],
+      "b": [
+        804.02,
+        690.2
+      ],
+      "view": 7,
+      "note": "2026-11-26 \u00b7 North shoulder of the east addition. Photograph across Devonshire with the south pavilion and junction together to establish the first openings."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "Original south arm upper garden return",
+      "a": [
+        782.7,
+        670.25
+      ],
+      "b": [
+        775,
+        670.26
+      ],
+      "view": 6,
+      "note": "2026-11-26 \u00b7 Above y=7.3 only, dormer-bearing roof slope. A garden-facing oblique at grade would resolve dormer positions, windows and grade."
+    }
+  ]
+}

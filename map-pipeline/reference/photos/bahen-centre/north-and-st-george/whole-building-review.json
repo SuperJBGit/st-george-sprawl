@@ -1,0 +1,210 @@
+{
+  "name": "Bahen Centre for Information Technology",
+  "views": [
+    {
+      "label": "overview-NE",
+      "cam": [
+        776.5147373021645,
+        124,
+        1229.245811833822
+      ],
+      "look": [
+        639,
+        14,
+        1305
+      ],
+      "fov": 51,
+      "imageSize": [
+        960,
+        740
+      ]
+    },
+    {
+      "label": "overview-SE",
+      "cam": [
+        714.7541881661781,
+        124,
+        1442.5147373021643
+      ],
+      "look": [
+        639,
+        14,
+        1305
+      ],
+      "fov": 51,
+      "imageSize": [
+        960,
+        740
+      ]
+    },
+    {
+      "label": "overview-SW",
+      "cam": [
+        501.48526269783554,
+        124,
+        1380.754188166178
+      ],
+      "look": [
+        639,
+        14,
+        1305
+      ],
+      "fov": 51,
+      "imageSize": [
+        960,
+        740
+      ]
+    },
+    {
+      "label": "overview-NW",
+      "cam": [
+        563.2458118338219,
+        124,
+        1167.4852626978357
+      ],
+      "look": [
+        639,
+        14,
+        1305
+      ],
+      "fov": 51,
+      "imageSize": [
+        960,
+        740
+      ]
+    },
+    {
+      "label": "street-v2",
+      "cam": [
+        695.743,
+        1.494,
+        1326.279
+      ],
+      "look": [
+        673.504,
+        11.261,
+        1303.27
+      ],
+      "fov": 65.997,
+      "imageSize": [
+        800,
+        533
+      ],
+      "ref": "../map-pipeline/reference/photos/bahen-centre/web/web5_s.jpg"
+    },
+    {
+      "label": "street-v10",
+      "cam": [
+        667,
+        1.7,
+        1233
+      ],
+      "look": [
+        667,
+        8.8,
+        1252
+      ],
+      "fov": 75,
+      "imageSize": [
+        900,
+        650
+      ]
+    },
+    {
+      "label": "street-v14",
+      "lat": 43.6605996,
+      "lon": -79.3969912,
+      "heading": 200,
+      "pitch": 10,
+      "fov": 90,
+      "eye": 2.5,
+      "imageSize": [
+        800,
+        775
+      ],
+      "ref": "../map-pipeline/reference/photos/bahen-centre/st_May-2019_h200_p10_018.jpg"
+    },
+    {
+      "label": "street-v15",
+      "cam": [
+        624,
+        1.7,
+        1410
+      ],
+      "look": [
+        626,
+        13.2,
+        1356
+      ],
+      "fov": 52,
+      "imageSize": [
+        725,
+        900
+      ],
+      "ref": "../map-pipeline/reference/photos/bahen-centre/web/web1_s.jpg"
+    },
+    {
+      "label": "street-v16",
+      "cam": [
+        608,
+        1.7,
+        1375
+      ],
+      "look": [
+        611,
+        9.2,
+        1353.6
+      ],
+      "fov": 75,
+      "imageSize": [
+        800,
+        700
+      ]
+    },
+    {
+      "label": "street-v17",
+      "cam": [
+        704,
+        1.7,
+        1265
+      ],
+      "look": [
+        679,
+        9.3,
+        1263
+      ],
+      "fov": 60,
+      "imageSize": [
+        800,
+        800
+      ]
+    },
+    {
+      "label": "street-v18",
+      "cam": [
+        617,
+        1.7,
+        1278
+      ],
+      "look": [
+        623,
+        25,
+        1293.5
+      ],
+      "fov": 72,
+      "imageSize": [
+        800,
+        800
+      ]
+    }
+  ],
+  "bounds": [
+    585,
+    -0.1,
+    1245,
+    692,
+    41,
+    1365
+  ],
+  "liveOverlapHits": []
+}

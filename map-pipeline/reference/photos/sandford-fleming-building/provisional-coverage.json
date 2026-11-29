@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road southeast pavilion, exposed east front",
+      "a": [
+        852.13071,
+        1341.5
+      ],
+      "b": [
+        852.10402,
+        1334
+      ],
+      "view": 8,
+      "note": "Y 8.54–11.89 m. Two upper sash axes and the middle hood. ACO winter angle, with Baker as an independent check on hood shape; branches cross the hood. Recheck the second oblique for opening depth and station."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road southeast pavilion, exposed east front",
+      "a": [
+        852.13018,
+        1341.35
+      ],
+      "b": [
+        852.12359,
+        1339.5
+      ],
+      "view": 8,
+      "note": "Y 3.31–6.35 m. Middle lower opening and flanking stone from the winter oblique. Branches obscure pieces of the sash. Recheck the second oblique for opening depth and station."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road southeast pavilion, exposed east front",
+      "a": [
+        852.10954,
+        1335.55
+      ],
+      "b": [
+        852.10562,
+        1334.45
+      ],
+      "view": 8,
+      "note": "Y 5.55–6.35 m. Head and upper portion of the farther lower sash. Tree-screened lower jamb and sill excluded. Recheck the second oblique for opening depth and station."
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "King’s College Road southeast pavilion, exposed east front",
+      "a": [
+        852.1421,
+        1344.7
+      ],
+      "b": [
+        852.13961,
+        1344.0
+      ],
+      "view": 8,
+      "note": "Y 0.99–2.14 m. Visible core of the near basement light only. Grille layout, sill depth and both farther basement lights are provisional. Recheck the second oblique for opening depth and station."
+    }
+  ]
+}

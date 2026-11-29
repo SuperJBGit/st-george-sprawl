@@ -1,0 +1,119 @@
+{
+  "building": "Stewart Building",
+  "walls": [
+    {
+      "id": "north-college",
+      "wall": "College Street front across X≈1036.5–1060.5, Z≈1459.3",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=13",
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256971.pdf#page=2",
+        "https://www.acotoronto.ca/images/buildings/Large/StewartBuilding3.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stewart_Building_2023_jeh.jpg"
+      ],
+      "detail": "Rounded ends, divided sash, paired central gables, three-dimensional brick bands and turrets. Use images from grade to roof; overall height requires photo fitting."
+    },
+    {
+      "id": "north-entrance",
+      "wall": "College Street central stair and arched loggia, X centre≈1048",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=13",
+        "https://homepages.bluffton.edu/~sullivanm/canada/toronto/stewart/5820.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stewart_Building_2023_jeh.jpg"
+      ],
+      "detail": "Existing raised landing, paired approach stairs, brick retaining face and arched portal with clustered centre posts. Fit threshold, side depth and setbacks against the obliques."
+    },
+    {
+      "id": "east-main",
+      "wall": "East wall between north and southeast towers, X≈1060, Z≈1460.5–1492",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=13",
+        "https://www.acotoronto.ca/images/buildings/Large/StewartBuilding2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stewart_Building_2023_jeh.jpg",
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=14"
+      ],
+      "detail": "Grade to green roof with lower great arches, lighter stone, upper blind openings and three tall gables. Trees/cars mask some base details. ACO and ERA reverse provide separate tower controls."
+    },
+    {
+      "id": "west-main",
+      "wall": "West gable and inset wall, X≈1036.5–1039, Z≈1461.4–1491.6",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=14",
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256971.pdf#page=3",
+        "https://www.acotoronto.ca/images/buildings/Large/StewartBuilding1.jpg"
+      ],
+      "detail": "West yellow-buff gable and chimney, boarded openings, plain masonry, exposed emergency stair, dark low doors and deeper party-side wall. A fence screens isolated base panels."
+    },
+    {
+      "id": "south-main",
+      "wall": "High historic rear wall around Z≈1491.3 from X≈1039 to 1061.2",
+      "directions": [
+        "S",
+        "SE"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=14",
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256971.pdf#page=3"
+      ],
+      "detail": "Fire escape beside chimney/gable and the southeast rounded return, narrow sash and upper hipped copper roof. Model the visible portion above low wing/vehicles. Low openings behind them remain unproved."
+    },
+    {
+      "id": "south-wing-visible-roof",
+      "wall": "Low southwest extension in front of the historic S wall, around X≈1029.4–1051.3, Z≈1492.9–1500.7",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [
+        "https://www.toronto.ca/legdocs/mmis/2025/pb/bgrd/backgroundfile-256422.pdf#page=14"
+      ],
+      "detail": "Photo shows a fenced low volume and its upper edge at image left. Keep exact unpictured elevations and relationship to lower thresholds on the City shell."
+    },
+    {
+      "id": "south-wing-end-gap",
+      "wall": "Ground-level south and west faces of low extension and inner step",
+      "directions": [
+        "S",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Parking, fence and nearer volume obscure the wing end, windows, door and court-level transition. No legible frontage or rear corner independent of City footprint.",
+      "searches": [
+        "Stewart/Toronto Athletic Club/Police Headquarters under winter, early spring and late autumn",
+        "2025 ERA photos, June 2025 City report and 2026 TDSB context",
+        "155 College and Orde School reverse, City aerial and footprint, ACO and Commons",
+        "No current rear panorama with an unobstructed low wing."
+      ],
+      "fieldShot": "From the public College Street sidewalk west of No. 149 near 43.659357,-79.392291, look southeast down the west lot edge. Include the lower doors and start of the rear wing. The wing end itself may require owner access behind the fence."
+    },
+    {
+      "id": "southeast-base-gap",
+      "wall": "Southeast low masonry and service-court junction behind vehicles",
+      "directions": [
+        "S",
+        "E"
+      ],
+      "sources": [],
+      "detail": "General outline established by the ERA reverse. No reliable at-grade opening count or service access detail below the photographed car/fence line.",
+      "searches": [
+        "Stewart/Toronto Athletic Club/Police Headquarters under winter, early spring and late autumn",
+        "2025 ERA photos, June 2025 City report and 2026 TDSB context",
+        "155 College and Orde School reverse, City aerial and footprint, ACO and Commons",
+        "No current rear panorama with an unobstructed low wing."
+      ],
+      "fieldShot": "From the public College Street sidewalk just east of No. 149 near 43.659456,-79.391826, face south-southwest down the side of the property, including the rear wing, ground, fence and service gate. Stay outside the gate. If the far rear is blocked, request an ERA or owner rear-ground-level frame."
+    }
+  ]
+}

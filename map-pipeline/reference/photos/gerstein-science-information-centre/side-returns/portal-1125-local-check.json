@@ -1,0 +1,37 @@
+{
+  "portal": [],
+  "remoteBefore": [
+    {
+      "a": "mesh#ad813e",
+      "b": "mesh#345d48",
+      "count": 1,
+      "area": 0.02,
+      "at": [
+        1046.5,
+        13.3,
+        1168.5
+      ]
+    }
+  ],
+  "remoteWithGersteinOverlayDetached": [
+    {
+      "a": "mesh#ad813e",
+      "b": "mesh#345d48",
+      "count": 1,
+      "area": 0.02,
+      "at": [
+        1046.5,
+        13.3,
+        1168.5
+      ]
+    }
+  ],
+  "box": [
+    1046,
+    12.8,
+    1168,
+    1047,
+    13.8,
+    1169
+  ]
+}

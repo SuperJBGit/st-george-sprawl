@@ -1,0 +1,252 @@
+{
+  "building": "Gerstein Science Information Centre",
+  "walls": [
+    {
+      "id": "samuel-north",
+      "wall": "Samuel north wall along Hart House Circle, X975.3–1019.3 at Z1084.5",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/65535/52502274173_e5720cc10f_5k.jpg",
+        "https://live.staticflickr.com/65535/52500050589_6ec866b7a9_b.jpg",
+        "https://urbantoronto.ca/forum/attachments/dsc02186-jpg.493582/",
+        "https://urbantoronto.ca/forum/attachments/dsc02181-jpg.493577/"
+      ],
+      "detail": "Continuous street-height coverage from the NW corner to the Morrison connector. Reproduce tall panels with interrupted horizontal mullions and a pair of short lights beneath each, separately spaced basement lights, low east end door, projecting sill and plain coping. Approx. roof 11 m above local photo grade, panel bank 3–10 m and lower lights roughly 1–2 m. Exact count, steps and onsite grade provisional."
+    },
+    {
+      "id": "hart-house-north-dock",
+      "wall": "Morrison north terminal and loading recess, X1022.6–1029.2 at Z1077.75",
+      "directions": [
+        "N"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/65535/52502274173_e5720cc10f_5k.jpg",
+        "https://live.staticflickr.com/65535/52500050589_6ec866b7a9_b.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilion.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilionR.jpg"
+      ],
+      "detail": "2022-era panorama and leaf-off frame anchor a dark open dock throat, stone piers and full projecting window above. Estimated opening 4.2–4.7 m wide and about 4.5 m above the Samuel lawn datum. Dock paving drops below that lawn. Visible outer portal only, no measurements of inner service depth."
+    },
+    {
+      "id": "north-slot",
+      "wall": "Samuel northeast corner and glazed slot toward Morrison, X1019–1023 at stepped Z1084–1087",
+      "directions": [
+        "N",
+        "E",
+        "W"
+      ],
+      "sources": [
+        "https://live.staticflickr.com/65535/52502274173_e5720cc10f_5k.jpg",
+        "https://live.staticflickr.com/65535/52500050589_6ec866b7a9_b.jpg"
+      ],
+      "detail": "The panorama exposes the setback connector between the northern wing and the dock tower, with two opposing reveals and horizontal divisions. Approximate planar ties from City. The vegetation masks the very foot."
+    },
+    {
+      "id": "morrison-east",
+      "wall": "Morrison long Queen’s Park side, X1029.2–1029.4, Z1077.75–1118.8",
+      "directions": [
+        "E"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilion.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilionR.jpg"
+      ],
+      "detail": "Retain prior provisional long east panel and terminal frame. Day and dusk show dark glazing, deep stone fins, upper daylight, roof, and some lower wall. Ground profile and first low windows still obscured by berm."
+    },
+    {
+      "id": "morrison-faceted",
+      "wall": "Morrison east projecting faceted bay, X1029–1040, Z1117–1129",
+      "directions": [
+        "N",
+        "E",
+        "S"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilion.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/MorrisonPavilionR.jpg"
+      ],
+      "detail": "The dusk reverse shows the projecting bay’s glazed NE-facing facets, dark stone fins and canopy heads. City controls the facet polygon. The SE facet and ground edge are hidden in the oblique; refrain from mirroring the visible frames."
+    },
+    {
+      "id": "morrison-south-join",
+      "wall": "Morrison east tail and terminal return to historic stack, X1020–1031 at Z1128–1151",
+      "directions": [
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [],
+      "detail": "Far left of award photo gives distant lit panes but insufficient physical endpoints. No registered grade or meeting of the two wings.",
+      "searches": [
+        "ACO/Atlas award day and dusk",
+        "Morrison 2017 university lead and architect archive",
+        "Queen’s Park and Hart House reverse search"
+      ],
+      "fieldShot": "From public east path near X1057 Z1140, face NW through the gap toward the historic/Morrison recess. If foliage blocks it, move south along the paved route and reverse northwest without entering planted grade."
+    },
+    {
+      "id": "stack-east",
+      "wall": "Rear stack outer east and site steps, X1044–1047 from Z1155 to Z1170",
+      "directions": [
+        "E",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Outer shape is on City 939/946. No independent frame resolves the upper/lower façade above the retaining slope.",
+      "searches": [
+        "Medical Sciences north reverse and City heritage plates",
+        "Queen’s Park Welcome Path and historic campus archives",
+        "Morrison pavilion’s leaf-off daylight/dusk and Anatomy Lane pano"
+      ],
+      "fieldShot": "Stay on the Queen’s Park-side public path near X1057 Z1140 and face SW. Repeat farther south near Anatomy Lane, facing NW to include the east endpoint and retain wall."
+    },
+    {
+      "id": "stack-south",
+      "wall": "South service wall and first stack bays east of checked return, X1002.53–1046.5 from Z1194 toward Z1170",
+      "directions": [
+        "S",
+        "E",
+        "W"
+      ],
+      "sources": [],
+      "detail": "The stepped footprint is clear. Southwest camera stops at the southwest historic return. No photo registers the modern service doors, ramp toe, or change in grade east of it.",
+      "searches": [
+        "Bahga southwest photograph",
+        "Medical Sciences opposite and north approach plate search",
+        "Welcome Path, Anatomy Lane and university winter photos"
+      ],
+      "fieldShot": "Stand on the public Medical Sciences side of Anatomy Lane near X1009 Z1201. Face north-northwest and include Gerstein's last historic gable bay, first stack bays, all of the ramp and paving grade."
+    },
+    {
+      "id": "historic-south",
+      "wall": "Historic south stone wall X983.0–1003.9, Z1194.5–1194.6",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/gerstein-science-information-centre/side-returns/bahga-southwest.jpg"
+      ],
+      "detail": "Existing check X984.33–1002.53 Y3.23–11.42. Well supported middle and upper seven-arch rhythm. Basement heads and precise grade remain masked."
+    },
+    {
+      "id": "historic-sw-gable",
+      "wall": "Historic southwest gable X982.9–983.0, Z1184–1194.6",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/gerstein-science-information-centre/side-returns/bahga-southwest.jpg"
+      ],
+      "detail": "Keep the seven-metre checked section Y5.85–7.25 and Y8.30–10.92 and the gable silhouette. Nearby foliage screens lower sill positions."
+    },
+    {
+      "id": "historic-tower",
+      "wall": "Historic west tower door and north tower upper return near X976/Z1148–1154",
+      "directions": [
+        "W",
+        "N"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/gerstein-science-information-centre/simonp-winter.jpg",
+        "map-pipeline/reference/photos/gerstein-science-information-centre/side-returns/bahga-tower-door.jpg",
+        "https://live.staticflickr.com/65535/52499216197_c364b23b9e_b.jpg"
+      ],
+      "detail": "Retain posted upper and door head checks. New frontal leaf-off plate shows the grade, full stair toe and the portal behind the west well. Upper return remains independently supported only where previously documented."
+    },
+    {
+      "id": "historic-west-reading",
+      "wall": "Historic west reading wing and west approach from Z1154–1166",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/gerstein-science-information-centre/simonp-winter.jpg",
+        "https://live.staticflickr.com/65535/52499216197_c364b23b9e_b.jpg"
+      ],
+      "detail": "Near-triplet, adjacent lower opening and west bay beyond historic portal are readable. Roof pitch and last interval past the photo edge remain provisional."
+    },
+    {
+      "id": "historic-lower-north",
+      "wall": "Historic lower north tower return and northwest garden wall stepped behind porch",
+      "directions": [
+        "N",
+        "W"
+      ],
+      "sources": [],
+      "detail": "The wide leafy diagonal cannot be tied to this stepped lower wall. Frontal photograph improves the porch alone.",
+      "searches": [
+        "SimonP 2007 winter",
+        "Bahga disputed 2018 northwest Commons file",
+        "new GeoWalk frontal and west construction context"
+      ],
+      "fieldShot": "From public Circle paving near X969 Z1143 face ESE, in leaf-off light, including the whole lower north step and wall under its window row."
+    },
+    {
+      "id": "west-recess",
+      "wall": "Historic exterior west recess / intervening court from Z1166 to Z1184, X983–989",
+      "directions": [
+        "W",
+        "N",
+        "S"
+      ],
+      "sources": [],
+      "detail": "Wing sides and scrolled projection appear in City plan. Trees and silhouette obscure the walls between the historic range and southwest return.",
+      "searches": [
+        "Bahga two 2018 obliques",
+        "historic elevated 1987 front and other winter Circle photos",
+        "Medical Sciences reverse"
+      ],
+      "fieldShot": "Stand on the public side of the Circle/Anatomy Lane fork near X967 Z1178, face east and then northeast. Photograph into the recess from public path level and keep site boundaries."
+    },
+    {
+      "id": "samuel-west",
+      "wall": "Samuel Circle west entrance, reading room and west link at about X975–982, Z1100–1135",
+      "directions": [
+        "W"
+      ],
+      "sources": [
+        "map-pipeline/reference/photos/gerstein-science-information-centre/raysonho-entrance.jpg",
+        "map-pipeline/reference/photos/gerstein-science-information-centre/side-returns/bahga-samuel-steps.jpg",
+        "https://live.staticflickr.com/65535/52500220175_5a6f03cb87_b.jpg"
+      ],
+      "detail": "Published checked limits hold. New nearly frontal leaf-off photograph confirms both ends of the stair, lower panels and glass screen behind it."
+    },
+    {
+      "id": "samuel-south-return",
+      "wall": "Deep Samuel return at Z1126.7 from X976.4 to X982.1 and opposite recessed cheek",
+      "directions": [
+        "S",
+        "W",
+        "N"
+      ],
+      "sources": [],
+      "detail": "Photographs give nearby west-facing link lights but no clearance into the 5.7 m return.",
+      "searches": [
+        "Raysonho and Bahga street sources",
+        "GeoWalk frontal of Samuel and historic door",
+        "Circle renewals and northwest reverse"
+      ],
+      "fieldShot": "From paved Circle path near X976 Z1135, look northeast and include both setback ends, the eave and grade in a single shot."
+    },
+    {
+      "id": "inner-lightwell",
+      "wall": "Internal lightwell and recessed curved insert, X1002.9–1009.5 Z1169.4–1183.2",
+      "directions": [
+        "N",
+        "E",
+        "S",
+        "W"
+      ],
+      "sources": [],
+      "detail": "World has a separate courtyard ring. It cannot be seen from the public paths at ground level, and pre-Morrison aerial does not show those wall details.",
+      "searches": [
+        "World and City courtyard registration",
+        "1987 UC tower reverse and library archive",
+        "Morrison modern owner, ACO, GeoWalk and selected aerial guides"
+      ],
+      "fieldShot": "No public at-grade sightline identified. A lawful upper-level public library window overlooking the court would need confirmation before requesting a photo."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+[
+ {
+  "file": "pane_from-S_h345.75_t73.53.jpg",
+  "final_url": "https://earth.google.com/web/@43.659628,-79.397455,121a,248.9d,35y,345.75h,73.53t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659628,
+  "lon": -79.397455,
+  "alt": 121.0,
+  "dist": 248.9,
+  "heading": 345.75,
+  "tilt": 73.53,
+  "imagery_date": null,
+  "facades_visible": [
+   "S"
+  ],
+  "occlusion": "foreground has Convocation-side low buildings and trees; Bahen clear",
+  "notes": "Looking NNW: pale tower with round stair drum at centre-left, solar-panelled flat roof; shows S face and the drum. Imagery date not shown in UI.",
+  "usable": true
+ },
+ {
+  "file": "pane_from-N_h166_t72.jpg",
+  "final_url": "https://earth.google.com/web/@43.659628,-79.397455,125.7a,212d,35y,166h,72t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659628,
+  "lon": -79.397455,
+  "alt": 125.7,
+  "dist": 212.0,
+  "heading": 166.0,
+  "tilt": 72.0,
+  "imagery_date": null,
+  "facades_visible": [
+   "N"
+  ],
+  "occlusion": "Central Steam Plant (brick, foreground) and its tall stack cover the lower N face; Bahen upper floors visible behind",
+  "notes": "Looking SSE: Bahen's long N face above the Central Steam Plant; upper ~6 storeys of precast bands with ribbon windows, solar-panelled roof. Lower floors hidden by the steam plant.",
+  "usable": true
+ },
+ {
+  "file": "pane_from-NE_h225_t60.jpg",
+  "final_url": "https://earth.google.com/web/@43.659628,-79.397455,125.7a,212d,35y,225h,60t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659628,
+  "lon": -79.397455,
+  "alt": 125.7,
+  "dist": 212.0,
+  "heading": 225.0,
+  "tilt": 60.0,
+  "imagery_date": null,
+  "facades_visible": [
+   "N",
+   "E"
+  ],
+  "occlusion": "good; stack of Central Steam Plant overlaps right edge; low buildings in front of lower E face",
+  "notes": "Looking SW: N and E faces of Bahen; tall block with 10-bay E end showing ribbon windows with pale bands, solar-panel array covering most of the roof, lower stepped wings. The sharpest of the set.",
+  "usable": true
+ },
+ {
+  "file": "pane_from-W_h80_t72.jpg",
+  "final_url": "https://earth.google.com/web/@43.659628,-79.397455,125.7a,212d,35y,80h,72t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659628,
+  "lon": -79.397455,
+  "alt": 125.7,
+  "dist": 212.0,
+  "heading": 80.0,
+  "tilt": 72.0,
+  "imagery_date": null,
+  "facades_visible": [
+   "W"
+  ],
+  "occlusion": "a neighbouring ribbon-window building (probably Wallberg/Engineering) fills the right-foreground; steam stack at left",
+  "notes": "Looking E: W face of Bahen tower block (cream panels, narrow vertical slot windows in 1 column pairs on upper floors, roof solar array), glazed stair/lab slab beside it, drum partly visible top right. Foreground right building is another building.",
+  "usable": true
+ },
+ {
+  "file": "pane_from-E_h260_t72.jpg",
+  "final_url": "https://earth.google.com/web/@43.659628,-79.397455,125.7a,212d,35y,260h,72t,0r/data=CgRCAggBQgIIAEoNCP___________wEQAA",
+  "lat": 43.659628,
+  "lon": -79.397455,
+  "alt": 125.7,
+  "dist": 212.0,
+  "heading": 260.0,
+  "tilt": 72.0,
+  "imagery_date": null,
+  "facades_visible": [
+   "E",
+   "S"
+  ],
+  "occlusion": "good; trees and a foreground roof (bottom) cover base of the E/S faces",
+  "notes": "Looking W: E face of Bahen's tall block (glazed curtain-wall-like ribbon grid, ~10 storeys) with solar roof, stepped glazed wing at left, round drum is behind/not visible here; steam stack top centre.",
+  "usable": true
+ }
+]

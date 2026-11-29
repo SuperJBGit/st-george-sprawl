@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East porch and canted bay",
+      "a": [
+        678.957,
+        547.36
+      ],
+      "b": [
+        678.954,
+        547.94
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Leaf-off east frames show a single oval light. Check the sill height, surround profile and reveal in a straight street-level photograph."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "North side entrance and gable",
+      "a": [
+        666.4,
+        542.42
+      ],
+      "b": [
+        661.7,
+        542.39
+      ],
+      "view": 3,
+      "note": "2026-11-26 \u00b7 Only the exposed upper gable and group of lights. A north oblique should include the join with the main range and the hood at grade."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "West glazed projection",
+      "a": [
+        654.81,
+        545.4
+      ],
+      "b": [
+        654.79,
+        548.2
+      ],
+      "view": 6,
+      "note": "2026-11-26 \u00b7 Glazed box only. Recheck its projection, opaque apron, canopy width and the sill from the public court entrance."
+    }
+  ]
+}

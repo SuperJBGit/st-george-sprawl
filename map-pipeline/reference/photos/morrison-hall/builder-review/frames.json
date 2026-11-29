@@ -1,0 +1,352 @@
+{
+  "name": "Morrison Hall",
+  "slug": "morrison-hall",
+  "modelSha256": "e01af7afa1aab046e2528fbc5d5a147b88f17589893129328deafbc93a78c3a1",
+  "facadeLabels": [
+    "St. George entrance projection",
+    "North garden residential wall",
+    "Back Campus projecting glass front"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "morrison-hall-v0.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "Menal street front",
+        "cam": [
+          686.0561,
+          1.65,
+          942.2054
+        ],
+        "look": [
+          701.0384,
+          8.8239,
+          941.4778
+        ],
+        "fov": 43.1,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "west-menal.jpg"
+      },
+      "sha256": "07d7a591553eecfb07834658106568fea77c629bcef4a68df97a41715f636e5d",
+      "source": "../west-menal.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "morrison-hall-v1.png",
+      "size": [
+        800,
+        600
+      ],
+      "view": {
+        "label": "Menal entrance detail",
+        "cam": [
+          712.105,
+          2.1,
+          940.9136
+        ],
+        "look": [
+          722.1049,
+          2.9619,
+          940.9703
+        ],
+        "fov": 60.701,
+        "imageSize": [
+          800,
+          600
+        ],
+        "ref": "west-door-menal.jpg"
+      },
+      "sha256": "027faf3016a34a3f9c8a4c1e8787c7278452c35a579268bb394e6363154f6f44",
+      "source": "../west-door-menal.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "morrison-hall-v2.png",
+      "size": [
+        595,
+        800
+      ],
+      "view": {
+        "label": "SimonP southwest, podium gate and tower",
+        "cam": [
+          691.4508,
+          1.65,
+          962.3201
+        ],
+        "look": [
+          703.9282,
+          9.1093,
+          953.9946
+        ],
+        "fov": 47.5308,
+        "imageSize": [
+          595,
+          800
+        ],
+        "ref": "southwest-simonp.jpg"
+      },
+      "sha256": "deb2dbcf471bd9abe6a0ba0a3a316cda9332d8beabd3aadfeb9f931e073b4e16",
+      "source": "../southwest-simonp.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "morrison-hall-v3.png",
+      "size": [
+        885,
+        584
+      ],
+      "view": {
+        "label": "North garden and east bay",
+        "cam": [
+          788,
+          1.65,
+          924.9
+        ],
+        "look": [
+          768,
+          5.1,
+          932
+        ],
+        "fov": 73,
+        "imageSize": [
+          885,
+          584
+        ],
+        "ref": "https://magazine.utoronto.ca/wp-content/uploads/2018/09/winter06.pdf#page=46"
+      },
+      "sha256": "124e22e44526da9799d6596cde1dd68799b0cdb0f910290b4a559ecfd84c616b",
+      "source": "https://magazine.utoronto.ca/wp-content/uploads/2018/09/winter06.pdf#page=46"
+    },
+    {
+      "id": "v4",
+      "file": "morrison-hall-v4.png",
+      "size": [
+        750,
+        420
+      ],
+      "view": {
+        "label": "Back Campus glass end and open frame",
+        "cam": [
+          800,
+          1.65,
+          947.7
+        ],
+        "look": [
+          777,
+          6.1,
+          939
+        ],
+        "fov": 76,
+        "imageSize": [
+          750,
+          420
+        ],
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT546_20050923_MorrisonHallResidence_017.jpg"
+      },
+      "sha256": "b6a73dab65ed4b62c2f82e149907660660df0c7800169e8f56fab65dff69734c",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT546_20050923_MorrisonHallResidence_017.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "morrison-hall-v5.png",
+      "size": [
+        1000,
+        746
+      ],
+      "view": {
+        "label": "Russell north tower, winter from Robarts",
+        "cam": [
+          680,
+          41,
+          837
+        ],
+        "look": [
+          731,
+          21,
+          942
+        ],
+        "fov": 76,
+        "imageSize": [
+          1000,
+          746
+        ],
+        "ref": "north-russell.jpg"
+      },
+      "sha256": "9e5ca835581bc70e09a6f2b8746d6671fcfd8eb60d736af38e033a8889a140f0",
+      "source": "../north-russell.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "morrison-hall-v6.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "McGuinness signed portal, paired models",
+        "cam": [
+          739.3466,
+          1.57,
+          982.4345
+        ],
+        "look": [
+          741.4389,
+          2.7872,
+          974.713
+        ],
+        "fov": 29.1626,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtpKS5ZhyphenhyphencIeytB6TIeS7-N8aD4VP_WZ0w7duF-Aa24yQiTpxx7WF5slDwKrM5xOKzb_YeDXjMgdeGNAXGibafQoR8NpRVGnBGzpIoULdh83hJyW_4ipnhn0CDujsex0sD1hIPgTFBdgOz/s1600/20180507_123609.jpg"
+      },
+      "sha256": "3629342e8b67d7fd86939c2d1d63027d01b3fdf8d84928c744858108456b3c3e",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtpKS5ZhyphenhyphencIeytB6TIeS7-N8aD4VP_WZ0w7duF-Aa24yQiTpxx7WF5slDwKrM5xOKzb_YeDXjMgdeGNAXGibafQoR8NpRVGnBGzpIoULdh83hJyW_4ipnhn0CDujsex0sD1hIPgTFBdgOz/s1600/20180507_123609.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "morrison-hall-v7.png",
+      "size": [
+        1050,
+        800
+      ],
+      "view": {
+        "label": "Wilson quad paired portal at walking height",
+        "cam": [
+          744.8,
+          1.7,
+          978.4
+        ],
+        "look": [
+          742.1,
+          3.1,
+          971
+        ],
+        "fov": 56,
+        "imageSize": [
+          1050,
+          800
+        ],
+        "ref": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtpKS5ZhyphenhyphencIeytB6TIeS7-N8aD4VP_WZ0w7duF-Aa24yQiTpxx7WF5slDwKrM5xOKzb_YeDXjMgdeGNAXGibafQoR8NpRVGnBGzpIoULdh83hJyW_4ipnhn0CDujsex0sD1hIPgTFBdgOz/s1600/20180507_123609.jpg"
+      },
+      "sha256": "055e94e96de4b4f28bc5bef530a978d62ec399ab9a4d23c33ae150690a410b03",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtpKS5ZhyphenhyphencIeytB6TIeS7-N8aD4VP_WZ0w7duF-Aa24yQiTpxx7WF5slDwKrM5xOKzb_YeDXjMgdeGNAXGibafQoR8NpRVGnBGzpIoULdh83hJyW_4ipnhn0CDujsex0sD1hIPgTFBdgOz/s1600/20180507_123609.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "morrison-hall-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          870.284023931885,
+          95.76887390972834,
+          883.0970296933797
+        ],
+        "look": [
+          749.09990234375,
+          22.20400047302246,
+          949.855
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "dd0e316845e6edfb34dfde5d949e5c5f8de936a6ae7a2193dfc95d8b16efab40"
+    },
+    {
+      "id": "from-se",
+      "file": "morrison-hall-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          810.7770173159752,
+          90.16995474085236,
+          1061.815968340859
+        ],
+        "look": [
+          749.09990234375,
+          22.20400047302246,
+          949.855
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "23a6dc03e3a93e4efa65948e9af9e6494c70bd68e884966d292cafc1d0cab70f"
+    },
+    {
+      "id": "from-sw",
+      "file": "morrison-hall-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          627.9157807556147,
+          95.7688739097285,
+          1016.6129703066205
+        ],
+        "look": [
+          749.09990234375,
+          22.20400047302246,
+          949.855
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4823a747d6906feb4df0395568804bb03eefd3ea4aef6e7975284eef5aeb6513"
+    },
+    {
+      "id": "from-nw",
+      "file": "morrison-hall-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          687.4227873715248,
+          90.16995474085243,
+          837.894031659141
+        ],
+        "look": [
+          749.09990234375,
+          22.20400047302246,
+          949.855
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "f54762bdef6fb19c8d453a7312f24036c34a0cbba9d0f5173bf7088b454e9a64"
+    }
+  ]
+}

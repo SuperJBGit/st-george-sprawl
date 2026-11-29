@@ -1,0 +1,266 @@
+{
+  "name": "Delta Kappa Epsilon",
+  "slug": "delta-kappa-epsilon",
+  "modelSha256": "a1bdf99ae8ca6f1956471913857597830d692d27d3ddaabeb9da2386a11afd43",
+  "facadeLabels": [
+    "Lowther veranda and southwest gable",
+    "South bow and green room",
+    "St George hipped bay and eyebrow",
+    "North driveway gables and return"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "delta-kappa-epsilon-v0.png",
+      "size": [
+        980,
+        551
+      ],
+      "view": {
+        "label": "Lowther winter broadside",
+        "cam": [
+          726.5,
+          1.66,
+          168.8
+        ],
+        "look": [
+          724,
+          6.03,
+          144.28
+        ],
+        "fov": 70,
+        "imageSize": [
+          980,
+          551
+        ],
+        "ref": "https://storeys.com/media-library/eaton.jpg?id=34034388&width=980"
+      },
+      "sha256": "4d8055a3051a7b243c61d576eb7b7ac30fc2cf54e3d7e02f4076304c3225ca1e",
+      "source": "https://storeys.com/media-library/eaton.jpg?id=34034388&width=980"
+    },
+    {
+      "id": "v1",
+      "file": "delta-kappa-epsilon-v1.png",
+      "size": [
+        1300,
+        975
+      ],
+      "view": {
+        "label": "Southwest chapter view",
+        "cam": [
+          699.43,
+          1.64,
+          152.84
+        ],
+        "look": [
+          713.72,
+          6.5,
+          138.72
+        ],
+        "fov": 69,
+        "imageSize": [
+          1300,
+          975
+        ],
+        "ref": "https://www.deltakappaepsilon.ca/img/house/DekeHouseNew-X2.jpg"
+      },
+      "sha256": "68b11924bd625323bda38d89efea2c56494ce2ab472d706c7d38a69bcbffb439",
+      "source": "https://www.deltakappaepsilon.ca/img/house/DekeHouseNew-X2.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "delta-kappa-epsilon-v2.png",
+      "size": [
+        900,
+        750
+      ],
+      "view": {
+        "label": "Northwest driveway reverse",
+        "cam": [
+          698.9,
+          1.64,
+          119.34
+        ],
+        "look": [
+          715.04,
+          5.8,
+          134.02
+        ],
+        "fov": 66,
+        "imageSize": [
+          900,
+          750
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/Vbppsy9HRs.jpg"
+      },
+      "sha256": "e5a7be352cf647e9de41aaf88a2aec1cc88208dc6b5625449e856557eded3dd2",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/Vbppsy9HRs.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "delta-kappa-epsilon-v3.png",
+      "size": [
+        1080,
+        720
+      ],
+      "view": {
+        "label": "Summer Lowther broadside",
+        "cam": [
+          722.56,
+          1.62,
+          167.64
+        ],
+        "look": [
+          722.41,
+          5.51,
+          143.71
+        ],
+        "fov": 65,
+        "imageSize": [
+          1080,
+          720
+        ],
+        "ref": "https://thevarsity.ca/wp-content/uploads/2017/09/NEWS_Greek_Life_Behaviour-STEVEN_LEETHE_VARSITY-Delta_Kappa_Epsilon_1080by720.jpg"
+      },
+      "sha256": "fee428bb3297370b6c9fffef723ab0d98d067fce3010f21287f7ef3981263b15",
+      "source": "https://thevarsity.ca/wp-content/uploads/2017/09/NEWS_Greek_Life_Behaviour-STEVEN_LEETHE_VARSITY-Delta_Kappa_Epsilon_1080by720.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "delta-kappa-epsilon-v4.png",
+      "size": [
+        1700,
+        1133
+      ],
+      "view": {
+        "label": "Southwest porch detail",
+        "cam": [
+          707.6,
+          1.62,
+          154.2
+        ],
+        "look": [
+          716.09,
+          4.41,
+          143.68
+        ],
+        "fov": 70,
+        "imageSize": [
+          1700,
+          1133
+        ],
+        "ref": "https://thelocal.to/wp-content/uploads/2025/10/DKE_ResizedForWeb_02.jpg"
+      },
+      "sha256": "4cd50241bbd543ae468c37181386f01f6d86b3e30f2f0c4d17f52d6b71b6381a",
+      "source": "https://thelocal.to/wp-content/uploads/2025/10/DKE_ResizedForWeb_02.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "delta-kappa-epsilon-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          772.2597292794982,
+          36.85792765601305,
+          113.16641025533164
+        ],
+        "look": [
+          723.9804992675781,
+          7.550000190734863,
+          139.7624969482422
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "ec09ba5fa4701b8795322a135bcb5d48673d1bd683fcf9f6d48c3d58e8c05461"
+    },
+    {
+      "id": "from-se",
+      "file": "delta-kappa-epsilon-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          748.5442302327224,
+          34.61834500835626,
+          184.35244098437892
+        ],
+        "look": [
+          723.9804992675781,
+          7.550000190734863,
+          139.7624969482422
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4d4fedb645842e6db55952c2e17d4c7e335edc46b0bfe7e0b8f37f363a1258c4"
+    },
+    {
+      "id": "from-sw",
+      "file": "delta-kappa-epsilon-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          675.7012692556581,
+          36.85792765601305,
+          166.35858364115273
+        ],
+        "look": [
+          723.9804992675781,
+          7.550000190734863,
+          139.7624969482422
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0772d748f192157d7a24d918936c8683e93c09cc499c557fe4dce349b8f2e03b"
+    },
+    {
+      "id": "from-nw",
+      "file": "delta-kappa-epsilon-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          699.4167683024339,
+          34.61834500835626,
+          95.17255291210547
+        ],
+        "look": [
+          723.9804992675781,
+          7.550000190734863,
+          139.7624969482422
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4d54c42d9bfeffc96e9d9f1dc6a4eee2ea2ddda0a2d0e956643803df33eb4615"
+    }
+  ]
+}

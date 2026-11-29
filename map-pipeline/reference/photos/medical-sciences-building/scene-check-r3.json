@@ -1,0 +1,13 @@
+{
+  "building": "Medical Sciences Building",
+  "bounds": [
+    899,
+    -0.2,
+    1207,
+    1078,
+    52.2,
+    1333
+  ],
+  "overlapGroups": 0,
+  "overlaps": []
+}

@@ -1,0 +1,474 @@
+{
+  "name": "Graduate House",
+  "slug": "graduate-house",
+  "modelSha256": "d8d41a1fb2a86c3019b4054dfcdf648adfe46d29dea8415647db43758370e01f",
+  "facadeLabels": [
+    "Spadina precast banks and yellow cut",
+    "Signed cornice and open steel end",
+    "Harbord ribs, screen and raised entry",
+    "East lane upper screen",
+    "Glen Morris canopy and exposed window",
+    "North termination and low roof",
+    "Court north connector",
+    "Court east window wall",
+    "Court glazed west wall and overlook"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "graduate-house-v0.png",
+      "size": [
+        1050,
+        788
+      ],
+      "view": {
+        "cam": [
+          374.737,
+          1.635,
+          888.012
+        ],
+        "look": [
+          386.023,
+          4.044,
+          871.677
+        ],
+        "fov": 67.128,
+        "imageSize": [
+          1050,
+          788
+        ],
+        "label": "Spadina island looking northeast, OldYorkGuy 2014",
+        "ref": "map-pipeline/reference/photos/graduate-house/oldyorkguy-2014.jpg"
+      },
+      "sha256": "9a6b9e246e8c63535ca686992f0707d680af55a01af1abee4f8ca8388a027355",
+      "source": "../oldyorkguy-2014.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "graduate-house-v1.png",
+      "size": [
+        860,
+        624
+      ],
+      "view": {
+        "cam": [
+          424.193,
+          2.139,
+          855.952
+        ],
+        "look": [
+          427.441,
+          9.532,
+          837.654
+        ],
+        "fov": 69.011,
+        "imageSize": [
+          860,
+          624
+        ],
+        "label": "Harbord screen from the south, Mary Ann Sullivan",
+        "ref": "https://homepages.bluffton.edu/~sullivanm/canada/toronto/graduate/5790.jpg"
+      },
+      "sha256": "3876a2369db0c0dbea9734d9ffabf6fcf790c40d5eae45f07ef0aebf7aca8a1e",
+      "source": "https://homepages.bluffton.edu/~sullivanm/canada/toronto/graduate/5790.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "graduate-house-v2.png",
+      "size": [
+        750,
+        420
+      ],
+      "view": {
+        "cam": [
+          503.345,
+          1.671,
+          850.613
+        ],
+        "look": [
+          485.268,
+          5.866,
+          843.154
+        ],
+        "fov": 47.828,
+        "imageSize": [
+          750,
+          420
+        ],
+        "label": "Harbord east of lane looking northwest, University 2005",
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT397_20051104_GraduateHouse_003-1.jpg"
+      },
+      "sha256": "d8652c1640448ece724212cdf7241c486858d1a049d7b3c30cf1d7e3d41a4c88",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT397_20051104_GraduateHouse_003-1.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "graduate-house-v3.png",
+      "size": [
+        860,
+        682
+      ],
+      "view": {
+        "cam": [
+          351.682,
+          19.955,
+          721.664
+        ],
+        "look": [
+          365.254,
+          18.874,
+          736.314
+        ],
+        "fov": 46.749,
+        "imageSize": [
+          860,
+          682
+        ],
+        "label": "Spadina and Glen Morris looking southeast, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-03-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "cc215676ac0918ad60282896e6ea74f2ad36098f0860694c6fd2d8522dade0e5",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-03-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "graduate-house-v4.png",
+      "size": [
+        860,
+        575
+      ],
+      "view": {
+        "cam": [
+          432.713,
+          4.718,
+          808.481
+        ],
+        "look": [
+          424.255,
+          3.746,
+          790.383
+        ],
+        "fov": 98.72,
+        "imageSize": [
+          860,
+          575
+        ],
+        "label": "Court looking north to the low connector, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-14-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "77d66ab647e30a3ea68c34f670afec05f430e04eeec1dba24cb95a61c76b0ecb",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-14-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "graduate-house-v5.png",
+      "size": [
+        860,
+        427
+      ],
+      "view": {
+        "cam": [
+          415.936,
+          2.258,
+          805.464
+        ],
+        "look": [
+          425.622,
+          2.034,
+          787.967
+        ],
+        "fov": 96.822,
+        "imageSize": [
+          860,
+          427
+        ],
+        "label": "Court from yellow cut looking northeast, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-15-toronto-society-architects-tom-arban-scaled.jpg"
+      },
+      "sha256": "b348f95ff96a5dab69a666f1049a58f245dca580303fd5a7d3a827c5866f38a1",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-15-toronto-society-architects-tom-arban-scaled.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "graduate-house-v6.png",
+      "size": [
+        547,
+        690
+      ],
+      "view": {
+        "cam": [
+          453.466,
+          1.481,
+          835.92
+        ],
+        "look": [
+          434.211,
+          6.721,
+          834.58
+        ],
+        "fov": 34.891,
+        "imageSize": [
+          547,
+          690
+        ],
+        "label": "Harbord sidewalk looking west at the cantilever and steps, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-09-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "3fe3b82110f74c7d0b0d7aa60e2bee1f0d4c9229caeab6f110ee79c0774299be",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-09-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "graduate-house-v7.png",
+      "size": [
+        859,
+        690
+      ],
+      "view": {
+        "cam": [
+          378.598,
+          1.925,
+          851.52
+        ],
+        "look": [
+          392.478,
+          8.072,
+          838.499
+        ],
+        "fov": 63.179,
+        "imageSize": [
+          859,
+          690
+        ],
+        "label": "Southwest crossing looking northeast along signed cornice, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-01-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "7efc18a719108e1d81f35b209a1756c4d3f9f780a8a0d514c42980d66399c93a",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-01-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v8",
+      "file": "graduate-house-v8.png",
+      "size": [
+        860,
+        685
+      ],
+      "view": {
+        "cam": [
+          411.635,
+          15.298,
+          839.787
+        ],
+        "look": [
+          424.87,
+          3.64,
+          830.356
+        ],
+        "fov": 25.803,
+        "imageSize": [
+          860,
+          685
+        ],
+        "label": "Raised view of Harbord landing, Tom Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-13-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "0e8b83db3a6540274e8b8605334e21ba00b91488b5fde65b63da5341791fd7ec",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-13-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v9",
+      "file": "graduate-house-v9.png",
+      "size": [
+        860,
+        418
+      ],
+      "view": {
+        "cam": [
+          488.032,
+          1.637,
+          850.196
+        ],
+        "look": [
+          472.477,
+          6.343,
+          838.538
+        ],
+        "fov": 77.698,
+        "imageSize": [
+          860,
+          418
+        ],
+        "label": "Harbord east after dark, Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-18-toronto-society-architects-tom-arban-scaled.jpg"
+      },
+      "sha256": "90a9c8bd2ed1d88e8d751bd30f187a923e067f00f5aafac8775042bdc2aa48a9",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-18-toronto-society-architects-tom-arban-scaled.jpg"
+    },
+    {
+      "id": "v10",
+      "file": "graduate-house-v10.png",
+      "size": [
+        430,
+        690
+      ],
+      "view": {
+        "cam": [
+          398.69,
+          1.685,
+          826.146
+        ],
+        "look": [
+          407.536,
+          11.671,
+          811.245
+        ],
+        "fov": 67.527,
+        "imageSize": [
+          430,
+          690
+        ],
+        "label": "West sidewalk and glazed café, Arban",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-16-toronto-society-architects-tom-arban.jpg"
+      },
+      "sha256": "ae1d47ff81833c9c9f3a8cc51b1e8e7e3c68549c7518049699a9cf24a1bc34eb",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-16-toronto-society-architects-tom-arban.jpg"
+    },
+    {
+      "id": "v11",
+      "file": "graduate-house-v11.png",
+      "size": [
+        820,
+        518
+      ],
+      "view": {
+        "cam": [
+          463.991,
+          10.734,
+          874.579
+        ],
+        "look": [
+          453.422,
+          11.036,
+          857.603
+        ],
+        "fov": 55.689,
+        "imageSize": [
+          820,
+          518
+        ],
+        "label": "Design-model supplement, east bar from southeast, Teeple Architects",
+        "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-22-toronto-society-architects-teeple-architects.jpg"
+      },
+      "sha256": "1c65914a7ecefa8661a5b9759007889b8a048f1968ea5cd724b8baadc1228913",
+      "source": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-22-toronto-society-architects-teeple-architects.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "graduate-house-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          538.5023981533645,
+          82.0857805795521,
+          739.3368488083361
+        ],
+        "look": [
+          426.82999511718754,
+          14.295000004768372,
+          800.8549987792969
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "211602aa0c0c47c75d1f73fb22b98ad1a9308af309ee020297973a56682e898f"
+    },
+    {
+      "id": "from-se",
+      "file": "graduate-house-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          495.88406750141627,
+          90.39009504589399,
+          926.207178684269
+        ],
+        "look": [
+          426.82999511718754,
+          14.295000004768372,
+          800.8549987792969
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "2f633647f359bdf33114f80d220351f8dd606bbc70f21f3a1395e0c7662137dd"
+    },
+    {
+      "id": "from-sw",
+      "file": "graduate-house-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          315.1575920810105,
+          82.0857805795521,
+          862.3731487502578
+        ],
+        "look": [
+          426.82999511718754,
+          14.295000004768372,
+          800.8549987792969
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "56114732c8485c85dc0e7b0968ceaad137baaf9fc44d88bac0806e232f8bb563"
+    },
+    {
+      "id": "from-nw",
+      "file": "graduate-house-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          357.77592273295863,
+          90.39009504589414,
+          675.5028188743246
+        ],
+        "look": [
+          426.82999511718754,
+          14.295000004768372,
+          800.8549987792969
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4ad35b38bb676c561da28eb1d67af3781cd14c254e91e1a3a67f85b502076396"
+    }
+  ]
+}

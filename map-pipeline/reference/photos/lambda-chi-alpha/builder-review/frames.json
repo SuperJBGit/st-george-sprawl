@@ -1,0 +1,327 @@
+{
+  "name": "Lambda Chi Alpha",
+  "slug": "lambda-chi-alpha",
+  "modelSha256": "4c1162991eea058a359f56717d2839b0308fbb55c30b1d3ae7a150b8b73f0e32",
+  "facadeLabels": [
+    "East porch and canted bay",
+    "North porch return",
+    "North side entrance and gable",
+    "South turret and stair",
+    "South projecting gable",
+    "West glazed projection",
+    "West stacked sash"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "lambda-chi-alpha-v0.png",
+      "size": [
+        900,
+        675
+      ],
+      "view": {
+        "label": "Street front, May 2020",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/854ef4e7.jpg",
+        "imageSize": [
+          900,
+          675
+        ],
+        "cam": [
+          702,
+          1.65,
+          551
+        ],
+        "look": [
+          679,
+          7,
+          549
+        ],
+        "fov": 63
+      },
+      "sha256": "63c83c1e54d4ddf54eab7cf2690bc71dab8589dba56b0525b062b3d7e2a7a83a",
+      "source": "../854ef4e7.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "lambda-chi-alpha-v1.png",
+      "size": [
+        900,
+        711
+      ],
+      "view": {
+        "label": "Front porch, May 2019",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/WzvrFTCJ9Z.jpg",
+        "imageSize": [
+          900,
+          711
+        ],
+        "cam": [
+          697,
+          2.5,
+          555
+        ],
+        "look": [
+          679,
+          7.6,
+          549
+        ],
+        "fov": 60
+      },
+      "sha256": "ebe9d4225cf21b6e76f769ef3b4f11cab7239e37d79c672ab00bc86d9d616e8c",
+      "source": "../WzvrFTCJ9Z.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "lambda-chi-alpha-v2.png",
+      "size": [
+        900,
+        796
+      ],
+      "view": {
+        "label": "North porch oblique, October 2022",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/2nSa8KwO7V.jpg",
+        "imageSize": [
+          900,
+          796
+        ],
+        "cam": [
+          698,
+          1.7,
+          525
+        ],
+        "look": [
+          674,
+          7.1,
+          545
+        ],
+        "fov": 41
+      },
+      "sha256": "105cd770cf50f7390ff6d57b55d9d6c7c733e456c06037a8e20bc446767b6ff1",
+      "source": "../2nSa8KwO7V.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "lambda-chi-alpha-v3.png",
+      "size": [
+        900,
+        866
+      ],
+      "view": {
+        "label": "North side entrance, May 2019",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/726e5bf5.jpg",
+        "imageSize": [
+          900,
+          866
+        ],
+        "cam": [
+          697,
+          2.5,
+          532
+        ],
+        "look": [
+          674,
+          7.4,
+          547
+        ],
+        "fov": 50
+      },
+      "sha256": "6b5ee43ee7f002c73fe75f5e9b85b8396bee8ac1a4f50214f02a8823baaf55c8",
+      "source": "../726e5bf5.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "lambda-chi-alpha-v4.png",
+      "size": [
+        900,
+        666
+      ],
+      "view": {
+        "label": "South stair and turret, April 2014",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/ciSHay6EG4.jpg",
+        "imageSize": [
+          900,
+          666
+        ],
+        "cam": [
+          698,
+          2.5,
+          562
+        ],
+        "look": [
+          674,
+          7.5,
+          550
+        ],
+        "fov": 56
+      },
+      "sha256": "536c63f3baf59fefb8a5891e54695431c2838d72c7517c228c8dddbd3560fb60",
+      "source": "../ciSHay6EG4.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "lambda-chi-alpha-v5.png",
+      "size": [
+        900,
+        949
+      ],
+      "view": {
+        "label": "South roof, 2009",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/47c1ff5f.jpg",
+        "imageSize": [
+          900,
+          949
+        ],
+        "cam": [
+          697,
+          2.5,
+          558
+        ],
+        "look": [
+          676,
+          7.6,
+          550
+        ],
+        "fov": 57
+      },
+      "sha256": "92bb615ec24bc7658c1e1aa3c8cecb501ad7ff11948fa49b750d39818aed9548",
+      "source": "../47c1ff5f.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "lambda-chi-alpha-v6.png",
+      "size": [
+        900,
+        639
+      ],
+      "view": {
+        "label": "Parking court, May 2019",
+        "ref": "../map-pipeline/reference/photos/lambda-chi-alpha/pOomAGNvVy.jpg",
+        "imageSize": [
+          900,
+          639
+        ],
+        "cam": [
+          632,
+          2.5,
+          548
+        ],
+        "look": [
+          658,
+          7.1,
+          548
+        ],
+        "fov": 62
+      },
+      "sha256": "52cce0b9668ea2bf46b87de2ce2289e82562de110a057d67d3b6e77fba53bc1e",
+      "source": "../pOomAGNvVy.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "lambda-chi-alpha-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          715.9867797985174,
+          36.94716021939307,
+          522.7011353608774
+        ],
+        "look": [
+          668.0547485351562,
+          7.849999904632568,
+          549.10595703125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "25883621c094d06b48c76c626477410a8e6591a2aea61871fa49fcb3f6cbc021"
+    },
+    {
+      "id": "from-se",
+      "file": "lambda-chi-alpha-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          691.4374007511167,
+          33.61683857544595,
+          591.5519175087364
+        ],
+        "look": [
+          668.0547485351562,
+          7.849999904632568,
+          549.10595703125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0ff6b0b9e558cd4323ecf90d4be913bf924aad9bcc735ca163d879f449e58462"
+    },
+    {
+      "id": "from-sw",
+      "file": "lambda-chi-alpha-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          620.1227172717951,
+          36.94716021939307,
+          575.5107787016226
+        ],
+        "look": [
+          668.0547485351562,
+          7.849999904632568,
+          549.10595703125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "614a21ddffbebe91d065ed9121707fd299e846fd3b7cf0886aa7d44e65939dba"
+    },
+    {
+      "id": "from-nw",
+      "file": "lambda-chi-alpha-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          644.6720963191958,
+          33.61683857544595,
+          506.65999655376356
+        ],
+        "look": [
+          668.0547485351562,
+          7.849999904632568,
+          549.10595703125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "cf7ec0514bf038edc3244a2f3372b4fc825fa7d4c0e4d7e2c68b110d81e53d0a"
+    }
+  ]
+}

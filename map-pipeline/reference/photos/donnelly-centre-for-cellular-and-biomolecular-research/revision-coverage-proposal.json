@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "College forecourt · glass tower and vestibule",
+      "a": [
+        994.12,
+        1388.83
+      ],
+      "b": [
+        1015.57,
+        1388.73
+      ],
+      "view": 0,
+      "note": "Upper College ribbons only, Y 34–60, and dark plant floor below. Vestibule, terrace and atrium junction are separate returned intervals for independent replay."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "Queen’s Park · coloured laboratory glazing",
+      "a": [
+        1015.18,
+        1331.96
+      ],
+      "b": [
+        1015.57,
+        1388.73
+      ],
+      "view": 2,
+      "note": "East coloured ribbons, Y 34–60 at storey scale only. Lower occluded ribbons, plant and west projecting rooms have no new checked interval."
+    }
+  ]
+}

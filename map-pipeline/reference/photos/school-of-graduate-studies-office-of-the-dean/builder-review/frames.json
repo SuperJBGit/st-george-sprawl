@@ -1,0 +1,209 @@
+{
+  "name": "School of Graduate Studies - Office of the Dean",
+  "slug": "school-of-graduate-studies-office-of-the-dean",
+  "modelSha256": "9f49757e9f3d575e6e5f8b67de2fe01cae95fb5fa574211fece648a0c69859b3",
+  "facadeLabels": [
+    "St. George · stone base and timbered gable bay",
+    "Front bay · south cheek",
+    "Shared approach · arched porch and glazed upper bay",
+    "South wall · masonry and projecting sash bays",
+    "Wilson side · front roof shoulder and chimney"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "school-of-graduate-studies-office-of-the-dean-v0.png",
+      "size": [
+        900,
+        695
+      ],
+      "view": {
+        "label": "ACO · whole house and shared approach",
+        "cam": [
+          698.4,
+          1.74,
+          1082.4
+        ],
+        "look": [
+          726.4,
+          7.42,
+          1068.8
+        ],
+        "fov": 55,
+        "imageSize": [
+          900,
+          695
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"
+      },
+      "sha256": "030a5bd4ba230b8a6b39159ff3813818354fa7567e20dc3e8a2d878ead99b0cf",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "school-of-graduate-studies-office-of-the-dean-v1.png",
+      "size": [
+        600,
+        800
+      ],
+      "view": {
+        "label": "SimonP · southwest porch and timber bay",
+        "cam": [
+          710.3,
+          1.66,
+          1082.9
+        ],
+        "look": [
+          722.2,
+          6.73,
+          1070.2
+        ],
+        "fov": 57,
+        "imageSize": [
+          600,
+          800
+        ],
+        "ref": "https://commons.wikimedia.org/wiki/File:School_of_Graduate_Studies.JPG"
+      },
+      "sha256": "373adeee10660be366e3ad1087f64948525f13da1cda9dac5f653c50152aadc8",
+      "source": "https://commons.wikimedia.org/wiki/File:School_of_Graduate_Studies.JPG"
+    },
+    {
+      "id": "v2",
+      "file": "school-of-graduate-studies-office-of-the-dean-v2.png",
+      "size": [
+        650,
+        480
+      ],
+      "view": {
+        "label": "ACO · south porch and rear bay detail",
+        "cam": [
+          709.4,
+          1.7,
+          1083.4
+        ],
+        "look": [
+          732.2,
+          4.98,
+          1072.2
+        ],
+        "fov": 42,
+        "imageSize": [
+          650,
+          480
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"
+      },
+      "sha256": "fbbe3a12f1a4135f4a4b9a848ec592f3a757ffdabdf6f7b89525b59a2c87da6c",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "school-of-graduate-studies-office-of-the-dean-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          784.1710846272183,
+          39.405544037765964,
+          1037.460597467682
+        ],
+        "look": [
+          732.7,
+          8.15999984741211,
+          1065.8150146484375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a8479d4d6c2e3e6346ce03eb6b613913651282ae2810c87994281b3a850be201"
+    },
+    {
+      "id": "from-se",
+      "file": "school-of-graduate-studies-office-of-the-dean-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          758.7407066759106,
+          36.85591858216383,
+          1113.0860768086595
+        ],
+        "look": [
+          732.7,
+          8.15999984741211,
+          1065.8150146484375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8e11a2d6639dc371b71cd08261f779bd44dc9d9f87f047279d301002a79bca8a"
+    },
+    {
+      "id": "from-sw",
+      "file": "school-of-graduate-studies-office-of-the-dean-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          681.2289153727816,
+          39.40554403776608,
+          1094.169431829193
+        ],
+        "look": [
+          732.7,
+          8.15999984741211,
+          1065.8150146484375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "53004955227840a02db50e5b85fba7f1c93a72969d7453bdbcebe52037a1d2af"
+    },
+    {
+      "id": "from-nw",
+      "file": "school-of-graduate-studies-office-of-the-dean-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          706.6592933240894,
+          36.855918582163895,
+          1018.5439524882153
+        ],
+        "look": [
+          732.7,
+          8.15999984741211,
+          1065.8150146484375
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "d5a6775b7d06a90110254c04c61054fa9baaa3ace7fef5d380219f119203c82a"
+    }
+  ]
+}

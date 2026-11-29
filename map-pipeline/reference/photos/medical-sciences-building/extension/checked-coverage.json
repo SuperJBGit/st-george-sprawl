@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Medical Sciences Building",
+      "label": "West laboratories and stair, north face",
+      "a": [947.000361, 1231.220838],
+      "b": [906.701391, 1231.509048],
+      "view": 10,
+      "note": "Y 4.53–15.02 m. Figure 12 matches the three projecting precast fields and upper glazing with deep soffits and glazing set behind the piers, with major piers shared across the ribbons. Y 4.53–7.20 re-reviews the previously accepted apron. New scope above it. Joint, sash and glass variation are approximations. The far roof and lowest glass remain under the earlier review."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, south fins facing terrace",
+      "a": [995.519985, 1234.663199],
+      "b": [1012.269957, 1234.632611],
+      "view": 4,
+      "note": "Y 2.00–3.90 m and Y 5.30–8.00 m. Figure 11 and the terrace frame show the two stacked rows of narrow openings with projecting fins and a blank field beyond. The rendered planting and City connection screen the westernmost repeats. The exact opening depth, terrace passage and lower plinth are excluded."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, west projection",
+      "a": [981.644689, 1209.859933],
+      "b": [981.753476, 1221.709433],
+      "view": 9,
+      "note": "Y 4.20–12.34 m. Figure 10 and the game agree on the broad blank precast field, shallow vertical seams and roofward horizontal divisions. The planting-screened base, colour and exact mould joints remain open."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, west setback",
+      "a": [984.264258, 1222.84998],
+      "b": [984.313941, 1228.099745],
+      "view": 9,
+      "note": "Y 5.90–12.30 m. Figure 10 shows the second blank panel field beside the tall slit with the same closely spaced vertical seam rhythm. The second slit, projecting canopy and planting-screened base are excluded."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Queen’s Park Crescent, north end of east elevation",
+      "a": [1073.394512, 1298.940019],
+      "b": [1073.311854, 1286.890302],
+      "view": 11,
+      "note": "Y 1.18–3.20 m. December 2024 oblique re-review of the projecting precast apron. Model repeats the stepped vertical relief and solid corner. Exact artwork and the glazing and inscription above are outside this pass."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Welcome Path east approach, lower north return",
+      "a": [1073.010015, 1286.622974],
+      "b": [1063.660474, 1286.715672],
+      "view": 11,
+      "note": "Y 1.18–3.20 m. December 2024 oblique re-review of the apron wrapping onto the north return before the plain base. Exact relief profiles and the distant connector remain open."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Welcome Path east approach, lower north return",
+      "a": [1072.310049, 1286.629914],
+      "b": [1062.890512, 1286.723306],
+      "view": 11,
+      "note": "Y 7.45–11.44 m. December 2024 oblique supports the near north-facing run of narrow punched lights and adjacent tall precast relief. Scope covers this cadence and facing. The source and game differ in sill alignment, so exact sill and head heights and the cropped upper row are excluded."
+    }
+  ]
+}

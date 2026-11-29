@@ -1,0 +1,231 @@
+{
+  "name": "Centre for Industrial Relations and Human Resources",
+  "slug": "centre-for-industrial-relations-and-human-resources",
+  "modelSha256": "d28bc310af2c9701c8ec08df18de971f83779a18c344859f1cac783bef032f1d",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "centre-for-industrial-relations-and-human-resources-v0.png",
+      "size": [
+        900,
+        653
+      ],
+      "view": {
+        "cam": [
+          675.843,
+          1.658,
+          538.47
+        ],
+        "look": [
+          695.101,
+          4.11,
+          533.664
+        ],
+        "fov": 29.35,
+        "imageSize": [
+          900,
+          653
+        ],
+        "label": "West frontage, Bob Krawczyk",
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/8a9gRK5ttj.jpg"
+      },
+      "sha256": "51fdedf1529ca34e80368967f5315b53c45878e7290d564f32e96a9f51879ca6",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/8a9gRK5ttj.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "centre-for-industrial-relations-and-human-resources-v1.png",
+      "size": [
+        637,
+        850
+      ],
+      "view": {
+        "cam": [
+          703.989,
+          1.8,
+          537.301
+        ],
+        "look": [
+          719.272,
+          5.736,
+          525.015
+        ],
+        "fov": 40.659,
+        "imageSize": [
+          637,
+          850
+        ],
+        "label": "Southwest bay, SimonP 2009",
+        "ref": "map-pipeline/reference/photos/centre-for-industrial-relations-and-human-resources/simonp-sw.jpg"
+      },
+      "sha256": "2ae9556a46ff441cf5e4574b61f28e23d9a09cfa6c1f8c0f52e93324b41eef85",
+      "source": "../simonp-sw.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "centre-for-industrial-relations-and-human-resources-v2.png",
+      "size": [
+        1060,
+        616
+      ],
+      "view": {
+        "cam": [
+          707.166,
+          2.554,
+          513.925
+        ],
+        "look": [
+          726.94,
+          5.036,
+          512.237
+        ],
+        "fov": 97.132,
+        "imageSize": [
+          1060,
+          616
+        ],
+        "label": "North passage and porch, City fig. 29 (2019)",
+        "ref": "https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=49"
+      },
+      "sha256": "3a419d2aefc4fd40f1e19df3a36ab417bf2dc574b3d4385c91f142b78fecbc1c",
+      "source": "https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=49"
+    },
+    {
+      "id": "v3",
+      "file": "centre-for-industrial-relations-and-human-resources-v3.png",
+      "size": [
+        558,
+        746
+      ],
+      "view": {
+        "cam": [
+          700.178,
+          1.684,
+          539.411
+        ],
+        "look": [
+          720.028,
+          4.129,
+          539.384
+        ],
+        "fov": 38.608,
+        "imageSize": [
+          558,
+          746
+        ],
+        "label": "South passage, City fig. 28 (2020)",
+        "ref": "https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=48"
+      },
+      "sha256": "fdfdfa3524c2599f475e2f30a9f049ddc40c081051fdffbb29f62f13e6a2e7b2",
+      "source": "https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=48"
+    },
+    {
+      "id": "from-ne",
+      "file": "centre-for-industrial-relations-and-human-resources-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          781.9965773703555,
+          42.42865569854188,
+          494.5764126135487
+        ],
+        "look": [
+          724.935987548828,
+          7.789999961853027,
+          526.0099792480469
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4a72dc884506aa024eefd6d39f41a193691cb6e2ae59363fd8e663be4ed468be"
+    },
+    {
+      "id": "from-se",
+      "file": "centre-for-industrial-relations-and-human-resources-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          753.309622221718,
+          39.05672113482264,
+          577.5159489218408
+        ],
+        "look": [
+          724.935987548828,
+          7.789999961853027,
+          526.0099792480469
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "ed63d5e6aa45dddf9bf645c08468e30384062f0ad316c3af0b8a2a059a6cf8be"
+    },
+    {
+      "id": "from-sw",
+      "file": "centre-for-industrial-relations-and-human-resources-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          667.8753977273008,
+          42.42865569854176,
+          557.4435458825449
+        ],
+        "look": [
+          724.935987548828,
+          7.789999961853027,
+          526.0099792480469
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0000e8d97b644d64d9e8565483edf0f3cff66f01a437a44ba6fe67844d51c476"
+    },
+    {
+      "id": "from-nw",
+      "file": "centre-for-industrial-relations-and-human-resources-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          696.5623528759381,
+          39.05672113482257,
+          474.504009574253
+        ],
+        "look": [
+          724.935987548828,
+          7.789999961853027,
+          526.0099792480469
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a0ad841214bf4034f6fdeab5c7993a1ccc88a971e76ee795c2ca61bffb976180"
+    }
+  ]
+}

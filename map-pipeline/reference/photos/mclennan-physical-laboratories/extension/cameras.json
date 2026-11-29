@@ -1,0 +1,120 @@
+[
+  {
+    "id": 5,
+    "label": "St. George vestibule and facing returns (ClassFind MP137)",
+    "imageSize": [
+      1080,
+      720
+    ],
+    "cam": [
+      646.4,
+      1.65,
+      1178.7
+    ],
+    "look": [
+      612.66,
+      3.45,
+      1178.65
+    ],
+    "fov": 60.2,
+    "ref": "https://www.classfind.com/toronto/720/mp11.jpg"
+  },
+  {
+    "id": 7,
+    "label": "Courtyard laboratory ribbons (Sheela Manek, Physics gallery)",
+    "imageSize": [
+      2016,
+      1512
+    ],
+    "cam": [
+      638.64,
+      1.67,
+      1167.28
+    ],
+    "look": [
+      622.25,
+      3.61,
+      1130.84
+    ],
+    "fov": 72.64,
+    "ref": "https://www.physics.utoronto.ca/media/images/Sheela_Manek_MP_UG_Wing_2.original.jpg"
+  },
+  {
+    "id": 9,
+    "label": "Southern Huron ribbon bays from the southwest (SimonP, 2009)",
+    "cam": [
+      531.5707,
+      1.5022,
+      1259.3621
+    ],
+    "look": [
+      576.09,
+      7.4,
+      1170.77
+    ],
+    "fov": 7.1,
+    "imageSize": [
+      380,
+      450
+    ],
+    "ref": "../map-pipeline/reference/photos/mclennan-physical-laboratories/huron/simonp-2009.jpg"
+  },
+  {
+    "id": 10,
+    "label": "Low-wing service approach (Matthew Gerry, Physics gallery)",
+    "cam": [
+      629.25,
+      1.28,
+      1209.18
+    ],
+    "look": [
+      630.09,
+      4.78,
+      1189.51
+    ],
+    "fov": 52.82,
+    "imageSize": [
+      2016,
+      1512
+    ],
+    "ref": "https://www.physics.utoronto.ca/media/images/Matthew_Gerry.original.jpg"
+  },
+  {
+    "id": 11,
+    "label": "Undergraduate wing service walk at eye height",
+    "cam": [
+      624.26,
+      1.65,
+      1169.5
+    ],
+    "look": [
+      621.25,
+      2.83,
+      1152
+    ],
+    "fov": 74,
+    "imageSize": [
+      1200,
+      800
+    ]
+  },
+  {
+    "id": 12,
+    "label": "Undergraduate wing lower corner from the St. George approach",
+    "cam": [
+      626.5,
+      1.65,
+      1175.6
+    ],
+    "look": [
+      618.9,
+      2.9,
+      1167.8
+    ],
+    "fov": 72,
+    "imageSize": [
+      1200,
+      800
+    ]
+  }
+]

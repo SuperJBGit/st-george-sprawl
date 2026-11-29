@@ -1,0 +1,238 @@
+{
+  "name": "Clara Benson Building",
+  "slug": "clara-benson-building",
+  "modelSha256": "9b5a6dca5cb3a9cc47e76745020846810c7d99797be85b1200e04a11e06b8902",
+  "facadeLabels": [
+    "Harbord two-tier gym and corner slit",
+    "Huron curtain, separate lights and fascia",
+    "320 Huron lobby and nameplate",
+    "Classic Avenue gym and service fragment",
+    "Raised gym roof and stepped returns"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "clara-benson-building-v0.png",
+      "size": [
+        1050,
+        626
+      ],
+      "view": {
+        "cam": [
+          586.8575,
+          34.6468,
+          813.6931
+        ],
+        "look": [
+          573.4292,
+          28.0586,
+          826.97
+        ],
+        "fov": 51.7692,
+        "imageSize": [
+          1050,
+          626
+        ],
+        "label": "Northeast above Harbord and Huron, SimonP 2009",
+        "ref": "map-pipeline/reference/photos/clara-benson-building/simonp-2009.jpg"
+      },
+      "sha256": "a1b884f0a6fcf4255ad185221f41a8028a7655ba2cc1ef8bf1b3f5a891bbbaa0",
+      "source": "../simonp-2009.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "clara-benson-building-v1.png",
+      "size": [
+        660,
+        433
+      ],
+      "view": {
+        "cam": [
+          558.2731,
+          2.3126,
+          888.0436
+        ],
+        "look": [
+          540.0197,
+          -0.7121,
+          895.6371
+        ],
+        "fov": 46.8905,
+        "imageSize": [
+          660,
+          433
+        ],
+        "label": "Huron sidewalk looking southwest at 320, February 2026 publication",
+        "ref": "https://p0.51img.ca/i/6994d71897af5.png"
+      },
+      "sha256": "0ceddf1fc8415d05c6c183c9e7f8c792b4675762f3ff655f50ed084d61813684",
+      "source": "https://p0.51img.ca/i/6994d71897af5.png"
+    },
+    {
+      "id": "v2",
+      "file": "clara-benson-building-v2.png",
+      "size": [
+        1004,
+        850
+      ],
+      "view": {
+        "cam": [
+          546.1736,
+          1.5116,
+          953.0741
+        ],
+        "look": [
+          529.3016,
+          2.8112,
+          942.4136
+        ],
+        "fov": 50.4531,
+        "imageSize": [
+          1004,
+          850
+        ],
+        "label": "Classic Avenue looking northwest, swim guide winter frame",
+        "ref": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+      },
+      "sha256": "bdc75a56adfe351a65e20fb6a3e635119c724dc23934a2cf7c6fa12366f932ef",
+      "source": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+    },
+    {
+      "id": "v3",
+      "file": "clara-benson-building-v3.png",
+      "size": [
+        547,
+        820
+      ],
+      "view": {
+        "cam": [
+          549.2469,
+          1.2637,
+          894.8277
+        ],
+        "look": [
+          529.2493,
+          0.9549,
+          894.8936
+        ],
+        "fov": 30.7355,
+        "imageSize": [
+          547,
+          820
+        ],
+        "label": "Huron sidelight detail, Taylor Wilcox 2023",
+        "ref": "https://kpe.utoronto.ca/sites/default/files/2025-06/20231103_taylorwilcox_studentambassadors_1010.jpg"
+      },
+      "sha256": "f5d7311fff2cba27e1b4f1b51bc40c56b64d28a540a1e39931f5dd5ed4ba659b",
+      "source": "https://kpe.utoronto.ca/sites/default/files/2025-06/20231103_taylorwilcox_studentambassadors_1010.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "clara-benson-building-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          626.2108023781723,
+          67.98219557395727,
+          839.0710032600923
+        ],
+        "look": [
+          526.7096862792969,
+          7.58,
+          893.884228515625
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "66e2b4679401998fee178d515cd13327b7a377468b1eb322aeb2c35e200a43c8"
+    },
+    {
+      "id": "from-se",
+      "file": "clara-benson-building-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          587.3626271492006,
+          74.41735137789223,
+          1003.986038491227
+        ],
+        "look": [
+          526.7096862792969,
+          7.58,
+          893.884228515625
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "143298ab92164c2864fdcf6027b152b25a6f493403f83f548b70549a1e8f5d8c"
+    },
+    {
+      "id": "from-sw",
+      "file": "clara-benson-building-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          427.2085701804213,
+          67.98219557395734,
+          948.6974537711577
+        ],
+        "look": [
+          526.7096862792969,
+          7.58,
+          893.884228515625
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "01ac5c301ed52f00e1975c9f61d90b28a2723507ffde7751f8a5bf9f5d4e70aa"
+    },
+    {
+      "id": "from-nw",
+      "file": "clara-benson-building-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          466.0567454093932,
+          74.41735137789212,
+          783.7824185400232
+        ],
+        "look": [
+          526.7096862792969,
+          7.58,
+          893.884228515625
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "303da0c93f11e9f07e36d2cfb29da4861caebb304ca810cfba2131a4f313d311"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "facades": [
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George temple front and open arch",
+      "a": [
+        717.673,
+        1001.54
+      ],
+      "b": [
+        717.715,
+        1005.22
+      ],
+      "view": 0,
+      "note": "Number 73, keystone, brick shoulders, inner piers and mouth at y=0.46–4.65 m. Only the central opening and its immediate reveals are credited."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George temple front and open arch",
+      "a": [
+        717.644,
+        999.02
+      ],
+      "b": [
+        717.66,
+        1000.38
+      ],
+      "view": 1,
+      "note": "Street-side northern flanking door and tall sash at y=0.48–5.82 m in the winter frontal. The lamp masks the outside pilaster."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George bedroom bays south of the arch",
+      "a": [
+        717.87,
+        1019.62
+      ],
+      "b": [
+        717.9,
+        1022.48
+      ],
+      "view": 1,
+      "note": "Middle of the short south bedroom bank. Upper main-floor sash row at y=4.98–6.81 m, clear above the game trees. The obstructed ground openings stay open for review."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "Main block east wall, southwest courtyard",
+      "a": [
+        729.998,
+        1035.91
+      ],
+      "b": [
+        729.905,
+        1027.51
+      ],
+      "view": 3,
+      "note": "First three stacked sash axes beyond the corner. Lower and middle windows at y=1.34–6.53 m in Heath's diagonal. The dormer roof and hedge-obscured base are outside this interval."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "South wing north return along the quad",
+      "a": [
+        763.04,
+        1036.68
+      ],
+      "b": [
+        766.38,
+        1036.65
+      ],
+      "view": 3,
+      "note": "Farther of the two visible glazed bows on the north-facing return. Only the exposed upper glazing, projecting cheeks and cap at y=2.9–4.14 m, clear of the foreground evergreen."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George north residential range",
+      "a": [
+        717.245,
+        962.54
+      ],
+      "b": [
+        717.252,
+        963.18
+      ],
+      "view": 6,
+      "note": "Low basement light only, y=0.82..1.12. The game tree screens the bedroom floors above it."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George north residential range",
+      "a": [
+        717.31,
+        968.47
+      ],
+      "b": [
+        717.393,
+        976.03
+      ],
+      "view": 6,
+      "note": "Three outer dormer fronts and their cheeks, y=8.24..10.38. The streetlight interrupts the dormers farther north."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George north residential range",
+      "a": [
+        717.419,
+        978.43
+      ],
+      "b": [
+        717.431,
+        979.52
+      ],
+      "view": 6,
+      "note": "Northern subsidiary door and its shallow projecting reveal, y=0.78..3.08."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George north residential range",
+      "a": [
+        717.502,
+        986.05
+      ],
+      "b": [
+        717.572,
+        992.51
+      ],
+      "view": 6,
+      "note": "Three inner axes toward the portal: lower sash and upper repeats, y=2.05..3.95 and 5.23..7.06. Checked above the fence."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George bedroom bays south of the arch",
+      "a": [
+        717.905,
+        1022.23
+      ],
+      "b": [
+        717.917,
+        1023.3
+      ],
+      "view": 1,
+      "note": "Ground sash, y=2.27..4.17. The prior upper-row check is retained independently."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George south subsidiary entrance",
+      "a": [
+        717.97,
+        1028.13
+      ],
+      "b": [
+        717.979,
+        1028.97
+      ],
+      "view": 1,
+      "note": "Centre and left reveal of the southern subsidiary door, y=1.24..3.31. Tree interrupts its outer right jamb."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George south subsidiary entrance",
+      "a": [
+        717.995,
+        1030.38
+      ],
+      "b": [
+        718.007,
+        1031.42
+      ],
+      "view": 1,
+      "note": "First ground sash beyond the south subsidiary door, y=2.27..4.17. The right crop ends before the next bay."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "Courtyard clock block, east face",
+      "a": [
+        729.595,
+        998.82
+      ],
+      "b": [
+        729.606,
+        999.82
+      ],
+      "view": 8,
+      "note": "Northern flanking sash row, y=1.58..3.53 and 4.71..6.53. The foliage conceals the middle upper axis."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "Courtyard clock block, east face",
+      "a": [
+        729.684,
+        1006.8
+      ],
+      "b": [
+        729.694,
+        1007.74
+      ],
+      "view": 8,
+      "note": "Southern flanking room sash only, y=1.58..3.53. The portal is between these two flanks."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "East-facing north rooms inside the quadrangle",
+      "a": [
+        729.521,
+        992.14
+      ],
+      "b": [
+        729.552,
+        994.94
+      ],
+      "view": 8,
+      "note": "Northern polygonal bay, y=1.44..3.78, including projecting cheeks, centre glazing and shallow cap."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "East-facing north rooms inside the quadrangle",
+      "a": [
+        729.485,
+        988.91
+      ],
+      "b": [
+        729.495,
+        989.82
+      ],
+      "view": 8,
+      "note": "Raised entrance to the northern rooms. Door top, casing and transom only, y=1.58..3.33. Hedge hides threshold."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "East-facing north rooms inside the quadrangle",
+      "a": [
+        729.383,
+        979.75
+      ],
+      "b": [
+        729.426,
+        983.63
+      ],
+      "view": 8,
+      "note": "Two north-room openings and intervening pier, y=1.37..3.15. Left jamb of the separate trunk-obscured light excluded."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "East-facing north rooms inside the quadrangle",
+      "a": [
+        729.277,
+        970.18
+      ],
+      "b": [
+        729.346,
+        976.36
+      ],
+      "view": 8,
+      "note": "Last three narrow lower sashes and brick intervals before the corner, y=1.37..3.15."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "North wing south-facing courtyard return",
+      "a": [
+        733.42,
+        969.524
+      ],
+      "b": [
+        735.44,
+        969.507
+      ],
+      "view": 8,
+      "note": "Near bow front on the short concave return, y=1.44..3.78. The abutting generic upper shell clips the farther light."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "South wing courtyard doorways and west bow",
+      "a": [
+        732.78,
+        1036.954
+      ],
+      "b": [
+        735.35,
+        1036.931
+      ],
+      "view": 10,
+      "note": "Corner bow, lower glazing and cap, y=1.44..4.05. Also visible end-on in views 3 and 9."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "South wing courtyard doorways and west bow",
+      "a": [
+        740.79,
+        1036.881
+      ],
+      "b": [
+        741.68,
+        1036.873
+      ],
+      "view": 10,
+      "note": "Western raised courtyard door, threshold, steps and rails. Door opening y=0.78..3.33."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "South wing courtyard doorways and west bow",
+      "a": [
+        744.45,
+        1036.847
+      ],
+      "b": [
+        749.4,
+        1036.801
+      ],
+      "view": 10,
+      "note": "Two separate ordinary ground sashes and brick pier between the doors, y=1.40..3.35."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "South wing courtyard doorways and west bow",
+      "a": [
+        756.33,
+        1036.738
+      ],
+      "b": [
+        757.2,
+        1036.73
+      ],
+      "view": 10,
+      "note": "Second raised doorway, y=0.78..3.33. Upper left corner of the opening is screened by foliage in the source."
+    }
+  ]
+}

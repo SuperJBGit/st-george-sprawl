@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        902.91,
+        1320.85
+      ],
+      "b": [
+        916.8,
+        1320.7482
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 supports the west corner and the three long upper strips, Y 5.55–14.93 m. The join between the long and short groups and most of the ground-level wall remain pending. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        918.55,
+        1320.7354
+      ],
+      "b": [
+        920.8,
+        1320.7189
+      ],
+      "view": 2,
+      "note": "Round 2 view 2 supports the short upper window group, Y 5.55–14.93 m. The vertical wall step to its west and the ground level remain pending. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        902.96,
+        1381.72
+      ],
+      "b": [
+        909.34,
+        1381.6742
+      ],
+      "view": 4,
+      "note": "Round 2 view 4 supports the MC wall at grade through the second service door, including the intervening grille and raised thresholds. The opposite wall, bridge underside, deep alley and upper ribbon are outside this credit. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane modern stone return",
+      "a": [
+        916.8,
+        1320.7482
+      ],
+      "b": [
+        918.55,
+        1320.7354
+      ],
+      "view": 2,
+      "note": "Round 6 view 2 supports the vertical stone step and break between the long and short ribbon groups above the screened ground level. The step depth and top closure are photo estimates. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        909.34,
+        1381.6742
+      ],
+      "b": [
+        910.9,
+        1381.663009
+      ],
+      "view": 4,
+      "note": "Round 6 view 4 supports the short continuation of the plain stone wall on the Mechanical Engineering side beyond the second service door, from the curb to about Y 3 m. The deeper alley, connector underside and opposite building remain open. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    }
+  ]
+}

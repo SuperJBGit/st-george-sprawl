@@ -1,0 +1,473 @@
+{
+  "name": "St. Hilda's College",
+  "slug": "st-hildas-college",
+  "modelSha256": "2b2b4910cf25c9ca70d6f850bf1300a5db57344186ff31d6f04cb3e816498082",
+  "facadeLabels": [
+    "Devonshire original entrance range",
+    "Original east pavilions and quoins",
+    "Kirkwood east meadow frontage",
+    "Rowlinson east frontage",
+    "Original south arm upper garden return",
+    "Original south arched pavilion",
+    "North pavilion outer return",
+    "South pavilion outer return"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "st-hilda-s-college-v0.png",
+      "size": [
+        900,
+        496
+      ],
+      "view": {
+        "label": "Devonshire winter front",
+        "cam": [
+          828,
+          1.75,
+          663
+        ],
+        "look": [
+          801.8,
+          7.1,
+          655.2
+        ],
+        "fov": 52,
+        "imageSize": [
+          900,
+          496
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg"
+      },
+      "sha256": "2704fe0fb0a62da380c1ca817d292a380173791a2924d1f745d5e9e4ccbb2f94",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "st-hilda-s-college-v1.png",
+      "size": [
+        1000,
+        656
+      ],
+      "view": {
+        "label": "South oblique and old pavilion returns",
+        "cam": [
+          822.4,
+          1.7,
+          685.3
+        ],
+        "look": [
+          801.6,
+          7.1,
+          652.3
+        ],
+        "fov": 55,
+        "imageSize": [
+          1000,
+          656
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"
+      },
+      "sha256": "59b8646e58763143350efcd0d0760269602162e11546b6ceabd52c5b8ec4c2f5",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "st-hilda-s-college-v2.png",
+      "size": [
+        960,
+        710
+      ],
+      "view": {
+        "label": "Door, colonnade and Dutch gable",
+        "cam": [
+          823.8,
+          1.6,
+          660.8
+        ],
+        "look": [
+          802.9,
+          7.25,
+          655.8
+        ],
+        "fov": 47,
+        "imageSize": [
+          960,
+          710
+        ],
+        "ref": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg"
+      },
+      "sha256": "e586a29298093f44d42a0330506b6848099ab336828ecf754c9b1ef98a3b7732",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "st-hilda-s-college-v3.png",
+      "size": [
+        1023,
+        552
+      ],
+      "view": {
+        "label": "North oblique across main frontage",
+        "cam": [
+          820,
+          1.7,
+          625.5
+        ],
+        "look": [
+          802.3,
+          6.7,
+          646.8
+        ],
+        "fov": 73,
+        "imageSize": [
+          1023,
+          552
+        ],
+        "ref": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+      },
+      "sha256": "fef4294e50f07aa42ec8ef3ebd32327c229a91a6bfbd60be9917cd948ba26a44",
+      "source": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "st-hilda-s-college-v4.png",
+      "size": [
+        435,
+        245
+      ],
+      "view": {
+        "label": "North Meadow in winter",
+        "cam": [
+          832.4,
+          1.65,
+          613.6
+        ],
+        "look": [
+          788.2,
+          6.8,
+          623
+        ],
+        "fov": 49,
+        "imageSize": [
+          435,
+          245
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/4/4a/St._Hilda%27s_in_Winter.jpg"
+      },
+      "sha256": "dcb0afb23526ebeba747d997f15ce0e7bfa66ce43700aa7f1ea43d27ef8b4b78",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/St._Hilda%27s_in_Winter.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "st-hilda-s-college-v5.png",
+      "size": [
+        900,
+        537
+      ],
+      "view": {
+        "label": "Kirkwood, east window courses",
+        "cam": [
+          813.5,
+          1.75,
+          613.5
+        ],
+        "look": [
+          786.6,
+          6.9,
+          614.1
+        ],
+        "fov": 49,
+        "imageSize": [
+          900,
+          537
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege3.jpg"
+      },
+      "sha256": "fb07668241c2032b890777a804dd88669b3c47e6c4115a796d5462a65224a068",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege3.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "st-hilda-s-college-v6.png",
+      "size": [
+        1280,
+        720
+      ],
+      "view": {
+        "label": "Trinity tour, roofscape and inner arm",
+        "cam": [
+          848.5,
+          49,
+          662.5
+        ],
+        "look": [
+          788.2,
+          8,
+          655.5
+        ],
+        "fov": 59,
+        "imageSize": [
+          1280,
+          720
+        ],
+        "ref": "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg"
+      },
+      "sha256": "7ad711133fb9edee3704cca1275c26f3dadd888f4652c686399cac81476c5a07",
+      "source": "https://i.ytimg.com/vi/_2PjuMhGMJY/maxresdefault.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "st-hilda-s-college-v7.png",
+      "size": [
+        1023,
+        552
+      ],
+      "view": {
+        "label": "Rowlinson and the original south pavilion",
+        "cam": [
+          821.5,
+          1.66,
+          674.5
+        ],
+        "look": [
+          804.6,
+          7,
+          684.6
+        ],
+        "fov": 64,
+        "imageSize": [
+          1023,
+          552
+        ],
+        "ref": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+      },
+      "sha256": "827c9181fa652a02ebcaa64b770ddbe5b3f00839a514ab91041e2921001d6c67",
+      "source": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+    },
+    {
+      "id": "v8",
+      "file": "st-hilda-s-college-v8.png",
+      "size": [
+        900,
+        496
+      ],
+      "view": {
+        "label": "Devonshire entire entrance and winter plinth",
+        "cam": [
+          830.1,
+          1.72,
+          664.6
+        ],
+        "look": [
+          802.15,
+          7,
+          655.4
+        ],
+        "fov": 69,
+        "imageSize": [
+          900,
+          496
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg"
+      },
+      "sha256": "26be88eee6c7a10e1392d20e30578c85b9ffb5e2e4ba8e26ca9cf5fc3bbbaea4",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/yBXtHrnbQ6.jpg"
+    },
+    {
+      "id": "v9",
+      "file": "st-hilda-s-college-v9.png",
+      "size": [
+        960,
+        710
+      ],
+      "view": {
+        "label": "SimonP portico, full threshold to gable",
+        "cam": [
+          825.3,
+          1.68,
+          660.4
+        ],
+        "look": [
+          802.9,
+          7.25,
+          655.65
+        ],
+        "fov": 61,
+        "imageSize": [
+          960,
+          710
+        ],
+        "ref": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg"
+      },
+      "sha256": "dc0dedc60030c0f0c26d3d3fc6cdb23ebea11a3d00c781a838e528daa8c2b107",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg"
+    },
+    {
+      "id": "v10",
+      "file": "st-hilda-s-college-v10.png",
+      "size": [
+        1023,
+        552
+      ],
+      "view": {
+        "label": "North pavilion oblique from entrance loop",
+        "cam": [
+          817.6,
+          1.7,
+          633.8
+        ],
+        "look": [
+          801.8,
+          6.3,
+          646.8
+        ],
+        "fov": 88,
+        "imageSize": [
+          1023,
+          552
+        ],
+        "ref": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+      },
+      "sha256": "bccebdd542e4421dbf3ffaa1e759bfa3a0abb4d9bd12bf8a43477008f68dbbfe",
+      "source": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"
+    },
+    {
+      "id": "v11",
+      "file": "st-hilda-s-college-v11.png",
+      "size": [
+        1000,
+        656
+      ],
+      "view": {
+        "label": "South half of the Devonshire court and colonnade",
+        "cam": [
+          819.7,
+          1.7,
+          675.7
+        ],
+        "look": [
+          802.5,
+          6.61,
+          655.2
+        ],
+        "fov": 79,
+        "imageSize": [
+          1000,
+          656
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"
+      },
+      "sha256": "f96f00d04ce53a326e50b61bef10aece5e9c7bc2f8ede695eba2834a18e84ab0",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "st-hilda-s-college-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          909.8803578215181,
+          82.23216565047032,
+          586.6124523418844
+        ],
+        "look": [
+          787.7617309570312,
+          8.100000381469727,
+          653.8852233886719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "cebf62517adec193293e9ec71e3b7f2eea0a10adf597c8973344dd2b99924992"
+    },
+    {
+      "id": "from-se",
+      "file": "st-hilda-s-college-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          861.2872685699929,
+          89.12248869290501,
+          787.3543454874685
+        ],
+        "look": [
+          787.7617309570312,
+          8.100000381469727,
+          653.8852233886719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "c11c7f8fc9bf0579594b7ac76a92ebda154a4587cfa3c3fba5db8d442d9d7066"
+    },
+    {
+      "id": "from-sw",
+      "file": "st-hilda-s-college-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          665.6431040925443,
+          82.23216565047035,
+          721.1579944354594
+        ],
+        "look": [
+          787.7617309570312,
+          8.100000381469727,
+          653.8852233886719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "b2d15211cc33b33ea1a8991c05dbb914779c6dde5e8c79481b075d612cb96253"
+    },
+    {
+      "id": "from-nw",
+      "file": "st-hilda-s-college-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          714.2361933440695,
+          89.12248869290495,
+          520.4161012898753
+        ],
+        "look": [
+          787.7617309570312,
+          8.100000381469727,
+          653.8852233886719
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "1dc264d72e8374f65a2960a229e6353d5f814714d818318f03041cbc8188096e"
+    }
+  ]
+}

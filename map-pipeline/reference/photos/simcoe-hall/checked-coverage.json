@@ -1,0 +1,62 @@
+{
+  "facades": [
+    {
+      "building": "Simcoe Hall",
+      "label": "North end · Council Chamber return",
+      "a": [774.159976, 1188.775554],
+      "b": [784.359405, 1188.66759],
+      "view": 2,
+      "note": "Round 4 view 2 supports the visible northern return from the corner quoins to the third upper arch, including the main cornice. Foliage screens the base and the east end."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "West court · north service stair",
+      "a": [773.75, 1189.56],
+      "b": [773.717428, 1190.399368],
+      "view": 2,
+      "note": "Round 4 view 2 supports the service doorway, visible landing and stair rail immediately beneath the bridgeway. Step count and landing depth are estimates. The rest of the approach and the Myhal attachment remain outside the interval."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "West court · Council Chamber and bridge landing",
+      "a": [773.726937, 1194.249893],
+      "b": [773.869889, 1205.55899],
+      "view": 3,
+      "note": "Round 4 views 3 and 4 support four arched Council Chamber sashes, individual aprons and the cornice. The lower sashes are checked only between Z 1197.2 and 1202.5. The rest of the lower wall and landscape are screened."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "West court · central sash range",
+      "a": [774.945703, 1213.069517],
+      "b": [775.30596, 1241.287217],
+      "view": 5,
+      "note": "Round 4 view 5 supports nine upper rectangular bays and the continuous cornice and band. The lower sash row is checked where visible from Z 1233.4 to 1241.287217. The obscured base and far bays remain open."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "Galbraith Road · south six-bay elevation",
+      "a": [774.44, 1261.79],
+      "b": [790.58, 1261.6],
+      "view": 6,
+      "note": "Round 4 views 6 and 7 show the paired upper arches, two infilled upper bays, six lower sashes, projecting cornice and squared corner quoins. Planting partly screens the plinth and basement openings."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "Galbraith Road · east stair return",
+      "a": [790.58, 1261.6],
+      "b": [790.44, 1257.14],
+      "view": 7,
+      "note": "Round 4 view 7 supports the exposed outside corner and shallow upper arched return above the stair approach. The lower service details and farther inner cheek remain pending."
+    },
+    {
+      "building": "Simcoe Hall",
+      "label": "Galbraith Road · recessed stair entrance",
+      "a": [791.079954, 1253.11509],
+      "b": [792.719683, 1253.144903],
+      "view": 7,
+      "note": "Round 4 view 7 supports the door and fanlight behind the corner, their recess, and the visible stair approach. The farther secondary doorway and adjoining wing are outside this review."
+    }
+  ],
+  "streets": [],
+  "sites": []
+}

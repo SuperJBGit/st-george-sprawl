@@ -1,0 +1,45 @@
+# Claude T. Bissell Building
+
+24 November 2026. Model overlay on baked building 24, OSM way 10334995, 140 St George Street. The municipal model assigns six parts to Bissell, indices 1010–1015. The main perimeter belongs to part 1010. Its northeast edge coincides with the long edge of lower part 1015. This is the elevation called north in the university's building report. The library tower behind it and the other pavilions have independent footprints. [Photographs, credits and existing-building report](../photos/claude-t-bissell-building/references.md)
+
+## Registration and scope
+
+The 25.59 m wall runs from the east corner (678.49, 688.73) toward the west corner (656.35, 675.90). Station increases from the first point. Five 4.12 m structural bays occupy stations 2.20–22.80 m. Beyond them the end lights turn away from the principal plane. Street-level and elevated photos show different parts of the same projecting bays. The fifth lower window is partly hidden in both, under foreground equipment in the aerial view and behind the lamp in the street view.
+
+Heights are in the game's common Y datum. The lower sill is 12.10 m, the middle window group rises from 19.55 to 25.32 m, the sixth-floor lights reach 28.45 m, and the main roof edge reaches 33.26 m. These are inversions of image features against the registered facade and the inherited elevated camera. Neither the virtual camera height of 12.067 m nor these heights measure distance above the real lawn. The source shows a raised approach, and the absolute vertical datum remains uncertain.
+
+The two photographed stair cores, ribbed precast fields, narrow end lights, the seventh-floor terrace and the exposed roof of the south mechanical penthouse give the pavilion its silhouette. The rear half of the penthouse and the unsighted flanks retain City geometry. Seven framed lights under the concrete cap represent the visible west cheek of the enclosed link. The two mapped lower-passage points are (646.35, 711.36) and (651.24, 714.15). The Bissell-side fragment extends 9.18 m along the approach to Robarts. Endpoint width is mapped; the exact height, end of the photographed glass run and alignment of the upper crossing above that mouth are estimates. No coverage is assigned to the link.
+
+## Cameras and photo measurements
+
+| View | Eye (x, y, z) | Look at (x, y, z) | Horizontal field | Full frame |
+| ---: | --- | --- | ---: | ---: |
+| 0, elevated north | 705.067, 39.567, 567.574 | 697.810, 37.462, 596.683 | 34.808° | 960 × 628 |
+| 1, street-level Inforum | 682.293, 12.067, 673.022 | 667.550, 19.880, 684.049 | 60.367° | 960 × 717 |
+
+View 0 inherits the integrated Robarts view 7 camera. The shared pre-overlay frame shows institutional brick with small square windows. At image column 585 the rendered main roof edge is near row 358 and the photograph places the edge near row 284. The baseline mechanical cap is near row 299, compared with row 229 in the source. [Pre-overlay render](../photos/claude-t-bissell-building/baseline-v0.jpg) · [Elevated reference](../photos/claude-t-bissell-building/north-laurameta-2026.jpg)
+
+View 1 uses a six-parameter pinhole fit to 26 picked glass corners across four bays. The controls include the two lower rows, both height boundaries of the double-height glazing and several separated window jambs. RMS point distance was 5.42 px at 960 × 717. Camera roll was set to zero. The source is overcast. Inspection focuses on the window geometry and material boundaries.
+
+Six separately picked points on the first three cantilever undersides exposed an error in the initial model. Their outer front corners were at (83, 282), (216, 303), (327, 322), (437, 341), (527, 356) and (618, 374) in the photograph. RMS distance was 15.98 px before revision. Reducing the flat nose width from 2.554 to 2.101 m and raising its bottom from Y 18.40 to 18.62 m reduced this to 4.31 px using the same camera. These six points subsequently informed the geometry and are independent of the camera fit. The TypeScript check passed. The model-only overlap checker reports 2,272 triangles, eight material groups and zero overlapping groups.
+
+## Integrated comparison and wall coverage
+
+The elevated and street captures resolve all five principal projecting bays. In view 0 the horizontal centres of the tall lights were measured from the two jamb gradients averaged across rows 405–423. In east-to-west order the source measures 482.0, 532.5, 583.5, 635.0 and 687.5 px. The final shared render measures 481.0, 531.5, 582.5, 634.5 and 685.5 px. RMS horizontal displacement is 1.20 px. The penthouse silhouette returns to approximately row 232, against 229 in the source and 299 in the baseline. The original foreground building hides the lower western windows only in the photograph. The game lighting makes the concrete darker and the glazing bluer. [View 0](../photos/claude-t-bissell-building/review-v0.jpg) · [Elevated photograph](../photos/claude-t-bissell-building/north-laurameta-2026.jpg)
+
+In view 1, at columns 100, 350 and 551, the second-floor window heads fall at rows 535, 552 and 566 in the final capture. Sutherland shows 532, 549 and 564. The second- and third-floor paired lights and the inclined undersides are visible between the street banners. The lamp, trees and bottom crop limit the western bays. The first render also exposed strips of City brick through the junctions at either end of the row and through the northwest screen. The revised overlay inserts a continuous concrete backing at those junctions and moves the ribbed skin in front of the 1.66 m City projection. [View 1](../photos/claude-t-bissell-building/review-v1.jpg) · [Street photograph](../photos/claude-t-bissell-building/inforum-sutherland-2011.jpg)
+
+The credited north interval covers stations 2.20–22.80 m on the fourth/fifth-floor Inforum and sixth-floor window strip. Within it the paired lower windows and inclined soffits at stations 3.12–9.52 m have independent street review. Horizontal union is 20.60 m. The machine-readable evidence carries the distinct height restrictions for the two views. [Coverage](../photos/claude-t-bissell-building/coverage.json)
+
+The west photograph and SimonP's oblique register the signed panel to the west wall between (638.33, 686.34) and (638.22, 696.08). The deep concrete sill, raised ribs, projecting lettering and two portal piers reproduce the public approach. The close-up also supports the dark-framed pair of door leaves under the lower corridor transom. Their width and position are estimates. View 2 is 960 × 640 with eye (605.465, 9.888, 684.157), look (624.326, 10.687, 690.762), horizontal field 36.827°. Its six coplanar facade controls have 3.51 px RMS, with a weak eye-height constraint. It provides a local comparison of the signed wall. A cope-and-sill observation on another plane would help distinguish camera distance from focal length. [West approach](../photos/claude-t-bissell-building/ramp-laurameta-2026.jpg) · [Signed bay and ribbed return](../photos/claude-t-bissell-building/west-simonp-2009.jpg)
+
+## Final review of the pedestrian approach
+
+All three refreshed ordinary renders were compared at their saved source dimensions. The final north views close the brick strips through the end joints and the visible portion of the west screen. The west approach aligns the rough panel and its lettered band. At the centre of the signed panel its sill is at row 307 in view 2 and row 305 in the photograph. Across rows 196–235 the strong jamb edges are at columns 178 and 410 in the render, and 178 and 411 in the source. Only stations 2.15–7.25 m, Y 11.90–13.60 m, are credited on this wall. The corresponding 5.10 m runs from (638.30572, 688.48986) to (638.24813, 693.58954). The virtual camera shows City windows below the panel and brick on the wall beside the link. The reference shows a ramp parapet and opaque scored concrete there. The ramp, adjoining wall, entrance and bridge bearings remain uncredited. [West approach render](../photos/claude-t-bissell-building/review-v2.jpg) · [West approach photograph](../photos/claude-t-bissell-building/ramp-laurameta-2026.jpg)
+
+Total distinct reviewed frontage is **25.70 m**, including 20.60 m north and 5.10 m west. The 6.40 m of street-reviewed lower north wall is vertically distinct from the Inforum review and overlaps it in plan. The coordinator's final scene check reports zero intersections in the saved box (633, 0.25, 665) to (685, 37, 704) at the 0.02 m² threshold. The south link lies beyond its Z maximum. The independent building-only check includes the link. [Scene check](../photos/claude-t-bissell-building/scene-check.json)
+
+## Capture still needed
+
+One wide, level photograph from the public St George sidewalk looking west between Bissell and the main Robarts tower would show the east face of the link. Frame both ends of the fourth-floor bridge, its underside and the lower entrance corridor. The west-side close-up crops both bearings. The photo from above Sussex puts the pavilion itself in front of the crossing.
+

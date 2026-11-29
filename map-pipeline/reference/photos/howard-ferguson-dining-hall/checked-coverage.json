@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Howard Ferguson Dining Hall",
+      "label": "Signed dining entrance on Morrison link",
+      "a": [
+        740.35986,
+        970.91372
+      ],
+      "b": [
+        743.79909,
+        970.98633
+      ],
+      "view": 0,
+      "note": "Linked dining entrance only. Supporting wall belongs to Morrison 1866/1874. Threshold, panels, fanlight, lanterns and name panel, Y approximately 0.78–6.55 m. Outer facing sits over strip 1871/1879. Coordinate ownership before promotion; do not count this as a separate Ferguson south-wall run. The doorway geometry is supplied only by Ferguson; Morrison retains its supporting shell."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, east terrace continuation",
+      "a": [
+        766.18,
+        1209.94
+      ],
+      "b": [
+        766.23,
+        1219.25
+      ],
+      "view": 8,
+      "note": "Y 19–39 m. The opening oblique establishes the remaining screen, blades and paired masonry/glazing transitions. The Level 8 source confirms the glass guard and dark soffit; their depth is compressed against the City shell. Recheck terrace depth or lower-wall occlusion from the passage."
+    },
+    {
+      "building": "Myhal Centre for Engineering Innovation and Entrepreneurship",
+      "label": "Myhal, north upper band",
+      "a": [
+        732.6,
+        1188.6603
+      ],
+      "b": [
+        766.08,
+        1188.57
+      ],
+      "view": 8,
+      "note": "Y 32.8–39.1 m. The northeast return is also visible down to approximately Y 20 from X 752.7 eastward. The centre below the crown is obstructed by Knox. Recheck terrace depth or lower-wall occlusion from the passage."
+    }
+  ]
+}

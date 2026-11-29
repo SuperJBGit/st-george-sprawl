@@ -1,0 +1,513 @@
+{
+  "name": "Bahen Centre for Information Technology",
+  "slug": "bahen-centre",
+  "modelSha256": "fb0ae84c7131636a6ba47f5e54b3628111996534039b93aedee052eff1094db3",
+  "facadeLabels": [
+    "Chadwick street gable and landing",
+    "Chadwick garden glazed return",
+    "Garden south inner face",
+    "Lot C external portal",
+    "B1 east (glass grid)",
+    "B1 south (slit windows)",
+    "B1 north",
+    "B1 west",
+    "Podium + entrance (St George)",
+    "Atrium entrance and suspended canopy",
+    "Entrance oriel (street face)",
+    "Entrance oriel (south return)",
+    "Entrance oriel (north return)",
+    "B1 east grid (south return)",
+    "B1 east grid (north return)",
+    "B1 north stair screen",
+    "North wing (upper St George bays)",
+    "North wing",
+    "West block + drums (south/west)"
+  ],
+  "frames": [
+    {
+      "id": "v2",
+      "file": "bahen-centre-for-information-technology-v2.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "label": "Entrance, winter (web5)",
+        "cam": [
+          695.743,
+          1.494,
+          1326.279
+        ],
+        "look": [
+          673.504,
+          11.261,
+          1303.27
+        ],
+        "fov": 65.997,
+        "imageSize": [
+          800,
+          533
+        ],
+        "ref": "../map-pipeline/reference/photos/bahen-centre/web/web5_s.jpg"
+      },
+      "sha256": "ad42ef4d267ea26cdf2b458fa021647005a5623aa7cedf70d7d34596942c301b",
+      "source": "../web/web5_s.jpg"
+    },
+    {
+      "id": "v19",
+      "file": "bahen-centre-for-information-technology-v19.png",
+      "size": [
+        640,
+        956
+      ],
+      "view": {
+        "label": "Russell and St George · supplied portrait, northeast approach",
+        "cam": [
+          711.89,
+          1.7,
+          1214.523
+        ],
+        "look": [
+          692.614,
+          2.394,
+          1237.5
+        ],
+        "fov": 42.703,
+        "imageSize": [
+          640,
+          956
+        ],
+        "ref": "../map-pipeline/reference/photos/bahen-centre/north-and-st-george/user-russell-corner.png"
+      },
+      "sha256": "58be45d358514b39010ecb7dbf3645d62ca5f7cf8146a0db91514103db264201",
+      "source": "../north-and-st-george/user-russell-corner.png"
+    },
+    {
+      "id": "v23",
+      "file": "bahen-centre-for-information-technology-v23.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "label": "Chadwick · university library street front",
+        "cam": [
+          696,
+          1.72,
+          1259.5
+        ],
+        "look": [
+          678.6,
+          6.3,
+          1267
+        ],
+        "fov": 64,
+        "imageSize": [
+          800,
+          533
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/4b94922fe5d41816173c767e1fada86d.jpg"
+      },
+      "sha256": "f7c5e694aa4372d321da7fee78dec8f83ed69b2ed9fe74c7afbfebe7b9269408",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/4b94922fe5d41816173c767e1fada86d.jpg"
+    },
+    {
+      "id": "v24",
+      "file": "bahen-centre-for-information-technology-v24.png",
+      "size": [
+        746,
+        420
+      ],
+      "view": {
+        "label": "Chadwick · university garden and glazed join",
+        "cam": [
+          693,
+          1.7,
+          1268
+        ],
+        "look": [
+          671.8,
+          6.2,
+          1270
+        ],
+        "fov": 71,
+        "imageSize": [
+          746,
+          420
+        ],
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT5033_20140620_BahenCentre_4416-746x420.jpg"
+      },
+      "sha256": "9989989fcde211d697f899f737e2cd345e56218eda2a51b54d5122436450e9e1",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT5033_20140620_BahenCentre_4416-746x420.jpg"
+    },
+    {
+      "id": "v25",
+      "file": "bahen-centre-for-information-technology-v25.png",
+      "size": [
+        640,
+        480
+      ],
+      "view": {
+        "label": "Russell · winter view to Chadwick",
+        "cam": [
+          707.7,
+          1.72,
+          1228.8
+        ],
+        "look": [
+          678.1,
+          11.6,
+          1262.9
+        ],
+        "fov": 62,
+        "imageSize": [
+          640,
+          480
+        ],
+        "ref": "https://w.tboake.com/sustain_casestudies/bahen/Dscn2858.jpg"
+      },
+      "sha256": "5dc220eec3e7318e6c2b5fac1088fbdaa199185926866d6cc2c7669213b409df",
+      "source": "https://w.tboake.com/sustain_casestudies/bahen/Dscn2858.jpg"
+    },
+    {
+      "id": "v26",
+      "file": "bahen-centre-for-information-technology-v26.png",
+      "size": [
+        465,
+        680
+      ],
+      "view": {
+        "label": "Faculty · retained house and northeast corner",
+        "cam": [
+          692.6,
+          1.65,
+          1245.8
+        ],
+        "look": [
+          678.3,
+          10.8,
+          1263.6
+        ],
+        "fov": 67,
+        "imageSize": [
+          465,
+          680
+        ],
+        "ref": "https://www.engineering.utoronto.ca/wp-content/uploads/sites/28/2024/12/18013-UofT-Engineering_Final-Book-LowRes-3.pdf#page=61"
+      },
+      "sha256": "91503040fe883f4be0b9ec3638cdf2404e0b076f643f9b9064ddcd21b4993f06",
+      "source": "https://www.engineering.utoronto.ca/wp-content/uploads/sites/28/2024/12/18013-UofT-Engineering_Final-Book-LowRes-3.pdf#page=61"
+    },
+    {
+      "id": "v27",
+      "file": "bahen-centre-for-information-technology-v27.png",
+      "size": [
+        640,
+        480
+      ],
+      "view": {
+        "label": "College court · louvre block entrance bank",
+        "cam": [
+          603,
+          1.65,
+          1381.5
+        ],
+        "look": [
+          610.6,
+          8.3,
+          1354.3
+        ],
+        "fov": 67,
+        "imageSize": [
+          640,
+          480
+        ],
+        "ref": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"
+      },
+      "sha256": "06cf5cb3792169f0bd00096644238300b791f725e1459e08ab0f63de3a9cd033",
+      "source": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"
+    },
+    {
+      "id": "v28",
+      "file": "bahen-centre-for-information-technology-v28.png",
+      "size": [
+        800,
+        534
+      ],
+      "view": {
+        "label": "Lot C · exterior portal from Huron",
+        "cam": [
+          550.5,
+          1.67,
+          1372.6
+        ],
+        "look": [
+          588.4,
+          2.62,
+          1373.4
+        ],
+        "fov": 43,
+        "imageSize": [
+          800,
+          534
+        ],
+        "ref": "https://transportation.utoronto.ca/wp-content/uploads/213-Huron-St.jpg"
+      },
+      "sha256": "025f3ef9021c028427124694491471cf4519ecfb49ca635d17bc2206dca7c321",
+      "source": "https://transportation.utoronto.ca/wp-content/uploads/213-Huron-St.jpg"
+    },
+    {
+      "id": "v29",
+      "file": "bahen-centre-for-information-technology-v29.png",
+      "size": [
+        585,
+        850
+      ],
+      "view": {
+        "label": "College approach · drum and recessed door bank",
+        "cam": [
+          618,
+          1.7,
+          1395.7
+        ],
+        "look": [
+          623,
+          15.3,
+          1357
+        ],
+        "fov": 57,
+        "imageSize": [
+          585,
+          850
+        ],
+        "ref": "https://www.acotoronto.ca/images/buildings/Large/BahenCentre3.jpg"
+      },
+      "sha256": "2a730dfbc5b7bbd2b0cdc7084f6110e4f125be8eb14e540b8f82ea489ee762f8",
+      "source": "https://www.acotoronto.ca/images/buildings/Large/BahenCentre3.jpg"
+    },
+    {
+      "id": "v30",
+      "file": "bahen-centre-for-information-technology-v30.png",
+      "size": [
+        800,
+        533
+      ],
+      "view": {
+        "label": "Chadwick front below street canopy",
+        "cam": [
+          688.4,
+          1.65,
+          1259.8
+        ],
+        "look": [
+          678.9,
+          6.45,
+          1266.1
+        ],
+        "fov": 81,
+        "imageSize": [
+          800,
+          533
+        ],
+        "ref": "https://exhibits.library.utoronto.ca/files/fullsize/4b94922fe5d41816173c767e1fada86d.jpg"
+      },
+      "sha256": "830a493278a883e202ab06854d7e570880201fdfe3cdc53edfcb58ce30a08ed9",
+      "source": "https://exhibits.library.utoronto.ca/files/fullsize/4b94922fe5d41816173c767e1fada86d.jpg"
+    },
+    {
+      "id": "v31",
+      "file": "bahen-centre-for-information-technology-v31.png",
+      "size": [
+        746,
+        420
+      ],
+      "view": {
+        "label": "Chadwick south cheek and garden doors",
+        "cam": [
+          689,
+          1.7,
+          1274.8
+        ],
+        "look": [
+          674,
+          6.5,
+          1267.9
+        ],
+        "fov": 73,
+        "imageSize": [
+          746,
+          420
+        ],
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT5033_20140620_BahenCentre_4416-746x420.jpg"
+      },
+      "sha256": "8763c7f19bfecaeca4ca6773adc2ce4bccebf16a3135bfea5a0b441710f7e0ea",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT5033_20140620_BahenCentre_4416-746x420.jpg"
+    },
+    {
+      "id": "v32",
+      "file": "bahen-centre-for-information-technology-v32.png",
+      "size": [
+        640,
+        480
+      ],
+      "view": {
+        "label": "College ground doors and service leaf",
+        "cam": [
+          604.2,
+          1.7,
+          1367.4
+        ],
+        "look": [
+          611,
+          4.9,
+          1353.6
+        ],
+        "fov": 63,
+        "imageSize": [
+          640,
+          480
+        ],
+        "ref": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"
+      },
+      "sha256": "4ba194f7d6dc434575f06e8d58c186d8b5c26d2bdd458b430e37951bff3ca2c8",
+      "source": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"
+    },
+    {
+      "id": "v33",
+      "file": "bahen-centre-for-information-technology-v33.png",
+      "size": [
+        800,
+        534
+      ],
+      "view": {
+        "label": "Huron sidewalk approach to Lot C head and jambs",
+        "cam": [
+          562.8,
+          1.68,
+          1370.75
+        ],
+        "look": [
+          587.58,
+          2.11,
+          1373.5
+        ],
+        "fov": 39,
+        "imageSize": [
+          800,
+          534
+        ],
+        "ref": "https://transportation.utoronto.ca/wp-content/uploads/213-Huron-St.jpg"
+      },
+      "sha256": "1e72d64eb12f7715a6c54953e7bdd87024c38e79e7be939c2b90d59dd53a547c",
+      "source": "https://transportation.utoronto.ca/wp-content/uploads/213-Huron-St.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "bahen-centre-for-information-technology-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          831.5000909586047,
+          144.22836522250873,
+          1201.2864127250125
+        ],
+        "look": [
+          626.8575134277344,
+          20,
+          1314.02001953125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "7265d2f309245f6a3a0b5e35640a6a8a92fc38506a1765a637846ff590bf53ff"
+    },
+    {
+      "id": "from-se",
+      "file": "bahen-centre-for-information-technology-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          740.6425318105593,
+          145.38698282586435,
+          1520.571198952668
+        ],
+        "look": [
+          626.8575134277344,
+          20,
+          1314.02001953125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "b69ccc9fb965c26352d755beb71ba03ae3bae9a4571a644810c1c4d630cb8b35"
+    },
+    {
+      "id": "from-sw",
+      "file": "bahen-centre-for-information-technology-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          422.214935896864,
+          144.22836522250878,
+          1426.7536263374875
+        ],
+        "look": [
+          626.8575134277344,
+          20,
+          1314.02001953125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "18f637a9a4476cd3a5e026829cef64be4bf0f360a00ef2be36bb1ba1772f8cd6"
+    },
+    {
+      "id": "from-nw",
+      "file": "bahen-centre-for-information-technology-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          513.0724950449095,
+          145.38698282586432,
+          1107.468840109832
+        ],
+        "look": [
+          626.8575134277344,
+          20,
+          1314.02001953125
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0088a485d62d2d97f362827b5cab16ce747782b69b0d6c8086515f977561f3c0"
+    }
+  ]
+}

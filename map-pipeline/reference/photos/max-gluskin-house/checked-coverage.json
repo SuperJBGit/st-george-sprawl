@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Max Gluskin House",
+      "label": "St. George · glazed addition",
+      "a": [
+        676.04,
+        558.58
+      ],
+      "b": [
+        676.1,
+        565.31
+      ],
+      "view": 9,
+      "note": "Dewees completion image. Continuous glazed plane and horizontal divisions."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "St. George · south range three-axis face",
+      "a": [
+        677.9,
+        582.22
+      ],
+      "b": [
+        677.98,
+        591.98
+      ],
+      "view": 0,
+      "note": "Krawczyk. Two sash floors and parapet; fence and individual window depth excluded."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Court · east face of west wing",
+      "a": [
+        640.91,
+        568.2
+      ],
+      "b": [
+        641.1,
+        593.4
+      ],
+      "view": 4,
+      "note": "Court corner: upper strips and recessed base. Individual awning handedness is uncertain."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Court · south face of north wing",
+      "a": [
+        640.91,
+        568.14
+      ],
+      "b": [
+        652.5,
+        568.07
+      ],
+      "view": 4,
+      "note": "Continuous steel panels and recessed base before the obscured terminal bays."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Crowther rear · garden-facing brick",
+      "a": [
+        652.5,
+        576.2
+      ],
+      "b": [
+        659.16,
+        576.15
+      ],
+      "view": 5,
+      "note": "ERA: main and upper sash and amended pair of cellar windows. Sill depth estimated."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Garden mouth · west wing end blade",
+      "a": [
+        641.1,
+        593.47
+      ],
+      "b": [
+        639.3,
+        593.48
+      ],
+      "view": 8,
+      "note": "Krawczyk: end blade and its recess. Grade finish remains approximate."
+    }
+  ]
+}

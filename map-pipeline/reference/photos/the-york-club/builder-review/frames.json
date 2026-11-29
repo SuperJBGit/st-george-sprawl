@@ -1,0 +1,472 @@
+{
+  "name": "The York Club",
+  "slug": "the-york-club",
+  "modelSha256": "50ff9beac212516fa5a1a53f888c7e4f26bf9626b452ee731250b03a2c98b20e",
+  "facadeLabels": [
+    "St George entrance and recessed arches",
+    "Southwest tower and Bloor arcade",
+    "Arcade return and south gable",
+    "North carriage porch",
+    "East kitchen and glazed upper room",
+    "North kitchen return",
+    "Garden pavilion and pergola"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "the-york-club-v0.png",
+      "size": [
+        5184,
+        3456
+      ],
+      "view": {
+        "label": "St George front",
+        "cam": [
+          700.7,
+          1.66,
+          375.85
+        ],
+        "look": [
+          722.1,
+          5.6,
+          375.92
+        ],
+        "fov": 63,
+        "imageSize": [
+          5184,
+          3456
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/6/64/2020-09-09_135_St_George_Street_(Toronto)_001.jpg"
+      },
+      "sha256": "c8857e45c526f58c65d11542a45b8b52efbb2834491b1212ce6e178d166e438f",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/2020-09-09_135_St_George_Street_(Toronto)_001.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "the-york-club-v1.png",
+      "size": [
+        5184,
+        3456
+      ],
+      "view": {
+        "label": "North carriage opening",
+        "cam": [
+          720.6,
+          1.63,
+          359.9
+        ],
+        "look": [
+          730.25,
+          2.76,
+          360.09
+        ],
+        "fov": 55,
+        "imageSize": [
+          5184,
+          3456
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2020-09-09_135_St_George_Street_(Toronto)_006.jpg"
+      },
+      "sha256": "cbc60206a0736ec39121edba0d809f8f982bef12458bb3a3de6d2246cc7aebf8",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2020-09-09_135_St_George_Street_(Toronto)_006.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "the-york-club-v2.png",
+      "size": [
+        1200,
+        792
+      ],
+      "view": {
+        "label": "Street oblique and north return",
+        "cam": [
+          706.5,
+          1.68,
+          357.5
+        ],
+        "look": [
+          723.4,
+          5.83,
+          373.8
+        ],
+        "fov": 69,
+        "imageSize": [
+          1200,
+          792
+        ],
+        "ref": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic1.jpg"
+      },
+      "sha256": "fa266f503a5e8b5ec2e2d65663fadcc09d732a16c0e74a12049441abe840462b",
+      "source": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic1.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "the-york-club-v3.png",
+      "size": [
+        1200,
+        793
+      ],
+      "view": {
+        "label": "Pierced parapet corner",
+        "cam": [
+          731.33,
+          6.25,
+          358.63
+        ],
+        "look": [
+          729.96,
+          5.11,
+          356.96
+        ],
+        "fov": 76,
+        "imageSize": [
+          1200,
+          793
+        ],
+        "ref": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic2.jpg"
+      },
+      "sha256": "8639aae5ed04c00946ab810476cebfaa723a85983d4179c8fab40f55921bf1e0",
+      "source": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic2.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "the-york-club-v4.png",
+      "size": [
+        1920,
+        1280
+      ],
+      "view": {
+        "label": "Garden reverse from southeast",
+        "cam": [
+          776.1,
+          1.65,
+          398.3
+        ],
+        "look": [
+          746.7,
+          5.8,
+          378.97
+        ],
+        "fov": 68,
+        "imageSize": [
+          1920,
+          1280
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150327/01_The-York-Club_Jacob-Cote-Photography_WEB-1.jpg"
+      },
+      "sha256": "f5cdc10620d0f56e510b609a75fc89a18cf4f85dcc84b008b5368f49c2e4e778",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150327/01_The-York-Club_Jacob-Cote-Photography_WEB-1.jpg"
+    },
+    {
+      "id": "v5",
+      "file": "the-york-club-v5.png",
+      "size": [
+        1920,
+        1280
+      ],
+      "view": {
+        "label": "East kitchen face",
+        "cam": [
+          783.5,
+          1.62,
+          374.25
+        ],
+        "look": [
+          762.12,
+          4.09,
+          374.01
+        ],
+        "fov": 66,
+        "imageSize": [
+          1920,
+          1280
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150330/02_The-York-Club_Jacob-Cote-Photography_WEB-2.jpg"
+      },
+      "sha256": "f610d3d824fed1633d8620e91afcf4f1a76a1e07468e8e4846a0dff76e1485c0",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150330/02_The-York-Club_Jacob-Cote-Photography_WEB-2.jpg"
+    },
+    {
+      "id": "v6",
+      "file": "the-york-club-v6.png",
+      "size": [
+        1920,
+        1440
+      ],
+      "view": {
+        "label": "Northeast roof and east wing",
+        "cam": [
+          779.3,
+          12.31,
+          362.7
+        ],
+        "look": [
+          751.4,
+          5.33,
+          375
+        ],
+        "fov": 67,
+        "imageSize": [
+          1920,
+          1440
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150338/04_The-York-Club_Jacob-Cote-Photography_WEB-10.jpg"
+      },
+      "sha256": "aaab5c342a524bda9964b4a09605a0998d8039cee8f9e5e26202b1de8febbcad",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150338/04_The-York-Club_Jacob-Cote-Photography_WEB-10.jpg"
+    },
+    {
+      "id": "v7",
+      "file": "the-york-club-v7.png",
+      "size": [
+        1920,
+        1281
+      ],
+      "view": {
+        "label": "Garden gate and pergola",
+        "cam": [
+          763.3,
+          1.61,
+          385.12
+        ],
+        "look": [
+          750.5,
+          1.78,
+          385.68
+        ],
+        "fov": 54,
+        "imageSize": [
+          1920,
+          1281
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150334/03_The-York-Club_Jacob-Cote-Photography_WEB-6.jpg"
+      },
+      "sha256": "f1fa1244b8f6d9d42a1bb86fa74a580c99668a3a1bc08f203db3cc4b3bb75ba6",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150334/03_The-York-Club_Jacob-Cote-Photography_WEB-6.jpg"
+    },
+    {
+      "id": "v8",
+      "file": "the-york-club-v8.png",
+      "size": [
+        1920,
+        1281
+      ],
+      "view": {
+        "label": "Pergola underside",
+        "cam": [
+          753.5,
+          1.62,
+          385.9
+        ],
+        "look": [
+          746.2,
+          1.97,
+          385.3
+        ],
+        "fov": 77,
+        "imageSize": [
+          1920,
+          1281
+        ],
+        "ref": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150347/07_The-York-Club_Jacob-Cote-Photography_WEB-22.jpg"
+      },
+      "sha256": "910c37ba24bc12b2fce6c7436af6bc180c64541f91ece2fb1bcd8f2aa969b278",
+      "source": "https://media.eraarch.ca/wp-content/uploads/2024/07/10150347/07_The-York-Club_Jacob-Cote-Photography_WEB-22.jpg"
+    },
+    {
+      "id": "v9",
+      "file": "the-york-club-v9.png",
+      "size": [
+        5184,
+        3456
+      ],
+      "view": {
+        "label": "Commons closer west elevation",
+        "cam": [
+          701.67,
+          1.65,
+          375.8
+        ],
+        "look": [
+          722.06,
+          5.1,
+          375.94
+        ],
+        "fov": 60,
+        "imageSize": [
+          5184,
+          3456
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2020-09-09_135_St_George_Street_(Toronto)_002.jpg"
+      },
+      "sha256": "f2979990683537b73ad3a18b0da9644f7ff5ab8979d9aa9cb02e0691d190226e",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2020-09-09_135_St_George_Street_(Toronto)_002.jpg"
+    },
+    {
+      "id": "v10",
+      "file": "the-york-club-v10.png",
+      "size": [
+        5184,
+        3456
+      ],
+      "view": {
+        "label": "St George garden ironwork",
+        "cam": [
+          713.79,
+          1.64,
+          362.58
+        ],
+        "look": [
+          717.99,
+          1.56,
+          368.87
+        ],
+        "fov": 66,
+        "imageSize": [
+          5184,
+          3456
+        ],
+        "ref": "https://upload.wikimedia.org/wikipedia/commons/5/54/2020-09-09_135_St_George_Street_(Toronto)_005.jpg"
+      },
+      "sha256": "52b9dcb150560adbab7a9edf53ec1332407835e98627668a72817958edab65d9",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/2020-09-09_135_St_George_Street_(Toronto)_005.jpg"
+    },
+    {
+      "id": "v11",
+      "file": "the-york-club-v11.png",
+      "size": [
+        1200,
+        941
+      ],
+      "view": {
+        "label": "Restored parapet profile",
+        "cam": [
+          729.32,
+          5.33,
+          356.04
+        ],
+        "look": [
+          730.11,
+          5.14,
+          359.51
+        ],
+        "fov": 62,
+        "imageSize": [
+          1200,
+          941
+        ],
+        "ref": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic5.jpg"
+      },
+      "sha256": "fcba3f0eb83a75507aed7d497476919cecae411d56301ad2dcb9cdc654dfab54",
+      "source": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic5.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "the-york-club-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          814.9367556147325,
+          54.34813135335725,
+          332.2488875202222
+        ],
+        "look": [
+          739.6824951171875,
+          8.664999961853027,
+          373.7049926757812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "727d02e9cff25d2005454ff7c0e82cd91390a6df875118668566edc8a897cf53"
+    },
+    {
+      "id": "from-se",
+      "file": "the-york-club-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          778.0202583591196,
+          50.91183113100616,
+          443.2986028587843
+        ],
+        "look": [
+          739.6824951171875,
+          8.664999961853027,
+          373.7049926757812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "520b3fe40d11b84da81eb3729c048cfdc7e4a45124cea91570150cedc098b28e"
+    },
+    {
+      "id": "from-sw",
+      "file": "the-york-club-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          664.4282346196424,
+          54.348131353357296,
+          415.1610978313403
+        ],
+        "look": [
+          739.6824951171875,
+          8.664999961853027,
+          373.7049926757812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "e19e933e1e2455cfb24a2a665b82833d5ddacc9152fdedd552e4f34af3e79798"
+    },
+    {
+      "id": "from-nw",
+      "file": "the-york-club-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          701.3447318752555,
+          50.9118311310061,
+          304.11138249277826
+        ],
+        "look": [
+          739.6824951171875,
+          8.664999961853027,
+          373.7049926757812
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "15b78214e75ec72a1efeb2f531885dbf80eff73b1ad6224297db3299d0b18a6c"
+    }
+  ]
+}

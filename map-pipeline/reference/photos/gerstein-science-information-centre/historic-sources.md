@@ -1,0 +1,7 @@
+# Historic Gerstein tower and reading-room wing
+
+SimonP (Simon Pulsifer) photographed the library from the northwest on 30 January 2007. The local `simonp-winter.jpg` is the 960 × 735 Commons preview of *Sig Sam.JPG*. This module uses the existing photograph under its CC BY-SA 3.0 option. The masonry, mouldings and tile relief are original geometry and procedural materials. [Photograph and metadata](https://commons.wikimedia.org/wiki/File:Sig_Sam.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+The tower keeps the registered northwest corner at X 975.46, Z 1147.36 and its eave at Y 20.105 m. Both visible elevations have two large round-headed stone fields. Each contains two narrow, dark slits above a weathered sill. The west doorway has a rectangular timber opening beneath a stone tympanum. The blind arcade and diamond carving belong to the gabled stonework above that doorway.
+
+The photographed reading-room section uses the west plane at X 977.12. The row of three arched lights has a 5.39 m sill and 7.55 m spring. The model eave is 8.79 m within the observed 8.58–9.02 m range. The stone-faced dormer peaks at 12.76 m at Z 1160.45. The dark cylindrical chimney behind the roof has a fluted body and a corbelled crown. Its depth along the line of sight, the concealed flue interior, the door carving, individual stone profiles and tile courses are estimates from one oblique photograph. Branches and parked cars obscure the tower base and much of the lower wing.

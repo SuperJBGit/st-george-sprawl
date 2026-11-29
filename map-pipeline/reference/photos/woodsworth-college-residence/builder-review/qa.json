@@ -1,0 +1,26 @@
+{
+  "bounds": [
+    713,
+    0,
+    438,
+    768.9,
+    54.7,
+    486.5
+  ],
+  "minArea": 0.02,
+  "groups": [],
+  "building": "Woodsworth College Residence",
+  "typeScript": "passed",
+  "triangles": 24736,
+  "materialGroups": 19,
+  "modelOverlapGroups": 0,
+  "sceneOverlapGroups": 0,
+  "photoMatches": 6,
+  "corners": 4,
+  "changes": [
+    "podium glazing fields",
+    "street sash recesses",
+    "east-court wing opening intervals and jambs",
+    "calibrated cameras"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "facades": [
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Front porch, recessed mouth and visible lintel",
+      "a": [
+        716.42,
+        518.65
+      ],
+      "b": [
+        716.42,
+        522.34
+      ],
+      "view": 0,
+      "note": "Y 4.71-5.60 m at the stone header. The opening and raised entry at Z 518.55-520.56 are visible below. Inner jamb station uncertain by approximately 0.7 m between cameras."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Front stone window group",
+      "a": [
+        716.42,
+        521.12
+      ],
+      "b": [
+        716.42,
+        525.64
+      ],
+      "view": 1,
+      "note": "Y 2.11-4.45 m. Three ground-storey sash positions land between stone piers. The left and middle sills are the clearest. Planting hides much of the basement in the photograph."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Projecting upper sash, front light",
+      "a": [
+        716.91,
+        521.36
+      ],
+      "b": [
+        716.91,
+        523.29
+      ],
+      "view": 0,
+      "note": "Y 5.82-8.24 m. Front light of the projecting window below the west gable. The two angled cheeks and the removable window unit have approximate depths."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "West gable, verge and attic level",
+      "a": [
+        717.49,
+        518.3
+      ],
+      "b": [
+        717.49,
+        526.46
+      ],
+      "view": 0,
+      "note": "Y 8.96 m to sloping verges, meeting at 14.08 m. Two attic lights and the silhouette are visible between branches. No first-storey coverage on this recessed plane."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Polygonal bay, west lower sash",
+      "a": [
+        717.205,
+        527.442
+      ],
+      "b": [
+        717.216,
+        526.422
+      ],
+      "view": 0,
+      "note": "Y 2.15-4.73 m. Lower sash and sill on this facet only. The tree crown masks the upper openings in the street comparison."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Polygonal bay, diagonal lower sash",
+      "a": [
+        718.153,
+        529.398
+      ],
+      "b": [
+        717.468,
+        528.642
+      ],
+      "view": 1,
+      "note": "Y 2.15-4.73 m. Lower sash and sill on this facet only. The tree crown masks the upper openings in the street comparison."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Low west appendage, exposed first sash",
+      "a": [
+        719.811,
+        530.14
+      ],
+      "b": [
+        719.814,
+        531.16
+      ],
+      "view": 1,
+      "note": "Y 2.08-4.29 m. First tall opening beyond the brick bay. The adjoining sash is photographed, though the game tree conceals it in the broad view."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "South passage, exposed cornice",
+      "a": [
+        720.86,
+        536.62
+      ],
+      "b": [
+        725.31,
+        536.62
+      ],
+      "view": 3,
+      "note": "Y 5.29-5.68 m at the parapet. Figure 28 confirms the adjoining tall chimney and conceals the lower south masonry behind foliage."
+    }
+  ]
+}

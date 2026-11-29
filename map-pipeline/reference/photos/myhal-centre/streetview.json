@@ -1,0 +1,36 @@
+[
+ {
+  "file": "st_2026-08_h74_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6606752,-79.3970291,108a,75y,74h,115t/data=!3m7!1e1!3m5!1sugt_3wNp0Q_HkX7UvbN7JA!2e0",
+  "pano_lat": 43.6606752,
+  "pano_lon": -79.3970291,
+  "heading": 74.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2026-08",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (44.3 m edge, front-on 19 deg, 23 m)",
+  "occlusion": "leaf-on street trees hide about 70% of the frame; only the glazed ground floor and the top 2-3 storeys read",
+  "usable": false,
+  "notes": "Aug 2026 (newest; dates here: Aug 2026, Aug 2024, Sep 2023, Jun 2021, Oct 2020; none leafless). Ground floor is a fully glazed podium behind a planting strip; upper floors a grid of glazing and pale panels."
+ },
+ {
+  "file": "st_2023-09_h74_p25_1.jpg",
+  "final_url": "https://www.google.com/maps/@43.6606839,-79.3970648,108a,75y,74h,115t/data=!3m8!1e1!3m6!1ssjISnDavAhFFcJaDS1f73g!2e0!5s20230901T000000",
+  "pano_lat": 43.6606839,
+  "pano_lon": -79.3970648,
+  "heading": 74.0,
+  "pitch": 25.0,
+  "fov": 75.0,
+  "date": "2023-09",
+  "facades_visible": [
+   "W"
+  ],
+  "frame_share": "100% W face (seen: 44.3 m edge, 23 m); top ~8 storeys readable",
+  "occlusion": "street trees cover the lower third and the right; dates strip covers the bottom 20%; info card covers top-left",
+  "usable": true,
+  "notes": "Sep 2023 (least leafy of the five dates; autumn). Upper floors: regular curtain-wall bay grid; each bay has tall dark glazing in a window module with a cream/beige opaque spandrel and light-grey vertical fins/mullions; bays about 3 m wide (est.), about 11 bays across the 44 m edge; storeys about 3.8 m (est.) with a stepped top."
+ }
+]

@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George \u00b7 buff brick over glazed base",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        714.86,
+        477.03
+      ],
+      "view": 1,
+      "note": "Full west podium, light stations, southwest turn and recessed glazing."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Bloor \u00b7 west storefront and window stacks",
+      "a": [
+        714.79,
+        439.48
+      ],
+      "b": [
+        744,
+        439.485
+      ],
+      "view": 0,
+      "note": "Western 29.21 m of the Bloor podium. Eastern storefront divisions are hidden."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Southwest \u00b7 single wide return light",
+      "a": [
+        714.86,
+        477.03
+      ],
+      "b": [
+        718.09,
+        477.04
+      ],
+      "view": 1,
+      "note": "Broad cheek sash and glass base."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court \u00b7 inner face of east wing",
+      "a": [
+        754.25,
+        453.73
+      ],
+      "b": [
+        754.31,
+        485.41
+      ],
+      "view": 3,
+      "note": "Buff-brick inner wing. The central and southern stations have the clearest photographic support."
+    }
+  ]
+}

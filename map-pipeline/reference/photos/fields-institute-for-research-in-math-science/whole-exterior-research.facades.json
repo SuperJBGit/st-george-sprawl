@@ -1,0 +1,120 @@
+{
+  "building": "Fields Institute for Research in Math Science",
+  "walls": [
+    {
+      "id": "college-south",
+      "wall": "College Street red brick and limestone face, X≈593–621",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://exhibits.library.utoronto.ca/files/fullsize/9c34fd1c64637fffe36e9924b7a489e1.jpg",
+        "https://thomaspaynearc.com/wp-content/uploads/Fields-3.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/0bb6bddf.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/43/Fields_Institute.JPG"
+      ],
+      "detail": "Stone base, three upper rows of recessed punched sash, flat coping, narrow glazed corner slots and approach geometry. Sources overlap west and east ends, but shrubs screen scattered lower panels."
+    },
+    {
+      "id": "college-entry",
+      "wall": "Primary College forecourt entrance and cantilevered porch near X≈599",
+      "directions": [
+        "S"
+      ],
+      "sources": [
+        "https://exhibits.library.utoronto.ca/files/fullsize/9c34fd1c64637fffe36e9924b7a489e1.jpg",
+        "https://thomaspaynearc.com/wp-content/uploads/Fields-3.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/43/Fields_Institute.JPG",
+        "https://www.holoweb.net/~liam/pictures/2004-08-toronto/pages/cimg2298/cimg2298-2304x1728.jpg"
+      ],
+      "detail": "Dark-framed glazed vestibule, deep canopy with underside, limestone reveals and paved path. Portal station roughly X 599 ±2 m until fitted."
+    },
+    {
+      "id": "east-path",
+      "wall": "Long brick face along the Koffler path, City X≈621, Z≈1387.5–1409.1",
+      "directions": [
+        "E",
+        "NE",
+        "SE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/cba71a05.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/0bb6bddf.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/BahenCentre3.jpg"
+      ],
+      "detail": "Repeated sash on three upper floors and lower limestone wall along a sunken walk, with dark glazed corner at SE. Rail and crop obscure some feet. Bahen drum and Koffler are separate."
+    },
+    {
+      "id": "north-towers",
+      "wall": "Two north stucco towers and inset north court, X≈595.6–618.9, Z≈1383–1387.5",
+      "directions": [
+        "N",
+        "NE"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/cba71a05.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/dd8b1f6d.jpg"
+      ],
+      "detail": "Plain tower faces and joints, central glass/louvers and raised landing/stairs. Use the City jogging footprint and matched spacing. Foot-level vent and rail are visible at the east approach."
+    },
+    {
+      "id": "north-inset-returns",
+      "wall": "Short inside cheeks of the twin towers at the north notch",
+      "directions": [
+        "E",
+        "W",
+        "N"
+      ],
+      "sources": [
+        "https://www.acotoronto.ca/images/buildings/Large/dd8b1f6d.jpg",
+        "https://www.acotoronto.ca/images/buildings/Large/cba71a05.jpg"
+      ],
+      "detail": "Three-dimensional notch and partial inner faces are shown. Register glass plane, louver screen and stair depth separately from the tower faces. Threshold behind rails is a local gap."
+    },
+    {
+      "id": "north-threshold-gap",
+      "wall": "Behind north landing rails and underside of central upper assembly",
+      "directions": [
+        "N"
+      ],
+      "sources": [],
+      "detail": "Photographs are sufficient for the landing mass. Rail and reflection screen door details and underside. The photo does not settle whether all the lower leaves are active doors.",
+      "searches": [
+        "Fields College Street and 224/230 College reverse, Bahen and Koffler approaches",
+        "Winter, snow, early-spring and late-autumn searches, including SimonP's 2009 frame",
+        "Architect and owner galleries, Canadian Centre for Architecture fonds and university site plans",
+        "City/baked world and OSM footprints. No independently inspectable full west-lane panorama."
+      ],
+      "fieldShot": "On the public walkway behind Fields in the Bahen court near 43.659014,-79.397623, face south and include both towers, the full landing, threshold and the northwest side of the return."
+    },
+    {
+      "id": "west-south-tip",
+      "wall": "Near southwest glazed slot and short College-side W wrap",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/43/Fields_Institute.JPG"
+      ],
+      "detail": "SimonP’s January side glimpse shows one clipped brick/sash segment and pale base. Use the local evidence, with no extension into the lane."
+    },
+    {
+      "id": "west-lane-gap",
+      "wall": "West side from the south tip to the northwest tower, along Student Commons",
+      "directions": [
+        "W",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "City carry around X 593.3–595.6 until the northwest tower. Neighbour/new east-side enclosure narrows the view. No reliable west bay count, service base or intermediate wall joints.",
+      "searches": [
+        "Fields College Street and 224/230 College reverse, Bahen and Koffler approaches",
+        "Winter, snow, early-spring and late-autumn searches, including SimonP's 2009 frame",
+        "Architect and owner galleries, Canadian Centre for Architecture fonds and university site plans",
+        "City/baked world and OSM footprints. No independently inspectable full west-lane panorama."
+      ],
+      "fieldShot": "Stand on the public College Street path between Fields and Student Commons near 43.658637,-79.397757 and face northeast up the west wall. If the path is signed open, continue toward 43.658770,-79.397797 and take the lower west run and northwest tower from a second angle."
+    }
+  ]
+}

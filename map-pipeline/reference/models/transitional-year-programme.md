@@ -1,0 +1,11 @@
+# Transitional Year Programme · T. M. Harris House
+
+This is the house at 123 St. George Street, World 98, City 714. The programme formerly occupied a different building at 49 St. George. The overlay covers the west front, the southwest sunroom and the two photographed south roof gables. The lowest north and rear walls retain City geometry. [Architectural sources, wall register and field positions](../photos/transitional-year-programme/sources.md)
+
+On the west, the wall steps out between z496.37 and 502.67. The porch opening sits on the approach from path 2289, near z495.5. The southwest projection follows the City curve from approximately (716.3,507.3) through (719.2,510.3) to (721.5,508.3). The glazed facets and stone plinth follow that curve. The south gables are visible from the street through approximately x730. The lower wall farther east is concealed by the neighbouring property. No openings are assigned to the courtyard-facing join.
+
+The City roof at 11.40 m carries straight across the sunroom footprint. The registered rendering profile divides that single part into 45.79 m² at the original height, 205.20 m² at a 7.48 m eave and 19.23 m² at 3.05 m under the shallow sunroom roof. The union reproduces the original footprint to floating-point precision. The City source, collision footprint and deeper eastern block retain their original data. The two lower elevations, 4.63 m sunroom peak and 11.95 m main gable are photographic estimates.
+
+The shared staging renderer applies the building-specific profile to City part 714. The standard southwest camera shows clear space above the shallow sunroom roof and both south gables behind it. [Uncorrected City height](../photos/transitional-year-programme/builder-review/comparison/southwest-city-height.png) · [Standard City render at the same camera](../photos/transitional-year-programme/builder-review/transitional-year-programme-v2.png)
+
+Colour, timber sections, sash spacing, overhangs, step rise and porch depth are estimated. The sheltered details in the south elevation are only resolved at the first upper window and near the sunroom. The model geometry and standard City scene passed overlap checks. TypeScript passed. [Verified gallery](../photos/transitional-year-programme/builder-review/index.html) · [Findings](../photos/transitional-year-programme/builder-review/findings.md)

@@ -1,0 +1,102 @@
+{
+  "facades": [
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road north ribbon and entrance",
+      "a": [
+        902.10518,
+        1325.5
+      ],
+      "b": [
+        902.18854,
+        1335.0
+      ],
+      "view": 8,
+      "note": "Y 0.9–3.4 m. Three lower sash bays, posts and soffit. Bicycle-screened toe excluded."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road clock tower",
+      "a": [
+        900.36751,
+        1364.4
+      ],
+      "b": [
+        900.37708,
+        1365.45
+      ],
+      "view": 9,
+      "note": "Y 2.9–6.4 m. Solid base to lower stair glazing. Sill estimate ±0.6 m."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        910.9,
+        1381.66297
+      ],
+      "b": [
+        913.7,
+        1381.64285
+      ],
+      "view": 4,
+      "note": "Y 0.35–3 m. Plain service face; inner fitting position approximate, toe and overhead junction unresolved."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics west of portal",
+      "a": [
+        927.5,
+        1319.73235
+      ],
+      "b": [
+        929.0,
+        1319.71029
+      ],
+      "view": 11,
+      "note": "Y 0.9–5 m. Low opening, sill and middle sash beside west quoin."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        929.7,
+        1316.7
+      ],
+      "b": [
+        930.4,
+        1316.69186
+      ],
+      "view": 11,
+      "note": "Y 0.2–3.6 m. West ashlar foot."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        937.56,
+        1316.6086
+      ],
+      "b": [
+        938.3,
+        1316.6
+      ],
+      "view": 11,
+      "note": "Y 0.2–3.6 m. East ashlar foot."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics arched laboratory",
+      "a": [
+        938.5,
+        1318.3677
+      ],
+      "b": [
+        941.2,
+        1318.34922
+      ],
+      "view": 11,
+      "note": "Y 0.9–6 m. Visible lower subdivision of nearest laboratory arch. Rail screens toe."
+    }
+  ]
+}

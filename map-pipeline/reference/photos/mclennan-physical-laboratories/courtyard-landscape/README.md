@@ -1,0 +1,29 @@
+# McLennan courtyard landscape
+
+The planted lawn lies east of McLennan's undergraduate wing and west of Lash Miller. The campus planning file records the courtyard conversion from a paved deck into an accessible green space. The Physics department's fall 2022 gallery publishes Sheela Manek's summer view of the hedge, grasses and separate flower beds. Reference images are linked for geometry and remain at source. [2005 planning report](https://governingcouncil.utoronto.ca/system/files/import-files/a0602-144538.pdf) · [Physics gallery](https://www.physics.utoronto.ca/newsletter/interactions-fall-2022/photo-gallery/) · [Manek original, 2016 × 1512 px](https://www.physics.utoronto.ca/media/images/Sheela_Manek_MP_UG_Wing_2.original.jpg)
+
+## Registration
+
+- View 7 uses eye [638.64, 1.67, 1167.28], aim [622.25, 3.61, 1130.84], horizontal FOV 72.64° and a 2016 × 1512 uncropped frame. The undergraduate wing columns and the bend in the walk orient the view. Ground contacts were projected from the photograph to Y 0, the grade of the current courtyard game surface. Perspective near the horizon and foliage overhang make individual far contours uncertain.
+- The City 2024 export uses EPSG:3857, bbox [-8838594.204, 5413087.087, -8838520.432, 5413195.573] and 738 × 1085 px. The export was reprojected into the local game plane using the baked origin, scale and rotation. The spring aerial establishes the plan locations in the table. The City specifies April 26 to May 30 flights with 8 cm nominal ground pixels. [City aerial service](https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho_2024_color_8cm/MapServer) · [City imagery specifications](https://www.toronto.ca/city-government/data-research-maps/maps/purchase-maps-data/orthoimagery-specifications/)
+- The front of the undergraduate wing runs approximately from [620.76,1170.64] to [620.50,1114.73]. The paved service walk lies near X 621.4–622.2. The opposite bend follows the mapped path through [641.0,1141.7], [639.0,1149.4], [639.3,1154.9] and [640.8,1160.7]. Baked grass and paths provide no bed-level detail. The module rejects planting against the lawn boundary and the mapped walk width, with a 0.14 m allowance beyond the instance radius. [OSM lawn](https://www.openstreetmap.org/way/468498729) · [Wing service walk](https://www.openstreetmap.org/way/1436532397) · [Bending walk](https://www.openstreetmap.org/way/110132192) · [East through-walk](https://www.openstreetmap.org/way/34122170)
+
+| Visible planting | Registration in X,Z game metres | Inferred summer height |
+| --- | --- | --- |
+| Continuous hedge | Approx. X 625.5–629.7 and Z 1115.2–1171.4. Aerial shows the dark strip outside the service paving. Manek shows a loose, dense top. | Nominal 1.68 m with irregular tops |
+| Flower border beside hedge | Approx. X 628.3–632.2 and Z 1134.9–1159.1. Long strip with a rounded bulge at Z 1146–1148. | Up to 0.67 m |
+| Near-west grasses | Centre [631.56,1165.13], approx. 2.7 × 9.3 m. The closest end continues outside the photo frame and is bounded by the dated aerial. | Nominal 0.67 m |
+| Rounded foreground bed | Centre [637.93,1159.11], approx. 2.9 × 4.2 m. The turf opening and bend anchor the shape. This uses a roughly 1.1 m east and 0.4 m north adjustment for the summer shape from the spring-aerial bed centre while staying inside the baked lawn. | Nominal 0.64 m |
+| Five separate beds farther along the walk | Centres [634.07,1135.14], [637.10,1134.22], [630.95,1128.41], [632.71,1119.98] and [636.70,1122.40]. The spring aerial separates their bases and the summer view shows broad colours and masses. | 0.42–0.57 m |
+
+The foliage uses the existing procedural leaf texture and the game's instanced vegetation approach. The near tufts use tapered, drooping blade meshes over one merged soil mesh with a dark turf edge. The colours, individual plant positions and species-neutral shapes are inferred. The lawn, paths, fountain area and gardens beyond the control perimeter stay with their existing scene layers. The returned group is separate from the printable building.
+
+## R2 comparison and QA
+
+The on/off pair comes from the same ordinary comparison scene, camera and asset list at 2016 × 1512 px. Only the named landscaping group changes visibility. The second view uses eye [640.55,1.65,1162.10], aim [632.80,0.70,1143.00], horizontal FOV 84° and a 1200 × 800 frame along the east walk. [View 7 on/off comparison](comparison-r2.jpg) · [View 7 with planting](review-r2-manek-on.jpg) · [View 7 with planting hidden](review-r2-manek-off.jpg) · [Walking-height clearance view](review-r2-walk-on.jpg)
+
+The first pass looked like a row of round shrubs and left bare turf between upright grass tufts. R2 uses six staggered foliage-spray placements per hedge sample with the existing alpha-tested leaf material. The grass blades arch outward and partly descend across the dark soil-to-turf edge. The garden-level image shows a clear turf strip next to the pavement. Compared with Manek, the foreground mound is narrower on its east side where the current baked path bends farther into the lawn. Seasonal flower mix and individual leaves remain approximate. The visible hedge, foreground grass, west flower band and far groups follow the registered controls.
+
+- Four visible batches carry 54,563 triangles in total. The alpha-cutout hedge and perennial batch can add a 9,632-triangle sun-shadow draw. Counts are geometry estimates from the active scene. [Scene scan and batch counts](scene-check-r2.json)
+- An independent world-space vertex check found a minimum 0.226 m foliage clearance and 0.130 m soil clearance from the width-buffered baked walkway. All sampled vertices remain over the baked lawn. The ordinary scene scan found zero overlapping groups above 0.02 m² in X 623–642, Y −0.06–2.2, Z 1114–1173 m. TypeScript passed. [Geometry and clearance check](geometry-check.json)
+

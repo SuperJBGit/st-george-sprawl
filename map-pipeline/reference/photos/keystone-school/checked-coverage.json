@@ -1,0 +1,102 @@
+{
+  "facades": [
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.36,
+        231.2
+      ],
+      "b": [
+        677.46,
+        225.68
+      ],
+      "note": "The exposed south half of the east front, Y 4.76\u20138.32. Recess under the overhanging storey, two pairs of round columns, pale beam face, boarded blind panels and three glazed lights.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.36,
+        231.2
+      ],
+      "b": [
+        677.48,
+        224.21
+      ],
+      "note": "East gable silhouette and shingled face above Y 8.32, including exposed parts of the attic lights. Apex near Y 12.85. Upper right edge behind the spruce is excluded.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "St George gabled frontage and elevated porch",
+      "a": [
+        677.47,
+        224.93
+      ],
+      "b": [
+        677.5,
+        223.44
+      ],
+      "note": "Tall sash on the north half of the street wall, Y 2.03\u20134.62, and visible upper companion at Y 6.19\u20137.88. Needles interrupt both openings at their northern jamb.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        670.42,
+        219
+      ],
+      "b": [
+        675.75,
+        219.11
+      ],
+      "note": "Eastern north gable. Two upper rectangular sash, belt and paired attic lights. Strongest Y 4.62\u201311.84. Blank lower brick is visible between trees and stair.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        659.71,
+        218.79
+      ],
+      "b": [
+        665.27,
+        218.9
+      ],
+      "note": "Western north gable and visible sash, including the lower slit near X 661.32. Y 1.98\u20138.49 on exposed parts and attic lights to a 13.05 m roof apex. The stair blocks the eastern jambs.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "North cross-gables and exposed iron stair",
+      "a": [
+        665.22,
+        218.86
+      ],
+      "b": [
+        670.72,
+        218.97
+      ],
+      "note": "Only the exposed silhouette of the north iron stair is checked in the aerial photograph. Pitch, landings, backing and stair foot are provisional.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "Lower west wing facing north",
+      "a": [
+        652.91,
+        219.25
+      ],
+      "b": [
+        659.7,
+        219.39
+      ],
+      "note": "Lower west wing facing north. One horizontally paired sash around X 655.64\u2013657.50, Y 3.70\u20134.77. The 6.36 m eave and visible upper wall down to the boundary lip are checked.",
+      "view": 1
+    }
+  ]
+}

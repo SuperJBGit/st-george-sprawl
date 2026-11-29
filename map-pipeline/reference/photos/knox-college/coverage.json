@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Knox College",
+      "label": "Circle entrance, traceried portal and stair",
+      "a": [
+        781.31,
+        1142.51
+      ],
+      "b": [
+        781.15,
+        1133.72
+      ],
+      "view": 0,
+      "note": "Final view 0 compared with Sokolov: the stair, door, five-light tracery and crest register to the City bay. Sky clears the notches on both sides. Foliage partly covers the left pier and a bench obscures the lower right stair. Pre-construction exterior."
+    },
+    {
+      "building": "Knox College",
+      "label": "St George oriel tower",
+      "a": [
+        720.15,
+        1132.94
+      ],
+      "b": [
+        720.37,
+        1144.34
+      ],
+      "view": 2,
+      "note": "Saved SimonP comparison supports the upper west face, including the canted oriel and corner piers from 7.65 m to the crown. Tree cover limits the lower doorway. Excludes both adjoining wings."
+    }
+  ]
+}

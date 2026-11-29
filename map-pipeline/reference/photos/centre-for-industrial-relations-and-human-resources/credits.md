@@ -1,0 +1,12 @@
+# Bailey House image credits
+
+| View | Reference and use |
+| --- | --- |
+| v0 | Bob Krawczyk, Architectural Conservancy Ontario Toronto, undated leaf-off photograph, 900 × 653. Link-only study of the west front, garden edge, south polygonal bay and lower wing. [Gallery and credit](https://www.acotoronto.ca/building.php?ID=3944) · [Photograph](https://www.acotoronto.ca/images/buildings/Large/8a9gRK5ttj.jpg) |
+| v1 | SimonP, *John R. Bailey House*, 12 September 2009, 16:42 local camera time. Licensed under CC BY-SA 3.0. The local simonp-sw.jpg preserves the 2304 × 3072 portrait frame, resampled to 637 × 850 and JPEG-compressed. This resized copy has the same licence. [Original](https://commons.wikimedia.org/wiki/File:John_R._Bailey_House.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| v2 | Google Street View, 2019, reproduced as figure 29 in the City of Toronto heritage report for 117 St. George. The right-hand building is 121 and the left-hand house is 123. The camera uses the photograph alone, 1060 × 616, without the page margins. Link-only. [City report, p. 49](https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=49) |
+| v3 | City of Toronto Heritage Planning, 2020, figure 28. The low red wall at left is 121. The stone house at right is 117. The camera uses the whole photograph, 558 × 746, without the page margins. Link-only. [City report, p. 48](https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=48) |
+
+The Centre's history identifies multiple premises. Its linked close-up returned HTTP 403 in this pass. The west model uses the two inspected exterior photographs and the two City plates. Figure 6 records the larger courtyard and stairs with several houses overlapping. Its attribution is too ambiguous for rear openings on 121. [Centre history](https://www.cirhr.utoronto.ca/CIRHR-buildings-through-the-ages) · [Court photograph](https://www.toronto.ca/legdocs/mmis/2020/te/bgrd/backgroundfile-156005.pdf#page=31)
+
+V1's EXIF gives the Canon PowerShot SD1000, 5.8 mm and digital zoom 1. Canon lists 35 mm equivalent for this focal length. The original 4:3 image in portrait orientation gives a horizontal field estimate of 40.70°. The saved fit is 40.66°. Building surfaces are independently drawn procedural materials. [Canon camera specifications](https://global.canon/en/c-museum/product/dcc539.html)

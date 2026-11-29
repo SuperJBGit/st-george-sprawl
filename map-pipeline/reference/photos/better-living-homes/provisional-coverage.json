@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Better Living Homes",
+      "label": "East lobby and approach",
+      "a": [
+        672.81,
+        35.05
+      ],
+      "b": [
+        672.81,
+        37.82
+      ],
+      "view": 0,
+      "note": "2026-11-26 \u00b7 Owner entrance view resolves two central door leaves, paired pulls and high transom. Verify inset and glass divisions from a second street-level oblique."
+    },
+    {
+      "building": "Better Living Homes",
+      "label": "South balcony stack",
+      "a": [
+        650,
+        51.06
+      ],
+      "b": [
+        670.9,
+        51.1
+      ],
+      "view": 3,
+      "note": "2026-11-26 \u00b7 Projecting slab and rail line only. Confirm the low supports, door bays and soffit depth from the public driveway mouth."
+    },
+    {
+      "building": "Better Living Homes",
+      "label": "North balcony ends",
+      "a": [
+        671.35,
+        29.78
+      ],
+      "b": [
+        672.53,
+        29.8
+      ],
+      "view": 1,
+      "note": "2026-11-26 \u00b7 Upper northeast balcony noses only above the tree canopy. Photograph along the north drive to determine where slabs end and how the wall returns."
+    }
+  ]
+}

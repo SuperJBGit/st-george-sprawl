@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "Chadwick street gable and landing",
+      "a": [
+        680.22,
+        1268.85
+      ],
+      "b": [
+        680.33,
+        1263.78
+      ],
+      "view": 30,
+      "note": "Upper sash pair and masonry rhythm only. Lower arches and landing remain provisional."
+    }
+  ]
+}

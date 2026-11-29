@@ -1,0 +1,36 @@
+{
+  "facades": [
+    {
+      "building": "Medical Sciences Building",
+      "label": "Macleod Auditorium, north panel",
+      "a": [988.54061, 1208.210526],
+      "b": [985.83068, 1208.229927],
+      "view": 0,
+      "note": "Y 7.20–10.03 m. Bahga's 2018 northwest photograph fixes the exposed head and jambs of the tall north light, registered at approximately x 20–74 px. Glazing and jamb profile below the branches are provisional."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Laboratory towers, west step facing Circle",
+      "a": [987.480043, 1267.764694],
+      "b": [955.480596, 1267.952782],
+      "view": 0,
+      "note": "Y 24.10–35.45 m. Northwest photo resolves the high punched lights, recessed gallery divisions and sculpted frieze. Foreground lobby and trees block the levels below. Rib depths and crown profiles are estimated."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "Laboratory towers, middle step facing Circle",
+      "a": [1022.590207, 1275.861716],
+      "b": [1005.791036, 1276.028579],
+      "view": 5,
+      "note": "Y 5.14–29.90 m. City Figure 15 matches the central stack of paired openings, vertical relief between them and recessed gallery above. Credit concerns the visible rhythm and hierarchy. The camera changes perspective of the near openings and the right-hand neighbour obstructs the western bay ends."
+    },
+    {
+      "building": "Medical Sciences Building",
+      "label": "East laboratory tower, south glazed base and upper bays",
+      "a": [1063.287182, 1324.939245],
+      "b": [1066.286886, 1324.89706],
+      "view": 7,
+      "note": "Y 8.54–16.16 m. Figure 20 re-review of the near south-facing pair and adjacent dense relief above the Temerty apron, east of the tree. Relief is interpreted from Figures 18–20. The overlapping first-pass review of the higher part of this strip is retained."
+    }
+  ]
+}

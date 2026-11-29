@@ -1,0 +1,318 @@
+{
+  "name": "Rotman School of Management",
+  "slug": "rotman-school-of-management",
+  "modelSha256": "2fd2f90bd56ff4a56c6fba6f54e9d08515e6cc67f0070d21bca9122939c3cd99",
+  "frames": [
+    {
+      "id": "v0",
+      "file": "rotman-school-of-management-v0.png",
+      "size": [
+        940,
+        705
+      ],
+      "view": {
+        "cam": [
+          684.193,
+          1.597,
+          743.158
+        ],
+        "look": [
+          695.15,
+          4.973,
+          726.771
+        ],
+        "fov": 46.467,
+        "imageSize": [
+          940,
+          705
+        ],
+        "label": "Original west range, Mutovkin 2001",
+        "ref": "map-pipeline/reference/photos/rotman-school-of-management/old.jpg"
+      },
+      "sha256": "556a0917699c58e971b0fcf87f60b7bd352096d013bcbd7bc5f03682d806b741",
+      "source": "../old.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "rotman-school-of-management-v1.png",
+      "size": [
+        940,
+        702
+      ],
+      "view": {
+        "cam": [
+          708.277,
+          1.629,
+          657.877
+        ],
+        "look": [
+          726.45,
+          7.237,
+          664.063
+        ],
+        "fov": 71.377,
+        "imageSize": [
+          940,
+          702
+        ],
+        "label": "Original court entrance, B Sutherland 2011",
+        "ref": "map-pipeline/reference/photos/rotman-school-of-management/entry.jpg"
+      },
+      "sha256": "d914944dbf85802ab51efb94ba564fba26e8e007edb476dccd48e01861e87277",
+      "source": "../entry.jpg"
+    },
+    {
+      "id": "v2",
+      "file": "rotman-school-of-management-v2.png",
+      "size": [
+        940,
+        694
+      ],
+      "view": {
+        "cam": [
+          685.923,
+          40.941,
+          751.878
+        ],
+        "look": [
+          697.834,
+          33.576,
+          737.6
+        ],
+        "fov": 47.615,
+        "imageSize": [
+          940,
+          694
+        ],
+        "label": "Original south return, SimonP 2009",
+        "ref": "map-pipeline/reference/photos/rotman-school-of-management/reverse.jpg"
+      },
+      "sha256": "12dbdb7039322d082caff7f031fe31d2bbf5c3e09306718bae6cef60f644075e",
+      "source": "../reverse.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "rotman-school-of-management-v3.png",
+      "size": [
+        746,
+        420
+      ],
+      "view": {
+        "cam": [
+          683.76,
+          1.836,
+          744.028
+        ],
+        "look": [
+          702.881,
+          7.699,
+          744.119
+        ],
+        "fov": 81.029,
+        "imageSize": [
+          746,
+          420
+        ],
+        "label": "Expansion and Downey, U of T February 2015",
+        "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT8132_20150204_RotmanSchoolofManagement_003-746x420.jpg"
+      },
+      "sha256": "d8945e491b470b2592bfc252b5dbed8bd57919033a75253c17d8dc3b1dfd3b43",
+      "source": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT8132_20150204_RotmanSchoolofManagement_003-746x420.jpg"
+    },
+    {
+      "id": "v4",
+      "file": "rotman-school-of-management-v4.png",
+      "size": [
+        650,
+        433
+      ],
+      "view": {
+        "cam": [
+          683.81,
+          18.629,
+          753.303
+        ],
+        "look": [
+          703.761,
+          17.333,
+          753.814
+        ],
+        "fov": 102.471,
+        "imageSize": [
+          650,
+          433
+        ],
+        "label": "Event Hall and both forecourts, Tom Arban",
+        "ref": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-1.webp"
+      },
+      "sha256": "244479b77c650ed7e387d7caa8158cfa562f3235599ee806914ad78c91da6b20",
+      "source": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-1.webp"
+    },
+    {
+      "id": "v5",
+      "file": "rotman-school-of-management-v5.png",
+      "size": [
+        333,
+        500
+      ],
+      "view": {
+        "cam": [
+          698.466,
+          1.617,
+          744.595
+        ],
+        "look": [
+          717.378,
+          7.629,
+          742.105
+        ],
+        "fov": 34.394,
+        "imageSize": [
+          333,
+          500
+        ],
+        "label": "Foyer doors below the Event Hall, Tom Arban",
+        "ref": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-5.webp"
+      },
+      "sha256": "3ab463ed85c1eb1fb587f29dbdc654c13b320814fdde18d51dc457e12ffe3070",
+      "source": "https://www.architecturalrecord.com/ext/resources/archives/features/GDGB/2014/images/Joseph-L-Rotman-School-of-Management-KPMB-Architects-5.webp"
+    },
+    {
+      "id": "v6",
+      "file": "rotman-school-of-management-v6.png",
+      "size": [
+        940,
+        706
+      ],
+      "view": {
+        "cam": [
+          728.385,
+          17.839,
+          766.543
+        ],
+        "look": [
+          733.023,
+          25.299,
+          748.575
+        ],
+        "fov": 101.952,
+        "imageSize": [
+          940,
+          706
+        ],
+        "label": "Library terrace glazing, Rotman (provisional camera)",
+        "ref": "https://pxl-rotmanutorontoca.terminalfour.net/prod01/prod01/media/rotman/content-assets/images/rotman-building---interior-exterior-and-facilities/Rotman20Building20Summer_1.jpg"
+      },
+      "sha256": "c399f10ad93dd9eb9cab985c8fe7dda3d91724a31782bdde5e28117e5b8fab33",
+      "source": "https://pxl-rotmanutorontoca.terminalfour.net/prod01/prod01/media/rotman/content-assets/images/rotman-building---interior-exterior-and-facilities/Rotman20Building20Summer_1.jpg"
+    },
+    {
+      "id": "from-ne",
+      "file": "rotman-school-of-management-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          878.4877499233397,
+          106.8213423363022,
+          632.5090568472841
+        ],
+        "look": [
+          735.1284216308593,
+          19.795000076293945,
+          711.4829162597656
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "5adc9368a4f1737ed1e0c29fe7786f654343ba2c6b2ee9a9100deca72c5c8e13"
+    },
+    {
+      "id": "from-se",
+      "file": "rotman-school-of-management-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          827.8670341694683,
+          121.98960339876666,
+          879.829066482359
+        ],
+        "look": [
+          735.1284216308593,
+          19.795000076293945,
+          711.4829162597656
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "50870d477c17235318d8c8d7bc29703afb7e61c0463249bf2d4a8c432ca5953f"
+    },
+    {
+      "id": "from-sw",
+      "file": "rotman-school-of-management-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          591.769093338379,
+          106.8213423363021,
+          790.456775672247
+        ],
+        "look": [
+          735.1284216308593,
+          19.795000076293945,
+          711.4829162597656
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "deb18828736b560d5b38fb78238c8f489248ee5979feac9f8c70d69e2431fa96"
+    },
+    {
+      "id": "from-nw",
+      "file": "rotman-school-of-management-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          642.3898090922504,
+          121.9896033987666,
+          543.1367660371723
+        ],
+        "look": [
+          735.1284216308593,
+          19.795000076293945,
+          711.4829162597656
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "8528314345bb2108dff8002d6e32bcbaf73af3d7142f881ee57e34a8b406addf"
+    }
+  ]
+}

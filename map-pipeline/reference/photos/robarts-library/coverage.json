@@ -1,0 +1,274 @@
+{
+  "facades": [
+    {
+      "building": "Robarts Library",
+      "label": "Southwest stack prow and recessed reading bay",
+      "a": [
+        597.78,
+        800.12
+      ],
+      "b": [
+        600.07,
+        801.5
+      ],
+      "view": 1,
+      "note": "Ordinary review-v1, centre of the 2026 Lunchcase crop. Only the two-light recess, sloping hood and base of the corner glazing at y=23.85–39.45 m. Roof, lower storeys and side wings excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Southwest stacks, Huron return",
+      "a": [
+        597.295,
+        796.79
+      ],
+      "b": [
+        596.907,
+        794.126
+      ],
+      "view": 1,
+      "note": "Inner west return only, 25–45% along the registered run, y=29–38 m. The lit left-hand carrel, its sill and underside are visible in the ordinary Lunchcase comparison."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Huron stack carrels south of the concrete fin",
+      "a": [
+        595.829,
+        785.272
+      ],
+      "b": [
+        595.7454,
+        773.6592
+      ],
+      "view": 2,
+      "note": "Supplementary public view 2 and Mutovkin’s Harbord image. Upper ribbed carrels from Y=36–55 m. The smooth fin, tree crowns and low glazing are outside this interval."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Southwest stacks, Harbord return",
+      "a": [
+        602.604,
+        800.55
+      ],
+      "b": [
+        610.7128,
+        797.51
+      ],
+      "view": 2,
+      "note": "Supplementary public view 2 against the Harbord image and the southwest crop. Y=38–55 m. The right return clears the signal here. Its lower window wall remains open."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord stack carrels west of the concrete fin",
+      "a": [
+        613.7848,
+        796.1316
+      ],
+      "b": [
+        623.188,
+        790.566
+      ],
+      "view": 2,
+      "note": "Supplementary public view 2 and the Harbord photographs. Rib fields and pale horizontal courses at Y=36–54 m. The outer end and ground level are excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, south corner fold",
+      "a": [
+        568.8596,
+        787.414
+      ],
+      "b": [
+        571.6904,
+        789.766
+      ],
+      "view": 4,
+      "note": "Ordinary April view, Jason Zhang. Upper glass facet, raking corner and continuous plumb caps at Y=15.0–22.8 m. The lower corner leaves the photograph."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, south entrance and stacked study rooms",
+      "a": [
+        572.3825,
+        790.092
+      ],
+      "b": [
+        579.565,
+        791.826
+      ],
+      "view": 3,
+      "note": "Ordinary September view, ARandomName123. Four visible study levels at Y=5.55–22.8 m, plus vestibule heads and upper door leaves at Y=2.20–3.10 m. People and benches interrupt lower sightlines. Interior depth is compressed."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, south metal-clad return",
+      "a": [
+        581.0592,
+        791.6676
+      ],
+      "b": [
+        584.2511,
+        789.8858
+      ],
+      "view": 3,
+      "note": "Ordinary September view. Dark service panels to the right of the entrance at Y=6.4–17.8 m. The sloping top, junction to the stacks and ground-level service interior remain open."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, Huron glazing south of the link",
+      "a": [
+        568.58205,
+        786.66185
+      ],
+      "b": [
+        568.4893,
+        780.5001
+      ],
+      "view": 3,
+      "note": "September oblique, near end of the Huron curtain only at Y=15.0–22.6 m. Tree cover and the acute angle prevent review farther north or below."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "East stack prow and reading bay, southeast cheek",
+      "a": [
+        682.1508,
+        753.9202
+      ],
+      "b": [
+        679.8342,
+        755.2423
+      ],
+      "view": 8,
+      "note": "Ordinary 1280 × 524 winter panorama. Upper concrete cheek and sill-side glass at Y=45–51 m. The hood projection, opposite face, lower niche and lamp overlap are excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "East stacks, Fisher-facing return",
+      "a": [
+        676.28,
+        757.9144
+      ],
+      "b": [
+        672.155,
+        762.9238
+      ],
+      "view": 8,
+      "note": "Lunchcase winter panorama, right of Fisher. Upper stack faces and light/dark vertical divisions at Y=45–54 m. Lower cantilevers and their spacing are unresolved."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Southeast stack carrels east of the concrete fin",
+      "a": [
+        668.316,
+        765.49
+      ],
+      "b": [
+        663.5665,
+        767.59
+      ],
+      "view": 8,
+      "note": "Winter panorama. Upper carrel fields at Y=46–55 m, clear above the streetlight and to the right of Fisher. The fin offset and the Fisher-obscured central wall are excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · northwest carrels",
+      "a": [
+        618.1202,
+        713.6699
+      ],
+      "b": [
+        622.8506,
+        716.5247
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Only the visible upper folded panel and floor bands at Y=42.80–57.80 m in the right-hand crop (43–79% along the chord). The west continuation leaves the frame and the projecting fin masks the other end."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · between the two concrete fins",
+      "a": [
+        631.5592,
+        721.7676
+      ],
+      "b": [
+        652.408,
+        733.074
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper ribbed panels and horizontal bands between both smooth fins at Y=42.90–57.90 m (6–90% along the chord). The model simplifies the rhythm. Bissell and the displaced carrel lights limit the bottom of the comparison."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · eastern carrels",
+      "a": [
+        660.9116,
+        737.2464
+      ],
+      "b": [
+        666.674,
+        741.186
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper panel and band run at Y=42.90–57.90 m (28–70% along the chord). Excludes the fin edge and the area of oblique streaks in the render. Lower window positions remain unresolved."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · east prow, northeast cheek",
+      "a": [
+        677.9576,
+        750.6436
+      ],
+      "b": [
+        682.3828,
+        752.8858
+      ],
+      "view": 7,
+      "note": "View 7, LauraMeta elevated comparison. Upper northeast cheek of the east prow at Y=42.00–56.70 m (12–86% along the chord). The photo and render both show this face inside the left silhouette. Glass colour and band contrast differ. Hood, opposite cheek and roof excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Southwest stacks, Harbord return",
+      "a": [604.18947, 799.95561],
+      "b": [611.58002, 797.18488],
+      "view": 9,
+      "note": "Lower window band from Y=9.0 to 13.55 m, inspected from path 23 in v9 against Lunchcase's January Harbord panorama in v11. Points are projected onto the registered chord. The dark panes, uprights and projecting sill read in v9. The foliage-obscured plinth and the prow are excluded."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord stack carrels west of the concrete fin",
+      "a": [613.85873, 796.08784],
+      "b": [620.05475, 792.42052],
+      "view": 9,
+      "note": "Only the lower window band from Y=9.0 to 13.55 m. The v9 path view shows its concrete piers, recessed panes and sill undersides. Lunchcase's winter v11 reference establishes the wall rhythm. Summer trees conceal the continuation toward fin 1033."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord stack carrels west of the concrete fin",
+      "a": [616.76742, 794.36624],
+      "b": [617.74845, 793.78558],
+      "view": 9,
+      "note": "First recessed rectangular plinth light only, estimated sill Y=1.98 m and head 4.05 m. A dark opening near (448,472) in the 1280 x 524 winter reference is also visible from v9. Excludes the foreshortened second light, tree trunks and snow-covered ground contact."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "East stack prow and reading bay, southeast cheek",
+      "a": [682.7448, 753.5812],
+      "b": [682.032, 753.988],
+      "view": 8,
+      "note": "The solid outer cheek of the corner gallery at Y=19–22 m, visible in the 1280 x 524 January St. George photograph and ordinary v8. This short strip lies to the right of the opening, clear of the lamp. It excludes the recess, the daylight slit, the upper silhouette and everything below the photo crop. Sidewalk v12 is supplementary."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord entrance below Fisher link",
+      "a": [
+        632.98682,
+        787.28204
+      ],
+      "b": [
+        640.75083,
+        791.42453
+      ],
+      "view": 10,
+      "note": "The January 2026 panorama in view 11 shows the exterior concrete stair, rails and recessed glazed wall between the original stacks and Fisher. View 10 inspects the entrance from the mapped sidewalk. Credit the observed entrance wall from the raised threshold to its header, about 5.13–13.7 m. Door leaf divisions, rail profile, rise and number of treads are estimates."
+    }
+  ]
+}

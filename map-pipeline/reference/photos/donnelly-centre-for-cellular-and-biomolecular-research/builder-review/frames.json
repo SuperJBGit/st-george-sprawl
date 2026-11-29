@@ -1,0 +1,268 @@
+{
+  "name": "Donnelly Centre for Cellular and Biomolecular Research",
+  "slug": "donnelly-centre-for-cellular-and-biomolecular-research",
+  "modelSha256": "c27b0df65be7713868e9c8c15ca32203f32981c088c5e398b3c47e4057f34ea3",
+  "facadeLabels": [
+    "College forecourt · glass tower and vestibule",
+    "Queen’s Park · coloured laboratory glazing",
+    "West · fritted glass and projecting rooms",
+    "Discovery Lane · west half of dark north grid",
+    "Discovery Lane · stepped north grid",
+    "College court · glazed Rosebrugh atrium end"
+  ],
+  "frames": [
+    {
+      "id": "v0",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-v0.png",
+      "size": [
+        1505,
+        1920
+      ],
+      "view": {
+        "label": "Ben Rahn · College Street winter elevation",
+        "cam": [
+          995.8,
+          25,
+          1452
+        ],
+        "look": [
+          998.9,
+          25.7,
+          1389
+        ],
+        "fov": 61,
+        "imageSize": [
+          1505,
+          1920
+        ],
+        "ref": "https://behnisch.com/assets/135_The-Donnelly-Center/135_The-Donnelly-Center_Behnisch-Architekturbuero_Studio-ben-rahn.jpg"
+      },
+      "sha256": "b20752f241029bc6afe9e0edbc300a1f088bd55d6cca4a83be56ad26a422747e",
+      "source": "https://behnisch.com/assets/135_The-Donnelly-Center/135_The-Donnelly-Center_Behnisch-Architekturbuero_Studio-ben-rahn.jpg"
+    },
+    {
+      "id": "v1",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-v1.png",
+      "size": [
+        1750,
+        1167
+      ],
+      "view": {
+        "label": "Donnelly Communications · December 2025 entrance",
+        "cam": [
+          999,
+          1.74,
+          1421
+        ],
+        "look": [
+          1002,
+          10.9,
+          1389
+        ],
+        "fov": 84,
+        "imageSize": [
+          1750,
+          1167
+        ],
+        "ref": "https://thedonnellycentre.utoronto.ca/sites/default/files/styles/scale_width_1750/public/assets/news/image/unnamed_0.jpg?itok=atmi2zvP"
+      },
+      "sha256": "fa1f314c739a3080cbbd927d2162b2a1e6d208dd88be55def5c7473881db22f4",
+      "source": "https://thedonnellycentre.utoronto.ca/sites/default/files/styles/scale_width_1750/public/assets/news/image/unnamed_0.jpg?itok=atmi2zvP"
+    },
+    {
+      "id": "v2",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-v2.png",
+      "size": [
+        1525,
+        1920
+      ],
+      "view": {
+        "label": "Tom Arban · east upper glazing above FitzGerald",
+        "cam": [
+          1142,
+          37,
+          1367
+        ],
+        "look": [
+          1015.4,
+          39,
+          1360.7
+        ],
+        "fov": 32,
+        "imageSize": [
+          1525,
+          1920
+        ],
+        "ref": "https://behnisch.com/assets/135_The-Donnelly-Center/135_The-Donnelly-Center_Behnisch-Architekturbuero_T.Arban_07.jpg"
+      },
+      "sha256": "7f70c1d0d35b17d981325155efb738efd5bbb6cd1dd33c0ef367c9c3492780a2",
+      "source": "https://behnisch.com/assets/135_The-Donnelly-Center/135_The-Donnelly-Center_Behnisch-Architekturbuero_T.Arban_07.jpg"
+    },
+    {
+      "id": "v3",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-v3.png",
+      "size": [
+        400,
+        300
+      ],
+      "view": {
+        "label": "Terri Meyer Boake · projecting west glass room",
+        "cam": [
+          966,
+          13.5,
+          1313
+        ],
+        "look": [
+          994,
+          53.5,
+          1342
+        ],
+        "fov": 48,
+        "imageSize": [
+          400,
+          300
+        ],
+        "ref": "https://www.tboake.com/sustain_casestudies/ccbr/ccbr_05/DSCN9045_resize.JPG"
+      },
+      "sha256": "ace621d4e34d1f3ac8d3ebe987242abfbe7f334a1ebd623754d0004e01ad34ec",
+      "source": "https://www.tboake.com/sustain_casestudies/ccbr/ccbr_05/DSCN9045_resize.JPG"
+    },
+    {
+      "id": "v4",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-v4.png",
+      "size": [
+        700,
+        522
+      ],
+      "view": {
+        "label": "Discovery Lane · northwest tower and bridge",
+        "cam": [
+          980,
+          9.5,
+          1317
+        ],
+        "look": [
+          995,
+          41.9,
+          1333
+        ],
+        "fov": 74,
+        "imageSize": [
+          700,
+          522
+        ],
+        "ref": "https://torontobuildings.files.wordpress.com/2010/10/img_1034.jpg?w=700"
+      },
+      "sha256": "62125e2968cb7c71fb385ed3daf43935eecebbf71fb947d3493deed066184d44",
+      "source": "https://torontobuildings.files.wordpress.com/2010/10/img_1034.jpg?w=700"
+    },
+    {
+      "id": "from-ne",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-from-ne.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NE",
+        "cam": [
+          1135.0406502074816,
+          113.28573673790044,
+          1289.1607613819715
+        ],
+        "look": [
+          1003.51,
+          33.439998626708984,
+          1361.6184326171874
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "a5d4e3725cbf28cabbbaa410c667cab077414278e971d0a68161a103beb2d289"
+    },
+    {
+      "id": "from-se",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-from-se.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SE",
+        "cam": [
+          1083.9099973389204,
+          122.03789340067024,
+          1507.5665944389864
+        ],
+        "look": [
+          1003.51,
+          33.439998626708984,
+          1361.6184326171874
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "e6f89ee67a51f4017e7e711f1ca32a544506cc9ee015b50cfba42bc3afa92d36"
+    },
+    {
+      "id": "from-sw",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-from-sw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From SW",
+        "cam": [
+          871.9793497925182,
+          113.28573673790058,
+          1434.0761038524033
+        ],
+        "look": [
+          1003.51,
+          33.439998626708984,
+          1361.6184326171874
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "0e00c8de0d8a9beeffb9f56ceb07aade3724c0c97efe0799d787971822ad143f"
+    },
+    {
+      "id": "from-nw",
+      "file": "donnelly-centre-for-cellular-and-biomolecular-research-from-nw.png",
+      "size": [
+        840,
+        580
+      ],
+      "view": {
+        "label": "From NW",
+        "cam": [
+          923.1100026610798,
+          122.03789340067,
+          1215.6702707953887
+        ],
+        "look": [
+          1003.51,
+          33.439998626708984,
+          1361.6184326171874
+        ],
+        "fov": 48,
+        "imageSize": [
+          840,
+          580
+        ]
+      },
+      "sha256": "4282fc24abea5213a7750f747d165501fec3762e304d91192d7bc288bfdb1518"
+    }
+  ]
+}

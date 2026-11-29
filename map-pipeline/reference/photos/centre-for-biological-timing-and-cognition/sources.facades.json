@@ -1,0 +1,86 @@
+{
+  "building": "Centre for Biological Timing and Cognition",
+  "walls": [
+    {
+      "id": "huron-west",
+      "wall": "325 Huron entrance and west façade between Ramsay Wright and lane",
+      "directions": [
+        "W",
+        "SW"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ramsay_Wright_Laboratories.JPG/960px-Ramsay_Wright_Laboratories.JPG"
+      ],
+      "detail": "City 1002 outer west edge from (572.21,919.73) through the 0.4 m jog at z924.5 to (571.94,935.45), approx. 15.7 m. SimonP 16 Jan 2009 from southwest shows the full upper façade and largely clear entry level. Two horizontal glazed strips separated by bright opaque bands, aligned vertical seams, tall near-north glazed entry by Ramsay brick, dark grade recess and soffit under the overhanging upper volume, ramp/rails and low pale plinth. City nominal 17.32 m is a height control; storey and recess heights require image fit. Exact door leaves and signage partly shadowed."
+    },
+    {
+      "id": "southwest-return",
+      "wall": "First south panels at Huron corner and return under the overhang",
+      "directions": [
+        "S",
+        "SW"
+      ],
+      "sources": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ramsay_Wright_Laboratories.JPG/960px-Ramsay_Wright_Laboratories.JPG"
+      ],
+      "detail": "City southern edge starts (571.94,935.45) toward (599.93,935.37). SimonP shows the southward wrap of the upper glazing at the nearest corner, then a short visible gray wall just inside frame, along with concrete grade base. Only the end panels are visible; use a provisional photo endpoint until matched. The project design image gives directional context for the overhang."
+    },
+    {
+      "id": "south-lane-gap",
+      "wall": "Long south service-lane wall, beyond the Huron return",
+      "directions": [
+        "S",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "City 1002 south face extends to (616.81,935.23), about 44.9 m total from Huron. Only the near-west corner is photo-supported. The concept gives an upper mostly blind wall above a dark base; actual material, door/vent counts and depth of the covered lower wall beyond the early return are unknown. The Sidney Smith north slab begins around z942.6 on the opposite side of the open lane.",
+      "searches": [
+        "https://governingcouncil.utoronto.ca/system/files/ogc/agendas/a0509-13-2005-2006pb.pdf#page=6",
+        "https://www.stantec.com/en/projects/canada-projects/u/university-of-toronto-centre-for-biological-timing-and-cognition",
+        "https://childstudycentre.psych.utoronto.ca/?page_id=17",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/21044-107.jpg",
+        "https://www.tlclab.ca/find-us",
+        "https://nas.gowhastings.com/projects/university-of-toronto-huron-commons"
+      ],
+      "fieldShot": "From the public Huron sidewalk at (562.8,936.3), look east along the lane and keep near corner and entire blank upper plane in frame. From lane mouth path 112 near (574.3,937.3), face east-northeast, including base and soffit. Continue along the lane only where publicly permitted for an overlapping south-facing wall survey."
+    },
+    {
+      "id": "east-service-return",
+      "wall": "East exposed end from south lane to southeast corner of Ramsay Wright",
+      "directions": [
+        "E",
+        "SE"
+      ],
+      "sources": [],
+      "detail": "X≈616.7–616.8. World 19 meets 55 down to z≈924.1; the exposed east end continues from that junction to z≈935.2, about 11 m. The eastward long axis between the two campus bars makes the remote St. George angle very shallow. Stantec describes window glazing in the west wall, with a brief south wrap in the January frame. No observed finish/door evidence at this end.",
+      "searches": [
+        "https://images.squarespace-cdn.com/content/v1/5685cc770ab377ae44d74ccc/1592576381711-57GKNWC267BN3XUE26VP/Abaco-Glass-Ramsay-Wright-Labs-Reno-3.jpg",
+        "https://dialogdesign.ca/projects/university-of-toronto-ramsay-wright-laboratories-building-renewal/",
+        "https://childstudycentre.psych.utoronto.ca/?page_id=17",
+        "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/21044-107.jpg",
+        "https://www.stantec.com/en/projects/canada-projects/u/university-of-toronto-centre-for-biological-timing-and-cognition"
+      ],
+      "fieldShot": "From the permitted St. George end of the service lane at (682.3,936.3), face west and identify the pale volume at the far end. If unobstructed and public, move to (624,936.5), face west-northwest into its east face and include the junction with Ramsay Wright and the bottom of the wall. Otherwise request campus permission or capture from the public street."
+    },
+    {
+      "id": "north-ramsay-joint",
+      "wall": "Covered north junction with Ramsay Wright and short attached east jog",
+      "directions": [
+        "N",
+        "NE",
+        "NW"
+      ],
+      "sources": [],
+      "detail": "North City line x≈572.2–616.7, z≈919–920 abuts the south wall of the taller Ramsay Wright. Stantec records inter-building corridors and ToNI describes the Ramsay first-floor link. The leaf-off Huron shot only confirms the flush west seam. The attached span has no public exterior angle at occupied levels.",
+      "searches": [
+        "https://www.stantec.com/en/projects/canada-projects/u/university-of-toronto-centre-for-biological-timing-and-cognition",
+        "https://uoft-toni.github.io/facilities/",
+        "https://governingcouncil.utoronto.ca/system/files/ogc/agendas/a0509-13-2005-2006pb.pdf#page=6",
+        "https://dialogdesign.ca/projects/university-of-toronto-ramsay-wright-laboratories-building-renewal/",
+        "https://images.squarespace-cdn.com/content/v1/5685cc770ab377ae44d74ccc/1592576381711-57GKNWC267BN3XUE26VP/Abaco-Glass-Ramsay-Wright-Labs-Reno-3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ramsay_Wright_Laboratories.JPG"
+      ],
+      "fieldShot": "North shared wall is inaccessible as exterior at the joined levels. The public Huron sidewalk near (562.4,926.1) facing ENE documents its west seam. The east-junction photo for east-service-return is the available reverse check."
+    }
+  ]
+}
