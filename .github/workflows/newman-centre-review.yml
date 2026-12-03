@@ -1,0 +1,59 @@
+name: Newman Centre façade pilot
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, labeled]
+    paths:
+      - game/src/fp/buildings/newman-centre.model.ts
+      - .github/workflows/newman-centre-review.yml
+      - map-pipeline/reference/photos/newman-centre/**
+permissions:
+  contents: read
+concurrency:
+  group: newman-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check-and-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: game/package-lock.json
+      - run: npm --prefix game ci
+      - name: Type-check and build the game
+        run: npm --prefix game run build
+      - name: Check Newman geometry and registered façades
+        run: |
+          node game/tools/check-building.mjs "Newman Centre"
+          node game/tools/check-coverage.mjs --building "Newman Centre"
+      - name: Report full campus coverage audit
+        continue-on-error: true
+        run: node game/tools/check-coverage.mjs
+      - name: Render the reviewed viewpoints
+        if: github.event.action == 'labeled' && github.event.label.name == 'render-gallery'
+        shell: bash
+        run: |
+          set -euo pipefail
+          chrome=$(command -v google-chrome)
+          printf '#!/bin/sh\nexec "%s" --use-angle=swiftshader --enable-unsafe-swiftshader "$@"\n' "$chrome" > "$RUNNER_TEMP/render-chrome"
+          chmod +x "$RUNNER_TEMP/render-chrome"
+          export CHROMIUM_PATH="$RUNNER_TEMP/render-chrome"
+          npm --prefix game run dev -- --host 127.0.0.1 --port 5173 --strictPort > "$RUNNER_TEMP/newman-vite.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --fail --retry 20 --retry-connrefused --retry-delay 1 --silent --output /dev/null http://127.0.0.1:5173/model.html
+          node game/tools/capture-building-views.mjs --prefix newman-pilot --whole-building "Newman Centre" 0 1 2 3 4 5 6 7 8 9 10
+          mkdir -p review-artifact
+          cp game/.renders/newman-pilot-* review-artifact/
+          sha256sum game/src/fp/buildings/newman-centre.model.ts > review-artifact/model.sha256
+          git rev-parse HEAD > review-artifact/commit.txt
+      - uses: actions/upload-artifact@v4
+        if: github.event.action == 'labeled' && github.event.label.name == 'render-gallery'
+        with:
+          name: newman-centre-${{ github.event.pull_request.head.sha }}
+          path: review-artifact/
+          if-no-files-found: error
+          retention-days: 7
