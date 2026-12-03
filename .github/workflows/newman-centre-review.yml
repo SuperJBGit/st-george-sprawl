@@ -1,6 +1,7 @@
 name: Newman Centre façade pilot
 on:
   pull_request:
+    types: [opened, reopened, synchronize, labeled]
     paths:
       - game/src/fp/buildings/newman-centre.model.ts
       - .github/workflows/newman-centre-review.yml
@@ -32,6 +33,7 @@ jobs:
         continue-on-error: true
         run: node game/tools/check-coverage.mjs
       - name: Render the reviewed viewpoints
+        if: github.event.action == 'labeled' && github.event.label.name == 'render-gallery'
         shell: bash
         run: |
           set -euo pipefail
@@ -49,6 +51,7 @@ jobs:
           sha256sum game/src/fp/buildings/newman-centre.model.ts > review-artifact/model.sha256
           git rev-parse HEAD > review-artifact/commit.txt
       - uses: actions/upload-artifact@v4
+        if: github.event.action == 'labeled' && github.event.label.name == 'render-gallery'
         with:
           name: newman-centre-${{ github.event.pull_request.head.sha }}
           path: review-artifact/
