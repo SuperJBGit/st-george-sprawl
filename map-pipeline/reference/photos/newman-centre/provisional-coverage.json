@@ -12,7 +12,7 @@
         783.97
       ],
       "view": 0,
-      "note": "Thomas1313, 2020. The stair and arch axis are visible. Right-hand rail, stone capitals and the darker inner door need a side oblique from the exterior landing showing the soffit and jamb together."
+      "note": "Thomas1313 2020, with v8. Paired supports, side arch, soffit, straight flight and right rail. Depth, present tread finish, carving and interior door are estimates. Photograph both jambs and soffit from the side of the landing."
     },
     {
       "building": "Newman Centre",
@@ -26,7 +26,7 @@
         796.01
       ],
       "view": 1,
-      "note": "Abdallahh, March 2011, and Good Old Pete, October 2023. Three attic lights below the verge. Their depth, muntin profiles and projecting verge need a straighter daylight detail."
+      "note": "abdallahh 2011 and Good Old Pete 2023. Three attic lights under the verge. Recess, glazing divisions and verge projection need a near-frontal daylight detail."
     },
     {
       "building": "Newman Centre",
@@ -40,7 +40,77 @@
         801.23
       ],
       "view": 3,
-      "note": "Krawczyk southeast and GoginkLobabi April 2017. The low volume and upper cornice are visible. Ground-level masonry and planting edge are partly hidden; use a low oblique along the drive showing footing, return and retaining edge."
+      "note": "Krawczyk southeast oblique with 2017 v5. East end of low ballroom, from masonry base to cornice near Y 5.89 m. Trees and planting screen footing and terrace edge. Take a low oblique along the driveway."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Church-side east return",
+      "a": [
+        749.03,
+        787.7
+      ],
+      "b": [
+        749,
+        783.9
+      ],
+      "view": 3,
+      "note": "Krawczyk southeast oblique. First east-facing return with projecting upper sash around Y 5.5–9 m. Count, section and lower openings are weakly constrained. Face NNW from the public drive end and include the gable and plinth."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Church drive veranda and stair",
+      "a": [
+        742.35,
+        787.7
+      ],
+      "b": [
+        742.38,
+        791.22
+      ],
+      "view": 9,
+      "note": "Newman Centre, The Torch, Fall 2019, p. 10. Two porch levels from stair foot to upper soffit near Y 8.76 m. Bowed timber rail, posts and steps along the wing. Exact post profiles, tread count, soffit and threshold grade need a side-on shot from the drive."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin ballroom basement opening",
+      "a": [
+        733.78,
+        802.01
+      ],
+      "b": [
+        735.2,
+        802.01
+      ],
+      "view": 10,
+      "note": "GoginkLobabi 2017. Basement opening has a sill and dark divided infill. Bar spacing, terrace drop and depth behind the bow are approximate. Obtain a straight, low Hoskin view with both jambs and terrace edge visible."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin small pediment",
+      "a": [
+        723.1,
+        794.25
+      ],
+      "b": [
+        724.92,
+        794.27
+      ],
+      "view": 7,
+      "note": "Good Old Pete, October 2023, corroborated by v1. Small triangular pediment between west turret and Hoskin bay, model Y 4.38–5.04 m. Its depth and carved panel below need a frontal and a raking detail."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Southwest turret south-facing sash",
+      "a": [
+        719.58,
+        795.99
+      ],
+      "b": [
+        718.39,
+        795.5
+      ],
+      "view": 7,
+      "note": "Good Old Pete 2023. Near south-facing sash and horizontal masonry courses at the southwest turret, lower register Y 1.32–4.54 m. This narrow tangent locates one photographed sector. Course relief and reveal depth need an oblique along the belt."
     }
   ]
 }

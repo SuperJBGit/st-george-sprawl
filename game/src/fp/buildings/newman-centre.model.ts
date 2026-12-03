@@ -97,8 +97,8 @@ function portal(k:Kit,f:Frame){
   k.boxF(f,.20,1.011,3.42,.065,back+.012,.024,'paint:#795047');
   for(let i=0;i<6;i++){
     const depth=1.81-i*.302;
-    k.boxF(f,mid-1.51,.016+i*.168,3.02,.166,-.006,depth,terra);
-    k.boxF(f,mid-1.525,.145+i*.168,3.05,.040,depth+.004,depth+.052,sandstone);
+    k.boxF(f,mid-1.51,.016+i*.168,3.02,.166,-.006,depth,'paint:#ae816a');
+    k.boxF(f,mid-1.525,.145+i*.168,3.05,.040,depth+.004,depth+.052,'paint:#bc927b');
   }
   const railT=mid+1.31;
   for(const d of [.19,1.55]) k.boxF(f,railT,1.0-d*.50,.043,.85,d,d+.045,wood);
@@ -236,6 +236,9 @@ const model:BuildingModel={
   facades:[
     {label:'St. George arched porch and canted bay',a:[717.74,780.12],b:[717.77,789.35],photos:2},
     {label:'Hoskin gabled bay',a:[725.73,795.97],b:[730.79,796.02],photos:2},
+    {label:'Hoskin ballroom basement opening',a:[733.78,802.01],b:[735.20,802.01],photos:1},
+    {label:'Hoskin small pediment',a:[723.10,794.25],b:[724.92,794.27],photos:2},
+    {label:'Southwest turret south-facing sash',a:[719.58,795.99],b:[718.39,795.50],photos:2},
     {label:'Ballroom east cheek',a:[739.35,798.83],b:[739.47,801.23],photos:2},
     {label:'Church-side east return',a:[749.03,787.70],b:[749.00,783.9],photos:1},
     {label:'Church drive veranda and stair',a:[742.35,787.70],b:[742.38,791.22],photos:2}
