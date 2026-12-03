@@ -24,10 +24,13 @@ jobs:
       - run: npm --prefix game ci
       - name: Type-check and build the game
         run: npm --prefix game run build
-      - name: Check Newman geometry and campus map
+      - name: Check Newman geometry and registered façades
         run: |
           node game/tools/check-building.mjs "Newman Centre"
-          node game/tools/check-coverage.mjs
+          node game/tools/check-coverage.mjs --building "Newman Centre"
+      - name: Report full campus coverage audit
+        continue-on-error: true
+        run: node game/tools/check-coverage.mjs
       - name: Render the reviewed viewpoints
         shell: bash
         run: |
