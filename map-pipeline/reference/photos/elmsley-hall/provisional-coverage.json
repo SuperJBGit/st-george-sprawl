@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Residence east",
+      "a": [
+        1407,
+        727.31
+      ],
+      "b": [
+        1407.13,
+        756.57
+      ],
+      "view": 1,
+      "note": "Commons and City plate. Foreshortened punched windows. Lower floors screened.",
+      "building": "Elmsley Hall"
+    },
+    {
+      "label": "South stepped bays",
+      "a": [
+        1402.48,
+        760.92
+      ],
+      "b": [
+        1397.52,
+        760.93
+      ],
+      "view": 2,
+      "note": "City p12, Commons, and Occasional Toronto. Upper groups visible. Base material provisional under planting.",
+      "building": "Elmsley Hall"
+    }
+  ]
+}

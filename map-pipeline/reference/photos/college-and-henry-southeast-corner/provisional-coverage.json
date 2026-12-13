@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College and Henry southeast corner",
+      "label": "College paired storefronts and dormer",
+      "a": [
+        841,
+        1464.2
+      ],
+      "b": [
+        852.1,
+        1464.1
+      ],
+      "view": 0,
+      "note": "Two commercial bays separated by a recessed central entrance with raised landing. City 2753 is north of the world proxy. Verify the vestibule and door numbers on foot. Check stair alignment at the path."
+    },
+    {
+      "building": "College and Henry southeast corner",
+      "label": "Henry projecting gable and fire escape",
+      "a": [
+        841,
+        1464.2
+      ],
+      "b": [
+        841.2,
+        1477.5
+      ],
+      "view": 3,
+      "note": "West gable, mural, side door, timber stair and steel escape. The last landing is obscured by a tree. Recheck the top landing from the driveway."
+    },
+    {
+      "building": "College and Henry southeast corner",
+      "label": "East entry stair",
+      "a": [
+        852.1,
+        1464.1
+      ],
+      "b": [
+        852.13,
+        1468.1
+      ],
+      "view": 1,
+      "note": "East alley stair only. First few metres confirmed by both College views. No detail claimed behind this stair. Check the back edge from the lane."
+    }
+  ]
+}

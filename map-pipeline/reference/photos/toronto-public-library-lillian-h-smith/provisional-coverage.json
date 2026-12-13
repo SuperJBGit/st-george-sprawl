@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Huron wall",
+      "a": [
+        529.89,
+        1454.93
+      ],
+      "b": [
+        529.26,
+        1485.7
+      ],
+      "view": 3,
+      "note": "Norsworthy reverse. Glazed stacks, punched windows and shallow service gate. Gate recess estimated.",
+      "building": "Toronto Public Library - Lillian H. Smith"
+    },
+    {
+      "label": "Garden return",
+      "a": [
+        529.26,
+        1485.49
+      ],
+      "b": [
+        517.88,
+        1485.34
+      ],
+      "view": 3,
+      "note": "Norsworthy reverse. Tall arched light and railing, western limit uncertain.",
+      "building": "Toronto Public Library - Lillian H. Smith"
+    }
+  ]
+}

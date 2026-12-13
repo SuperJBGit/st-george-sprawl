@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Huron lobby · recessed doors and upper infill",
+      "a": [
+        606.32,
+        961.49
+      ],
+      "b": [
+        606.44,
+        974.02
+      ],
+      "view": 4,
+      "note": "West lobby canopy and two glazed strips. Y4.67–14.72 m, upper termination cut off in department photograph; end roof depth estimated."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Huron entrance · office return",
+      "a": [
+        580.62,
+        961.68
+      ],
+      "b": [
+        606.32,
+        961.49
+      ],
+      "view": 4,
+      "note": "Exposed portion of the office return facing the Huron entrance. SimonP supports the five upper rows, department oblique supports the low cutback and louvres. Bay depths, western end and obstructed ground panels approximate."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Huron entrance · Commons return and glazed enclosure",
+      "a": [
+        597.67,
+        974.09
+      ],
+      "b": [
+        606.44,
+        974.02
+      ],
+      "view": 4,
+      "note": "2019 glazed return and low projecting bench, Y1.85–4.86 m. Exact post-renovation finish and enclosure length need current photo."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "North office · St George undercroft and upper bays",
+      "a": [
+        682.45,
+        942.22
+      ],
+      "b": [
+        671.02,
+        942.305
+      ],
+      "view": 5,
+      "note": "Office undercroft and forward fins Y0.08–5.55 m. Screen partly masks the glazing."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "North office · historic upper bay rhythm",
+      "a": [
+        667.5,
+        942.332
+      ],
+      "b": [
+        575.25,
+        943.02
+      ],
+      "view": 6,
+      "note": "Parkin original north elevation, upper five rows only, Y5.55–24.65 m. 13 full modules plus two half end modules across full slab; individual present-day alterations unresolved."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Willcocks · cafeteria return at St George terrace",
+      "a": [
+        662.98,
+        1018.79
+      ],
+      "b": [
+        650.8,
+        1019.23
+      ],
+      "view": 7,
+      "note": "South classroom return at St George terrace. Y0.015–10.05 m. The pale lower wall and two vents lie below the terrace beam. The glazed bank, louvres, piers and blind return lie above it. Field check the partly hidden western end and the lower doorway."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "Willcocks · short return of Huron classroom wing",
+      "a": [
+        598.09,
+        1019.73
+      ],
+      "b": [
+        600.5,
+        1019.712
+      ],
+      "view": 3,
+      "note": "SimonP visible short southwest classroom return and sill. Y4.65–10.05 m only; its lower end is obscured."
+    },
+    {
+      "building": "Sidney Smith Hall",
+      "label": "St George · upper lobby infill",
+      "a": [
+        651.51,
+        973.69
+      ],
+      "b": [
+        651.4,
+        961.27
+      ],
+      "view": 8,
+      "note": "Upper St George lobby infill behind existing historic balcony. Y8.22–14.75 m. The department frame supports two different opening bands on this elevation; depth of roof behind them remains approximate."
+    }
+  ]
+}

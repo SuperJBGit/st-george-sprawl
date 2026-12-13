@@ -1,0 +1,68 @@
+{
+  "facades": [
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Devonshire Scace entry and west window bank",
+      "a": [
+        838.7,
+        631.2
+      ],
+      "b": [
+        838.7,
+        647.6
+      ],
+      "minY": 0,
+      "maxY": 14.44,
+      "view": 0,
+      "note": "Street wall, three staggered sash tiers, entrance opening, soffit and limestone base. Canopy depth and ramp gradient estimated from the frontal pair."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Nevil Thomas south approach",
+      "a": [
+        891.4,
+        681.6
+      ],
+      "b": [
+        910.9,
+        681.8
+      ],
+      "minY": 4.1,
+      "maxY": 14.06,
+      "view": 2,
+      "note": "Tall divided opening above recessed approach with opaque intermediate spandrel, projecting courses and horizontal cap."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Whiteside inner south garden",
+      "a": [
+        919.793,
+        654.992
+      ],
+      "b": [
+        949.9,
+        655.3
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 3,
+      "note": "First garden bar, three staggered residence rows and terminal setback. Checked across the portion resolved beside the dining wing."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Campus south threshold and dining base",
+      "a": [
+        891.4,
+        681.6
+      ],
+      "b": [
+        902.64,
+        681.68
+      ],
+      "minY": 0.12,
+      "maxY": 4.1,
+      "view": 2,
+      "note": "Recess, stone returns, covered threshold and east shoulder from completed approach. Remaining base beyond the photo is plan-positioned."
+    }
+  ]
+}

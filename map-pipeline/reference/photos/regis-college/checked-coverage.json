@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "label": "Carriage porch",
+      "a": [
+        1307.9,
+        1003.65
+      ],
+      "b": [
+        1307.97,
+        1010.12
+      ],
+      "building": "Regis College",
+      "view": 1,
+      "note": "Opposing passage photographs show open arch and column line. Ornament and inner door provisional."
+    },
+    {
+      "label": "Solarium",
+      "a": [
+        1332.58,
+        1027.45
+      ],
+      "b": [
+        1340.28,
+        1027.38
+      ],
+      "building": "Regis College",
+      "view": 4,
+      "note": "Sutherland 2011. Two arched lights on garden side only. Verify return depth."
+    },
+    {
+      "label": "Atrium doors",
+      "a": [
+        1346.61,
+        1023.39
+      ],
+      "b": [
+        1358,
+        1023.2
+      ],
+      "building": "Regis College",
+      "view": 5,
+      "note": "Architect and 2026 entrance. Double doors, dark fascia, taller lantern. Ramp slope estimated."
+    }
+  ]
+}

@@ -5,7 +5,7 @@ type CutVertex = { x: number; z: number; index: number };
 
 /** Subtract convex, world-XZ ramp openings from existing ground, curbs and paint.
  * Interpolate the original attributes at the cut so the pavement texture meets the lip. */
-export function cutParkingGround(root: THREE.Group, openings: ReadonlyArray<ReadonlyArray<XZ>>) {
+export function cutParkingGround(root: THREE.Object3D, openings: ReadonlyArray<ReadonlyArray<XZ>>) {
   root.updateWorldMatrix(true, true);
   root.traverse(object => {
     if (!(object instanceof THREE.Mesh) || object instanceof THREE.InstancedMesh) return;

@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "MaRS Discovery District",
+      "label": "College administration",
+      "a": [
+        1307.81,
+        1473.22
+      ],
+      "b": [
+        1345.34,
+        1473.04
+      ],
+      "view": 0,
+      "note": "College central entrance, flanking four-bay rows, carved drops and dome. Hedges obscure lowest plinth."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "West link and pavilion",
+      "a": [
+        1257.64,
+        1473.32
+      ],
+      "b": [
+        1307.81,
+        1473.71
+      ],
+      "view": 1,
+      "note": "West link and wings, rail and tall windows. Fencing obscures west basement."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "East link and pavilion",
+      "a": [
+        1345.34,
+        1473.04
+      ],
+      "b": [
+        1395.36,
+        1472.39
+      ],
+      "view": 2,
+      "note": "East brick return and recessed glass above hedges. Pier widths approximate."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "Elizabeth ribbons",
+      "a": [
+        1430.95,
+        1478.17
+      ],
+      "b": [
+        1432.5,
+        1552.68
+      ],
+      "view": 4,
+      "note": "Elizabeth ribbons over 10.8 m and projecting podium above 4.1 m only. Lower ramp masked."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "Tower south spine",
+      "a": [
+        1422.76,
+        1555.12
+      ],
+      "b": [
+        1402.84,
+        1555.5
+      ],
+      "view": 4,
+      "note": "Bands and metal spine above 6.6 m, grade obstructed."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "East Tower College ribbons",
+      "a": [
+        1410.82,
+        1478.55
+      ],
+      "b": [
+        1430.95,
+        1478.17
+      ],
+      "view": 3,
+      "note": "Setback north tower above 14.91 m."
+    }
+  ]
+}

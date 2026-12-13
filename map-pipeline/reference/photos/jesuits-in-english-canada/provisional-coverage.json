@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Sacred Heart arch",
+      "a": [
+        1312.85,
+        942.1
+      ],
+      "b": [
+        1312.76,
+        936.61
+      ],
+      "building": "Jesuits in English Canada",
+      "view": 0,
+      "note": "Swan 2019 sign masks steps and door leaves. Confirm dimensions and oriel with unscreened southwest shot."
+    }
+  ]
+}

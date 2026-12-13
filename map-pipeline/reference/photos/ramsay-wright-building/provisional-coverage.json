@@ -2,20 +2,6 @@
   "uncertainFacades": [
     {
       "building": "Ramsay Wright Building",
-      "label": "Harbord plaza and entry",
-      "a": [
-        596.7,
-        893.35
-      ],
-      "b": [
-        603,
-        893.3
-      ],
-      "view": 0,
-      "note": "2026-11-26 · DIALOG shows a recessed framed entrance, canopy and rails. Photograph the landing and switchback side-on for exact ramp geometry and soffit depth."
-    },
-    {
-      "building": "Ramsay Wright Building",
       "label": "Plaza cross-wing return",
       "a": [
         590.13,
@@ -33,14 +19,14 @@
       "label": "Recessed east entrance link",
       "a": [
         656.84,
-        887
+        887.0
       ],
       "b": [
         656.88,
-        891
+        891.0
       ],
       "view": 1,
-      "note": "2026-11-26 · HRCx shows the recess behind the street range. Obtain a current square photo of the steps, fascia, lower doors and rails."
+      "note": "Publish as provisional for the doorway and threshold only. The photograph establishes the low link behind the tall end. A straight-on public east-drive photograph including the jambs, stair and canopy would settle the door divisions and threshold depth. Follow up from an unobstructed oblique showing jamb and glass together."
     },
     {
       "building": "Ramsay Wright Building",
@@ -69,6 +55,76 @@
       ],
       "view": 2,
       "note": "2026-11-26 · Only the exposed upper brick above world 55 is supported. Obtain a public oblique toward the shoulder to identify the base of the exposed area."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "St. George tall end",
+      "a": [
+        679.5824,
+        902.0801
+      ],
+      "b": [
+        679.6076,
+        904.3199
+      ],
+      "view": 1,
+      "note": "Publish as provisional for the glass setback throughout this strip, and for the lower glazing divisions and termination in particular. The model places the pane 1.00 m behind the brick plane, 1.045 m behind the jamb noses. The oblique shows staggered bands inside the reveal but cannot fix pane depth or the sill behind the foreground branches and rail. Follow up from an unobstructed oblique showing jamb and glass together."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "North return of street bar",
+      "a": [
+        656.9,
+        893.12
+      ],
+      "b": [
+        679.48,
+        892.95
+      ],
+      "view": 3,
+      "note": "Checked for the turn, upper punched rows and the order of pale piers in front of lower glazing. Publish as provisional on this same trace for the glazing at Y1.16–3.68 and Y5.95–7.35. Its model planes sit 0.215–0.220 m inside the wall datum, about 0.34 m behind the pier noses. Foreshortening, foliage and the v3 lamp limit bay-by-bay and depth claims. Follow up from an unobstructed oblique showing jamb and glass together."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "South street bay",
+      "a": [
+        679.71,
+        913.45
+      ],
+      "b": [
+        670,
+        913.52
+      ],
+      "view": 6,
+      "note": "Seven columns. Extent and glass depth estimated. No hidden doorway assigned. Check the sill return and last bay from the south sidewalk."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Huron cross-wing",
+      "a": [
+        570,
+        881.91
+      ],
+      "b": [
+        570.35,
+        919.36
+      ],
+      "view": 2,
+      "note": "Three tiers and high band, Blind south shoulder beyond unresolved. Verify the lower spandrels and the corner from Huron."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "Harbord plaza and entry",
+      "a": [
+        590.16,
+        893.4
+      ],
+      "b": [
+        648.41,
+        892.96
+      ],
+      "view": 0,
+      "note": "Plaza cross-wing return, glazed landing and ramp. Behind tree approximate. 2026-11-26 · DIALOG shows a recessed framed entrance, canopy and rails. Photograph the landing and switchback side-on for exact ramp geometry and soffit depth."
     }
   ]
 }

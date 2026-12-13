@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Innis Residence",
+      "label": "North end panel",
+      "a": [
+        715.37,
+        588.21
+      ],
+      "b": [
+        715.31,
+        592.39
+      ],
+      "view": 3,
+      "note": "Middle bay only, Y 3.7–8.6. Krawczyk v3 supports the pale belt and contrasting vertical infill."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "North gabled box",
+      "a": [
+        713.78,
+        593.35
+      ],
+      "b": [
+        713.71,
+        598.74
+      ],
+      "view": 3,
+      "note": "V3, brick projected stack above Y 2.44 and burgundy upper box above Y 9.18 through the sloping gable. Ground opening and projection depths remain estimates."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "Entrance arch west face",
+      "a": [
+        713.99,
+        612.35
+      ],
+      "b": [
+        713.99,
+        617.33
+      ],
+      "view": 2,
+      "note": "V2, historical arch composition from jamb bases through the roof guard at about Y 13. V0 cross-checks the two glazed levels, their transoms and the central paired doors."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "South gabled box",
+      "a": [
+        714.45,
+        630.86
+      ],
+      "b": [
+        714.39,
+        635.73
+      ],
+      "view": 1,
+      "note": "V1, two projecting levels above Y 2.44, corner glazing and sloped gable. Tree screens grade."
+    }
+  ]
+}

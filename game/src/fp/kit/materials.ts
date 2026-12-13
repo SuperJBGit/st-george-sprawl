@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { keystoneSpruceMaterial } from '../keystoneSpruce';
 import { gersteinSurface } from './gersteinSurface';
 import { laboratoryGlassMaterial } from './laboratoryGlass';
+import { intactMirror } from './intactMirror';
 
 /**
  * Surface materials for hand-built models, keyed by strings like "rubble:#86807a",
@@ -166,6 +167,13 @@ export class MaterialLib {
       m = gersteinSurface(kind, this.aniso, this.env);
     } else if (kind === 'labGlassLow' || kind === 'labGlassUpper') {
       m=laboratoryGlassMaterial(kind==='labGlassLow',this.aniso,this.env);
+    } else if (kind === 'fitzgeraldCourtGlass') {
+      // Muted green-grey glazing over visible masonry and roof structure.
+      const mat = new THREE.MeshPhongMaterial({color:'#385d63', transparent:true, opacity:.44,
+        specular:'#385052', shininess:36, envMap:this.env, combine:THREE.MixOperation,
+        reflectivity:.10, depthWrite:false, side:THREE.DoubleSide});
+      mat.forceSinglePass=true;
+      m={tile:1,mat};
     } else if (kind === 'graduateCorniceGlass') {
       const mat = new THREE.MeshStandardMaterial({color: '#93b9a7', transparent:true, opacity:.68,
         roughness:.36, metalness:.12, depthWrite:false, envMap:this.env, side:THREE.DoubleSide});
@@ -179,6 +187,8 @@ export class MaterialLib {
     } else if (kind === 'litSurface') {
       m = { tile: 1, mat: new THREE.MeshStandardMaterial({ color: cols[0], emissive: cols[0],
         emissiveIntensity: .8, roughness: .8, side: THREE.DoubleSide }) };
+    } else if (kind === 'intactMirror') {
+      m = intactMirror(cols[0]);
     } else if (kind === 'keystoneSpruce') {
       m = keystoneSpruceMaterial(this.aniso);
     } else if (kind === 'glass') {

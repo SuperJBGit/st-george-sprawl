@@ -3,12 +3,14 @@ import { createHash, randomUUID } from 'node:crypto';
 import { lstat, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writePreview } from './preview-gallery.mjs';
 import { parseArgs } from 'node:util';
 import { localUrl, withCapturePage } from './capture-page.mjs';
 
 const usage = [
   'node game/tools/capture-building-views.mjs [--port PORT] [--prefix SLUG] [--whole-building] "Registered building name" [INDEX ...]',
   'Example: node game/tools/capture-building-views.mjs --port 5173 "Thomas Fisher Rare Book Library" 0 1',
+  'Use --preview with explicit view indices to create a switchable comparison gallery under .renders/previews.',
   'Use --review SLUG for a checkpoint-ready photo comparison gallery and all four corners. With no indices, capture every calibrated reference.',
   'With no indices, or with --whole-building, include four full-building corner views and their camera JSON.',
   'Indices are zero-based and may also be comma-separated. All selected views must have a registered imageSize.',
@@ -19,7 +21,7 @@ const seconds = start => ((performance.now() - start) / 1000).toFixed(2) + ' s';
 
 function readOptions() {
   const { values, positionals: [name, ...items] } = parseArgs({
-    options: { port: { type: 'string', default: '5173' }, prefix: { type: 'string' }, review: {type:'string'}, 'whole-building': { type: 'boolean' }, help: { type: 'boolean', short: 'h' } },
+    options: { preview: {type:'boolean'}, 'photo-folder': {type:'string'}, port: { type: 'string', default: '5173' }, prefix: { type: 'string' }, review: {type:'string'}, 'whole-building': { type: 'boolean' }, help: { type: 'boolean', short: 'h' } },
     allowPositionals: true,
   });
   if (values.help) return null;
@@ -36,7 +38,10 @@ function readOptions() {
   url.searchParams.set('b', name);
   url.searchParams.set('v', String(indices[0] ?? 0));
   if(values.review!==undefined && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(values.review)) throw Error('Use the research packet folder slug for --review.');
-  return { name, indices, prefix, url, review:values.review, wholeBuilding: !!values.review || !items.length || values['whole-building'] };
+  if(values.preview && (!indices.length || values.review || values['whole-building'])) throw Error('Preview requires explicit view indices and a separate run from full review.');
+  const photoFolder=values['photo-folder'] ?? prefix;
+  if(!/^[a-z0-9][a-z0-9_-]*$/.test(photoFolder)) throw Error('Invalid photo folder slug');
+  return { name, indices, prefix, url, photoFolder, preview:values.preview, review:values.review, wholeBuilding: !!values.review || !items.length || values['whole-building'] };
 }
 
 // These two functions execute in the harness page. Pass arguments as JSON data.
@@ -99,9 +104,9 @@ async function saveFrame(output, file, image, [width, height]) {
 }
 
 const escapeHtml=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-async function sourceLink(ref, output) {
+async function sourceLink(ref, output, photoFolder) {
   if(!ref || /^https?:\/\//i.test(ref)) return ref;
-  for(const base of [dirname(output),game,dirname(game)]){
+  for(const base of [join(game,"../map-pipeline/reference/photos",photoFolder),dirname(output),game,dirname(game)]){
     const path=resolve(base,ref);
     if(!(await lstat(path).catch(()=>null))?.isFile()) continue;
     return relative(output,path).replaceAll('\\','/').split('/').map(encodeURIComponent).join('/');
@@ -125,8 +130,8 @@ async function writeReview(output, review) {
 async function main() {
   const options = readOptions();
   if (!options) { console.log(usage); return; }
-  const { name, indices, prefix, url, wholeBuilding, review } = options;
-  const output=review?resolve(game,'../map-pipeline/reference/photos',review,'builder-review'):join(game,'.renders');
+  const { name, indices, prefix, url, wholeBuilding, review, preview } = options;
+  const output=review?resolve(game,'../map-pipeline/reference/photos',review,'builder-review'):preview?join(game,'.renders','previews',prefix):join(game,'.renders');
   const modelFile=join(game,'src/fp/buildings',review+'.model.ts');
   const modelHash=async()=>createHash('sha256').update(await readFile(modelFile)).digest('hex');
   const hash=review?await modelHash():undefined, frames=[];
@@ -148,7 +153,7 @@ async function main() {
       const image = await evaluate(callInPage(captureView, view, size, origin), 180000);
       const file = prefix + '-' + suffix + '.png';
       const sha256=await saveFrame(output,file, image, size);
-      if(review) frames.push({id:suffix,file,size,view,sha256,source:await sourceLink(view.ref,output)});
+      if(review || preview) frames.push({id:suffix,file,size,view,sha256,source:await sourceLink(view.ref,output,review ?? options.photoFolder)});
       console.log('View ' + suffix + ': ' + seconds(startView) + ' · ' + size.join(' × ') + ' · ' + file + ' · ' + view.label);
     }
     if (overview.length) {
@@ -158,6 +163,7 @@ async function main() {
         await rename(temp,join(output,prefix+'-overview.json'));
       } finally { await rm(temp,{force:true}); }
     }
+    if(preview){await writePreview(output,name,frames);console.log('Preview: '+join(output,'index.html'));}
     if(review){
       if(hash!==await modelHash()) throw Error('Model changed during capture. Repeat the final views.');
       await writeReview(output,{name,slug:review,modelSha256:hash,facadeLabels,frames});

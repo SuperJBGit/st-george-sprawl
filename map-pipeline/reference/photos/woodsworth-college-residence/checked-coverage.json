@@ -41,6 +41,90 @@
       ],
       "view": 1,
       "note": "Single broad light above the southwest glazed corner, approximately Y 4.50–12.47. Frame thickness, threshold and continuation remain provisional."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.269,
+        463.86
+      ],
+      "b": [
+        754.304,
+        482.17
+      ],
+      "view": 3,
+      "note": "Three levels, Y 4.50-12.47. First registered jamb is the south edge of the cropped first wide light. Last is the south jamb of the final narrow slit. V5 independently locates the southern group."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Court · inner face of east wing",
+      "a": [
+        754.304,
+        482.17
+      ],
+      "b": [
+        754.31,
+        485.41
+      ],
+      "view": 5,
+      "note": "Blind masonry from last slit to south outline, above the glazing at Y 3.14 up to the coping at 13.06. No credit around the corner."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.798,
+        444.0
+      ],
+      "b": [
+        714.805,
+        447.55
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.832,
+        462.1
+      ],
+      "b": [
+        714.839,
+        465.8
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "St. George · buff brick over glazed base",
+      "a": [
+        714.854,
+        473.9
+      ],
+      "b": [
+        714.859,
+        476.4
+      ],
+      "view": 4,
+      "note": "Pale glazing field beneath the west overhang, Y 1.70-3.05. Intermittent street furniture and vehicle mask the sill or pilaster. Edges estimated within about 0.9 m."
+    },
+    {
+      "building": "Woodsworth College Residence",
+      "label": "Bloor east to lane corner",
+      "a": [
+        744,
+        439.485
+      ],
+      "b": [
+        768.82,
+        439.49
+      ],
+      "view": 7,
+      "note": "Eastern podium. Irregular tall stacks, dark glass base divisions estimated."
     }
   ]
 }

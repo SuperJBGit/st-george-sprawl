@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Gilson House",
+      "label": "Gilson porch and stair",
+      "a": [
+        1412.55,
+        831.48
+      ],
+      "b": [
+        1412.58,
+        834.16
+      ],
+      "view": 0,
+      "note": "Raised porch, two rough piers, dark underside and central approach. Stair count and shaded door division estimated. Requires gilson-shell.patch."
+    },
+    {
+      "building": "Gilson House",
+      "label": "Gilson red gable and sash bank",
+      "a": [
+        1408.46,
+        826.21
+      ],
+      "b": [
+        1408.53,
+        831.49
+      ],
+      "view": 0,
+      "note": "Red gable and projecting upper bank with narrow angled sash. Roof pitch and sash depth estimated."
+    }
+  ]
+}

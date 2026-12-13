@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "label": "College archivolts",
+      "a": [
+        510.83,
+        1454.69
+      ],
+      "b": [
+        519.02,
+        1454.79
+      ],
+      "view": 5,
+      "note": "Ativak84 2021 and Norsworthy front. Ringed arch, letters, soffit and glazed entrance. Depth estimated.",
+      "building": "Toronto Public Library - Lillian H. Smith"
+    },
+    {
+      "label": "College paired towers",
+      "a": [
+        500.13,
+        1454.55
+      ],
+      "b": [
+        529.89,
+        1454.93
+      ],
+      "view": 0,
+      "note": "Norsworthy normal. Tall paired bays, diamond belt, recessed slot and porthole roofs.",
+      "building": "Toronto Public Library - Lillian H. Smith"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "facades": [
+    {
+      "label": "Drive portico and historic doorway",
+      "a": [
+        1117.63,
+        695.59
+      ],
+      "b": [
+        1127.38,
+        700.89
+      ],
+      "building": "Flavelle House",
+      "view": 0,
+      "minY": 0.17,
+      "maxY": 12.2,
+      "note": "Four supports, pediment and recessed entry on the 11.10 m Queen’s Park porch. The carved capital detail and riser dimensions are estimates. Proposed height band 0.17–12.2 m."
+    },
+    {
+      "label": "Drive north shoulder arched gable",
+      "a": [
+        1106.65,
+        691.8
+      ],
+      "b": [
+        1111.88,
+        694.65
+      ],
+      "building": "Flavelle House",
+      "view": 1,
+      "minY": 3.02,
+      "maxY": 11.65,
+      "note": "Includes the arched north shoulder and the adjoining two-level sash wall. Quoins and reveals are visible. The shaded ground below the shoulder remains open. Proposed height band 3.02–11.65 m."
+    },
+    {
+      "label": "Drive north adjoining sashes",
+      "a": [
+        1111.1,
+        696.08
+      ],
+      "b": [
+        1115.92,
+        698.71
+      ],
+      "building": "Flavelle House",
+      "view": 1,
+      "minY": 0.35,
+      "maxY": 9.35,
+      "note": "Includes the arched north shoulder and the adjoining two-level sash wall. Quoins and reveals are visible. The shaded ground below the shoulder remains open. Proposed height band 0.35–9.35 m."
+    },
+    {
+      "label": "Rowell Room southeast four fanlights",
+      "a": [
+        1133.47,
+        713.08
+      ],
+      "b": [
+        1128.62,
+        721.95
+      ],
+      "building": "Flavelle House",
+      "view": 2,
+      "minY": 1.3,
+      "maxY": 5.45,
+      "note": "Four arches on each exposed pavilion face. The 10.11 m outer face sets the measured module. The shorter return uses its own pitch. Proposed height band 1.3–5.45 m."
+    },
+    {
+      "label": "Rowell Room northeast return",
+      "a": [
+        1126.29,
+        709.17
+      ],
+      "b": [
+        1133.47,
+        713.08
+      ],
+      "building": "Flavelle House",
+      "view": 2,
+      "minY": 1.3,
+      "maxY": 5.45,
+      "note": "Four arches on each exposed pavilion face. The 10.11 m outer face sets the measured module. The shorter return uses its own pitch. Proposed height band 1.3–5.45 m."
+    },
+    {
+      "label": "West garden portico and entry wall",
+      "a": [
+        1085.1,
+        708.44
+      ],
+      "b": [
+        1085.09,
+        696.49
+      ],
+      "building": "Flavelle House",
+      "view": 11,
+      "minY": 1.05,
+      "maxY": 11.52,
+      "note": "Garden pediment and four columns above the west landing. West sash groups and dormers are visible in the leaf-off source. Current grade is unresolved. Proposed height band 1.05–11.52 m."
+    }
+  ]
+}

@@ -1,3 +1,40 @@
 {
-  "facades": []
+  "facades": [
+    {
+      "building": "University College Union",
+      "label": "Playhouse court recessed doorway and sash",
+      "a": [
+        737.6498,
+        914.4868
+      ],
+      "b": [
+        740.2496,
+        914.455
+      ],
+      "view": 3,
+      "heightRange": [
+        0.04,
+        3.13
+      ],
+      "note": "University College exterior photograph, v3. Paired doorway with glazed lights, rectangular transom, side jambs and broad head. Position estimated by fitting the photographed doorway in its mapped recess."
+    },
+    {
+      "building": "University College Union",
+      "label": "Playhouse court display case and upper sash",
+      "a": [
+        743.64,
+        920.8242
+      ],
+      "b": [
+        746.3597,
+        920.7873
+      ],
+      "view": 3,
+      "heightRange": [
+        0.04,
+        2.89
+      ],
+      "note": "University College exterior photograph, v3. White playhouse display case with two recessed poster lights and a projecting cornice. Exclude planting, notices and upper wall."
+    }
+  ]
 }

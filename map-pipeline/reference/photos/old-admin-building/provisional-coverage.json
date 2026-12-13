@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Old Admin Building",
+      "label": "East · sash and rusticated base",
+      "view": 0,
+      "a": [
+        1005.2927,
+        1499.1669
+      ],
+      "b": [
+        1005.4538,
+        1509.7189
+      ],
+      "note": "Near east wall, approximately 2–23 m. The tree and fence obscure the lower glass. Wall stations, exact count and bronze colour are estimates."
+    },
+    {
+      "building": "Old Admin Building",
+      "label": "West · upper arrival rail",
+      "view": 4,
+      "a": [
+        984.2804,
+        1503.8848
+      ],
+      "b": [
+        984.3128,
+        1506.9178
+      ],
+      "note": "Local extent of the raised 263 McCaul approach at the west wall. The last section of rail and its height are approximate. Exclude the door and bridge."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "University of Toronto Communications House",
+      "label": "West lot upper openings",
+      "a": [
+        908.36,
+        1459.13
+      ],
+      "b": [
+        908.549,
+        1487.45
+      ],
+      "view": 2,
+      "note": "Provisional upper openings Y5.97 to 7.76 only. City 2017 study. Exclude obscured basement, lower ribbon and far south. Check divisions from the lot facing east and the southern limit from the lane."
+    }
+  ]
+}

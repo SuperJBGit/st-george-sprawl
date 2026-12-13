@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Circle · 21",
+      "view": 0,
+      "b": [
+        782.42,
+        1075.1
+      ],
+      "note": "Number and portal documented. Ground and historical terrace height provisional.",
+      "building": "J. Robert S. Prichard Alumni House",
+      "a": [
+        782.37,
+        1056.91
+      ]
+    },
+    {
+      "label": "North path",
+      "view": 0,
+      "b": [
+        782.37,
+        1056.91
+      ],
+      "note": "Opposite angles. Trunks screen center and low sill run.",
+      "building": "J. Robert S. Prichard Alumni House",
+      "a": [
+        753.54,
+        1056.94
+      ]
+    },
+    {
+      "label": "West service apron",
+      "view": 3,
+      "b": [
+        753.54,
+        1056.94
+      ],
+      "note": "Separate fanlight and pair. Outer bay near screen uncertain.",
+      "building": "J. Robert S. Prichard Alumni House",
+      "a": [
+        753.6,
+        1077.59
+      ]
+    },
+    {
+      "label": "South lane",
+      "view": 3,
+      "b": [
+        753.6,
+        1077.59
+      ],
+      "note": "Strong foreshortening. Position and lower sill estimates. SE notch excluded.",
+      "building": "J. Robert S. Prichard Alumni House",
+      "a": [
+        779.35,
+        1077.57
+      ]
+    }
+  ]
+}

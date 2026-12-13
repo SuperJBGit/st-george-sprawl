@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Devonshire House",
+      "label": "Hoskin Street historic south wing",
+      "a": [
+        845.66,
+        798.39
+      ],
+      "b": [
+        888.34,
+        797.86
+      ],
+      "view": 0,
+      "note": "South aerial fixes the roof and contiguous red-brick wall. Trees cover grade. Check the window grouping in a current leaf-off Hoskin oblique."
+    },
+    {
+      "building": "Devonshire House",
+      "label": "South House garden connector at library joint",
+      "a": [
+        870.2,
+        784.8
+      ],
+      "b": [
+        879.94,
+        784.67
+      ],
+      "view": 3,
+      "note": "The dusk image shows a low illuminated return near the joint. The hedge obscures the base and individual stations."
+    },
+    {
+      "building": "Devonshire House",
+      "label": "North House upper masonry and roof",
+      "a": [
+        844.65,
+        718.5
+      ],
+      "b": [
+        887.52,
+        717.96
+      ],
+      "view": 4,
+      "note": "The 2019 aerial establishes the gables and roof. Larkin screens the lower wall."
+    },
+    {
+      "building": "Devonshire House",
+      "label": "East House Trinity-side upper roof and shoulders",
+      "a": [
+        891.51,
+        736.46
+      ],
+      "b": [
+        892.14,
+        779.18
+      ],
+      "view": 5,
+      "note": "The reverse aerial registers the parapet and projecting roof sections. Lower Trinity-side drive frontage remains a field gap."
+    }
+  ]
+}

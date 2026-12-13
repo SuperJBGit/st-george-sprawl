@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "Queen’s Park recessed lobby entrance",
+      "a": [
+        1103.09,
+        1411.86
+      ],
+      "b": [
+        1103.23,
+        1419.78
+      ],
+      "view": 0,
+      "note": "Both door pairs, slim canopy, recessed glass and adjacent column are visible. Door and jamb depths are estimates."
+    },
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "College Street colonnade and soffit",
+      "a": [
+        1068.34,
+        1423.72
+      ],
+      "b": [
+        1109.85,
+        1423.12
+      ],
+      "view": 3,
+      "note": "The south canopy turns at each end. Free-standing columns, panel joints and recessed glass establish a continuous undercut."
+    }
+  ]
+}

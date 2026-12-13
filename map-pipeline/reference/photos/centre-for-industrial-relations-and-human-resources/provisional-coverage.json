@@ -27,6 +27,62 @@
       ],
       "view": 3,
       "note": "City fig. 28 establishes the capped run. Verify projection and the far junction from the public courtyard facing west."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Polygonal bay, west facet",
+      "a": [
+        717.13264,
+        527.44107
+      ],
+      "b": [
+        717.14428,
+        526.42114
+      ],
+      "view": 0,
+      "note": "v0, ACO. Facet and cap are identifiable. The leaf-on tree covers the sash station in the game. Check from the west pavement just south of the crown for the sill."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Polygonal bay, southwest facet",
+      "a": [
+        718.09917,
+        529.44674
+      ],
+      "b": [
+        717.41452,
+        528.69066
+      ],
+      "view": 1,
+      "note": "v1, SimonP. The two-storey turn and lower light are legible, but the canopy and a trunk cover the slope and sill. Check from a few metres farther south facing northeast."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Bailey House porch and west gable",
+      "a": [
+        716.11,
+        518.55
+      ],
+      "b": [
+        716.11,
+        520.56
+      ],
+      "view": 0,
+      "note": "v0/v2, ACO and City fig. 29. Steps and shaded opening register. Jamb depth is unclear. Photograph from the landing looking back across the arch."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "South passage cornice",
+      "a": [
+        720.86,
+        536.98
+      ],
+      "b": [
+        725.31,
+        536.98
+      ],
+      "view": 3,
+      "note": "v3, City fig. 28. Cornice projection and its far end are obscured. Look west from the court along the southern passage."
     }
   ]
 }

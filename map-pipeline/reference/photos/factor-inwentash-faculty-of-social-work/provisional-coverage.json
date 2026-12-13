@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Factor-Inwentash Faculty of Social Work",
+      "label": "West front bays",
+      "a": [
+        870.2,
+        403.9
+      ],
+      "b": [
+        870.14,
+        385.9
+      ],
+      "view": 0,
+      "note": "Only front west bays, historic count. North continuation unseen."
+    },
+    {
+      "building": "Factor-Inwentash Faculty of Social Work",
+      "label": "Bedford glazing",
+      "a": [
+        890.8,
+        403.8
+      ],
+      "b": [
+        890.8,
+        364
+      ],
+      "view": 5,
+      "note": "Bedford east storefront divisions from the May 2026 obliques. Trees and perspective obscure some glazing."
+    },
+    {
+      "building": "Factor-Inwentash Faculty of Social Work",
+      "label": "Rear upper windows",
+      "a": [
+        890.8,
+        364
+      ],
+      "b": [
+        870,
+        363.9
+      ],
+      "view": 4,
+      "note": "Upper stacks and exposed ground heads only. Fence screens the entrance slab."
+    }
+  ]
+}

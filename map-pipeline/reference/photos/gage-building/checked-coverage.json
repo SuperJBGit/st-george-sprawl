@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Gage Building",
+      "label": "College · three-bay ceremonial front",
+      "view": 2,
+      "a": [
+        607.24,
+        1458.1113
+      ],
+      "b": [
+        624.539,
+        1458.2987
+      ],
+      "note": "Three College axes with two tall lower arches, rectangular upper sashes and an overhanging cornice. Stone base and basement windows are locally screened by plants."
+    },
+    {
+      "building": "Gage Building",
+      "label": "College · raised columned portal",
+      "view": 1,
+      "a": [
+        613.72,
+        1458.1808
+      ],
+      "b": [
+        618.0297,
+        1458.229
+      ],
+      "note": "Six-step raised approach, twin round columns, recessed double door and transom beneath the deep College canopy. Rail ends and carving are estimates."
+    },
+    {
+      "building": "Gage Building",
+      "label": "Ross · five-bay east elevation",
+      "view": 0,
+      "a": [
+        624.6584,
+        1458.48
+      ],
+      "b": [
+        624.4616,
+        1481.1191
+      ],
+      "note": "Four lower arches and a central entrance below five upper window axes. Two overlapping repeat measurements establish Ross sash placement. Cars hide some basement exposure."
+    },
+    {
+      "building": "Gage Building",
+      "label": "Ross · central entrance",
+      "view": 0,
+      "a": [
+        624.5791,
+        1467.65
+      ],
+      "b": [
+        624.5411,
+        1471.9798
+      ],
+      "note": "Four-step approach and paired leaves under the shallow projecting stone cap. Fixture and rail dimensions estimated."
+    }
+  ]
+}

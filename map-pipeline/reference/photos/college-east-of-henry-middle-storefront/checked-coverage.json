@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "College east of Henry middle storefront",
+      "label": "College paired gables",
+      "a": [
+        854.08,
+        1459.6
+      ],
+      "b": [
+        865.34,
+        1459.55
+      ],
+      "view": 0,
+      "note": "Two independent projections, shared entry and three leaves. City 2994."
+    }
+  ]
+}

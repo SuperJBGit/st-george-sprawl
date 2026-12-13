@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "CampusOne",
+      "label": "East tower panel field and College return",
+      "a": [
+        477.88,
+        1457.68
+      ],
+      "b": [
+        477.92,
+        1471.16
+      ],
+      "view": 4,
+      "note": "Upper east tower plate. January views confirm the large blind northern end and the staggered slots towards the middle. Lower wall behind 243 College and the library remains screened."
+    },
+    {
+      "building": "CampusOne",
+      "label": "East tower panel field and College return",
+      "a": [
+        474.09,
+        1471.17
+      ],
+      "b": [
+        474.23,
+        1494.69
+      ],
+      "view": 4,
+      "note": "Upper east tower plate. January views confirm the large blind northern end and the staggered slots towards the middle. Lower wall behind 243 College and the library remains screened."
+    },
+    {
+      "building": "CampusOne",
+      "label": "East tower panel field and College return",
+      "a": [
+        484.06,
+        1494.66
+      ],
+      "b": [
+        484.26,
+        1502.79
+      ],
+      "view": 4,
+      "note": "Upper east tower plate. January views confirm the large blind northern end and the staggered slots towards the middle. Lower wall behind 243 College and the library remains screened."
+    },
+    {
+      "building": "CampusOne",
+      "label": "West tower and darker shoulder returns",
+      "a": [
+        449.08,
+        1461.95
+      ],
+      "b": [
+        449.11,
+        1467.18
+      ],
+      "view": 5,
+      "note": "Upper west side. Different staggered window stations, dark side return and long blank material breaks. March views bracket the approach. The lower Spadina buildings obscure grade."
+    },
+    {
+      "building": "CampusOne",
+      "label": "West tower and darker shoulder returns",
+      "a": [
+        450.24,
+        1457.79
+      ],
+      "b": [
+        450.26,
+        1461.94
+      ],
+      "view": 5,
+      "note": "Upper west side. Different staggered window stations, dark side return and long blank material breaks. March views bracket the approach. The lower Spadina buildings obscure grade."
+    },
+    {
+      "building": "CampusOne",
+      "label": "West tower and darker shoulder returns",
+      "a": [
+        454.22,
+        1471.35
+      ],
+      "b": [
+        454.33,
+        1495.39
+      ],
+      "view": 5,
+      "note": "Upper west side. Different staggered window stations, dark side return and long blank material breaks. March views bracket the approach. The lower Spadina buildings obscure grade."
+    },
+    {
+      "building": "CampusOne",
+      "label": "West tower and darker shoulder returns",
+      "a": [
+        446.53,
+        1499.73
+      ],
+      "b": [
+        446.58,
+        1506.29
+      ],
+      "view": 5,
+      "note": "Upper west side. Different staggered window stations, dark side return and long blank material breaks. March views bracket the approach. The lower Spadina buildings obscure grade."
+    },
+    {
+      "building": "CampusOne",
+      "label": "East tower panel field and College return",
+      "a": [
+        483.91,
+        1457.66
+      ],
+      "b": [
+        483.92,
+        1471.14
+      ],
+      "view": 3,
+      "note": "Short upper band above the east neighbour, Y20.78 to 29.50 m. Pale cladding and narrow openings are visible from the College northeast viewpoint; lower levels are screened."
+    }
+  ]
+}

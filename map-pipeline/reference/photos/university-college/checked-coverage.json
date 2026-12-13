@@ -78,11 +78,123 @@
         952.459
       ],
       "b": [
-        810.0,
+        810,
         952.449
       ],
       "note": "Y 3.55-4.48 m. First north arch behind the game trunk excluded.",
       "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · east museum entrance",
+      "a": [
+        906.3,
+        964.57
+      ],
+      "b": [
+        906.3,
+        960.91
+      ],
+      "note": "East museum entrance, Y 0.30–4.65 m. ERA 2025 figure 3 and the December 3 v8 city frame agree on the dark entrance inside a round stone arch. Leaf layout, tracery, arch moulding depth and paving remain approximate.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Back Campus elevation",
+      "a": [
+        905.02,
+        958.807
+      ],
+      "b": [
+        901.49,
+        958.825
+      ],
+      "note": "Near paired openings on the Back Campus elevation, Y 1.55–4.71 m. ERA figure 3 and v8 establish their position and round heads beside the east corner. Mullions and the wall foot remain provisional.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Back Campus elevation",
+      "a": [
+        897.42,
+        958.846
+      ],
+      "b": [
+        872.41,
+        958.974
+      ],
+      "note": "Upper opening rhythm on the indicated Back Campus segment, Y 7.84–11.56 m. ERA figure 3 and v8 show repeated arched heads behind the near corner. This check excludes basement openings, stone relief, banners and the far west end.",
+      "view": 8
+    },
+    {
+      "building": "University College",
+      "label": "Chemistry entrance · south arcade beside Croft",
+      "a": [
+        826,
+        1047.319
+      ],
+      "b": [
+        829.84,
+        1047.357
+      ],
+      "note": "ERA figure 8 and v10 show the short row of arches and raised sill beside the drum. Review covers Y 0.96–3.27 m. Roof, concealed connection and far entrance are outside this interval.",
+      "view": 10
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Clark Quadrangle arcade",
+      "a": [
+        866.039,
+        981.057
+      ],
+      "b": [
+        882.319,
+        980.928
+      ],
+      "note": "ERA figure 10 and v12 show five central recessed arches and visible piers above the terrace, Y 1.05–4.83 m. A tree crosses the adjacent bay. Door and window subdivisions behind the arcade remain unverified.",
+      "view": 12
+    },
+    {
+      "building": "University College",
+      "label": "Croft Chapter House · outer drum segment 3",
+      "a": [
+        816.566,
+        1055.0295
+      ],
+      "b": [
+        813.945,
+        1055.0295
+      ],
+      "note": "ERA figure 8 and matched v10 show the grouped openings below the south gable. Only the portion on this drum facet, Y4.54–6.97 m, is checked. Adjoining facet and gable height are outside this interval.",
+      "view": 10
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of East Hall",
+      "a": [
+        895.81,
+        1026.8652
+      ],
+      "b": [
+        902.1132,
+        1026.8374
+      ],
+      "view": 18,
+      "note": "Middle two exposed single-arch stations, upper and intermediate levels Y5.5-10.7. Dark spring mouldings and separate smaller lights; dimensions and glass depth estimated."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of West Hall",
+      "a": [
+        855.2931,
+        1027.2781
+      ],
+      "b": [
+        860.7338,
+        1027.2104
+      ],
+      "view": 18,
+      "note": "Central upper pair, solid middle field and exposed rectangular triple below, Y1.7-10.7. Surface finish and underside of plinth are less certain."
     }
   ]
 }

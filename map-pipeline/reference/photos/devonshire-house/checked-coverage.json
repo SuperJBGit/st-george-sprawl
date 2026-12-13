@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Devonshire House",
+      "label": "South House west lantern",
+      "a": [
+        838.01,
+        797.14
+      ],
+      "b": [
+        837.85,
+        786.32
+      ],
+      "view": 1,
+      "note": "Payne fixes the projecting corner, vertical fins, glazing and dark base. A second view at the hood would refine its depth."
+    },
+    {
+      "building": "Devonshire House",
+      "label": "Graham Library garden arcade and central entrance",
+      "a": [
+        878.8,
+        730.18
+      ],
+      "b": [
+        879.94,
+        784.67
+      ],
+      "view": 2,
+      "note": "Payne and the winter photo fix the timber entrance and lower cloister under three historic gables. Confirm the two end bays behind vegetation."
+    }
+  ]
+}

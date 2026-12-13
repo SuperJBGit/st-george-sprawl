@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Harbord recessed glazed entry",
+      "a": [
+        527.2,
+        825.1
+      ],
+      "b": [
+        531.8,
+        825.2
+      ],
+      "view": 1,
+      "note": "The public glazed recess and curved metal head align between the stone wing and bowed bay. The pale soffit and circular rooflight are visible from Harbord; check their depth on a second oblique."
+    }
+  ]
+}

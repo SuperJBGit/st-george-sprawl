@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Wetmore Hall",
+      "label": "Huron · residential ribbons",
+      "a": [
+        545.235,
+        967.5
+      ],
+      "b": [
+        545.339,
+        1001.5
+      ],
+      "view": 0,
+      "note": "Three brick-separated upper ribbons. Check the height, width and depth of the repeated sash family. Exact mullion counts at the two ends are estimated."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Court · south toe return",
+      "a": [
+        519.32,
+        1025.91
+      ],
+      "b": [
+        513.76,
+        1025.9
+      ],
+      "view": 3,
+      "note": "Two lower residential bands, pale end infill and projecting outer fin at the toe. The nearby New College canopy obscures the top of the blade in the ordinary city. Exclude the roof, blade height and shadowed base."
+    }
+  ]
+}

@@ -1,0 +1,3115 @@
+{
+ "licence": "Contains information licensed under the Open Government Licence - Toronto.",
+ "gtfsSHA256": "d198496b0e71bb1bb56be81cac854c76edd99651b33fccea050590b6d5cf4818",
+ "sheltersSHA256": "3c017c4177d5539b41f91cf4e38345b70d58ba5a4732784486936906b9b8c78a",
+ "serviceStart": "20261101",
+ "serviceEnd": "20261221",
+ "stops": [
+  {
+   "id": "10282",
+   "name": "Bay St at St Joseph St North Side",
+   "lon": -79.387739,
+   "lat": 43.666056,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-92": 144
+   }
+  },
+  {
+   "id": "1088",
+   "name": "Gerrard St West at Elizabeth St West Side",
+   "lon": -79.386788,
+   "lat": 43.658144,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-179": 12
+   }
+  },
+  {
+   "id": "1111",
+   "name": "Gerrard St East at University Ave",
+   "lon": -79.388929,
+   "lat": 43.657731,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "179": 12
+   }
+  },
+  {
+   "id": "11986",
+   "name": "Spadina Ave at Nassau St",
+   "lon": -79.399071,
+   "lat": 43.655658,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-91": 709
+   }
+  },
+  {
+   "id": "12338",
+   "name": "College St at Augusta Ave",
+   "lon": -79.403078,
+   "lat": 43.657485,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-179": 416
+   }
+  },
+  {
+   "id": "13160",
+   "name": "Spadina Ave at Harbord St",
+   "lon": -79.402395,
+   "lat": 43.663078,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "91": 414
+   }
+  },
+  {
+   "id": "13757",
+   "name": "Bay Station - Eastbound Platform",
+   "lon": -79.390089,
+   "lat": 43.670149,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kennedy Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13758",
+   "name": "Bay Station - Westbound Platform",
+   "lon": -79.391789,
+   "lat": 43.669849,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kipling Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13823",
+   "name": "Queen's Park Station - Southbound Platform",
+   "lon": -79.390289,
+   "lat": 43.659249,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Finch Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13824",
+   "name": "Queen's Park Station - Northbound Platform",
+   "lon": -79.390689,
+   "lat": 43.660549,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Vaughan Metropolitan Centre Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13825",
+   "name": "Museum Station - Northbound Platform",
+   "lon": -79.393389,
+   "lat": 43.667249,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Vaughan Metropolitan Centre Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13826",
+   "name": "Museum Station - Southbound Platform",
+   "lon": -79.392989,
+   "lat": 43.665949,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Finch Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13851",
+   "name": "Spadina Station - Westbound Platform",
+   "lon": -79.405689,
+   "lat": 43.666949,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kipling Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13852",
+   "name": "Spadina Station - Eastbound Platform",
+   "lon": -79.403889,
+   "lat": 43.667249,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kennedy Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13853",
+   "name": "Spadina Station - Northbound Platform",
+   "lon": -79.405189,
+   "lat": 43.670249,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Vaughan Metropolitan Centre Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13854",
+   "name": "Spadina Station - Southbound Platform",
+   "lon": -79.404789,
+   "lat": 43.669049,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Finch Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13855",
+   "name": "St George Station - Westbound Platform",
+   "lon": -79.399689,
+   "lat": 43.668249,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kipling Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13856",
+   "name": "St George Station - Eastbound Platform",
+   "lon": -79.397989,
+   "lat": 43.668549,
+   "services": [
+    [
+     "2",
+     "1",
+     "Line 2 (Bloor-Danforth) towards Kennedy Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13857",
+   "name": "St George Station - Southbound Platform",
+   "lon": -79.397889,
+   "lat": 43.668549,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Finch Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "13858",
+   "name": "St George Station - Northbound Platform",
+   "lon": -79.399689,
+   "lat": 43.668249,
+   "services": [
+    [
+     "1",
+     "1",
+     "Line 1 (Yonge-University) towards Vaughan Metropolitan Centre Station"
+    ]
+   ],
+   "tangents": {}
+  },
+  {
+   "id": "1456",
+   "name": "Queen's Park at Charles St West North Side - Museum Station",
+   "lon": -79.393512,
+   "lat": 43.667603,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-91": 142
+   }
+  },
+  {
+   "id": "1457",
+   "name": "Queen's Park Cres West at Hart House",
+   "lon": -79.393497,
+   "lat": 43.663704,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "91": 141
+   }
+  },
+  {
+   "id": "1458",
+   "name": "Queen's Park at Charles St West - Museum Station",
+   "lon": -79.393602,
+   "lat": 43.667095,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "89": 141
+   }
+  },
+  {
+   "id": "1459",
+   "name": "Queen's Park Cres East at St Joseph St North Side",
+   "lon": -79.391226,
+   "lat": 43.66527,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-88": 142
+   }
+  },
+  {
+   "id": "1460",
+   "name": "Queen's Park Cres East at College St North Side",
+   "lon": -79.390108,
+   "lat": 43.661006,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ],
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "-41": 130,
+    "-36": 129
+   }
+  },
+  {
+   "id": "1464",
+   "name": "Queen's Park Cres East at Wellesley St West",
+   "lon": -79.390475,
+   "lat": 43.663459,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-91": 142
+   }
+  },
+  {
+   "id": "14776",
+   "name": "Spadina Station",
+   "lon": -79.403665,
+   "lat": 43.667424,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "0": 391,
+    "18": 383,
+    "27": 12
+   }
+  },
+  {
+   "id": "14777",
+   "name": "Spadina Station",
+   "lon": -79.403784,
+   "lat": 43.667271,
+   "services": [
+    [
+     "127",
+     "3",
+     "East"
+    ],
+    [
+     "127",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-179": 140,
+    "0": 137
+   }
+  },
+  {
+   "id": "14784",
+   "name": "St George Station",
+   "lon": -79.398053,
+   "lat": 43.668655,
+   "services": [
+    [
+     "26",
+     "3",
+     "East"
+    ],
+    [
+     "26",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-21": 274
+   }
+  },
+  {
+   "id": "14816",
+   "name": "Spadina Station",
+   "lon": -79.403665,
+   "lat": 43.667221,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "180": 709,
+    "-175": 709
+   }
+  },
+  {
+   "id": "15074",
+   "name": "Spadina Ave at Willcocks St",
+   "lon": -79.401112,
+   "lat": 43.661268,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-90": 414
+   }
+  },
+  {
+   "id": "15075",
+   "name": "Spadina Ave at Sussex Ave",
+   "lon": -79.402445,
+   "lat": 43.664619,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-91": 414
+   }
+  },
+  {
+   "id": "15076",
+   "name": "Spadina Ave at Willcocks St",
+   "lon": -79.40171,
+   "lat": 43.661321,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "90": 414
+   }
+  },
+  {
+   "id": "15081",
+   "name": "Spadina Rd at Bloor St West",
+   "lon": -79.403965,
+   "lat": 43.666698,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "90": 414
+   }
+  },
+  {
+   "id": "15082",
+   "name": "Spadina Ave at Bloor St West",
+   "lon": -79.403577,
+   "lat": 43.666549,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-100": 414
+   }
+  },
+  {
+   "id": "15397",
+   "name": "Spadina Ave at Harbord St North Side",
+   "lon": -79.402109,
+   "lat": 43.6634,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-89": 414
+   }
+  },
+  {
+   "id": "15527",
+   "name": "Bloor St West at Bedford Rd West Side - St. George Station",
+   "lon": -79.397785,
+   "lat": 43.668013,
+   "services": [
+    [
+     "300",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 122
+   }
+  },
+  {
+   "id": "15889",
+   "name": "University Ave at College St - Queen's Park Station",
+   "lon": -79.390491,
+   "lat": 43.659593,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "88": 12
+   }
+  },
+  {
+   "id": "16001",
+   "name": "Bloor St West at Bay St East Side",
+   "lon": -79.389248,
+   "lat": 43.669639,
+   "services": [
+    [
+     "300",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 118
+   }
+  },
+  {
+   "id": "16002",
+   "name": "Bloor St West at Bay St West Side",
+   "lon": -79.390032,
+   "lat": 43.669648,
+   "services": [
+    [
+     "300",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 122
+   }
+  },
+  {
+   "id": "1614",
+   "name": "University Ave at College St - Queen's Park Station",
+   "lon": -79.390178,
+   "lat": 43.659717,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-92": 12
+   }
+  },
+  {
+   "id": "1616",
+   "name": "University Ave at Gerrard St West",
+   "lon": -79.389781,
+   "lat": 43.658034,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "89": 12
+   }
+  },
+  {
+   "id": "16259",
+   "name": "Bay St at Scollard St",
+   "lon": -79.39068,
+   "lat": 43.672256,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 145
+   }
+  },
+  {
+   "id": "16533",
+   "name": "Spadina Ave at Sussex Ave South Side",
+   "lon": -79.402783,
+   "lat": 43.66432,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "90": 414
+   }
+  },
+  {
+   "id": "16546",
+   "name": "Avenue Rd at Elgin Ave",
+   "lon": -79.395636,
+   "lat": 43.672193,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 141
+   }
+  },
+  {
+   "id": "16861",
+   "name": "Spadina Ave at College St North Side",
+   "lon": -79.400029,
+   "lat": 43.658358,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-91": 414
+   }
+  },
+  {
+   "id": "16874",
+   "name": "Bedford Rd at Lowther Ave",
+   "lon": -79.398201,
+   "lat": 43.670221,
+   "services": [
+    [
+     "26",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-86": 139
+   }
+  },
+  {
+   "id": "235",
+   "name": "Bay St at Bloor St West - Bay Station",
+   "lon": -79.389721,
+   "lat": 43.670012,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "91": 145
+   }
+  },
+  {
+   "id": "236",
+   "name": "Bay St at Charles St West South Side",
+   "lon": -79.388876,
+   "lat": 43.667981,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "88": 145
+   }
+  },
+  {
+   "id": "237",
+   "name": "Bay St at Charles St West",
+   "lon": -79.388671,
+   "lat": 43.668073,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-92": 144
+   }
+  },
+  {
+   "id": "238",
+   "name": "Bay St at College St",
+   "lon": -79.385671,
+   "lat": 43.660671,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-91": 560
+   }
+  },
+  {
+   "id": "239",
+   "name": "Bay St at College St",
+   "lon": -79.386005,
+   "lat": 43.660921,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "90": 559
+   }
+  },
+  {
+   "id": "241",
+   "name": "Bay St at Davenport Rd",
+   "lon": -79.390611,
+   "lat": 43.672664,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-90": 144
+   }
+  },
+  {
+   "id": "248",
+   "name": "Bay St at Gerrard St West North Side",
+   "lon": -79.384865,
+   "lat": 43.65878,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-91": 560
+   }
+  },
+  {
+   "id": "249",
+   "name": "Bay St at Gerrard St West",
+   "lon": -79.38502,
+   "lat": 43.6586,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ],
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "89": 561
+   }
+  },
+  {
+   "id": "250",
+   "name": "Bay St at Grosvenor St",
+   "lon": -79.386209,
+   "lat": 43.66238,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-89": 144
+   }
+  },
+  {
+   "id": "251",
+   "name": "Bay St at Grosvenor St",
+   "lon": -79.386557,
+   "lat": 43.662647,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "88": 559
+   }
+  },
+  {
+   "id": "265",
+   "name": "Bay St at St Joseph St",
+   "lon": -79.387868,
+   "lat": 43.665791,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "88": 145
+   }
+  },
+  {
+   "id": "266",
+   "name": "Bay St at Cumberland St - Bay Station",
+   "lon": -79.389669,
+   "lat": 43.670485,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-89": 144
+   }
+  },
+  {
+   "id": "267",
+   "name": "Bay St at Wellesley St West South Side",
+   "lon": -79.387105,
+   "lat": 43.663965,
+   "services": [
+    [
+     "19",
+     "3",
+     "South"
+    ],
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "90": 559
+   }
+  },
+  {
+   "id": "268",
+   "name": "Bay St at Wellesley St West",
+   "lon": -79.386996,
+   "lat": 43.664253,
+   "services": [
+    [
+     "19",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-90": 144
+   }
+  },
+  {
+   "id": "336",
+   "name": "Bedford Rd at Lowther Ave",
+   "lon": -79.398356,
+   "lat": 43.670422,
+   "services": [
+    [
+     "26",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "119": 135
+   }
+  },
+  {
+   "id": "47",
+   "name": "Avenue Rd at Bloor St West North Side",
+   "lon": -79.394239,
+   "lat": 43.669222,
+   "services": [
+    [
+     "13",
+     "3",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-90": 139
+   }
+  },
+  {
+   "id": "48",
+   "name": "Avenue Rd at Bloor St West",
+   "lon": -79.394276,
+   "lat": 43.668803,
+   "services": [
+    [
+     "13",
+     "3",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 141
+   }
+  },
+  {
+   "id": "490",
+   "name": "Bloor St West at Avenue Rd",
+   "lon": -79.393879,
+   "lat": 43.66884,
+   "services": [
+    [
+     "300",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 122
+   }
+  },
+  {
+   "id": "495",
+   "name": "Bloor St West at Bedford Rd",
+   "lon": -79.39756,
+   "lat": 43.667897,
+   "services": [
+    [
+     "300",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 118
+   }
+  },
+  {
+   "id": "498",
+   "name": "Bloor St West at Brunswick Ave",
+   "lon": -79.407548,
+   "lat": 43.665819,
+   "services": [
+    [
+     "300",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "1": 118
+   }
+  },
+  {
+   "id": "499",
+   "name": "Bloor St West at Brunswick Ave",
+   "lon": -79.40732,
+   "lat": 43.665998,
+   "services": [
+    [
+     "300",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 122
+   }
+  },
+  {
+   "id": "573",
+   "name": "Bloor St West at Queens Park",
+   "lon": -79.394305,
+   "lat": 43.668555,
+   "services": [
+    [
+     "300",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "-1": 118
+   }
+  },
+  {
+   "id": "585",
+   "name": "Bloor St West at Spadina Ave",
+   "lon": -79.403982,
+   "lat": 43.666541,
+   "services": [
+    [
+     "300",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 118
+   }
+  },
+  {
+   "id": "586",
+   "name": "Bloor St West at Spadina Rd",
+   "lon": -79.403654,
+   "lat": 43.666758,
+   "services": [
+    [
+     "300",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "180": 122
+   }
+  },
+  {
+   "id": "7347",
+   "name": "Spadina Ave at College St North Side",
+   "lon": -79.400214,
+   "lat": 43.658504,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-91": 709
+   }
+  },
+  {
+   "id": "7351",
+   "name": "Spadina Ave at Harbord St North Side",
+   "lon": -79.402228,
+   "lat": 43.663544,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-89": 709
+   }
+  },
+  {
+   "id": "7354",
+   "name": "Spadina Rd at Lowther Ave",
+   "lon": -79.404621,
+   "lat": 43.668881,
+   "services": [
+    [
+     "127",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-90": 140
+   }
+  },
+  {
+   "id": "7357",
+   "name": "Spadina Ave at Sussex Ave",
+   "lon": -79.40261,
+   "lat": 43.664513,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-91": 709
+   }
+  },
+  {
+   "id": "7358",
+   "name": "Spadina Ave at Willcocks St",
+   "lon": -79.401263,
+   "lat": 43.661123,
+   "services": [
+    [
+     "310",
+     "0",
+     "North"
+    ],
+    [
+     "510",
+     "0",
+     "North"
+    ]
+   ],
+   "tangents": {
+    "-90": 709
+   }
+  },
+  {
+   "id": "7804",
+   "name": "Harbord St at Brunswick Ave",
+   "lon": -79.406126,
+   "lat": 43.662181,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 176
+   }
+  },
+  {
+   "id": "7805",
+   "name": "Harbord St at Brunswick Ave",
+   "lon": -79.405879,
+   "lat": 43.662347,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-179": 173
+   }
+  },
+  {
+   "id": "7817",
+   "name": "Harbord St at Spadina Ave",
+   "lon": -79.402355,
+   "lat": 43.662955,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "2": 176
+   }
+  },
+  {
+   "id": "7818",
+   "name": "Harbord St at Spadina Ave",
+   "lon": -79.401875,
+   "lat": 43.663187,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "179": 173
+   }
+  },
+  {
+   "id": "7819",
+   "name": "Harbord St at St George St",
+   "lon": -79.398673,
+   "lat": 43.663843,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "-26": 176
+   }
+  },
+  {
+   "id": "7849",
+   "name": "Hoskin Ave at St George St",
+   "lon": -79.398202,
+   "lat": 43.664221,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "179": 173
+   }
+  },
+  {
+   "id": "7850",
+   "name": "Hoskin Ave at Tower Rd - Trinity College",
+   "lon": -79.395638,
+   "lat": 43.664784,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 173
+   }
+  },
+  {
+   "id": "7851",
+   "name": "Hoskin Ave at Tower Rd - Wycliffe College",
+   "lon": -79.395953,
+   "lat": 43.664544,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 176
+   }
+  },
+  {
+   "id": "8038",
+   "name": "Queen's Park Cres West at Hoskin Ave",
+   "lon": -79.393747,
+   "lat": 43.665601,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "139": 173
+   }
+  },
+  {
+   "id": "809",
+   "name": "College St at Augusta Ave",
+   "lon": -79.403252,
+   "lat": 43.65724,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "1": 416
+   }
+  },
+  {
+   "id": "8120",
+   "name": "Spadina Ave at College St South Side",
+   "lon": -79.399868,
+   "lat": 43.657372,
+   "services": [
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "91": 709
+   }
+  },
+  {
+   "id": "8124",
+   "name": "Spadina Ave at Harbord St South Side",
+   "lon": -79.401984,
+   "lat": 43.662648,
+   "services": [
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 709
+   }
+  },
+  {
+   "id": "8127",
+   "name": "Spadina Rd at Lowther Ave",
+   "lon": -79.404899,
+   "lat": 43.66905,
+   "services": [
+    [
+     "127",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "90": 137
+   }
+  },
+  {
+   "id": "8128",
+   "name": "Spadina Ave at Nassau St South Side",
+   "lon": -79.399077,
+   "lat": 43.655393,
+   "services": [
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "89": 709
+   }
+  },
+  {
+   "id": "813",
+   "name": "College St at Bay St",
+   "lon": -79.386165,
+   "lat": 43.660672,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "2": 830
+   }
+  },
+  {
+   "id": "8132",
+   "name": "Spadina Ave at Sussex Ave South Side",
+   "lon": -79.402616,
+   "lat": 43.664224,
+   "services": [
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 709
+   }
+  },
+  {
+   "id": "8134",
+   "name": "Spadina Ave at Willcocks St",
+   "lon": -79.401512,
+   "lat": 43.66145,
+   "services": [
+    [
+     "310",
+     "0",
+     "South"
+    ],
+    [
+     "510",
+     "0",
+     "South"
+    ]
+   ],
+   "tangents": {
+    "90": 709
+   }
+  },
+  {
+   "id": "815",
+   "name": "College St at Beverley St",
+   "lon": -79.396368,
+   "lat": 43.658547,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "2": 830
+   }
+  },
+  {
+   "id": "828",
+   "name": "College St at Elizabeth St",
+   "lon": -79.387562,
+   "lat": 43.660394,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 830
+   }
+  },
+  {
+   "id": "829",
+   "name": "College St at Elizabeth St",
+   "lon": -79.387271,
+   "lat": 43.660618,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-179": 830
+   }
+  },
+  {
+   "id": "837",
+   "name": "College St at McCaul St",
+   "lon": -79.393721,
+   "lat": 43.659061,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 830
+   }
+  },
+  {
+   "id": "838",
+   "name": "College St at McCaul St",
+   "lon": -79.393278,
+   "lat": 43.659317,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "179": 830
+   }
+  },
+  {
+   "id": "841",
+   "name": "College St at Queen's Park - Queen's Park Station",
+   "lon": -79.390138,
+   "lat": 43.659999,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "180": 830
+   }
+  },
+  {
+   "id": "843",
+   "name": "College St at Spadina Ave",
+   "lon": -79.400435,
+   "lat": 43.657863,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "1": 416
+   }
+  },
+  {
+   "id": "844",
+   "name": "College St at Spadina Ave",
+   "lon": -79.399632,
+   "lat": 43.658013,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-176": 416
+   }
+  },
+  {
+   "id": "845",
+   "name": "College St at St George St",
+   "lon": -79.395745,
+   "lat": 43.658801,
+   "services": [
+    [
+     "306",
+     "0",
+     "West"
+    ],
+    [
+     "506",
+     "0",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "-180": 830
+   }
+  },
+  {
+   "id": "847",
+   "name": "College St at University Ave - Queen's Park Station",
+   "lon": -79.390773,
+   "lat": 43.659697,
+   "services": [
+    [
+     "306",
+     "0",
+     "East"
+    ],
+    [
+     "506",
+     "0",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "-1": 830
+   }
+  },
+  {
+   "id": "8624",
+   "name": "Wellesley St West at Bay St",
+   "lon": -79.386908,
+   "lat": 43.664477,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "180": 173
+   }
+  },
+  {
+   "id": "8625",
+   "name": "Wellesley St West at Bay St",
+   "lon": -79.387412,
+   "lat": 43.664214,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "-1": 176
+   }
+  },
+  {
+   "id": "8633",
+   "name": "Wellesley St West at Parliament Building",
+   "lon": -79.391858,
+   "lat": 43.663208,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "0": 176
+   }
+  },
+  {
+   "id": "8634",
+   "name": "Wellesley St West at Queen's Park Cres East",
+   "lon": -79.390476,
+   "lat": 43.663712,
+   "services": [
+    [
+     "94",
+     "3",
+     "West"
+    ]
+   ],
+   "tangents": {
+    "179": 173
+   }
+  },
+  {
+   "id": "8635",
+   "name": "Wellesley St West at Queen's Park Cres East East Side",
+   "lon": -79.390156,
+   "lat": 43.663633,
+   "services": [
+    [
+     "94",
+     "3",
+     "East"
+    ]
+   ],
+   "tangents": {
+    "-1": 176
+   }
+  }
+ ],
+ "assets": [
+  {
+   "id": "SH-00964",
+   "site": "T1458",
+   "status": "Temporarily Removed",
+   "side": "West",
+   "street": "Queen's Park",
+   "address": "Queen's Park",
+   "cross": "Charles St W",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "Yes",
+   "lon": -79.3936161863922,
+   "lat": 43.6670697280138
+  },
+  {
+   "id": "SH-00966",
+   "site": "T8625",
+   "status": "Existing",
+   "side": "South",
+   "street": "Wellesley St W",
+   "address": "Bay St",
+   "cross": "Bay St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3873871138764,
+   "lat": 43.6641992569975
+  },
+  {
+   "id": "SH-01170",
+   "site": "T828",
+   "status": "Existing",
+   "side": "South",
+   "street": "College St",
+   "address": "College St",
+   "cross": "Elizabeth St",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "TO360",
+   "lon": -79.3876531294234,
+   "lat": 43.660383210929
+  },
+  {
+   "id": "SH-01776",
+   "site": "T838",
+   "status": "Existing",
+   "side": "North",
+   "street": "College St",
+   "address": "College St",
+   "cross": "Mc Caul St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3932484409552,
+   "lat": 43.6593649940309
+  },
+  {
+   "id": "SH-01879",
+   "site": "T239",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "College St",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "Yes",
+   "lon": -79.386058456807,
+   "lat": 43.6610262548278
+  },
+  {
+   "id": "SH-01973",
+   "site": "T251",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Grosvenor St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3865542604458,
+   "lat": 43.6626050793212
+  },
+  {
+   "id": "SH-01974",
+   "site": "T250",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Grosvenor St",
+   "cross": "Grosvenor St",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "Yes",
+   "lon": -79.3861914361747,
+   "lat": 43.6623571727867
+  },
+  {
+   "id": "SH-02115",
+   "site": "T265",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "St Joseph St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3879327691967,
+   "lat": 43.6658481451316
+  },
+  {
+   "id": "SH-02520",
+   "site": "T841",
+   "status": "Existing",
+   "side": "North",
+   "street": "College St",
+   "address": "Queen's Park",
+   "cross": "University Ave",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3898257356666,
+   "lat": 43.6601061037912
+  },
+  {
+   "id": "SH-02781",
+   "site": "T249",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Gerrard St W",
+   "cross": "Gerrard St W",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "Yes",
+   "lon": -79.3850235480021,
+   "lat": 43.6585889414243
+  },
+  {
+   "id": "SH-03301",
+   "site": "T837",
+   "status": "Existing",
+   "side": "South",
+   "street": "College St",
+   "address": "College St",
+   "cross": "Mc Caul St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.393741950379,
+   "lat": 43.6590536021747
+  },
+  {
+   "id": "SH-03465",
+   "site": "T815",
+   "status": "Existing",
+   "side": "South",
+   "street": "College St",
+   "address": "College St",
+   "cross": "Beverley St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3962303743649,
+   "lat": 43.6585472850274
+  },
+  {
+   "id": "SH-03608",
+   "site": "T7817",
+   "status": "Existing",
+   "side": "South",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "Harbord St",
+   "type": "A",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.4024934974359,
+   "lat": 43.66290881042
+  },
+  {
+   "id": "SH-03909",
+   "site": "T245",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Elm St",
+   "type": "B",
+   "style": "Enseicom",
+   "ad": "No",
+   "lon": -79.3845493523164,
+   "lat": 43.6574372810551
+  },
+  {
+   "id": "TR-00326",
+   "site": "T8634",
+   "status": "Existing",
+   "side": "South",
+   "street": "Wellesley St W",
+   "address": "Wellesley St W",
+   "cross": "Queen's Park Cres E",
+   "type": "Q",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3904048700696,
+   "lat": 43.6637605573448
+  },
+  {
+   "id": "TR-00430",
+   "site": "1987",
+   "status": "Existing",
+   "side": "East",
+   "street": "Queen's Park Cres E",
+   "address": "Queen's Park Cres E",
+   "cross": "Wellesley St W",
+   "type": "J",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3904190911311,
+   "lat": 43.6633452491647
+  },
+  {
+   "id": "TR-00431",
+   "site": "1979",
+   "status": "Existing",
+   "side": "South",
+   "street": "Wellesley St W",
+   "address": "Queen's Park Cres E",
+   "cross": "Queen's Park Cres E",
+   "type": "A",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.390251827172,
+   "lat": 43.6636030851043
+  },
+  {
+   "id": "TR-00432",
+   "site": "2132",
+   "status": "Existing",
+   "side": "East",
+   "street": "Queen's Park Cres E",
+   "address": "Queen's Park Cres E",
+   "cross": "Grosvenor St",
+   "type": "A",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3901638773107,
+   "lat": 43.6609040563276
+  },
+  {
+   "id": "TR-00452",
+   "site": "T8038",
+   "status": "Existing",
+   "side": "North",
+   "street": "Queen's Park Cres W",
+   "address": "Queen's Park",
+   "cross": "Hoskin Ave",
+   "type": "B",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3937413682718,
+   "lat": 43.665647462441
+  },
+  {
+   "id": "TR-00453",
+   "site": "1931",
+   "status": "Existing",
+   "side": "East",
+   "street": "Queen's Park",
+   "address": "Queen's Park",
+   "cross": "Charles St W",
+   "type": "I",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.393539473556,
+   "lat": 43.6677118927521
+  },
+  {
+   "id": "TR-00454",
+   "site": "1930",
+   "status": "Existing",
+   "side": "North",
+   "street": "Queen's Park Cres E",
+   "address": "St Joseph St",
+   "cross": "St Joseph St",
+   "type": "B",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3912223837149,
+   "lat": 43.6653109095562
+  },
+  {
+   "id": "TR-00469",
+   "site": "2347",
+   "status": "Temporarily Removed",
+   "side": "South",
+   "street": "Hoskin Ave",
+   "address": "St George St",
+   "cross": "St George St",
+   "type": "J",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3982355540964,
+   "lat": 43.6642279450884
+  },
+  {
+   "id": "TR-02976",
+   "site": "T266",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Cumberland St",
+   "type": "B",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.389653317524,
+   "lat": 43.670444900121
+  },
+  {
+   "id": "TR-02995",
+   "site": "T241",
+   "status": "Temporarily Removed",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Davenport Rd",
+   "type": "LK",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3906128829318,
+   "lat": 43.6727112223484
+  },
+  {
+   "id": "TR-03057",
+   "site": "T7804",
+   "status": "Existing",
+   "side": "South",
+   "street": "Harbord St",
+   "address": "Harbord St",
+   "cross": "Brunswick Ave",
+   "type": "Q",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.406174373113,
+   "lat": 43.6621467588274
+  },
+  {
+   "id": "TR-03571",
+   "site": "T235",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Bloor St W",
+   "type": "Custom",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3897514960464,
+   "lat": 43.6700506826292
+  },
+  {
+   "id": "TR-03572",
+   "site": "T235",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Bloor St W",
+   "type": "Custom",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3897657545765,
+   "lat": 43.6700857385553
+  },
+  {
+   "id": "TR-03573",
+   "site": "T235",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Bloor St W",
+   "type": "Custom",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3897894782427,
+   "lat": 43.6701392383277
+  },
+  {
+   "id": "TR-04027",
+   "site": "T829",
+   "status": "Existing",
+   "side": "North",
+   "street": "College St",
+   "address": "College St",
+   "cross": "Elizabeth St",
+   "type": "DIG-FE",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3872188879557,
+   "lat": 43.6606641113526
+  },
+  {
+   "id": "TR-04033",
+   "site": "T845",
+   "status": "Existing",
+   "side": "North",
+   "street": "College St",
+   "address": "College St",
+   "cross": "St George St",
+   "type": "DIG-FE",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3957232636605,
+   "lat": 43.6588543816069
+  },
+  {
+   "id": "TR-04038",
+   "site": "T10282",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "St Joseph St",
+   "type": "DIG-RE",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3877801172528,
+   "lat": 43.6661337427812
+  },
+  {
+   "id": "TR-04163",
+   "site": "T844A",
+   "status": "Existing",
+   "side": "Centre North",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3996193028106,
+   "lat": 43.6580135607372
+  },
+  {
+   "id": "TR-04164",
+   "site": "T844B",
+   "status": "Existing",
+   "side": "Centre North",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3994639370838,
+   "lat": 43.6580462161156
+  },
+  {
+   "id": "TR-04165",
+   "site": "T844C",
+   "status": "Existing",
+   "side": "Centre North",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.399417897517,
+   "lat": 43.6580568332125
+  },
+  {
+   "id": "TR-04166",
+   "site": "T843A",
+   "status": "Existing",
+   "side": "Centre South",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4004688046701,
+   "lat": 43.6578664023793
+  },
+  {
+   "id": "TR-04167",
+   "site": "T843B",
+   "status": "Existing",
+   "side": "Centre South",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4006267493019,
+   "lat": 43.6578330727747
+  },
+  {
+   "id": "TR-04168",
+   "site": "T843C",
+   "status": "Existing",
+   "side": "Centre South",
+   "street": "College St",
+   "address": "None",
+   "cross": "Spadina Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.400692539311,
+   "lat": 43.6578220402852
+  },
+  {
+   "id": "TR-05001",
+   "site": "T813",
+   "status": "Existing",
+   "side": "South",
+   "street": "College St",
+   "address": "Bay St",
+   "cross": "Bay St",
+   "type": "LK",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3862107686815,
+   "lat": 43.6606686931358
+  },
+  {
+   "id": "TR-05002",
+   "site": "T814",
+   "status": "Existing",
+   "side": "North",
+   "street": "College St",
+   "address": "Bay St",
+   "cross": "Bay St",
+   "type": "LK",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3855725146403,
+   "lat": 43.6609405357105
+  },
+  {
+   "id": "TR-05080",
+   "site": "T1111",
+   "status": "Existing",
+   "side": "North",
+   "street": "Gerrard St W",
+   "address": "University Ave",
+   "cross": "University Ave",
+   "type": "Q",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3890373757092,
+   "lat": 43.6577218115776
+  },
+  {
+   "id": "TR-05214",
+   "site": "T47",
+   "status": "Existing",
+   "side": "East",
+   "street": "Avenue Rd",
+   "address": "Bloor St W",
+   "cross": "Cumberland St",
+   "type": "LK",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3942146289957,
+   "lat": 43.6691910243261
+  },
+  {
+   "id": "TR-05439",
+   "site": "T268",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Wellesley Ave",
+   "type": "V",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3869330780854,
+   "lat": 43.6641832995059
+  },
+  {
+   "id": "TR-05503",
+   "site": "T1614",
+   "status": "Temporarily Removed",
+   "side": "East",
+   "street": "University Ave",
+   "address": "University Ave",
+   "cross": "College St",
+   "type": "DIG-RE",
+   "style": "Provincial",
+   "ad": "TO360",
+   "lon": -79.3901540870619,
+   "lat": 43.6597045277095
+  },
+  {
+   "id": "TR-05796",
+   "site": "T7850",
+   "status": "Temporarily Removed",
+   "side": "North",
+   "street": "Hoskin Ave",
+   "address": "Hoskin Ave",
+   "cross": "Queen's Park Cres W",
+   "type": "KR1",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3956019299009,
+   "lat": 43.6647742738063
+  },
+  {
+   "id": "TR-05872",
+   "site": "T237",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Charles St W",
+   "type": "RN1",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3886364386533,
+   "lat": 43.6679960381109
+  },
+  {
+   "id": "TR-06465",
+   "site": "T267",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Wellesley Ave",
+   "type": "DIG-FE",
+   "style": "Provincial",
+   "ad": "None",
+   "lon": -79.3871328857169,
+   "lat": 43.663969445124
+  },
+  {
+   "id": "TR-06648",
+   "site": "T11986A",
+   "status": "Existing",
+   "side": "East",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3990611359083,
+   "lat": 43.6556472623079
+  },
+  {
+   "id": "TR-06649",
+   "site": "T11986B",
+   "status": "Existing",
+   "side": "East",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3990519448947,
+   "lat": 43.6556276672493
+  },
+  {
+   "id": "TR-06650",
+   "site": "T11986C",
+   "status": "Existing",
+   "side": "East",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3990372238438,
+   "lat": 43.6555936921461
+  },
+  {
+   "id": "TR-06651",
+   "site": "T8128A",
+   "status": "Existing",
+   "side": "West",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.399106980809,
+   "lat": 43.6554630630974
+  },
+  {
+   "id": "TR-06652",
+   "site": "T8128B",
+   "status": "Existing",
+   "side": "West",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3991163843784,
+   "lat": 43.6554889862906
+  },
+  {
+   "id": "TR-06653",
+   "site": "T8128C",
+   "status": "Existing",
+   "side": "West",
+   "street": "None",
+   "address": "Spadina Ave",
+   "cross": "Nassau St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3991315253393,
+   "lat": 43.6555239339008
+  },
+  {
+   "id": "TR-06707",
+   "site": "T7818",
+   "status": "Existing",
+   "side": "North",
+   "street": "Harbord St",
+   "address": "Harbord St",
+   "cross": "Spadina Ave",
+   "type": "DIG-RE",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4017355289644,
+   "lat": 43.6632189236612
+  },
+  {
+   "id": "TR-06716",
+   "site": "T238",
+   "status": "Existing",
+   "side": "East",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "College St",
+   "type": "DIG-FE",
+   "style": "Provincial",
+   "ad": "None",
+   "lon": -79.3856007123836,
+   "lat": 43.6606124289384
+  },
+  {
+   "id": "TR-06777",
+   "site": "T8120A",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3999117250395,
+   "lat": 43.6574984269042
+  },
+  {
+   "id": "TR-06778",
+   "site": "T8120B",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3999292497974,
+   "lat": 43.6575244561464
+  },
+  {
+   "id": "TR-06779",
+   "site": "T8120C",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.3999449936068,
+   "lat": 43.6575627976729
+  },
+  {
+   "id": "TR-06780",
+   "site": "T7347A",
+   "status": "Existing",
+   "side": "East",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4001364625398,
+   "lat": 43.6583295829621
+  },
+  {
+   "id": "TR-06781",
+   "site": "T7347B",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.400164113317,
+   "lat": 43.6583802576996
+  },
+  {
+   "id": "TR-06782",
+   "site": "T7347C",
+   "status": "Existing",
+   "side": "East",
+   "street": "Spadina Ave",
+   "address": "Spadina Ave",
+   "cross": "College St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4001754916553,
+   "lat": 43.6584046432867
+  },
+  {
+   "id": "TR-06783",
+   "site": "T7358A",
+   "status": "Existing",
+   "side": "East",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4012724516114,
+   "lat": 43.6611108244152
+  },
+  {
+   "id": "TR-06784",
+   "site": "T7358B",
+   "status": "Existing",
+   "side": "East",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4012533346495,
+   "lat": 43.6610642619547
+  },
+  {
+   "id": "TR-06785",
+   "site": "T7358C",
+   "status": "Existing",
+   "side": "East",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4012419553745,
+   "lat": 43.6610398764855
+  },
+  {
+   "id": "TR-06786",
+   "site": "T8134A",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4015180257682,
+   "lat": 43.6614722421518
+  },
+  {
+   "id": "TR-06787",
+   "site": "T8134B",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4015275280749,
+   "lat": 43.6614920622939
+  },
+  {
+   "id": "TR-06788",
+   "site": "T8134C",
+   "status": "Existing",
+   "side": "West",
+   "street": "Spadina Ave",
+   "address": "Willcocks St",
+   "cross": "Willcocks St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4015436157454,
+   "lat": 43.6615412684909
+  },
+  {
+   "id": "TR-06913",
+   "site": "T236",
+   "status": "Existing",
+   "side": "West",
+   "street": "Bay St",
+   "address": "Bay St",
+   "cross": "Charles St W",
+   "type": "DIG-RE",
+   "style": "Provincial",
+   "ad": "None",
+   "lon": -79.3888843961501,
+   "lat": 43.6679940740768
+  },
+  {
+   "id": "TR-07098",
+   "site": "T7819",
+   "status": "Existing",
+   "side": "South",
+   "street": "Harbord St",
+   "address": "Harbord St",
+   "cross": "George St",
+   "type": "DIG-RE",
+   "style": "Provincial",
+   "ad": "Yes",
+   "lon": -79.3986167171394,
+   "lat": 43.6638709936247
+  },
+  {
+   "id": "TR-07176",
+   "site": "T7357A",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4025713326224,
+   "lat": 43.6643925856113
+  },
+  {
+   "id": "TR-07177",
+   "site": "T7357B",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4025634636762,
+   "lat": 43.6643743511938
+  },
+  {
+   "id": "TR-07178",
+   "site": "T7357C",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4025552786984,
+   "lat": 43.6643521919227
+  },
+  {
+   "id": "TR-07179",
+   "site": "T8132A",
+   "status": "Existing",
+   "side": "Centre West",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4026650061774,
+   "lat": 43.6643567860752
+  },
+  {
+   "id": "TR-07180",
+   "site": "T8132B",
+   "status": "Existing",
+   "side": "Centre West",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4026569892729,
+   "lat": 43.664338020459
+  },
+  {
+   "id": "TR-07181",
+   "site": "T8132C",
+   "status": "Existing",
+   "side": "Centre West",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Sussex Ave",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4026451017269,
+   "lat": 43.6643051644509
+  },
+  {
+   "id": "TR-07182",
+   "site": "T7351A",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4021883803969,
+   "lat": 43.6634353532053
+  },
+  {
+   "id": "TR-07183",
+   "site": "T7351B",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4021783951622,
+   "lat": 43.663407179468
+  },
+  {
+   "id": "TR-07184",
+   "site": "T7351C",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4021622633188,
+   "lat": 43.6633692790217
+  },
+  {
+   "id": "TR-07185",
+   "site": "T8124A",
+   "status": "Existing",
+   "side": "Centre West",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4020690544974,
+   "lat": 43.662852972328
+  },
+  {
+   "id": "TR-07186",
+   "site": "T8124B",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4020576053705,
+   "lat": 43.6628253824103
+  },
+  {
+   "id": "TR-07187",
+   "site": "T8124C",
+   "status": "Existing",
+   "side": "Centre East",
+   "street": "Spadina Ave",
+   "address": "None",
+   "cross": "Harbord St",
+   "type": "Q10-SA",
+   "style": "Provincial",
+   "ad": "No",
+   "lon": -79.4020417439768,
+   "lat": 43.6627890574096
+  },
+  {
+   "id": "TR-07499",
+   "site": "T8624",
+   "status": "Existing",
+   "side": "North",
+   "street": "Wellesley St W",
+   "address": "Bay St",
+   "cross": "Bay St",
+   "type": "RN2",
+   "style": "Provincial",
+   "ad": "None",
+   "lon": -79.3869038708726,
+   "lat": 43.6644840593375
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "219 College Street",
+      "label": "219 Ross garden and stair",
+      "a": [
+        650.3,
+        1460.1
+      ],
+      "b": [
+        649.57,
+        1512.06
+      ],
+      "view": 2,
+      "note": "Winter also shows v6 and v7. Bay centres and stair remain estimated. Verify stair projection and bay centres from a leaf-off Ross view."
+    }
+  ]
+}

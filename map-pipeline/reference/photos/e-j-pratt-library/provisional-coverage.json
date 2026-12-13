@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "E. J. Pratt Library",
+      "label": "South panel and soffit",
+      "a": [
+        1305.14,
+        757.83
+      ],
+      "b": [
+        1337.81,
+        757.31
+      ],
+      "view": 4,
+      "note": "Upper field above low supports. Check exact delivery access from drive."
+    },
+    {
+      "building": "E. J. Pratt Library",
+      "label": "Burwash garden ribbons",
+      "a": [
+        1337.15,
+        721
+      ],
+      "b": [
+        1337.81,
+        757.31
+      ],
+      "view": 5,
+      "note": "Upper and lower ribbons. Verify endpoints after leaf fall."
+    }
+  ]
+}

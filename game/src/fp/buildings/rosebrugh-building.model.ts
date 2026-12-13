@@ -28,6 +28,20 @@ function cap(k:Kit,f:Frame,y:number) {
   strip(k,f,y-.26,.14,.21,light);
   strip(k,f,y-.118,.115,.25,metal);
 }
+type Aperture = [center:number, bottom:number, width:number, height:number, shape?:'rect'|'round'];
+function recessedFace(k:Kit,f:Frame,y:number,h:number,material:string,openings:Aperture[]) {
+  const outline=(ring:V2[],depth:number)=>ring.map(([t,yy])=>k.at(f,t,yy,depth));
+  const loops=openings.map(([c,b,w,ht,shape])=>k.outline(c-w/2,b,w,ht,shape));
+  k.face(outline(k.outline(.006,y,f.len-.012,h),0),material,f.n,loops.map(r=>outline(r,0)));
+  // The separate stone sill spans the base of each opening.
+  for(const ring of loops)for(let i=1;i<ring.length;i++){
+    const a=ring[i],b=ring[(i+1)%ring.length];
+    k.quad(k.at(f,...a,.003),k.at(f,...b,.003),k.at(f,...b,-.18),k.at(f,...a,-.18),trim);
+  }
+}
+function setback(k:Kit,f:Frame,d:number):Frame {
+  return {...f,o:k.at(f,0,0,-d)};
+}
 function sash(k:Kit,f:Frame,c:number,y:number,w:number,h:number) {
   k.window(f,c-w/2,y,w,h,{glass,frame:iron,panes:[2,3],surround:trim,sw:.105,proj:.14,sill:light});
   k.boxF(f,c-w/2-.11,y+h+.115,w+.22,.13,.01,.163,trim);
@@ -88,46 +102,77 @@ function sign(k:Kit,f:Frame,c:number,y:number) {
 }
 function entry(k:Kit,f:Frame) {
   const c=2.54;
-  strip(k,f,.025,16.34,.0,masonry);
-  arch(k,f,c,.14,1.94,3.65);
-  k.boxF(f,c-.93,.16,1.86,2.51,.108,.124,door);
+  const sashes:Aperture[]=[];
+  for(const x of [1.15,3.08])sashes.push([x,4.54,.72,.96],[x,7.08,1.02,2.27]);
+  sashes.push([2.08,11.04,1.04,1.85]);
+  for(const y of [7.06,10.97,13.43])sashes.push([5.04,y,.63,1.24]);
+  const arches:Aperture[]=[[4.82,1.75,.45,1.30,'round'],[5.53,1.75,.45,1.30,'round'],
+    [5.04,4.65,.62,1.77,'round']];
+  recessedFace(k,f,.025,16.34,masonry,[[c,.14,1.94,3.65,'round'],...arches,...sashes]);
+  const doorFrame=setback(k,f,.26);
+  // The cut masonry arch surrounds the recessed door, dark fanlight and lettering.
+  const ring=k.outline(c-.97,.14,1.94,3.65,'round');
+  for(let i=1;i<ring.length;i++){
+    const a=ring[i],b=ring[(i+1)%ring.length];
+    k.quad(k.at(f,...a,-.177),k.at(f,...b,-.177),k.at(f,...b,-.232),k.at(f,...a,-.232),door);
+  }
+  arch(k,doorFrame,c,.14,1.94,3.65);
+  k.boxF(doorFrame,c-.93,.16,1.86,2.51,.069,.082,door);
   for(const dx of [-.46,.46]) {
-    k.boxF(f,c+dx-.32,1.27,.64,1.14,.127,.141,glass);
-    k.boxF(f,c+dx-(dx>0?.31:-.25),1.00,.042,.35,.143,.195,metal);
+    k.boxF(doorFrame,c+dx-.32,1.27,.64,1.14,.085,.099,glass);
+    k.boxF(doorFrame,c+dx-(dx>0?.31:-.25),1.00,.042,.35,.103,.155,metal);
   }
-  k.boxF(f,c-.018,.17,.036,2.49,.132,.15,iron);
-  sign(k,f,c,3.04);
-  for(const t of [4.82,5.53]) arch(k,f,t,1.75,.45,1.30);
-  for(const x of [1.15,3.08]) {
-    sash(k,f,x,4.54,.72,.96);
-    sash(k,f,x,7.08,1.02,2.27);
-  }
-  sash(k,f,2.08,11.04,1.04,1.85);
-  for(const y of [7.06,10.97,13.43]) sash(k,f,5.04,y,.63,1.24);
-  arch(k,f,5.04,4.65,.62,1.77);
+  k.boxF(doorFrame,c-.018,.17,.036,2.49,.107,.127,iron);
+  sign(k,doorFrame,c,3.04);
+  for(const side of [-1,1])k.boxF(f,c+side*1.11-.11,2.61,.22,.12,.008,.046,light);
+  const windowFrame=setback(k,f,.145);
+  for(const [x,y,w,h] of arches)arch(k,windowFrame,x,y,w,h);
+  for(const [x,y,w,h] of sashes)sash(k,windowFrame,x,y,w,h);
   for(const x of [.40,4.04]) k.boxF(f,x,10.90,.28,5.49,.012,.27,trim);
   k.boxF(f,.48,10.77,3.81,.20,.014,.31,light);
   for(const x of [1.25,2.44,3.63]) diamond(k,f,x,15.18,.21);
   k.boxF(f,.81,14.62,3.16,.12,.014,.18,trim);
   cap(k,f,16.54);
-  const awningWidth=4.52;
-  k.boxF(f,.26,4.19,awningWidth,.13,-.08,1.88,'paint:#55524a');
-  k.boxF(f,.21,4.325,awningWidth+.10,.14,-.09,1.94,metal);
-  for(const x of [1.0,4.0]) {
-    const p=k.at(f,x,0,1.63);
-    k.boxF(f,x-.207,.08,.414,.30,1.42,1.84,light);
-    k.ngon(p.x,p.z,.157,.39,3.93,light,12);
-    k.ngon(p.x,p.z,.202,3.94,4.08,light,12);
-    k.boxF(f,x-.23,4.085,.46,.10,1.39,1.87,light);
+  // Continuous dark outer mouldings turn back from the deep front portico
+  // into the shallow canopy over the two narrow lights at its eastern end.
+  const footprint:V2[]=[[.24,-.09],[5.76,-.09],[5.76,.73],[4.76,.73],[4.76,2.24],[.24,2.24]];
+  const soffit='paint:#514c42', fascia='paint:#665e51';
+  const profile = (y:number,overhang:number)=>footprint.map(([x,z])=>
+    k.at(f,x+(x<1?-overhang:overhang),y,z+(z>0?overhang:0)));
+  let lower=profile(4.12,0);
+  k.face(lower,soffit);
+  for(const [y,lip,finish] of [[4.24,0,fascia],[4.26,.035,soffit],
+    [4.31,.035,soffit],[4.325,.092,metal],[4.39,.092,metal]] as const){
+    const upper=profile(y,lip);
+    for(let i=0;i<lower.length;i++){
+      const j=(i+1)%lower.length;
+      k.quad(lower[i],upper[i],upper[j],lower[j],finish);
+    }
+    lower=upper;
   }
-  k.boxF(f,.21,.012,4.80,.064,-.09,2.06,light);
+  k.face(lower.reverse(),metal);
+  // Recessed light-coloured ceiling field between the dark beams.
+  k.boxF(f,.62,4.10,3.76,.014,.14,1.90,'paint:#aa9e87');
+  k.boxF(f,2.34,4.015,.35,.082,.91,1.25,'paint:#c2b897');
+  for(const x of [1.0,4.0]) {
+    const p=k.at(f,x,0,1.87);
+    k.boxF(f,x-.207,.08,.414,.30,1.66,2.08,light);
+    k.ngon(p.x,p.z,.157,.375,3.86,light,16);
+    k.ngon(p.x,p.z,.197,3.858,3.97,light,16);
+    k.boxF(f,x-.23,3.968,.46,.152,1.64,2.10,trim);
+  }
+  k.boxF(f,.21,.012,4.80,.064,-.09,2.30,light);
 }
 function triplet(k:Kit,f:Frame) {
-  strip(k,f,.024,19.34,0,pale);
-  for(const t of [1.56,4.82]) for(const [y,h] of [[.72,2.40],[5.46,2.63],[9.95,2.68]]) sash(k,f,t,y,1.04,h);
+  const sashes:Aperture[]=[];
+  for(const x of [1.56,4.82])for(const [y,h] of [[.72,2.40],[5.46,2.63],[9.95,2.68]])sashes.push([x,y,1.04,h]);
+  const arches:Aperture[]=[1.35,3.18,5.02].map(x=>[x,14.24,1.28,3.34,'round']);
+  recessedFace(k,f,.024,19.34,pale,[...sashes,...arches]);
+  const back=setback(k,f,.145);
+  for(const [x,y,w,h] of sashes)sash(k,back,x,y,w,h);
   strip(k,f,4.20,.15,.20,light);
   strip(k,f,13.73,.23,.22,light);
-  for(const [i,t] of [1.35,3.18,5.02].entries()) arch(k,f,t,14.24,1.28,3.34,i===1);
+  for(const [i,[x,y,w,h]] of arches.entries())arch(k,back,x,y,w,h,i===1);
   corbels(k,f,18.17,.42);
   cap(k,f,19.49);
 }
@@ -176,6 +221,8 @@ const model:BuildingModel = {
     {label:'University Archives · 2018 winter court',cam:[956.4,2.9,1421.5],look:[975.3,9.92,1393.75],fov:69,imageSize:[800,533],ref:'https://exhibits.library.utoronto.ca/files/fullsize/0903fa3b2fc917c0b3db6d62258b272e.jpg'},
     {label:'Krawczyk · enclosed east arcade from the Donnelly gallery',cam:[993.63,21.13,1381.86],look:[988.16,13.69,1364.12],fov:68.63,imageSize:[1000,750],ref:aco+'RosebrughBldg3.jpg'},
     {label:'SimonP · arch heads beyond Haultain',cam:[924.921,4.339,1399.284],look:[938.988,8.055,1385.561],fov:45.641,imageSize:[960,1280],ref:'../map-pipeline/reference/photos/haultain-building/simonp-courtyard.jpg'},
+    {label:'Reverse from College Court at eye height',cam:[978,1.7,1407.7],look:[971.4,3,1393.4],fov:51,imageSize:[960,720],ref:aco+'RosebrughBldg2.jpg'},
+    {label:'Walking beneath the signed porch eave',cam:[973.4,1.67,1398.6],look:[969.8,3.25,1394.0],fov:65,imageSize:[900,700],ref:aco+'RosebrughBldg2.jpg'},
   ],
   build(k) {
     entry(k,frame(k,porch));

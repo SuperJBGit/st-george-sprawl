@@ -45,7 +45,7 @@ const DIMS: Record<CarType, Dims> = {
 
 export function cabinDimensions(type: CarType) {
   const d = DIMS[type];
-  return { width: d.W, roofY: d.roofY, headerX: d.cabin[2][0], cowlX: d.cabin[3][0] };
+  return { length: d.L, width: d.W, roofY: d.roofY, headerX: d.cabin[2][0], cowlX: d.cabin[3][0] };
 }
 
 function bodyHeight(d: Dims, x: number) {

@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "view": 5,
+      "a": [
+        455.85,
+        1366.82
+      ],
+      "b": [
+        456.12,
+        1345.92
+      ],
+      "label": "West low return",
+      "note": "West end of rear wing. Lower grade hidden.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 11,
+      "a": [
+        464.69,
+        1378.99
+      ],
+      "b": [
+        517.52,
+        1379.9
+      ],
+      "label": "Back tower",
+      "note": "Visible slab above rear wing.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 12,
+      "a": [
+        518.83,
+        1381.26
+      ],
+      "b": [
+        518.54,
+        1403.71
+      ],
+      "label": "East slab",
+      "note": "Upper slab only, base hidden.",
+      "building": "CAMH College Site"
+    }
+  ]
+}

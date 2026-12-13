@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Engineering Annex",
+      "label": "Entrance south splay",
+      "a": [
+        812.26,
+        1355.61
+      ],
+      "b": [
+        810.65,
+        1356.53
+      ],
+      "view": 2,
+      "note": "Corner stone and divided sash visible. Check low sill, return depth and stair alignment from south of the King’s College Road doors."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "Cumberland low return",
+      "a": [
+        772.89,
+        1350.46
+      ],
+      "b": [
+        772.97,
+        1360
+      ],
+      "view": 4,
+      "note": "First 9.54 m only. Check the two low lights, piers and coping from the north lane. No claim for the south service range."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "Cumberland upper arches",
+      "a": [
+        778.85,
+        1350.42
+      ],
+      "b": [
+        778.85,
+        1355.5
+      ],
+      "view": 4,
+      "note": "Visible upper 5.08 m over the setback only. Verify all three arch divisions from the west lane and confirm the roof step."
+    },
+    {
+      "building": "Engineering Annex",
+      "label": "North lane, exposed main range",
+      "a": [
+        807.98856,
+        1350.23764
+      ],
+      "b": [
+        804.9012,
+        1350.2578
+      ],
+      "view": 0,
+      "note": "Only the depth of the first visible louvre and its brick reveal remains estimated. Keep the checked opening position. Verify from inside the lane, with no extension to the west."
+    }
+  ]
+}

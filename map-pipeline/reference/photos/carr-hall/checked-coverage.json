@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Carr Hall",
+      "label": "St Joseph polygonal tower",
+      "a": [
+        1343.33,
+        886.39
+      ],
+      "b": [
+        1347.3,
+        886.28
+      ],
+      "view": 0,
+      "note": "Tower, pointed windows and green cap. Lantern scale estimated."
+    },
+    {
+      "building": "Carr Hall",
+      "label": "East tower threshold",
+      "a": [
+        1349.29,
+        880.86
+      ],
+      "b": [
+        1349.37,
+        883.86
+      ],
+      "view": 3,
+      "note": "Recessed paired glazed doors and stone returns. Hardware approximate."
+    }
+  ]
+}

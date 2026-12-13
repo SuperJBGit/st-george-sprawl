@@ -3,7 +3,7 @@ import type { Frame, Kit, V2 } from '../kit/kit';
 import type { BuildingModel } from '../kit/models';
 
 // City 801 is the outside of the projecting square cornice. The three photographic
-// fits put the masonry 0.54 m inside it. AÃ¢â‚¬â€œD run SW, NW, NE, SE.
+// fits put the masonry 0.54 m inside it. A–D run SW, NW, NE, SE.
 const A: V2 = [956.2609,1006.0725], B: V2 = [956.8169,1000.5541];
 const C: V2 = [962.0034,1001.2262], D: V2 = [961.4889,1006.5372];
 const NW: V2 = [957.88,989.05], NE: V2 = [971.22,990.09];

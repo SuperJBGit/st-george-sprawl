@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "C. David Naylor Building",
+      "label": "South return above Pharmacy approach",
+      "a": [
+        1109.59,
+        1379.29
+      ],
+      "b": [
+        1092.94,
+        1379.24
+      ],
+      "view": 2,
+      "note": "First 16.65 m only. Multiple sash stacks and plinth visible on the left in Wintle. Six-axis spacing, far apertures and lower level are provisional."
+    },
+    {
+      "building": "C. David Naylor Building",
+      "label": "North upper return toward Medical Sciences",
+      "a": [
+        1081.62,
+        1341.24
+      ],
+      "b": [
+        1098.03,
+        1341.16
+      ],
+      "view": 0,
+      "note": "Near the chamfer, two lower sash stacks are visible in Eckert. Upper courses continue to X1081.62. Five upper axes, exact spacings and obscured apertures are approximate. Lower wall west of X1091.56 and adjoining unseen surfaces remain on City geometry."
+    }
+  ]
+}

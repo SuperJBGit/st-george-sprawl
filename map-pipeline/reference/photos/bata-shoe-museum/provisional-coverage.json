@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Bata Shoe Museum",
+      "label": "Bloor · west threshold and stone blade",
+      "a": [
+        643.45,
+        434.333
+      ],
+      "b": [
+        648.15,
+        434.348
+      ],
+      "view": 3,
+      "note": "Separate west doorway below the thick return on the limestone blade. Threshold position, side depth and railing need a frontal west approach."
+    },
+    {
+      "building": "Bata Shoe Museum",
+      "label": "West · entry recess and masonry pier",
+      "a": [
+        642.64,
+        435.63
+      ],
+      "b": [
+        642.71,
+        443.54
+      ],
+      "view": 3,
+      "note": "Dark recessed stack, glass rail and straight masonry pier. Full depth, far west ground and connection to the neighbouring apartment are unresolved."
+    },
+    {
+      "building": "Bata Shoe Museum",
+      "label": "South · St. George return",
+      "a": [
+        675.03,
+        450.835
+      ],
+      "b": [
+        687.7,
+        451.094
+      ],
+      "view": 5,
+      "note": "Upper southeast rear wall and the location of the stacked lettering, from approximately 2.5 m up to the eave. The neighbour screens the bottom and the westward continuation."
+    }
+  ]
+}

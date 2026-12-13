@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Soldiers' Tower west arcade",
+      "label": "Memorial Screen plaza",
+      "a": [
+        920.9,
+        948.4
+      ],
+      "b": [
+        920.9,
+        961.3
+      ],
+      "view": 0,
+      "note": "Three backed arches. Pier spacing scaled from front. Depth inferred inside City edge to leave north route clear."
+    }
+  ]
+}

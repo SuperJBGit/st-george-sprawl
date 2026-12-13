@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Stewart Building",
+      "label": "East arcade and three dormers",
+      "a": [
+        1059.98,
+        1469.73
+      ],
+      "b": [
+        1059.93,
+        1486.96
+      ],
+      "view": 2,
+      "note": "Three principal ground arches, partly blind intermediate bays and three two-light dormers. The lowest glass is screened by trees."
+    },
+    {
+      "building": "Stewart Building",
+      "label": "West inset wall and stair",
+      "a": [
+        1038.94,
+        1469.26
+      ],
+      "b": [
+        1039.03,
+        1491.61
+      ],
+      "view": 4,
+      "note": "The west setback carries simpler sash and boarded openings beside a steel fire escape. Check the bottom flight behind the fence."
+    },
+    {
+      "building": "Stewart Building",
+      "label": "South historic rear wall",
+      "a": [
+        1039.03,
+        1491.61
+      ],
+      "b": [
+        1056.54,
+        1491.28
+      ],
+      "view": 5,
+      "note": "Rear tower, chimney, open landings and high sash resolve. Foreground vehicles mask lower masonry."
+    },
+    {
+      "building": "Stewart Building",
+      "label": "Low southwest wing roof edge",
+      "a": [
+        1029.43,
+        1500.74
+      ],
+      "b": [
+        1051.33,
+        1500.69
+      ],
+      "view": 5,
+      "note": "Only an upper roof edge is visible through the fence. Footprint and stock height control the envelope."
+    }
+  ]
+}

@@ -100,6 +100,8 @@ export function buildCrossingPaint(crossings: Street['crossings'], deck: RoadMes
 
 export function buildGroundWithCrossings(world: World, crossings: Street['crossings'], deck: RoadMeshData) {
   const ground = buildGround(world);
+  if (crossings.some(([x,z])=>Math.abs(x-395.08)<.15 && Math.abs(z-1420.63)<.15)) ground.userData.collegeSpadinaRails=world.rails;
+  if(crossings.some(([x,z])=>Math.abs(x-393.08)<.12 && Math.abs(z-833.36)<.12)) ground.userData.harbordRails=world.rails;
   const paint = buildCrossingPaint(crossings, deck);
   if (paint) ground.add(paint);
   return ground;

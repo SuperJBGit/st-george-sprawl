@@ -12,7 +12,7 @@
         565.31
       ],
       "view": 9,
-      "note": "Dewees completion image. Continuous glazed plane and horizontal divisions."
+      "note": "Dewees completion image. Continuous glazed plane and horizontal divisions. Current v9 uses Maxgluskinfront. The earlier check used the Dewees photograph. Confirm the reveal from the south."
     },
     {
       "building": "Max Gluskin House",
@@ -26,7 +26,7 @@
         591.98
       ],
       "view": 0,
-      "note": "Krawczyk. Two sash floors and parapet; fence and individual window depth excluded."
+      "note": "Krawczyk. Two sash floors and parapet; fence and individual window depth excluded. The prior v0 was the Krawczyk oblique. Current v0 is the Silence&Motion winter approach. Cross-check the south end from v25."
     },
     {
       "building": "Max Gluskin House",
@@ -40,7 +40,7 @@
         593.4
       ],
       "view": 4,
-      "note": "Court corner: upper strips and recessed base. Individual awning handedness is uncertain."
+      "note": "Court corner: upper strips and recessed base. Individual awning handedness is uncertain. The earlier ACO corner established these bounds. Current v4 is the winter court corner by Silence&Motion. See v22 with the canopy cleared for the base."
     },
     {
       "building": "Max Gluskin House",
@@ -54,7 +54,7 @@
         568.07
       ],
       "view": 4,
-      "note": "Continuous steel panels and recessed base before the obscured terminal bays."
+      "note": "Continuous steel panels and recessed base before the obscured terminal bays. The earlier ACO corner established these bounds. Current v4 is the winter court corner by Silence&Motion. See v22 with the canopy cleared for the base."
     },
     {
       "building": "Max Gluskin House",
@@ -82,7 +82,7 @@
         593.48
       ],
       "view": 8,
-      "note": "Krawczyk: end blade and its recess. Grade finish remains approximate."
+      "note": "Krawczyk: end blade and its recess. Grade finish remains approximate. Current v8 is the HPA garden view. The earlier check used the Krawczyk image. Recheck the toe with v21."
     }
   ]
 }

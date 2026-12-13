@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Loretto College",
+      "label": "St Mary residence",
+      "a": [
+        1419.15,
+        666.05
+      ],
+      "b": [
+        1483.8,
+        666.35
+      ],
+      "view": 7,
+      "note": "Current April entrance and two flights. Recheck drive and walk elevations against a survey."
+    },
+    {
+      "building": "Loretto College",
+      "label": "West driveway return",
+      "a": [
+        1419.38,
+        647.16
+      ],
+      "b": [
+        1419.15,
+        666.05
+      ],
+      "view": 8,
+      "note": "April west posts, rail and slim adjacent lights. Check northern fence line and landing depth."
+    },
+    {
+      "building": "Loretto College",
+      "label": "East lane buff return",
+      "a": [
+        1486.61,
+        660.72
+      ],
+      "b": [
+        1486.64,
+        666.93
+      ],
+      "view": 10,
+      "note": "LC-E1 and E2 show buff southern cheek and canopy. Check depth and cap profile from lane, exclude northern projection. V10 locates the cap at the lane. V5 remains an approach view. Verify the bollard and threshold grade."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "195 College Street",
+      "label": "Retained 193 and 195",
+      "a": [
+        797.72,
+        1459.24
+      ],
+      "b": [
+        809.62,
+        1459.24
+      ],
+      "view": 2,
+      "note": "August 2026 retained brick and open sash holes, with timber hoarding below. No completed front or former retail inferred. Recheck retained brick from across College after removal of scaffolding."
+    },
+    {
+      "building": "195 College Street",
+      "label": "Cut toward 197",
+      "a": [
+        797.72,
+        1460.45
+      ],
+      "b": [
+        797.72,
+        1462.35
+      ],
+      "view": 3,
+      "note": "Short west cut only. Raking trim and depth are approximate. Verify rake and tie depth beside 197."
+    },
+    {
+      "building": "195 College Street",
+      "label": "Cut toward 191",
+      "a": [
+        809.62,
+        1460.45
+      ],
+      "b": [
+        809.62,
+        1462.35
+      ],
+      "view": 4,
+      "note": "Short return at the 191 gap. Prior east service wall excluded. Confirm the east return from the service side."
+    }
+  ]
+}

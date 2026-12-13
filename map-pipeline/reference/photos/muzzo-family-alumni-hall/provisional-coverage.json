@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "West projection",
+      "a": [
+        1350.34,
+        921.16
+      ],
+      "b": [
+        1350.73,
+        930.84
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 0,
+      "note": "SimonP 2009. Check chimney depth, single window stack and annex junction from west drive."
+    },
+    {
+      "label": "Library east",
+      "a": [
+        1374.38,
+        911.25
+      ],
+      "b": [
+        1375.55,
+        936.9
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 3,
+      "note": "City 2021. Six near groups only, confirm bay spacing from the library path before extending."
+    },
+    {
+      "label": "Roof louvres",
+      "a": [
+        1355.69,
+        920.4
+      ],
+      "b": [
+        1361.6,
+        920.16
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 0,
+      "note": "SimonP 2009. Short inset grille only. Confirm extent from upper vantage."
+    },
+    {
+      "label": "121 entrance",
+      "a": [
+        1354.26,
+        920.99
+      ],
+      "b": [
+        1350.34,
+        921.16
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 1,
+      "note": "Classfind 2012. Verify centre rail, stair count, landing depth and door offset in profile."
+    }
+  ]
+}

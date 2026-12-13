@@ -12,21 +12,21 @@
         550.64
       ],
       "view": 0,
-      "note": "The university archive locates the porch and raised balcony. Bearing stones, side-bay panels and door surround need a closer photo match from the sidewalk."
+      "note": "U of T colour and renovation photos show carved bearings and masonry flanking the raised stair. Stone profiles and modern landing edges need a close, leaf-off St. George oblique with the stair sides in frame."
     },
     {
       "building": "Arthur M. Kruger Hall",
-      "label": "St. George 1992 portal and stone bay",
+      "label": "St. George tower west face",
       "a": [
-        717.59,
+        713.95,
         566.64
       ],
       "b": [
-        717.62,
+        713.98,
         570.28
       ],
       "view": 1,
-      "note": "SimonP’s January 2009 view and the 2026 construction view establish the retained tower. Recheck pier depth, soffits and the lower lip; hoarding hides the current threshold."
+      "note": "SimonP’s 2009 oblique establishes the recesses. Reveal and floor depth are estimated, and ProjectEnd’s 2026 view screens grade. Photograph the lower recess, threshold and pier return obliquely when visible."
     },
     {
       "building": "Arthur M. Kruger Hall",
@@ -40,7 +40,63 @@
         527
       ],
       "view": 2,
-      "note": "Historical reconstruction of the court from James Cook’s 1995 photo. A 2026 construction view obscures the lower wing. Verify the current upper setback, pane divisions and ends when visible."
+      "note": "James Cook’s 1995 court view supports divided openings, stone base and a setback. Only the historical middle run from plinth to upper sash is proposed. Verify exact bay stations and setback from the court, including present thresholds."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Student Laneway east brick opening bays",
+      "a": [
+        767.11,
+        516.68
+      ],
+      "b": [
+        767.149,
+        522.22
+      ],
+      "view": 7,
+      "note": "Near cropped brick pier and opening centres. The photo does not determine where the rhythm continues farther north."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Student Laneway oriel east glazing",
+      "a": [
+        769.213,
+        532.68
+      ],
+      "b": [
+        769.234,
+        535.2
+      ],
+      "view": 10,
+      "note": "The lane oblique fixes the projection. Outer mullion spacing and farther end are fitted to City 724."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Bronfman court louvred tower south cheek",
+      "a": [
+        754.43,
+        537.138
+      ],
+      "b": [
+        758.86,
+        537.115
+      ],
+      "view": 8,
+      "note": "Historic pale upper face and narrow brick corner above the south wing. Payne and Evans show opposite edges, with the foot masked."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Bronfman court southern double doors",
+      "a": [
+        757.845,
+        540.14
+      ],
+      "b": [
+        757.89,
+        547.03
+      ],
+      "view": 8,
+      "note": "Two historical paired door groups, one clipped by Payne’s frame. Construction prevents checking the present thresholds."
     }
   ]
 }

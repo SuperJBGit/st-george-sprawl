@@ -1,0 +1,276 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Hart House",
+      "label": "Circle east oriel porch",
+      "a": [
+        1008.8,
+        956.1518
+      ],
+      "b": [
+        1013.6998,
+        956.1079
+      ],
+      "view": 5,
+      "minY": 0.25,
+      "maxY": 9.3,
+      "note": "Y 0.25–9.3 m only. Deep polygonal oriel above separate low portal; oriel projection, carving and grade estimated."
+    },
+    {
+      "building": "Hart House",
+      "label": "Great Hall south traceried end",
+      "a": [
+        1028.3796,
+        949.7878
+      ],
+      "b": [
+        1040.1737,
+        949.4137
+      ],
+      "view": 6,
+      "minY": 4.85,
+      "maxY": 18.86,
+      "note": "Y 4.85–18.86 m only. Single tall, divided traceried window between polygonal pinnacles. Historical proportions, tracery and gable height estimated."
+    },
+    {
+      "building": "Hart House",
+      "label": "South gallery paired arcades",
+      "a": [
+        1016.6699,
+        948.0959
+      ],
+      "b": [
+        1026.5289,
+        947.9564
+      ],
+      "view": 6,
+      "minY": 1.0,
+      "maxY": 9.44,
+      "note": "Y 1.0–9.44 m only. Three arcades and three smaller upper pointed lights in the historical plate. Contemporary lower access partly screened."
+    },
+    {
+      "building": "Hart House",
+      "label": "Great Hall east lancets",
+      "a": [
+        1040.9652,
+        914.25
+      ],
+      "b": [
+        1041.068,
+        944.8998
+      ],
+      "view": 8,
+      "minY": 8.58,
+      "maxY": 15.9,
+      "note": "Y 8.58–15.9 m only. Eight two-light pointed bays above the low outer range. Recess, high sills and crenel spacing approximate."
+    },
+    {
+      "building": "Hart House",
+      "label": "Founders Patio central screen",
+      "a": [
+        1053.3792,
+        922.5
+      ],
+      "b": [
+        1053.3309,
+        934.8099
+      ],
+      "view": 8,
+      "minY": 2.04,
+      "maxY": 8.41,
+      "note": "Y 2.04–8.41 m only. Broad solid screen and sloping upper edge. Hoarding masks base."
+    },
+    {
+      "building": "Hart House",
+      "label": "Founders Patio north arch",
+      "a": [
+        1052.2022,
+        919.1582
+      ],
+      "b": [
+        1052.1625,
+        920.8178
+      ],
+      "view": 8,
+      "minY": 2.12,
+      "maxY": 5.1,
+      "note": "Y 2.12–5.1 m only. Visible pointed head. Leaf and threshold screened."
+    },
+    {
+      "building": "Hart House",
+      "label": "Tower Road sash and north pointed entry",
+      "a": [
+        945.1278,
+        906.2596
+      ],
+      "b": [
+        945.3264,
+        918.318
+      ],
+      "view": 9,
+      "minY": 2.5,
+      "maxY": 9.36,
+      "note": "Y 2.5–9.36 m only. Pointed entrance, lower and upper sash groups from winter oblique. Branches obscure masonry and grade."
+    },
+    {
+      "building": "Hart House",
+      "label": "Tower Road projecting portal",
+      "a": [
+        942.7218,
+        922.9
+      ],
+      "b": [
+        942.758,
+        924.9497
+      ],
+      "view": 9,
+      "minY": 4.25,
+      "maxY": 13.08,
+      "note": "Y 4.25–13.08 m only. Projecting oriel and stepped parapet; fascia and depth estimated; portal interior unseen."
+    },
+    {
+      "building": "Hart House",
+      "label": "Hoskin steel casement and sill",
+      "a": [
+        976.47,
+        894.6015
+      ],
+      "b": [
+        980.93,
+        894.6077
+      ],
+      "view": 10,
+      "minY": 4.21,
+      "maxY": 7.41,
+      "note": "Y 4.21–7.41 m only. One steel casement, tilted hopper and projecting sill only. No adjacent rhythm assigned."
+    },
+    {
+      "building": "Hart House",
+      "label": "Hoskin north masonry close view",
+      "a": [
+        1007.75,
+        894.4925
+      ],
+      "b": [
+        1010.45,
+        894.4972
+      ],
+      "view": 11,
+      "minY": 0.53,
+      "maxY": 6.9,
+      "note": "Y 0.53–6.9 m only. Small paired sill fragments and rubble only. Surrounding bay pattern unobserved."
+    },
+    {
+      "building": "Hart House",
+      "label": "Quad north athletic range",
+      "a": [
+        963.9,
+        913.3
+      ],
+      "b": [
+        1018.4,
+        913.3
+      ],
+      "view": 13,
+      "minY": 1.1,
+      "maxY": 9.64,
+      "note": "Y 1.1–9.64 m only. Segmental grouped sash, tall narrow lights and stepped buttresses. Spacing and ends approximate."
+    },
+    {
+      "building": "Hart House",
+      "label": "Quad south mullioned range",
+      "a": [
+        964.3,
+        934.3
+      ],
+      "b": [
+        1011.89,
+        934.3
+      ],
+      "view": 12,
+      "minY": 1.3,
+      "maxY": 8.25,
+      "note": "Y 1.3–8.25 m only. Mullioned ground and upper openings, projecting corner and intermediate bays. Intervening rhythm approximate."
+    },
+    {
+      "building": "Hart House",
+      "label": "Quad west gables and portal",
+      "a": [
+        962.8062,
+        914.6
+      ],
+      "b": [
+        962.8942,
+        933.0798
+      ],
+      "view": 12,
+      "minY": 0.08,
+      "maxY": 11.3,
+      "note": "Y 0.08–11.3 m only. Three small gables and projecting upper bays above the central pointed exit. Door beyond remains closed in game."
+    },
+    {
+      "building": "Hart House",
+      "label": "Quad east gallery and terrace",
+      "a": [
+        1022.2044,
+        914.22
+      ],
+      "b": [
+        1022.2573,
+        925.3299
+      ],
+      "view": 15,
+      "minY": 0.93,
+      "maxY": 10.2,
+      "note": "Y 0.93–10.2 m only. Pointed openings on eastern terrace from 1924 plate; screen, steps and present lower finish uncertain."
+    },
+    {
+      "building": "Hart House",
+      "label": "Founders Patio south pier",
+      "a": [
+        1054.523,
+        935.36
+      ],
+      "b": [
+        1054.487,
+        937.05
+      ],
+      "view": 8,
+      "minY": 2.12,
+      "maxY": 5.19,
+      "note": "South pointed head in the shallow projected pier. Ground and door below the hoarding remain unresolved."
+    },
+    {
+      "building": "Hart House",
+      "label": "West Circle porch east stair cheek",
+      "a": [
+        969.926,
+        952.47
+      ],
+      "b": [
+        969.973,
+        955.55
+      ],
+      "view": 18,
+      "minY": 0.2,
+      "maxY": 10.8,
+      "note": "Exposed masonry return and projecting corner dressings. Carving and lateral thickness approximate."
+    },
+    {
+      "building": "Hart House",
+      "label": "East Circle porch west cheek",
+      "a": [
+        1007.908,
+        952.67
+      ],
+      "b": [
+        1007.892,
+        955.76
+      ],
+      "view": 5,
+      "minY": 0.2,
+      "maxY": 10.8,
+      "note": "Exposed masonry return and projecting corner dressings. Carving and lateral thickness approximate."
+    }
+  ]
+}

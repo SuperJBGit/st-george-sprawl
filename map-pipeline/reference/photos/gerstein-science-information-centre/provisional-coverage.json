@@ -1,0 +1,102 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Samuel · glazed north slot",
+      "a": [
+        1019.4,
+        1086.9
+      ],
+      "b": [
+        1022.55,
+        1086.89
+      ],
+      "view": 10,
+      "note": "Glazed strip between the two stone cheeks. Its setback and divisions are inferred from the north obliques; inspect the inside corner at pavement level."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Morrison · north dock mouth",
+      "a": [
+        1023.68,
+        1077.757
+      ],
+      "b": [
+        1028.26,
+        1077.743
+      ],
+      "view": 9,
+      "note": "Terminal opening below the north lights. Soffit, sloping cheeks and rear grille are visible. Width 4.58 m and return 2.09 m are estimates. A side-level photograph with a grade datum is needed."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Morrison · first angled reading-room light",
+      "a": [
+        1029.37,
+        1118.79
+      ],
+      "b": [
+        1031.52,
+        1116.73
+      ],
+      "view": 13,
+      "note": "Photo-visible upper glazing and dark framing at the end of the curtain. City fixes the turn; individual sill heights and frame projections are estimates. The base remains open."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Morrison · projecting reading-room end",
+      "a": [
+        1034.95,
+        1116.66
+      ],
+      "b": [
+        1039.48,
+        1121.35
+      ],
+      "view": 13,
+      "note": "Upper projecting face only. Repeated floor levels and mullion spacing are estimated from the neighbouring curtain. Field check the base and the end transition."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Anatomy Lane · stacked arched lights",
+      "a": [
+        1019.71,
+        1170.1
+      ],
+      "b": [
+        1041.61,
+        1170.1
+      ],
+      "view": 14,
+      "note": "Segmental arches and upper lights. Five bays estimated, grade uncertain."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Morrison · east dock recess",
+      "a": [
+        1029.2,
+        1080.9
+      ],
+      "b": [
+        1029.22,
+        1085.45
+      ],
+      "view": 11,
+      "note": "North dock retained. Added east lower cheek and sill. Inner faces provisional."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Recessed link · west upper lights south of entrance",
+      "a": [
+        982.09,
+        1129.04
+      ],
+      "b": [
+        981.96,
+        1135.43
+      ],
+      "view": 17,
+      "note": "Two tiers at the west link. Lower screen suggested by cropped glazing and pale panels. Setback and bottom edge uncertain. Tower opening distinct."
+    }
+  ]
+}

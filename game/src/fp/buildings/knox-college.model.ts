@@ -1,9 +1,9 @@
 import type { Frame, Kit, V2 } from '../kit/kit';
 import type { BuildingModel } from '../kit/models';
 
-const rubble = 'rubble:#655f5d,#ada697';
-const trim = 'ashlar:#c4bba9', weathered = 'ashlar:#a99f90';
-const glass = 'glass:#465055', oak = 'paint:#51352b';
+const rubble = 'rubble:#827972,#baaf9f';
+const trim = 'ashlar:#d6c8b1', weathered = 'ashlar:#beb29f';
+const glass = 'paint:#74787e', oak = 'paint:#51352b';
 const folder = 'map-pipeline/reference/photos/knox-college/';
 const east: V2 = [781.31, 1142.51], north: V2 = [781.15, 1133.72];
 const westA: V2 = [720.15,1132.94], westB: V2 = [720.37,1144.34];
@@ -43,8 +43,8 @@ function mould(k:Kit,f:Frame,outer:V2[],inner:V2[],z1:number,z2:number,material:
 function glazing(k:Kit,f:Frame,x:number,y:number,w:number,h:number,rise:number,z:number) {
   face(k,f,lancet(x,y,w,h,rise),z,glass);
   for(let yy=y+.23;yy<y+h-rise;yy+=.23)
-    face(k,f,rect(x,yy,w,.014),z+.013,'paint:#38403e');
-  face(k,f,rect(x+w*.5-.008,y,.016,h-.1),z+.016,'paint:#38403e');
+    face(k,f,rect(x,yy,w,.014),z+.013,'paint:#4c5054');
+  face(k,f,rect(x+w*.5-.008,y,.016,h-.1),z+.016,'paint:#4c5054');
 }
 function traceried(k:Kit,f:Frame,c:number,y:number,w:number,h:number,n:number,z:number) {
   const outer=lancet(c-w/2,y,w,h,w*.46);
@@ -75,9 +75,8 @@ function entrance(k:Kit) {
     relief(k,f,rect(tx(u),ty(v+height),width*m,height*m),d0,d1,mat);
   const arch=(u:number,v:number,width:number,height:number,rise:number)=>
     lancet(tx(u),ty(v+height),width*m,height*m,rise*m);
-  const lights:V2[][]=[];
   const g=(u:number,v:number,width:number,height:number,rise:number)=>{
-    lights.push(arch(u,v,width,height,rise));
+
     glazing(k,f,tx(u),ty(v+height),width*m,height*m,rise*m,.12);
   };
 
@@ -96,14 +95,14 @@ function entrance(k:Kit) {
   mould(k,f,outer,lip,.24,.31,trim);
   mould(k,f,lip,middle,.31,.20,weathered);
   mould(k,f,middle,inner,.20,.09,trim);
-  for(const [u,v,w] of [[326,567,33],[391,572,53],[453,548,52],[519,572,53],[599,567,33]]){
+  for(const [u,v,w] of [[329,567,27],[391,572,53],[453,548,52],[519,572,53],[600,567,27]]){
     g(u,v,w,693-v,16);
   }
   for(const [u,v,w] of [[391,519,19],[419,503,19],[452,487,21],[485,487,21],[520,503,19],[548,519,19]]){
     g(u,v,w,39,10);
   }
   const web=(p:V2[])=>p.map(([x,y])=>k.at(f,x,y,.08));
-  k.face(web(inner),weathered,f.n,lights.map(web));
+  k.face(web(inner),weathered,f.n);
   plate(304,699,350,47,.12,.28,trim);
   const doorway=arch(394,769,172,228,40);
   mould(k,f,arch(377,748,206,258,48),doorway,.266,.11,trim);
@@ -116,12 +115,59 @@ function entrance(k:Kit) {
     plate(x,692,43,317,.10,.32,trim);
     relief(k,f,[[tx(x-4),ty(693)],[tx(x+47),ty(693)],[tx(x+21),ty(650)]],.13,.35,weathered);
   }
+  for(const x of [357,591])plate(x,705,14,293,.09,.367,weathered);
+  for(const u of [339,407,476,541,615]){
+    const t=tx(u);
+    mould(k,f,lancet(t-.235,ty(690),.47,1.32,.16),lancet(t-.211,ty(687),.422,1.24,.14),.168,.13,weathered);
+  }
+  plate(341,99,276,63,-.12,.16,trim);
+  plate(335,97,288,16,-.12,.25,weathered);
+  for(const x of [15,161,715,861]){
+    plate(x,56,68,83,.268,.46,rubble);
+    relief(k,f,[[tx(x),ty(57)],[tx(x+68),ty(57)],[tx(x+34),ty(12)]],.13,.47,rubble);
+  }
   plate(341,165,276,153,-.12,.13,trim);
-  plate(359,188,242,118,.14,.17,weathered);
+  plate(359,188,242,118,.14,.17,'paint:#bcae97');
+  for(const x of [368,582])plate(x,200,8,92,.172,.208,trim);
+  for(const v of [192,293])plate(365,v,229,7,.174,.221,trim);
   for(const x of [410,480,550])shield(k,f,tx(x),ty(278),.34,.18);
   plate(248,346,461,22,.008,.18,trim);
   for(const x of [260,365,466,577,683])shield(k,f,tx(x),ty(379),.14,.185);
 
+  // Sokolov: shield with central open book, two roundels, labels and lantern brackets.
+  const bronze='paint:#473933';
+  for(const u of [123,823]){
+    for(const v of [192,241])for(let j=0;j<4;j++){
+      const a=j*Math.PI/2;
+      shield(k,f,tx(u+12*Math.cos(a)),ty(v+7+12*Math.sin(a)),.139,.299);
+    }
+  }
+  for(const u of [460,481])plate(u,224,19,34,.235,.268,trim);
+  for(const u of [365,577]){
+    plate(u-10,347,20,27,.19,.24,weathered);
+    for(const t of [-5,5])plate(u+t-2,353,4,3,.241,.254,bronze);
+    plate(u-2,355,4,8,.242,.275,trim);
+  }
+  for(const u of [331,635]){
+    plate(u-7,793,14,35,.324,.47,bronze);
+    plate(u-5,799,10,16,.47,.478,trim);
+    plate(u-11,790,22,6,.32,.49,bronze);
+    plate(u-15,937,30,13,.321,.42,weathered);
+  }
+  for(const u of [402,493])plate(u,883,72,9,.137,.165,bronze);
+  for(let j=0;j<26;j++)plate(308+j*13,688,5,13,.22,.299,weathered);
+  // Small incised capitals in the lintel.
+  const stencil:Record<string,string>={
+    K:'101101110101101',N:'1000111001101011001110001',O:'111101101101111',X:'101101010101101',
+    C:'111100100100111',L:'100100100100111',E:'111100110100111',G:'111100101101111'};
+  let letter=385;
+  for(const ch of 'KNOX COLLEGE'){
+    if(ch===' '){letter+=7;continue;}
+    const bits=stencil[ch],w=bits.length/5;
+    for(let j=0;j<bits.length;j++)if(bits[j]==='1')
+      face(k,f,rect(tx(letter+j%w*3.5),ty(718+Math.floor(j/w)*3.2),3.5*m,3.2*m),.287,bronze);
+    letter+=w*3.5+5;
+  }
   const threshold=ty(1010), run=2.22;
   for(let i=0;i<7;i++){
     const y=threshold*(i+1)/7, d=run*(7-i)/7+.08, back=d-run/7;
@@ -155,8 +201,34 @@ function entrance(k:Kit) {
 
   // Hernández sees the north end of the chapel above the vestibule on the
   // left. Only its visible upper face and stone coping have a source.
+  // Close the short vestibule splays into the stone piers.
+  for(const [x,z,a,h] of [[780.42,1128.28,783.43,13.39],[779.94,1146.66,781.86,10.38],
+    [780.21,1142.51,781.88,10.43],[780.43,1133.71,781.78,10.42]]){
+    const f=k.edge(x,z,a,z,[0,z>1138?1:-1]);
+    k.boxF(f,-.14,.004,f.len+.26,h,-.28,.22,knoxStone);
+    face(k,f,rect(-.14,.004,f.len+.26,h),-.28,knoxStone);
+  }
+  for(const [x,z,u,v] of [[780.25,1142.54,781.79,1142.51],[780.58,1133.73,781.63,1133.72],
+    [780.33,1146.56,781.91,1146.53],[781.91,1146.53,781.96,1148.47],[780.57,1128.29,781.05,1128.28]]){
+    const j=k.edge(x,z,u,v);
+    k.boxF(j,-.05,.012,j.len+.1,8.7,-.18,.12,rubble);
+  }
   const end=k.edge(781.82,1148.03,769.4,1148.21,[0,-1]);
+  // The City lintel is taller than the old vestibule overlay.
+  const head=k.edge(781.76,1142.52,781.62,1133.69,[1,0]);
+  k.boxF(head,-.04,8.61,head.len+.08,1.79,-.73,-.06,rubble);
+  for(const [x,z,a,v] of [[780.34,1146.63,780.27,1142.41],[780.55,1133.8,781.08,1128.15]]){
+    const h=k.edge(x,z,a,v,[1,0]);
+    k.boxF(h,-.05,8.56,h.len+.10,1.87,-.76,.018,rubble);
+    k.boxF(h,-.07,10.29,h.len+.14,.16,-.11,.19,weathered);
+  }
+  for(const [x,z,w,h] of [[781.57,1147.45,1.09,10.49],[782.23,1148.66,1.74,14.69],
+    [783.11,1149.21,1.44,14.63],[782.41,1151.92,1.35,14.64],[782.75,1127.92,1.64,13.54],
+    [782.58,1124.81,1.54,13.28]]){
+    k.box({cx:x,cz:z,w,d:1.24},.012,h,knoxStone,weathered);
+  }
   const w=end.len, mid=w/2, eave=14.65, ridge=18.65;
+  k.boxF(end,.03,8.69,w-.06,.52,-.53,.018,rubble);
   const upperLight=traceried(k,end,mid,9.38,4.86,6.12,5,.025);
   relief(k,end,[[0,9.20],[w,9.20],[w,eave],[mid,ridge],[0,eave]],-.46,0,rubble,[upperLight]);
   relief(k,end,[[.12,eave-.03],[mid,ridge-.12],[w-.12,eave-.03],
@@ -190,7 +262,7 @@ function tower(k:Kit) {
   }
   shield(k,f,c,8.02,.59,.92);
 }
-const knoxStone = 'libraryStone:#a09c8d,#8e8b7e';
+const knoxStone = 'rubble:#827972,#b2aa9e';
 const belfry = {cx:777.29,cz:1169.27,w:10.35,d:8.14};
 const belfryWest = belfry.cx-belfry.w/2, belfryNorth = belfry.cz-belfry.d/2;
 type Wall = {label:string; a:V2; b:V2; out:V2; photos:number};
@@ -224,7 +296,7 @@ function pier(k:Kit,f:Frame,c:number,base:number,top:number,width:number,depth:n
   }
 }
 function casement(k:Kit,f:Frame,c:number,y:number,w:number,h:number,panes:number,rows=1,d=.06){
-  k.window(f,c-w/2,y,w,h,{shape:'rect',frame:weathered,glass:'paint:#424b4b',panes:[panes,rows],
+  k.window(f,c-w/2,y,w,h,{shape:'rect',frame:weathered,glass:'paint:#45474a',panes:[panes,rows],
     z:d,proj:.18,sw:.115,surround:trim,sill:weathered});
   for(let j=1;j<panes;j++)k.boxF(f,c-w/2+j*w/panes-.047,y+.015,.094,h-.030,d+.095,d+.165,weathered);
   for(let j=1;j<rows;j++)k.boxF(f,c-w/2+.01,y+j*h/rows-.055,w-.02,.11,d+.17,d+.22,trim);
@@ -277,13 +349,14 @@ function chapelRange(k:Kit){
   // North and west belfry faces are registered from the court. The east face appears above the Circle roof.
   const body=belfry;
   k.box(body,14.47,24.81,knoxStone,'slate:#606564');
-  for(const side of ['-z','-x','+x'] as const){
+  for(const side of ['-z','-x','+x','+z'] as const){
     const f=k.side(body,side);
     for(const t of [.12,f.len-1.04])k.boxF(f,t,15.24,.92,9.95,.021,.36,knoxStone);
     for(const c of [f.len*.33,f.len*.67]){
       const w=f.len*.237;
+      k.boxF(f,c-w*.61,18.35,w*1.22,5.32,.009,.059,weathered);
       hood(k,f,c,18.78,w,4.41,2);
-      for(let i=0;i<7;i++)k.boxF(f,c-w*.38,19.00+i*.43,w*.76,.19,.17,.22,'paint:#494641');
+      for(let i=0;i<7;i++)k.boxF(f,c-w*.38,19.00+i*.43,w*.76,.19,.17,.28,'paint:#494641');
     }
     k.boxF(f,.08,24.58,f.len-.16,.20,.016,.21,weathered);
     for(const c of [1.39,f.len/2,f.len-1.39])k.boxF(f,c-.46,24.82,.92,.63,-.35,.06,knoxStone);
@@ -293,7 +366,7 @@ function chapelRange(k:Kit){
 
 function caven(k:Kit){
   const f=knFrame(k,cavenEast),pitch=f.len/5;
-  face(k,f,rect(0,.025,f.len,12.91),0,knoxStone);
+  k.boxF(f,-.04,.008,f.len+.08,12.93,-.41,0,knoxStone);
   k.boxF(f,0,1.10,f.len,.19,.016,.24,weathered);
   k.boxF(f,0,4.66,f.len,.12,.016,.23,weathered);
   for(let i=0;i<5;i++){
@@ -318,6 +391,7 @@ function caven(k:Kit){
         casement(k,facet,facet.len/2,5.94,facet.len-.16,4.03,j===2?3:1,2);
         k.boxF(facet,0,11.62,facet.len,.20,-.01,.14,weathered);
       }
+      k.boxF(f,c-1.39,4.80,2.78,.15,.01,.76,weathered);
       k.boxF(f,c-1.43,10.38,2.86,.22,.62,.91,weathered);
       k.boxF(f,c-1.45,11.16,2.90,.15,.61,.91,trim);
       shield(k,f,c,10.58,.58,.92);
@@ -327,14 +401,20 @@ function caven(k:Kit){
   k.boxF(f,0,11.79,f.len,.13,.017,.24,weathered);
   for(const [a,b] of [[[783.17,1097.20],[782.87,1100.45]],[[783.37,1124.79],[783.42,1127.49]]] as const){
     const end=k.edge(a[0],a[1],b[0],b[1],[1,0]);
-    face(k,end,rect(0,.06,end.len,13.55),.24,knoxStone);
+    k.boxF(end,-.08,.01,end.len+.16,13.55,-.59,.24,knoxStone);
     for(const c of [.25,end.len-.27])pier(k,end,c,.06,14.32,.41,.47);
   }
   k.gable({cx:776.2,cz:1112.51,w:31.07,d:11.47,rot:Math.PI/2-.019},12.48,14.84,'slate:#75877c',knoxStone,.12);
+  for(const [x,z,u,v] of [[781.57,1100.47,782.87,1100.45],[782.03,1124.48,783.37,1124.79]]){
+    const j=k.edge(x,z,u,v);
+    k.boxF(j,-.13,.013,j.len+.39,13.05,-.24,.25,knoxStone);
+    face(k,j,rect(-.13,.013,j.len+.39,13.05),-.24,knoxStone);
+  }
   const southEnd=k.edge(782.9,1128.24,780.57,1128.28,[0,1]);
   face(k,southEnd,rect(0,.06,southEnd.len,13.46),.41,knoxStone);
   k.boxF(southEnd,0,1.13,southEnd.len,.16,.42,.57,weathered);
-  const stack=knFrame(k,stackNorth);
+  const stack=knFrame(k,stackNorth,.46);
+  k.boxF(stack,-.22,.014,stack.len+.44,12.88,-.61,-.012,knoxStone);
   face(k,stack,rect(0,.035,stack.len,12.85),0,knoxStone);
   for(const c of [1.45,5.44,9.43]){
     casement(k,stack,c,1.44,3.16,2.84,4,2);
@@ -349,6 +429,10 @@ function caven(k:Kit){
       }
     }
   }
+  for(const c of [1.45,5.44,9.43]){
+    for(let i=1;i<9;i++)face(k,stack,rect(c-1.53,1.47+i*.298,3.06,.025),.14,'paint:#716c60');
+    for(let i=1;i<12;i++)face(k,stack,rect(c-1.55+i*.258,1.44,.018,2.82),.141,'paint:#716c60');
+  }
   for(const c of [3.42,7.45])pier(k,stack,c,.06,11.66,.57,.38);
 }
 
@@ -357,76 +441,155 @@ function cloister(k:Kit){
   for(const wall of [courtCloister,northCloister]){
     const f=knFrame(k,wall,.10), pitch=f.len/8, holes:V2[][]=[];
     for(let i=0;i<8;i++){
-      const c=(i+.5)*pitch, door=i===0||i===7, y=door?.14:.80, w=pitch-.56;
+      const c=(i+.5)*pitch, door=i===0||i===7, y=door?.14:.70, w=pitch-.56;
       const opening=lancet(c-w/2,y,w,3.73-y,.65);
       holes.push(opening);
+      // All reveals including sill and intrados join the passage lining.
+      for(let j=0;j<opening.length;j++){
+        const a=opening[j],b=opening[(j+1)%opening.length];
+        k.quad(k.at(f,...a,.034),k.at(f,...b,.034),k.at(f,...b,-.32),k.at(f,...a,-.32),weathered);
+      }
+      if(i>0){
+        const t=i*pitch;
+        for(const [y,h,w] of [[.02,.23,.73],[.25,2.16,.57],[2.41,.16,.68],[2.57,.53,.55]])
+          {
+            k.boxF(f,t-w/2,y,w,h,-.375,.145,knoxStone);
+            face(k,f,rect(t-w/2,y,w,h),-.375,knoxStone);
+          }
+      }
       mould(k,f,lancet(c-w/2-.12,y-.04,w+.24,3.91-y,.72),opening,.19,.033,weathered);
       if(!door){
         for(let j=1;j<4;j++){
-          const t=c-w/2+j*w/4, rise=3.69-.59*Math.abs(j/2-1);
-          k.boxF(f,t-.046,y,.092,rise-y,-.22,.09,trim);
+          const t=c-w/2+j*w/4, rise=3.74-.35*Math.abs(j/2-1);
+          k.boxF(f,t-.046,y,.092,rise-y,-.265,.09,trim);
+          face(k,f,rect(t-.046,y,.092,rise-y),-.265,trim);
         }
         for(let j=0;j<4;j++){
-          const t=c-w/2+j*w/4, tall=3.09+.18*(1-Math.abs((j+.5)/2-1));
-          const low=lancet(t+.018,tall-.39,w/4-.036,.42,.25);
-          // Closed stone spandrel with an open cusped head below the high pointed arch.
-          face(k,f,[[t,tall+.16],[t+w/4,tall+.16],...low.slice(2).reverse()],.018,trim);
+          const t=c-w/2+j*w/4, tall=3.17+.12*(1-Math.abs((j+.5)/2-1));
+          const low=lancet(t+.014,tall-.42,w/4-.028,.42,.26);
+          const top=(x:number)=>3.75-.65*(Math.abs(x-c)/(w*.5))**2.9;
+          const web:V2[]=[[t,top(t)],[t+w/4,top(t+w/4)],...low.slice(2)];
+          relief(k,f,web,-.20,.035,weathered);
+          face(k,f,web,-.20,weathered);
         }
       }
     }
-    relief(k,f,rect(0,.09,f.len,coping-.09),-.32,0,knoxStone,holes);
+    relief(k,f,rect(0,.012,f.len,coping-.012),-.32,0,knoxStone,holes);
+    face(k,f,rect(0,.012,f.len,coping-.012),-.32,knoxStone,holes);
+    for(const t of [0,f.len-.26]){
+      k.boxF(f,t,.037,.26,4.77,-.45,.21,knoxStone);
+      face(k,f,rect(t,.037,.26,4.77),-.45,knoxStone);
+    }
     for(const y of [3.98,4.99])k.boxF(f,0,y,f.len,.12,-.08,.16,weathered);
   }
   const roof:V2[]=[[736.06,1136.73],[762.90,1136.27],[763.45,1140.65],[736.26,1140.83]];
   k.prism(roof,4.79,5.02,knoxStone,'slate:#606664');
-  const f=knFrame(k,courtCloister,0);
-  k.quad(k.at(f,.04,.146,-4.08),k.at(f,f.len-.04,.146,-4.08),k.at(f,f.len-.04,.146,.07),k.at(f,.04,.146,.07),'ashlar:#999588');
-  k.quad(k.at(f,0,4.75,-4.11),k.at(f,f.len,4.75,-4.11),k.at(f,f.len,4.75,-.16),k.at(f,0,4.75,-.16),trim);
+  const step=k.edge(762.89,1134.13,762.9,1136.27,[-1,0]);
+  k.boxF(step,-.17,.012,step.len+.36,10.41,-.83,.245,knoxStone);
+  const cheek=k.edge(762.86,1134.14,763.45,1134.13,[0,-1]);
+  k.boxF(cheek,-.2,.014,cheek.len+.46,10.38,-.47,.19,knoxStone);
+  // Fascia and returned stone ribs seen on the period cloister interior.
+  for(const wall of [courtCloister,northCloister]){
+    const f=knFrame(k,wall,.1);
+    for(let i=0;i<8;i++){
+      const t=(i+.5)*f.len/8,w=f.len/8-.56,y=i===0||i===7?.14:.70;
+      mould(k,f,lancet(t-w/2-.11,y-.04,w+.22,3.93-y,.73),lancet(t-w/2,y,w,3.73-y,.65),-.44,-.321,trim);
+    }
+  }
+  // The court edges diverge at the library. Follow both surveyed edges to their ends.
+  k.prism(roof,.015,.145,'ashlar:#999588','ashlar:#999588');
+  for(const [x,z,a,c] of [[736.56,1136.64,736.67,1140.94],[762.50,1136.17,763.04,1140.75]]){
+    const j=k.edge(x,z,a,c,[1,0]);
+    k.boxF(j,-.13,.022,j.len+.26,4.81,-.15,.16,knoxStone);
+    face(k,j,rect(-.13,.022,j.len+.26,4.81),-.15,knoxStone);
+    for(const t of [.31,j.len-.56])k.boxF(j,t,.026,.25,4.71,-.26,.26,weathered);
+  }
+
+
+  const soffit=roof.map(([x,z])=>k.at(k.edge(x,z,x+1,z),0,4.79,0));
+  k.quad(soffit[0],soffit[1],soffit[2],soffit[3],trim);
 }
 
 function courtRooms(k:Kit){
   const f=knFrame(k,academicCourt),pitch=f.len/5;
-  face(k,f,rect(0,.06,f.len,8.47),0,knoxStone);
+  k.boxF(f,-.03,8.43,5.98,1.87,-1.18,.017,knoxStone);
+  k.boxF(f,0,10.27,5.99,.19,-1.19,.18,weathered);
+  k.boxF(f,0,.008,f.len,8.51,-.49,0,knoxStone);
   for(let i=0;i<5;i++){
     const c=(i+.5)*pitch;
     hood(k,f,c,1.10,3.17,3.65,4);
+    k.boxF(f,c-1.67,.89,3.34,.22,.02,.36,trim);
+    for(let j=0;j<4;j++)for(let l=1;l<4;l++)
+      face(k,f,rect(c-1.45+j*.727,1.18+l*.58,.72,.023),.082,weathered);
     casement(k,f,c,5.50,2.30,1.90,3,2);
     if(i>0)pier(k,f,i*pitch,.09,6.78,.63,.73);
   }
   k.boxF(f,0,8.19,f.len,.23,.012,.28,weathered);
   // The projection in the south wall is keyed to the City jog at X 756.46–759.07.
-  k.gable({cx:751.46,cz:1171.73,w:24.20,d:11.78},13.54,16.48,'slate:#778479',knoxStone,.17);
+
+  const inside=k.edge(763.39,1165.42,763.39,1161.68,[-1,0]);
+  k.boxF(inside,-.1,8.52,inside.len+.15,5.96,-.41,.009,knoxStone);
+  const join=k.edge(763.53,1165.39,759.04,1165.42,[0,-1]);
+  k.boxF(join,-.16,.011,join.len+.36,14.51,-.6,-.06,knoxStone);
+  for(const [x,z,width] of [[756.46,1165.48,5.73],[763.58,1165.32,4.52]]){
+    const cornice=k.edge(x,z,x-width,z,[0,-1]);
+    k.boxF(cornice,0,13.35,width,1.22,-.58,.036,knoxStone);
+    k.boxF(cornice,0,13.24,width,.165,.02,.21,trim);
+  }
   const end=k.edge(763.63,1165.53,750.83,1165.55,[0,-1]);
   face(k,end,rect(0,.06,end.len,13.53),.13,knoxStone);
   for(const t of [1.57,3.64,8.32,11.42]) {
     casement(k,end,t,5.30,1.19,2.05,2,2,.16);
     casement(k,end,t,9.39,1.30,1.94,2,2,.16);
   }
+  k.boxF(end,.05,.22,end.len-.10,.18,.136,.235,weathered);
   const entry=9.39;
-  face(k,end,lancet(entry-.64,.18,1.28,2.68,.35),.21,oak);
+  face(k,end,lancet(entry-.64,.028,1.28,2.83,.35),.21,'paint:#d7d3c1');
+  for(const t of [-.21,.21])k.boxF(end,entry+t,.93,.04,.26,.23,.32,'iron');
+  k.boxF(end,entry-.74,.015,1.48,.11,.16,.62,trim);
   mould(k,end,lancet(entry-.78,.11,1.56,2.96,.48),lancet(entry-.64,.18,1.28,2.68,.35),.39,.22,trim);
+  k.box({cx:757.6,cz:1169.22,w:1.02,d:1.22},14.53,17.94,knoxStone,weathered);
   const bay=k.edge(758.99,1164.71,756.52,1164.73,[0,-1]);
-  face(k,bay,rect(0,.08,bay.len,12.47),.04,knoxStone);
+  k.boxF(bay,-.05,.013,bay.len+.1,14.58,-.24,.04,knoxStone);
+  k.boxF(bay,-.07,12.36,bay.len+.14,.21,.06,.33,weathered);
   casement(k,bay,bay.len/2,1.45,.82,1.72,1);
   for(const t of [.04,bay.len-.23])k.boxF(bay,t,5.31,.19,7.28,.05,.24,weathered);
   for(const y of [5.60,9.45])casement(k,bay,bay.len/2,y,2.01,1.87,3,2);
   for(const t of [2.47,6.08]){
-    const p=k.at(end,t,0,-.62), roof={cx:p.x,cz:p.z,w:1.73,d:1.54};
-    k.box(roof,13.58,14.50,'paint:#674e42');
+    const p=k.at(end,t,0,-.62), roof={cx:p.x,cz:p.z,w:1.73,d:1.96};
+    k.box(roof,13.58,15.26,'paint:#674e42');
     const front=k.side(roof,'-z');
-    casement(k,front,front.len/2,13.67,1.32,.68,3);
-    k.hip(roof,14.50,15.11,'slate:#69766e',.12);
+    casement(k,front,front.len/2,14.14,1.32,.96,3);
+    k.hip(roof,15.26,15.87,'slate:#69766e',.12);
+  }
+  for(const [x,z,w,h] of [[758.98,1164.8,.96,12.51],[756.49,1164.8,.99,12.51],
+    [750.76,1164.82,1.05,14.6],[744.85,1164.82,1.38,14.58],[763.51,1165.48,.64,12.65]]){
+    k.box({cx:x,cz:z+w/2,w:.26,d:w},.009,h,knoxStone);
   }
   const roomEdge=k.edge(736.06,1136.73,736.10,1114.58,[1,0]);
   const rooms={...roomEdge,o:k.at(roomEdge,0,0,.40)};
-  face(k,rooms,rect(0,.08,rooms.len,8.48),.025,knoxStone);
+  k.boxF(rooms,0,.008,rooms.len,8.58,-.54,.026,knoxStone);
+  k.boxF(rooms,-.02,8.56,rooms.len+.04,1.94,-.57,.015,knoxStone);
+  k.boxF(rooms,0,10.31,rooms.len,.16,.028,.24,'paint:#718279');
+  for(let i=0;i<3;i++){
+    const t=(i+.5)*rooms.len/5;
+    mould(k,rooms,lancet(t-1.49,8.61,2.98,1.36,.91),lancet(t-1.33,8.63,2.66,1.19,.83),.29,.065,weathered);
+  }
+  k.boxF(rooms,0,.26,rooms.len,.21,.025,.28,weathered);
+  for(let i=0;i<3;i++){
+    const c=(i+.5)*rooms.len/5;
+
+    for(const t of [-1,0,1])shield(k,rooms,c+t*.63,8.75,.37,.095);
+    pier(k,rooms,c+1.79,.01,8.47,.45,.54);
+  }
+  k.boxF(rooms,4.62,.05,.105,8.41,.19,.34,'paint:#62766c');
   k.boxF(rooms,0,7.36,rooms.len,.15,-.05,.23,weathered);
   k.boxF(rooms,0,8.41,rooms.len,.14,-.06,.23,trim);
   for(let i=0;i<5;i++){
     const t=(i+.5)*rooms.len/5;
     casement(k,rooms,t,1.47,1.72,1.53,2,2,.19);
     casement(k,rooms,t,4.67,2.64,1.52,3,2,.19);
-    if(i>0)pier(k,rooms,t-rooms.len/10,.10,7.15,.42,.50);
+    if(i>3)pier(k,rooms,t-rooms.len/10,.10,7.15,.42,.50);
   }
 }
 
@@ -456,10 +619,23 @@ function westLanding(k:Kit){
     k.quad(k.at(facet,0,6.27,.04),k.at(facet,facet.len,6.27,.04),
       k.at(facet,facet.len,5.53,-.69),k.at(facet,0,5.53,-.69),weathered);
   }
+  for(const t of [.26,f.len-1.59]){
+    k.boxF(f,t,.03,1.33,12.92,.31,.51,rubble);
+    k.boxF(f,t-.08,1.27,1.49,.25,.29,.64,weathered);
+    k.boxF(f,t+.068,12.94,1.21,3.22,.24,.49,rubble);
+    k.boxF(f,t+.32,16.2,.72,3.62,.345,.52,weathered);
+  }
+  shield(k,f,c,8.69,.51,1.213);
+  for(const x of [-.14,0,.14])k.boxF(f,c+x-.035,8.94,.07,.24,1.263,1.299,'paint:#837564');
   const landing=6.16, w=6.43, step=.40, count=6;
   k.boxF(f,c-w/2,.04,w,1.17,.63,landing,'ashlar:#92938d');
   for(let i=0;i<count;i++) k.boxF(f,c-w/2,.045,w,(count-i)*.192,
     landing+.003+i*step,landing+step+i*step,weathered);
+  for(const r of [0,.14,.27]){
+    mould(k,f,lancet(c-1.39-r,1.21,2.78+r*2,3.42+r,1.17),
+      lancet(c-1.27-r,1.22,2.54+r*2,3.28+r,1.13),.47+r*.55,.34+r*.55,weathered);
+  }
+  for(const y of [6.35,9.42,12.31])k.boxF(f,c-1.61,y,3.22,.13,.78,1.18,trim);
   shield(k,f,c,8.88,.47,1.081);
   shield(k,f,c,5.92,.39,.83);
   for(const side of [-1,1]){
@@ -479,6 +655,7 @@ function westLanding(k:Kit){
 }
 
 function residenceWings(k:Kit){
+  k.gable({cx:726.78,cz:1123.94,w:18,d:11.8,rot:Math.PI/2},13.12,15.63,'slate:#7a8b82',knoxStone,.18);
   const n=k.edge(721.17,1115.04,721.51,1132.91,[-1,0]);
   const northWall={...n,o:k.at(n,0,0,.22)};
   const pitch=n.len/5;
@@ -515,11 +692,21 @@ function residenceWings(k:Kit){
   // Only the inward face and the visible top of the return are registered from the north court.
   const east=k.edge(732.84,1132.87,733.01,1144.47,[1,0]);
   const inner={...east,o:k.at(east,0,0,.28)},c=inner.len*.5;
-  face(k,inner,rect(0,5.0,inner.len,15.44),.037,knoxStone);
+  k.boxF(inner,-.18,5.0,inner.len+.36,15.44,-.62,.037,knoxStone);
+  k.boxF(inner,.06,17.83,inner.len-.12,.21,.04,.31,weathered);
+  casement(k,inner,c,15.34,1.85,1.93,3,1,.10);
+  k.boxF(inner,c-1.81,7.1,3.62,6.91,.05,.67,knoxStone);
+  for(const t of [.22,inner.len-1.1]){
+    k.boxF(inner,t,10.51,.88,10.74,.011,.43,knoxStone);
+    k.boxF(inner,t+.17,17.37,.52,3.06,.434,.48,weathered);
+  }
   const northReturn=k.edge(720.15,1132.94,732.84,1132.87,[0,-1]);
   face(k,northReturn,rect(4.8,14.6,northReturn.len-4.8,5.70),.37,knoxStone);
   pier(k,northReturn,northReturn.len-.48,14.61,20.88,.78,.52);
   casement(k,northReturn,8.70,15.39,1.04,1.80,2,1,.39);
+  const towerFoot=k.edge(736.12,1132.82,736.2,1136.71,[1,0]);
+  k.boxF(towerFoot,.04,8.16,towerFoot.len-.04,2.33,-3.25,.19,knoxStone);
+  k.boxF(towerFoot,0,10.37,towerFoot.len,.16,-3.31,.24,weathered);
   for(const t of [.30,inner.len-.43])pier(k,inner,t,5.04,21.10,.79,.34);
   for(const y of [8.18,11.46]) {
     k.boxF(inner,c-1.83,y-.48,3.66,.50,.08,.71,weathered);
@@ -530,7 +717,32 @@ function residenceWings(k:Kit){
   for(const t of [1.14,c,inner.len-1.14])k.boxF(inner,t-.49,20.47,.98,.58,-.25,.06,knoxStone);
   const westCourt=k.edge(733.01,1144.47,733.19,1165.55,[1,0]);
   const w={...westCourt,o:k.at(westCourt,0,0,.21)};
-  // The winter west-end frame gives only the first bay by the cloister junction.
+  const bridge=k.edge(736.16,1136.64,736.38,1140.9,[1,0]);
+  k.boxF(bridge,-.10,4.84,bridge.len+.24,5.72,-.46,.039,knoxStone);
+  casement(k,bridge,2.18,6.57,2.63,1.75,3,1,.114);
+  k.boxF(bridge,0,9.96,bridge.len,.17,.05,.24,weathered);
+  const turn=k.edge(736.26,1140.83,736.29,1143.91,[1,0]);
+  k.boxF(turn,-.06,.009,turn.len+.26,10.54,-.47,.22,knoxStone);
+  pier(k,turn,2.38,.05,7.96,.69,.47);
+  const shoulder=k.edge(733.02,1143.93,736.29,1143.91,[0,1]);
+  k.boxF(shoulder,-.07,.011,shoulder.len+.26,10.48,-.26,.24,knoxStone);
+  k.boxF(shoulder,.02,7.31,shoulder.len,.18,.25,.46,weathered);
+  k.boxF(w,-.62,.009,4.9,12.96,-.35,-.018,knoxStone);
+  // Sharma: use the existing deep City jog, not the shallow academic notch.
+  // Provisional station. Keep the passage open beside the projecting corner.
+  casement(k,shoulder,1.42,.94,1.55,1.88,2,1,.285);
+  casement(k,w,1.54,.91,1.97,1.88,3);
+  k.boxF(shoulder,.05,9.92,shoulder.len,.16,.246,.49,weathered);
+  k.boxF(shoulder,2.45,.014,.67,8.29,.25,.78,knoxStone);
+  k.boxF(shoulder,2.36,2.36,.85,.18,.21,.85,weathered);
+  const leaf=lancet(3.78,.023,1.16,2.67,.33);
+  face(k,w,leaf,.11,'paint:#d0c8b8');
+  mould(k,w,lancet(3.63,.016,1.46,2.88,.41),leaf,.30,.135,trim);
+  for(const t of [4.11,4.5])k.boxF(w,t,.81,.045,.25,.14,.23,'iron');
+  k.boxF(w,4.26,2.78,.17,.25,.075,.43,'iron');
+  k.boxF(w,0,.19,3.67,.16,.01,.29,trim);
+  k.boxF(w,3.38,.008,1.96,12.96,-.47,.009,knoxStone);
+  // Winter frame limits the upper register to the first bay.
   face(k,w,rect(0,.10,4.22,9.89),0,knoxStone);
   casement(k,w,2.14,5.54,2.15,2.01,3);
 }
@@ -540,6 +752,7 @@ function southCourtBow(k:Kit){
   const c=f.len/2;
   face(k,f,rect(0,.08,f.len,15.54),.035,knoxStone);
   for(const t of [.19,2.35,4.84]) k.boxF(f,t,15.60,.74,.52,-.18,.09,knoxStone);
+  k.boxF(f,.59,4.25,4.64,.16,.04,.78,weathered);
   const profile:V2[]=[[.56,.05],[1.11,.75],[4.78,.75],[5.30,.05]];
   for(let i=1;i<profile.length;i++){
     const a=k.at(f,profile[i-1][0],0,profile[i-1][1]),b=k.at(f,profile[i][0],0,profile[i][1]);
@@ -555,10 +768,114 @@ function southCourtBow(k:Kit){
   }
 }
 
+// The 2016 excavation fixes the upper sash centres. No basement pattern
+// is extrapolated through the trailers, or into the screened east junction.
+function myhalSide(k:Kit){
+  const wall=(x:number,z:number,a:number,b:number,h:number)=>{
+    const j=k.edge(x,z,a,b,[0,1]), f={...j,o:k.at(j,0,0,.24)};
+    k.boxF(f,-.05,.008,j.len+.1,h,-.51,0,knoxStone);
+    k.boxF(f,0,.11,j.len,.38,.003,.16,knoxStone);
+    k.boxF(f,0,.49,j.len,.13,.003,.21,weathered);
+    return f;
+  };
+  const g=wall(721.89,1178.44,731.76,1178.28,14.51);
+  relief(k,g,[[.68,14.49],[g.len-.68,14.49],[g.len/2,17.73]],-2,.01,knoxStone);
+  for(const c of [2.48,4.88,7.25])for(const y of [5.64,9.08])casement(k,g,c,y,1.49,1.72,2,1);
+  for(const c of [4.18,5.91])casement(k,g,c,12.47,1.56,1.62,2);
+  k.gable({cx:726.87,cz:1172.28,w:11.89,d:9.62,rot:Math.PI/2},14.44,17.61,'slate:#778479',knoxStone,.13);
+  const w=wall(731.73,1177.04,745.17,1176.81,14.48);
+  const e=wall(750.82,1177.04,770.06,1176.72,14.49);
+  for(const f of [w,e]){
+    const west=f===w;
+    for(const c of west?[2.52,6.52,8.81,11.98]:[1.23,4.53,6.57,11.24,14.76]){
+      casement(k,f,c,9.07,1.42,1.68,2);
+      if(west)casement(k,f,c,5.66,1.44,1.66,2);
+    }
+    k.boxF(f,0,11.05,f.len,.17,.01,.27,weathered);
+    k.boxF(f,0,12.18,f.len,.15,.01,.26,'paint:#688478');
+    for(const c of west?[2.61,8]:[5.38,14.94]){
+      const a=k.at(f,c,0,-.52),o={cx:a.x,cz:a.z,w:2.06,d:1.79};
+      k.box(o,12.36,14.02,'paint:#64473c');
+      casement(k,k.side(o,'+z'),1.03,12.62,1.62,1.14,2);
+      k.hip(o,14.02,14.66,'slate:#657870',.12);
+    }
+    for(const c of west?[.51]:[2.37,9.73])k.boxF(f,c,.14,.095,11.99,.23,.33,'paint:#514f42');
+  }
+  k.gable({cx:750.93,cz:1171.6,w:38.54,d:11.96},12.61,17.52,'slate:#809288',knoxStone,.11);
+  for(const x of [732.81,752.22,761.86])
+    k.box({cx:x,cz:1172.16,w:.82,d:.97},14.52,18.39,knoxStone,weathered);
+  const mid=wall(745.19,1177.48,750.83,1177.39,15.32);
+  casement(k,mid,2.76,12.6,1.57,1.52,2);
+  k.boxF(mid,1.26,8.74,3.15,2.69,.01,.45,knoxStone);
+  casement(k,mid,2.84,9.04,2.78,1.78,4,1,.49);
+  for(const c of [.04,2.05,4.12])k.boxF(mid,c,15.31,1.46,.68,-.48,.13,knoxStone);
+  for(const [x,z,depth] of [[731.74,1176.91,1.72],[745.17,1176.77,1],[750.83,1176.89,.81],[770.10,1176.43,2.05]]){
+    k.box({cx:x,cz:z+depth/2,w:.45,d:depth},.005,14.42,knoxStone);
+  }
+  // Ridout's leaf-off plate: a small louvre beside a five-light chapel window.
+  wall(770.09,1178.18,782.39,1177.98,14.47);
+  // Looking west down path 159 with Myhal on the left, the gable
+  // is on the Circle face, not the long receding wall.
+  const f=k.edge(784.18,1177.22,784.24,1164.92,[1,0]);
+  k.boxF(f,.03,.008,f.len-.03,14.51,-.81,0,knoxStone);
+  const c=8.02;
+  relief(k,f,[[3.8,14.46],[12.26,14.46],[c,17.13]],-2.06,.006,knoxStone);
+  mould(k,f,[[3.8,14.46],[c,17.16],[12.26,14.46]],[[3.8,14.32],[c,16.97],[12.26,14.32]],.18,.17,weathered);
+  hood(k,f,c,5.9,5.26,7.76,5);
+  for(const t of [-1,1])mould(k,f,lancet(c+t*1.33-.92,10.5,1.84,2.05,1.26),
+    lancet(c+t*1.33-.84,10.51,1.68,1.86,1.14),.28,.178,trim);
+  for(const t of [.31,4.02,11.91]){
+    pier(k,f,t,.006,13.06,1.09,.82);
+    k.boxF(f,t-.72,.012,1.44,1.51,.029,.94,knoxStone);
+    k.boxF(f,t-.75,1.52,1.5,.25,.024,.98,weathered);
+  }
+  for(const y of [1.51,3.54])k.boxF(f,0,y,f.len,.19,.018,.39,weathered);
+  hood(k,f,2.26,8.29,.99,1.99,1);
+  for(let i=0;i<6;i++)k.boxF(f,1.94,8.48+i*.21,.64,.093,.095,.22,'paint:#564d41');
+  k.boxF(f,1,.02,.096,13.55,.42,.52,'paint:#64786b');
+  for(const [x,z,a,b] of [[783.74,1165.12,783.89,1173.07],[783.36,1173.08,783.43,1176.55],
+    [782.36,1176.57,782.39,1177.98],[782.19,1165.15,783.74,1165.12],
+    [783.89,1173.07,783.36,1173.08],[783.43,1176.55,782.36,1176.57]]){
+    const j=k.edge(x,z,a,b);
+    k.boxF(j,-.11,.007,j.len+.22,14.48,-.08,.21,knoxStone);
+    for(const y of [1.54,3.56])k.boxF(j,-.08,y,j.len+.16,.16,.12,.37,weathered);
+  }
+}
+
+function garden(k:Kit){
+  const ring=(x:number,z:number,r:number):V2[]=>Array.from({length:10},(_,i)=>[x+r*Math.cos(i*Math.PI/5),z+r*Math.sin(i*Math.PI/5)]);
+  for(const [x,z] of [[741.5,1125],[751.5,1155]]){
+    k.prism(ring(x,z,1.24),.012,.095,weathered,'paint:#604c3f');
+    for(const [y,rad,h] of [[.09,.32,.17],[.26,.16,.29],[.55,.46,.13],[.68,.11,.27],[.95,.28,.10],[1.05,.078,.26],[1.31,.17,.09]]){
+      k.prism(ring(x,z,rad),y,y+h,weathered,trim);
+    }
+    for(let i=0;i<12;i++){
+      const a=x+.92*Math.cos(i*Math.PI/6),b=z+.92*Math.sin(i*Math.PI/6);
+      k.prism(ring(a,b,.19),.09,.13+.056*(i%3),'paint:#557147',i%2?'paint:#ac4642':'paint:#ddd6bb');
+    }
+  }
+  for(const [x,z,w,h] of [[737.42,1131.78,.64,.76],[737.47,1125.38,.68,1.03],[737.44,1123.97,.68,.85],
+    [761.92,1163.47,.64,1.07],[782.41,1144.07,.97,1.92],[782.21,1145.32,.76,1.39],
+    [782.16,1131.98,.95,1.96],[782.11,1130.72,.79,1.38],[737.57,1122.6,.74,1.2],
+    [737.51,1127,.80,1.48],[737.55,1129.53,.83,1.57],[737.61,1130.62,.67,1.33]]){
+    k.prism(ring(x,z,w*.92),.018,h*.51,'paint:#557147');
+    for(const a of [0,2.1,4.2]){
+      const u=x+.39*w*Math.sin(a),v=z+.39*w*Math.cos(a);
+      k.cone(u,v,.63*w,h*.28,h*(.85+.12*Math.cos(a)),'paint:#557147',7);
+    }
+    k.cone(x,z,w*.9,h*.49,h*.91,'paint:#889862',8);
+  }
+}
+
 const model:BuildingModel={
   name:'Knox College',overlay:true,
   facades:[
     ...newWalls,
+    {label:'Chapel east gable and shoulder',a:[783.43,1176.55],b:[783.74,1165.12],photos:1},
+    {label:'South residence gable',a:[721.89,1178.44],b:[731.76,1178.28],photos:1},
+    {label:'South residence upper west',a:[731.73,1177.04],b:[745.17,1176.81],photos:1},
+    {label:'South residence upper bay',a:[745.19,1177.48],b:[750.83,1177.39],photos:1},
+    {label:'South residence upper east',a:[750.82,1177.04],b:[770.06,1176.72],photos:1},
     {label:'Belfry, north louvres',a:[belfryWest,belfryNorth],b:[belfryWest+belfry.w,belfryNorth],photos:2},
     {label:'Belfry, west louvres',a:[belfryWest,belfryNorth],b:[belfryWest,belfryNorth+belfry.d],photos:2},
     {label:'Circle entrance, traceried portal and stair',a:east,b:north,photos:3},
@@ -570,7 +887,7 @@ const model:BuildingModel={
     {label:'St George tower, upper south return',a:westB,b:[733.01,1144.47],photos:1}
   ],
   views:[
-    {label:'Circle portal, Sokolov',cam:[813,1.7,1137.56],look:[781.8,5.22,1138.12],fov:16.5,imageSize:[960, 1208],ref:folder+'sokolov-2021.jpg'},
+    {label:'Circle portal, Sokolov',cam:[813,1.7,1137.56],look:[781.8,5.56,1138.12],fov:17.15,imageSize:[960, 1208],ref:folder+'sokolov-2021.jpg'},
     {label:'Circle vestibule from the lawn path',cam:[809,1.7,1134],look:[781,4.9,1137.1],fov:51,imageSize:[500, 375],ref:folder+'circle-front.jpg'},
     {label:'St George tower from southwest',cam:[696,1.7,1157],look:[720,10.6,1139],fov:60,imageSize:[960, 661],ref:folder+'simonp-2005.jpg'},
     {label:'Circle porch from northeast',cam:[806,1.7,1124],look:[782,5.1,1138],fov:55,imageSize:[960, 720],ref:folder+'circle-oblique.jpg'},
@@ -580,14 +897,21 @@ const model:BuildingModel={
     {label:"St George entrance, Daeva Trac December 2023",cam:[706.586, 1.931, 1139.158],look:[726.584, 6.732, 1139.454],fov:77.842,imageSize:[547, 730],ref:"https://commons.wikimedia.org/wiki/File:Knox_College_in_Ontario_(December_2023).jpg"},
     {label:"East end of cloister, Ivan Hernandez February 2008",cam:[756.626, 3.143, 1157.556],look:[759.019, 4.842, 1137.7],fov:68.501,imageSize:[500, 375],ref:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Knoxcollege_snow1.jpg/500px-Knoxcollege_snow1.jpg"},
     {label:"West end of cloister, Ivan Hernandez February 2008",cam:[749.836, 1.321, 1157.357],look:[742.836, 1.52, 1138.622],fov:71.073,imageSize:[500, 375],ref:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Knoxcollege_snow2.jpg/500px-Knoxcollege_snow2.jpg"},
-    {label:"Book stack, Thomas Guignard February 2025",cam:[769.407, 1.817, 1073.446],look:[766.057, 4.514, 1093.163],fov:24.93,imageSize:[487, 730],ref:"https://thomasguignard.photo/wp-content/uploads/sites/6/2025/04/tguignard-web-uoft-knox-caven-6400.jpg"},
+    {label:"Book stack, Thomas Guignard February 2025",cam:[766.3,3.2,1081.1],look:[765.18,5.67,1095.95],fov:36.5,imageSize:[487, 730],ref:"https://thomasguignard.photo/wp-content/uploads/sites/6/2025/04/tguignard-web-uoft-knox-caven-6400.jpg"},
     {label:"North court toward residence, U of T alumni",cam:[748.616, 1.472, 1120.141],look:[736.158, 8.019, 1135.787],fov:100.238,imageSize:[900, 600],ref:"https://alumni.utoronto.ca/sites/default/files/assets/article/main-image/Knox-College-web-lead.jpg"},
     {label:"South court from northwest, Jeff Hitchcock 2015",cam:[743.397, 2.225, 1145.593],look:[757.546, 9.161, 1159.728],fov:88.027,imageSize:[900, 596],ref:folder+'arbron-2015.jpg'},
     {label:"St George residence, Stu Spivack December 2008",cam:[688.194, 1.764, 1135.135],look:[707.942, 6.322, 1138.299],fov:40.368,imageSize:[485, 730],ref:'https://commons.wikimedia.org/wiki/File:University_of_Toronto_(3153999486).jpg'},
     {label:'Chapel and library from the Circle, Chapman and McGiffin period plate',cam:[859.259, 1.669, 1097.462],look:[841.041, 4.772, 1105.715],fov:65.316,imageSize:[900, 358],ref:'https://www.archiseek.com/wp-content/gallery/canada-on-toronto/0237.jpg'}
+,
+    {label:'MarcusObal north court',cam:[754,1.58,1120],look:[736.45,8,1136],fov:72,imageSize:[960,643],ref:'https://commons.wikimedia.org/wiki/File:Knox_College_Courtyard.JPG'},
+    {label:'PMT excavation, present Myhal in foreground',cam:[746,5.8,1238],look:[746,-5.96,1177],fov:57,imageSize:[960,720],ref:'https://urbantoronto.ca/forum/attachments/p1070434-jpg.81326/'},
+    {label:'Ridout passage and gable',cam:[821,1.61,1184],look:[781,12.7,1184],fov:57,imageSize:[960,713],ref:'https://educationsnapshots.com/wp-content/uploads/sites/4/2019/12/university-of-toronto-myhal-centre-for-engineering-innovation-entrepreneurship-6.jpg'},
+    {label:'Chapman and McGiffin cloister interior, left panel',cam:[746.61,1.46,1137.87],look:[749.35,1.93,1140.6],fov:52,imageSize:[489,600],ref:'https://www.archiseek.com/wp-content/gallery/canada-on-toronto/0238.jpg'}
+,
+    {label:'Sharma snowstorm, probable west turn from south court',cam:[736.18,1.66,1156.59],look:[735.39,1.21,1143.93],fov:43,imageSize:[455,428],ref:'https://knox.utoronto.ca/wp-content/uploads/2022/02/2022-01-Spring-Vocations-FINAL-screen.pdf#page=8'}
   ],
   build(k){
-    entrance(k); tower(k); westLanding(k);
+    entrance(k); tower(k); westLanding(k); myhalSide(k); garden(k);
     chapelRange(k); caven(k); cloister(k); courtRooms(k); residenceWings(k); southCourtBow(k);
   }
 };

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "South hall lights",
+      "a": [
+        1450.05,
+        790.42
+      ],
+      "b": [
+        1430.77,
+        790.26
+      ],
+      "view": 0,
+      "note": "City 2021 plate 20. Repeated high round arches, foliage masks eastern end.",
+      "building": "Brennan Hall"
+    },
+    {
+      "label": "West high gable",
+      "a": [
+        1418.77,
+        790.83
+      ],
+      "b": [
+        1418.85,
+        778.13
+      ],
+      "view": 0,
+      "note": "City plate 20. Upper paired lights only. Tree masks lower wall.",
+      "building": "Brennan Hall"
+    },
+    {
+      "label": "Student Services court",
+      "a": [
+        1423.1,
+        748.25
+      ],
+      "b": [
+        1438.09,
+        733.19
+      ],
+      "view": 1,
+      "note": "Arban exterior. Diagonal overhang on City 1489. Registration and end counts provisional.",
+      "building": "Brennan Hall"
+    }
+  ]
+}

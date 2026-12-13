@@ -12,7 +12,7 @@
         565.31
       ],
       "view": 9,
-      "note": "2026-11-26 · Street oblique shows a receding glazed edge. Obtain the corner from the south for its depth and divisions."
+      "note": "2026-11-26 · Street oblique shows a receding glazed edge. Obtain the corner from the south for its depth and divisions. Current v9 uses Maxgluskinfront. The earlier check used the Dewees photograph. Confirm the reveal from the south."
     },
     {
       "building": "Max Gluskin House",
@@ -40,7 +40,7 @@
         575.46
       ],
       "view": 0,
-      "note": "2026-11-26 · Recess visible, sash and reveal depth estimated. Photograph from inside recess facing north."
+      "note": "2026-11-26 · Recess visible, sash and reveal depth estimated. Photograph from inside recess facing north. The prior v0 was the Krawczyk oblique. Current v0 is the Silence&Motion winter approach. Cross-check the south end from v25."
     },
     {
       "building": "Max Gluskin House",
@@ -67,8 +67,8 @@
         664,
         558.65
       ],
-      "view": 3,
-      "note": "2026-11-26 · Repeated narrow upper lights supported by 2008 construction image. Finished grade and spacing need a completed parking-side photograph."
+      "view": 23,
+      "note": "2026-11-26 · Repeated narrow upper lights supported by 2008 construction image. Finished grade and spacing need a completed parking-side photograph. Original v3 used the Dewees construction photograph. Current v23 is a low inspection angle only. Check the upper strip from the north lot."
     },
     {
       "building": "Max Gluskin House",
@@ -81,8 +81,8 @@
         677.98,
         591.98
       ],
-      "view": 0,
-      "note": "2026-11-26 · Oblique controls eastern return. Photograph parallel to garden to establish lower openings."
+      "view": 32,
+      "note": "2026-11-26 · Oblique controls eastern return. Photograph parallel to garden to establish lower openings. Original v0 used the Krawczyk oblique. Current v32 checks the wall from the west. Keep the base provisional."
     },
     {
       "building": "Max Gluskin House",
@@ -139,6 +139,34 @@
       ],
       "view": 5,
       "note": "2026-11-26 · Historic house masks terminal modules. Photograph rust-to-brick junction square-on."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "bpNichol Lane · paired lights and recessed base",
+      "a": [
+        630.7,
+        563.84
+      ],
+      "b": [
+        630.92,
+        590.39
+      ],
+      "view": 11,
+      "note": "Eight paired upper strips and dark sill band. Pitch estimated from perspective and City. Glazing head visible, grade cut off. Curie v11. Verify grade and the far end from both ends of bpNichol Lane."
+    },
+    {
+      "building": "Max Gluskin House",
+      "label": "Lane · louvred brick return",
+      "a": [
+        630.94,
+        590.46
+      ],
+      "b": [
+        634.64,
+        590.44
+      ],
+      "view": 11,
+      "note": "Mostly brick to the steel turn with a vent. Check base and final louvre height. Curie v11. Verify grade and the far end from both ends of bpNichol Lane."
     }
   ]
 }

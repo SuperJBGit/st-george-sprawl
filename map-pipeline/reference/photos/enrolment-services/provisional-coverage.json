@@ -12,7 +12,7 @@
         345.91
       ],
       "view": 2,
-      "note": "Registrar photo hosted in 2025 shows three nosings and the ramp. Obtain a side view of the door plane and lowest tread to establish recess and slope."
+      "note": "Registrar close, uploaded May 2025. Splayed portal, straight lintel, shallow head, three nosings and south ramp are visible. Recess, stair depth, finish, rail end and slope approximate. Photograph side-on with the threshold, ramp foot and bottom nosing."
     },
     {
       "building": "Enrolment Services",
@@ -26,7 +26,7 @@
         354.76
       ],
       "view": 1,
-      "note": "SimonP 2010 and the winter front show continuous spandrels. Inspect the exposed City strip and cap-to-main-roof junction in the same diagonal."
+      "note": "SimonP 2010 and Krawczyk v0. Facets, cap and hip join broadly agree. Cap width and silhouette relative to main ridge differ. Obtain a reverse from northeast including both peaks."
     },
     {
       "building": "Enrolment Services",
@@ -40,7 +40,21 @@
         354.7
       ],
       "view": 1,
-      "note": "Winter diagonal loses the western endpoint in the planting. Look east along Jackman to establish the last bay and base."
+      "note": "SimonP 2010. Visible upper return/dormer, approximate west limit. Jackman, trees and fence interrupt grade. Look east from the public Jackman-side passage with the dormer, last jamb and plinth in frame."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "Jackman side · south return and dormer",
+      "a": [
+        674.17,
+        355.0028
+      ],
+      "b": [
+        669.3,
+        354.6978
+      ],
+      "view": 1,
+      "note": "SimonP winter oblique, v1. East part of red-brick south return between the turret and west dormer, grade to eaves. The upper stacks have separate checked limits. Base, window depth and plinth behind planting are approximate. Look east from the Jackman-side passage with grade and the first turret facet in frame."
     }
   ]
 }

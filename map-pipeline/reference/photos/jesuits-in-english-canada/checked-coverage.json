@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "label": "Sacred Heart arch",
+      "a": [
+        1312.832,
+        940.96
+      ],
+      "b": [
+        1312.774,
+        937.39
+      ],
+      "building": "Jesuits in English Canada",
+      "view": 0,
+      "note": "Swan 2019, stone portal above sign only, jambs to lintel and shallow arch profile."
+    }
+  ]
+}

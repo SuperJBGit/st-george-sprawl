@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Health Sciences Building",
+      "label": "College · five office window rows",
+      "a": [
+        950.2998,
+        1462.5416
+      ],
+      "b": [
+        1018.298,
+        1462.0448
+      ],
+      "view": 0,
+      "note": "Five stacked office window rows, alternate short lights, stone fins and roof slab. Exclude the hedge-screened base and the outermost cropped stations."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "College · portal and stairs",
+      "a": [
+        966.7093,
+        1462.4217
+      ],
+      "b": [
+        988.6988,
+        1462.261
+      ],
+      "view": 3,
+      "note": "College portico, central columns, high transom and glass doors. The four-step approach and rail ends follow the 2020 photograph; present grade is provisional."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "McCaul · punched limestone flank",
+      "a": [
+        942.3726,
+        1470.5797
+      ],
+      "b": [
+        942.4979,
+        1484.3591
+      ],
+      "view": 1,
+      "note": "Two rows of four punched McCaul lights above the granite base. Jambs and sill register in the oblique. Exact dimensions are photo estimates."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "South · service bands beside McCaul",
+      "a": [
+        945.0499,
+        1490.0717
+      ],
+      "b": [
+        961.7595,
+        1489.9497
+      ],
+      "view": 6,
+      "note": "Two visible lower south bands, regularly spaced piers and service-plinth breaks. The bridge landing is excluded from this checked evidence."
+    }
+  ]
+}

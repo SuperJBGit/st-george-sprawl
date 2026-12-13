@@ -3,36 +3,56 @@ import type { Frame, Kit, V2 } from '../kit/kit';
 import { laboratoryPane } from '../kit/laboratoryGlass';
 import { facadeInscription } from '../kit/facadeInscription';
 
-const stone='libraryStone:#c3bdab,#a49e90', trim='stucco:#cabc9e', sash='paint:#e6dec8';
+const stone='libraryStone:#c6bca5,#b6ab92', trim='stucco:#cabc9e', sash='paint:#e6dec8';
 const wood='paint:#64472f', brass='metal:#c8a96a', slate='slate:#65727b';
 const centre=243.18, eave=9.03, backX=677.51;
 const warm='https://dutoronto.org/images/H1.webp', winter='https://dutoronto.org/images/snow.webp';
 const reverse='https://jamesmccreath.ca/wp-content/uploads/2016/10/180_St.George-4.jpg';
 
-function leadedLight(k:Kit,f:Frame,t:number,y:number,w:number,h:number,d:number){
-  laboratoryPane(k,f,t,y,w,h,d,y<4);
-  for(const x of [t,t+w-.055])k.boxF(f,x,y,.055,h,d+.005,d+.087,sash);
-  for(const yy of [y,y+h-.065])k.boxF(f,t+.055,yy,w-.11,.065,d+.008,d+.088,sash);
-  for(let i=1;i<3;i++)k.boxF(f,t+w*i/3-.009,y+.065,.018,h-.13,d+.011,d+.024,'metal:#686b63');
-  for(let i=1;i<7;i++)k.boxF(f,t+.055,y+h*i/7,w-.11,.018,d+.028,d+.040,'metal:#686b63');
-  k.boxF(f,t-.045,y-.09,w+.09,.09,d-.02,d+.13,trim);
-}
-function bow(k:Kit,start:number,end:number){
-  // Six window-bearing facets approximate each continuous swept bay.
-  const points:V2[]=[];
-  for(let i=0;i<=6;i++){
-    const a=-1.08+2.16*i/6;
-    points.push([backX+1.62*(Math.cos(a)-Math.cos(1.08))/(1-Math.cos(1.08)),
-      (start+end)/2+(end-start)*Math.sin(a)/(2*Math.sin(1.08))]);
+function light(k: Kit, f: Frame, t: number, y: number, width: number, height: number, depth: number, leaded: boolean, frameMaterial = sash) {
+  const rim = .059;
+  laboratoryPane(k, f, t, y, width, height, depth, y < 5);
+  for (const side of [t, t + width - rim]) k.boxF(f, side, y, rim, height, depth + .001, depth + .055, frameMaterial);
+  for (const rail of [y, y + height - rim]) k.boxF(f, t + rim, rail, width - 2 * rim, rim, depth + .002, depth + .056, frameMaterial);
+  if (leaded) {
+    const came = 'metal:#6c695c';
+    for (let i = 1; i < 4; i++) k.boxF(f, t + width * i / 4 - .007, y + rim, .014, height - 2 * rim, depth + .005, depth + .015, came);
+    for (let i = 1; i < 9; i++) k.boxF(f, t + rim, y + height * i / 9 - .007, width - 2 * rim, .014, depth + .018, depth + .028, came);
   }
-  for(let i=1;i<points.length;i++){
-    const f=k.edge(...points[i-1],...points[i],[1,0]);
-    k.boxF(f,0,.025,f.len,eave-.025,-.075,0,stone);
-    for(const [y,h] of [[1.46,1.92],[6.33,1.83]]){
-      const w=f.len-.13;
-      k.boxF(f,.028,y-.05,f.len-.056,h+.13,.016,.080,trim);
-      leadedLight(k,f,(f.len-w)/2,y,w,h,.094);
+}
+
+// Open from the front face to the sash seat. Each sloping lining catches light at a different angle.
+function reveal(k: Kit, f: Frame, t: number, y: number, w: number, h: number, depth: number, bevel: number, material: string) {
+  const rim = [[t,y],[t+w,y],[t+w,y+h],[t,y+h]];
+  const seat = [[t+bevel,y+bevel],[t+w-bevel,y+bevel],[t+w-bevel,y+h-bevel],[t+bevel,y+h-bevel]];
+  for (let i = 0; i < 4; i++) {
+    const j = (i + 1) % 4;
+    k.quad(k.at(f,rim[i][0],rim[i][1],0), k.at(f,rim[j][0],rim[j][1],0),
+      k.at(f,seat[j][0],seat[j][1],depth), k.at(f,seat[i][0],seat[i][1],depth), material);
+  }
+}
+
+function bow(k: Kit, start: number, end: number) {
+  const points: V2[] = [];
+  for (let i = 0; i <= 6; i++) {
+    const angle = -1.08 + 2.16 * i / 6;
+    points.push([backX + 1.62 * (Math.cos(angle) - Math.cos(1.08)) / (1 - Math.cos(1.08)),
+      (start + end) / 2 + (end - start) * Math.sin(angle) / (2 * Math.sin(1.08))]);
+  }
+  for (let i = 1; i < points.length; i++) {
+    const f = k.edge(...points[i-1], ...points[i], [1,0]);
+    const border = .075, bevel = .045, depth = -.148;
+    const width = f.len - 2 * border;
+    let base = .025;
+    for (const [sill, head] of [[1.99,4.52],[6.22,8.39]]) {
+      k.boxF(f, 0, base, f.len, sill - base, -.065, 0, stone);
+      for (const t of [0, f.len - border]) k.boxF(f, t, sill, border, head - sill, -.065, 0, trim);
+      reveal(k, f, border, sill, width, head - sill, depth, bevel, trim);
+      light(k, f, border + bevel, sill + bevel, width - 2 * bevel, head - sill - 2 * bevel, depth, true);
+      k.boxF(f, border - .013, sill - .068, width + .026, .06, .002, .091, trim);
+      base = head;
     }
+    k.boxF(f, 0, base, f.len, eave - base, -.065, 0, stone);
   }
 }
 function ball(k:Kit,x:number,z:number,y:number,r:number){
@@ -65,13 +85,25 @@ function terrace(k:Kit,f:Frame){
   }
 }
 function entry(k:Kit,f:Frame){
-  k.boxF(f,-1.42,.027,2.84,eave-.027,-.14,0,trim);
-  k.boxF(f,-.745,.68,1.49,2.76,.035,.085,wood);
-  for(const x of [-.60,.045]){
-    k.boxF(f,x,.86,.55,1.49,.089,.15,'paint:#795a41');
-    leadedLight(k,f,x+.035,2.53,.48,.54,.10);
+  // The chapter front shows one timber leaf with two square lights and two tall inset panels.
+  const left = -.735, doorWidth = 1.47, floor = .67, doorTop = 3.47, seat = -.141;
+  for (const t of [-1.42, -left]) k.boxF(f,t,.027,1.42 + left,doorTop-.027,-.14,0,trim);
+  k.boxF(f,-1.42,doorTop,2.84,eave-doorTop,-.14,0,trim);
+  k.boxF(f,left,.027,doorWidth,floor-.027,-.14,0,trim);
+  reveal(k,f,left,floor,doorWidth,doorTop-floor,seat,.052,'paint:#6e5138');
+  const leaf = 'paint:#654229', panel = 'paint:#745438';
+  k.boxF(f,-.683,floor+.052,1.366,.25,seat-.03,seat,leaf);
+  for (const [t,w] of [[-.683,.135],[-.074,.148],[.548,.135]]) k.boxF(f,t,.972,w,2.32,seat-.031,seat,leaf);
+  for (const [y,h] of [[2.255,.22],[3.014,.278]]) k.boxF(f,-.548,y,1.096,h,seat-.016,seat-.004,leaf);
+  k.boxF(f,-.683,3.292,1.366,.126,seat-.016,seat-.004,leaf);
+  for (const t of [-.548,.074]) {
+    k.boxF(f,t,.972,.474,1.283,seat-.045,seat-.032,panel);
+    for (const x of [t,t+.44]) k.boxF(f,x,.972,.034,1.283,seat-.03,seat+.008,wood);
+    for (const y of [.972,2.21]) k.boxF(f,t+.034,y,.406,.044,seat-.031,seat+.009,wood);
+    light(k,f,t,2.475,.474,.539,seat-.035,false,wood);
   }
-  for(const x of [-.86,.77])k.boxF(f,x,.69,.09,2.90,.01,.17,trim);
+  k.boxF(f,-.13,2.30,.26,.067,seat+.008,seat+.032,brass);
+  k.boxF(f,-.623,1.90,.045,.22,seat+.006,seat+.053,brass);
   for(let i=0;i<4;i++)k.boxF(f,-1.85,.025+i*.16,3.7,.157,.19,4.30-i*.33,trim);
   for(const t of [-2.14,2.14]){
     const p=k.at(f,t,0,2.81);
@@ -80,6 +112,10 @@ function entry(k:Kit,f:Frame){
     k.ngon(p.x,p.z,.265,1.06,4.32,trim,16,trim);
     for(const [y,h,r] of [[1.065,.12,.33],[4.25,.11,.33],[4.365,.10,.38]])
       k.ngon(p.x,p.z,r,y,y+h,trim,16,trim);
+  }
+  for(let i=0;i<20;i++) {
+    const t=-2.45+i*.245;
+    k.boxF(f,t,4.437,.237,.019,.05,3.16,i%3===0?'paint:#704d34':wood);
   }
   k.quad(k.at(f,-2.47,4.46,.045),k.at(f,-2.47,4.46,3.17),k.at(f,2.47,4.46,3.17),k.at(f,2.47,4.46,.045),wood);
   k.boxF(f,-2.47,4.48,4.94,.64,-.04,3.22,trim);
@@ -110,10 +146,13 @@ const model:BuildingModel={
   {label:'North · first limestone return',a:[677.21,236.32],b:[676.26,236.28],photos:1}
  ],
  views:[
-  {label:'Chapter · entrance in colour',cam:[693.8,1.72,237.25],look:[678.3,5.65,243.18],fov:64,imageSize:[1024,768],ref:warm},
+  {label:'Chapter · entrance in colour',cam:[695.7,1.72,243.68],look:[678.6,5.58,243.18],fov:59,imageSize:[1024,768],ref:warm},
   {label:'Chapter · winter approach',cam:[702.1,1.68,237.08],look:[678.2,5.67,243.18],fov:56,imageSize:[960,720],ref:winter},
   {label:'McCreath · south bow beyond Zeta Psi',cam:[698.2,1.70,277.1],look:[676.6,5.89,254.9],fov:63,imageSize:[900,600],ref:reverse},
-  {label:'Chapter · porch and pierced terrace',cam:[686.1,1.65,243.42],look:[678.65,3.91,243.18],fov:81,imageSize:[820,610],ref:warm}
+  {label:'Chapter · porch and pierced terrace',cam:[686.1,1.65,243.42],look:[678.65,3.91,243.18],fov:81,imageSize:[820,610],ref:warm},
+  {label:'Porch from clear north tread, supplementary detail',cam:[682.61,1.93,241.95],look:[677.57,2.38,243.18],fov:69,imageSize:[880,660],ref:warm},
+  {label:'Lower bow reveal from the approach',cam:[683.66,1.80,242.84],look:[678.76,3.55,239.40],fov:57,imageSize:[880,660],ref:warm},
+  {label:'Detached stair, north side of approach',cam:[685.83,1.62,239.13],look:[682.96,.82,243.21],fov:65,imageSize:[880,660],ref:winter}
  ],
  build(k){
   const f=k.edge(backX,centre,backX,centre+1,[1,0]);
@@ -131,8 +170,20 @@ const model:BuildingModel={
   k.face([a,ridgeN,d],slate);k.face([b,c,ridgeS],slate);
   k.boxF(f,-7.18,eave+.01,14.36,.18,-1.55,2.19,'paint:#645e52');
   const g=k.edge(678.73,240.61,678.73,245.75,[1,0]);
-  k.boxF(g,0,9.89,g.len,2.0,-2.85,.07,trim);
-  for(let i=0;i<5;i++)leadedLight(k,g,.12+i*1.00,10.02,.88,1.65,.093);
+  const dormerSill=10.35, dormerHead=11.77, dormerRim=.048, dormerWidth=.87;
+  k.boxF(g,0,9.89,g.len,dormerSill-9.89,-.09,0,trim);
+  k.boxF(g,0,dormerHead,g.len,11.89-dormerHead,-.09,0,trim);
+  let pier=0;
+  for(let i=0;i<5;i++) {
+    const edge=.12+i;
+    k.boxF(g,pier,dormerSill,edge-pier,dormerHead-dormerSill,-.09,0,trim);
+    reveal(k,g,edge,dormerSill,dormerWidth,dormerHead-dormerSill,-.084,dormerRim,trim);
+    light(k,g,edge+dormerRim,dormerSill+dormerRim,dormerWidth-2*dormerRim,dormerHead-dormerSill-2*dormerRim,-.084,false);
+    k.boxF(g,edge+.424,dormerSill+dormerRim,.02,dormerHead-dormerSill-2*dormerRim,-.08,-.052,sash);
+    k.boxF(g,edge+dormerRim,dormerSill+.71,dormerWidth-2*dormerRim,.024,-.049,-.025,sash);
+    pier=edge+dormerWidth;
+  }
+  k.boxF(g,pier,dormerSill,g.len-pier,dormerHead-dormerSill,-.09,0,trim);
   for(const t of [0,g.len])k.face([k.at(g,t,9.89,.06),k.at(g,t,11.93,.06),k.at(g,t,13.48,-4.18),k.at(g,t,9.89,-4.18)],trim,g.u);
   k.quad(k.at(g,-.20,11.94,.27),k.at(g,g.len+.20,11.94,.27),k.at(g,g.len+.20,13.49,-4.18),k.at(g,-.20,13.49,-4.18),slate);
  }

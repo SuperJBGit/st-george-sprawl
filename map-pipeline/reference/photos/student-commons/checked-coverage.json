@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Student Commons",
+      "label": "College Street six glazed upper bays",
+      "a": [
+        551.78,
+        1423.48
+      ],
+      "b": [
+        583.61,
+        1423.67
+      ],
+      "view": 0,
+      "note": "Full College wing, including six broad third-level lights, paired top sashes and the raised arch in the third span from the west."
+    },
+    {
+      "building": "Student Commons",
+      "label": "College Street projecting green glass box",
+      "a": [
+        573.81,
+        1423.61
+      ],
+      "b": [
+        583.61,
+        1423.67
+      ],
+      "view": 1,
+      "note": "Eastern 9.8 m, above the base. Green box has glazed returns, a soffit and a middle floor line. Its cantilever is estimated."
+    },
+    {
+      "building": "Student Commons",
+      "label": "Huron accessible entrance and reading porch",
+      "a": [
+        551.875,
+        1402.3
+      ],
+      "b": [
+        551.852,
+        1407.4
+      ],
+      "view": 4,
+      "note": "Lower accessible entrance beneath a glazed two-storey reading porch. Registration along Huron and recess depth are estimated from the adjacent bay rhythm."
+    },
+    {
+      "building": "Student Commons",
+      "label": "Huron historic window bays",
+      "a": [
+        551.957,
+        1383.23
+      ],
+      "b": [
+        551.78,
+        1423.48
+      ],
+      "view": 3,
+      "note": "Historic wall from just south of the unknown northwest ground return to College, with exposed red piers and two changes of sash scale."
+    },
+    {
+      "building": "Student Commons",
+      "label": "Fields passage historic south wing",
+      "a": [
+        583.61,
+        1423.67
+      ],
+      "b": [
+        583.95,
+        1406.42
+      ],
+      "view": 5,
+      "note": "Grade to eave, with a tall middle light, smaller end openings and recessed base windows."
+    },
+    {
+      "building": "Student Commons",
+      "label": "North wing blind passage end",
+      "a": [
+        586.26,
+        1392.48
+      ],
+      "b": [
+        586.31,
+        1381.12
+      ],
+      "view": 7,
+      "note": "Mostly blank brick above two low openings and a louvered opening. Exact fittings at the foot remain approximate."
+    }
+  ]
+}

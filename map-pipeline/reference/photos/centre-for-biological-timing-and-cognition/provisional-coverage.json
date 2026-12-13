@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Centre for Biological Timing and Cognition",
+      "label": "Huron · sheltered grade entrance",
+      "view": 1,
+      "a": [
+        572.1992,
+        920.3573
+      ],
+      "b": [
+        572.0922,
+        926.5745
+      ],
+      "note": "Sheltered entrance glazing, ramp and handrail. The photograph supports their position and overhang. The leaves, handles and ramp gradient remain estimates."
+    },
+    {
+      "building": "Centre for Biological Timing and Cognition",
+      "label": "South · first curtain-wall return",
+      "view": 0,
+      "a": [
+        571.9684,
+        935.4499
+      ],
+      "b": [
+        576.3956,
+        935.4378
+      ],
+      "note": "First pale curtain-wall return and the immediately visible dark ribbed plane over the plinth. The unphotographed continuation and its openings remain outside the interval."
+    }
+  ]
+}

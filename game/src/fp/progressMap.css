@@ -43,3 +43,14 @@ h3{font-size:13px;line-height:1.3;margin:8px 0 4px}
 .keyRow label{margin:0;font-weight:400;cursor:pointer}
 .keyRow input[type=checkbox]{width:auto;padding:0;margin:0 3px 0 0;vertical-align:middle;accent-color:#816727}
 #selection dd{overflow-wrap:anywhere}
+
+#streetFilters{display:flex;flex-wrap:wrap;gap:6px}
+#streetFilters button{display:inline-flex;align-items:center;gap:6px;color:#29443d;font-size:12px;font-weight:600;padding:7px 9px;border:1px solid #bfcdc3;border-radius:6px;background:#fff}
+#streetFilters button[aria-pressed=true]{background:#174539;border-color:#174539;color:#fff}
+#streetFilters button:not([data-filter=all])::before{content:"";display:block;width:12px;height:4px;background:var(--layer);border-radius:1px;box-shadow:0 0 0 1px #ffffff99}
+#streetFilters button:hover{border-color:#174539}
+#improvements p{font-size:12px;line-height:1.4;margin:9px 0}
+#streetList summary{color:#11594e;font-weight:650;cursor:pointer}
+#upgradeList{max-height:min(32vh,280px);overflow-y:auto}
+#upgradeList small{display:block}
+.overviewImage #improvements{display:none}

@@ -71,6 +71,31 @@ function street(k:Kit) {
   surface(k,wall('',[686.10,1212.74],[686.59,1212.74],[0,1],0),12.31);
   surface(k,wall('',[686.60,1206.12],[685.56,1206.11],[0,-1],0),12.31);
 }
+type Opening={t:number;y:number;w:number;h:number};
+function fittedFace(k:Kit,w:Wall,height:number,holes:Opening[]){
+  const f=k.edge(...w.a,...w.b,w.out);
+  f.o.copy(k.at(f,0,0,.25));
+  // The deepest sill stays in front of this City part's mitred wall plane.
+  k.face([[0,.035],[f.len,.035],[f.len,height],[0,height]].map(([t,y])=>k.at(f,t,y)),brick,f.n,
+    holes.map(o=>k.outline(o.t,o.y,o.w,o.h).map(([t,y])=>k.at(f,t,y))));
+  k.boxF(f,-.025,height,f.len+.05,.14,-.29,.065,coping);
+  return f;
+}
+function lineOpening(k:Kit,f:Frame,o:Opening,depth:number,mat:string){
+  const loop=k.outline(o.t,o.y,o.w,o.h);
+  // The projecting sill or deck closes the bottom edge.
+  for(let i=1;i<4;i++){
+    const [a,b]=loop[i],[c,d]=loop[(i+1)%4];
+    k.quad(k.at(f,a,b,.004),k.at(f,c,d,.004),k.at(f,c,d,-depth),k.at(f,a,b,-depth),mat);
+  }
+}
+function fittedSash(k:Kit,f:Frame,o:Opening,depth:number,rows:number,cols=1){
+  lineOpening(k,f,o,depth,stone);
+  k.window(f,o.t,o.y,o.w,o.h,{glass:'glass:#414a46',frame:sash,panes:[cols,rows],z:-depth-.05});
+  k.boxF(f,o.t-.065,o.y-.12,o.w+.13,.115,-depth,.095,stone);
+  for(const t of [o.t-.070,o.t+o.w]) k.boxF(f,t,o.y,.070,o.h,0,.044,stone);
+  k.boxF(f,o.t-.07,o.y+o.h,o.w+.14,.085,0,.045,stone);
+}
 function publicEntrance(k:Kit) {
   const s=surface(k,stair,10.52);
   k.window(s,1.10,1.63,2.14,6.39,{glass,frame:sash,panes:[3,5],surround:stone,sw:.14});
@@ -93,47 +118,81 @@ function publicEntrance(k:Kit) {
   k.boxF(d,-.13,2.94,3.94,.21,-.22,1.48,coping);
   for(const t of [.025,3.26]) k.boxF(d,t,.055,.31,2.882,1.00,1.34,stone);
   k.boxF(d,.035,.048,3.60,.05,.03,1.56,stone);
-  const b=surface(k,southBank,12.33);
+  // Opening intersections from the 2018 oblique, on the registered south face.
+  const jambs=[[658.30,659.47],[659.96,660.98],[661.52,662.54],[663.14,664.16],
+    [664.69,665.67],[666.33,667.41],[668.22,669.25],[669.88,670.92],
+    [671.61,672.63],[673.39,674.40],[675.10,676.08]];
+  const upperLights=jambs.map(([a,b])=>({t:a-southBank.a[0],w:b-a,y:3.58,h:7.59}));
+  const lowLights=[658.38,661.55,664.76,668.23,671.55,674.94].map(x=>({t:x-southBank.a[0],w:.97,y:.56,h:1.47}));
+  const b=fittedFace(k,southBank,12.33,[...upperLights,...lowLights]);
   belt(k,b);
-  for(let i=0;i<11;i++){
-    const c=1.51+i*1.84;
-    tall(k,b,c,1.36,11.18,i===2||i===6);
-  }
-  for(let i=0;i<6;i++) low(k,b,1.55+i*3.67,1.12);
+  upperLights.forEach((o,i)=>{
+    fittedSash(k,b,o,.135,7);
+    k.boxF(b,o.t+.024,6.38,o.w-.048,1.46,-.119,-.089,panel);
+    if(i===0||i===1||i===3||i===7){
+      const y=i===0?6.14:10.62;
+      k.boxF(b,o.t+.055,y,o.w*.57,.43,-.074,.23,'metal:#8f9893');
+      k.boxF(b,o.t+.10,y+.06,o.w*.45,.29,.232,.247,'paint:#535c5b');
+    }
+  });
+  lowLights.forEach(o=>fittedSash(k,b,o,.11,2));
   const end=surface(k,southEnd,10.60,false);
   belt(k,end);
   tall(k,end,1.6,1.50,9.87);
   surface(k,wall('',[648.56,1216.51],[648.56,1221.60],[-1,0],0),10.52,false);
 }
 function service(k:Kit) {
-  const w=surface(k,west,9.58,false);
+  const door:Opening={t:3.02,y:4.10,w:.61,h:2.22};
+  const vents=[.72,2.67,4.57,6.68,8.84,11.09,13.32,15.62,17.97,20.46,22.89,24.35]
+    .map(t=>({t,y:1.18,w:.72,h:1.27}));
+  const w=fittedFace(k,west,9.58,[door,...vents]);
   belt(k,w);
-  for(const t of [1.15,5.1,8.9,12.9,16.6,20.4,24.1])
-    k.boxF(w,t,1.34,.82,.41,.012,.054,dark);
-  const t=2.84;
-  k.window(w,t-.50,2.24,1.0,2.21,{glass:'paint:#d8d6c8',surround:iron,sw:.085,sill:''});
-  k.boxF(w,t-1.14,2.05,2.28,.17,.055,1.39,iron);
-  for(const u of [-1.04,0,1.04]) k.boxF(w,t+u-.034,2.22,.068,.99,1.28,1.35,iron);
-  for(const y of [2.66,3.21]){
-    k.boxF(w,t-1.12,y,2.24,.055,1.26,1.37,iron);
-    for(const u of [-1.08,1.08]) k.boxF(w,t+u-.028,y,.056,.055,.07,1.25,iron);
+  for(const o of vents){
+    lineOpening(k,w,o,.12,brick);
+    k.boxF(w,o.t,o.y,o.w,o.h,-.15,-.12,'brick:#876759,#968070');
+    k.boxF(w,o.t-.052,o.y-.089,o.w+.104,.087,-.13,.052,stone);
   }
-  for(const u of [-.89,.89]){
-    const a=t+u;
-    k.face([k.at(w,a,.99,.06),k.at(w,a,1.15,.06),k.at(w,a,2.04,1.28),k.at(w,a,1.89,1.28)],iron,w.u);
+  lineOpening(k,w,door,.10,brick);
+  k.boxF(w,door.t,door.y,door.w,door.h,-.12,-.10,'paint:#cdc8bb');
+  k.boxF(w,door.t-.065,door.y+door.h,door.w+.13,.135,-.07,.078,stone);
+  k.boxF(w,door.t+.09,door.y+.97,.08,.036,-.095,-.045,iron);
+  k.boxF(w,door.t-.48,6.57,.18,.25,.015,.18,'paint:#65665e');
+  // Both photos identify the deck above the west belt. Ends and stand-off are estimates.
+  const start=.22,end=3.73,deck=4.10;
+  k.boxF(w,start,deck-.16,end-start,.16,-.045,1.055,iron);
+  for(let i=0;i<4;i++){
+    const t=start+.035+i*(end-start-.11)/3;
+    k.boxF(w,t,deck,.04,1.00,.994,1.045,iron);
   }
-  const r=surface(k,southwest,9.58,false);
-  belt(k,r);
-  for(const c of [2.56,6.50]) tall(k,r,c,1.68,8.94);
+  for(const y of [deck+.48,deck+.97]){
+    k.boxF(w,start,y,end-start,.050,1.01,1.06,iron);
+    for(const t of [start,end-.05])k.boxF(w,t,y,.042,.050,.025,1.004,iron);
+  }
+  for(const t of [start+.13,start+1.12,start+2.17,end-.17]){
+    k.boxF(w,t,2.83,.078,1.09,-.06,.071,iron);
+    const b=k.edge(k.at(w,t,0,.04).x,k.at(w,t,0,.04).z,k.at(w,t,0,1.03).x,k.at(w,t,0,1.03).z);
+    for(const d of [-.035,.035])k.quad(k.at(b,0,2.85,d),k.at(b,b.len,3.85,d),k.at(b,b.len,3.98,d),k.at(b,0,2.98,d),iron);
+  }
+  // The first complete light and part of the next are on the south face, east of the quoin.
+  const lights=[{t:4.04,y:4.81,w:1.12,h:2.98},{t:6.75,y:4.72,w:1.07,h:2.91}];
+  const r=fittedFace(k,southwest,9.58,lights);belt(k,r);
+  lights.forEach((o,i)=>{
+    fittedSash(k,r,o,.14,5,2);
+    k.boxF(r,o.t-.035,o.y-1.11,o.w+.07,.99,-.015,.049,'paint:#948c7d');
+    k.boxF(r,o.t-.07,o.y-1.19,o.w+.14,.074,-.014,.095,stone);
+    if(i===1)k.boxF(r,o.t+.44,o.y+1.79,.54,.43,-.09,.245,'metal:#85908b');
+  });
+  const join=k.edge(635.18,1216.48,635.43,1216.73,[-1,1]);
+  k.boxF(join,0,.035,join.len,9.55,-.045,.009,brick);
 }
 
 const views: View[] = [
   {label:'May 2019 - St. George',cam:[706.1257,2.3500,1220.0536],look:[687.9782,7.4578,1211.6472],fov:93.1978,imageSize:[800,775],ref:'st_May-2019_h279_p15_016.jpg'},
   {label:'August 2026 - St. George',cam:[703.6,2.35,1219.9],look:[686.2,9.3,1210.9],fov:102,imageSize:[800,775],ref:'st_Aug-2026_h279_p20_013.jpg'},
-  {label:'SimonP - Russell entrance',cam:[653.2634,1.6000,1239.7823],look:[653.5101,6.0480,1219.7838],fov:41.5517,imageSize:[600,800],ref:'https://commons.wikimedia.org/wiki/File:Astronomy_%26_Astrophysics_Building.JPG'},
-  {label:'Leaf-off Ursula Franklin oblique',cam:[644.2668,1.6500,1233.4535],look:[658.2242,5.2804,1219.1290],fov:72.9085,imageSize:[978,652],ref:'https://cdn.skyrisecities.com/forum/attachments/50-st-george-png.162076/'},
-  {label:'Gerry - west service landing',cam:[629.25,1.28,1209.18],look:[630.09,4.78,1189.51],fov:52.82,imageSize:[1008,756],ref:'https://www.physics.utoronto.ca/media/images/Matthew_Gerry.original.jpg'},
-  {label:'Lot B ramp mouth and southwest turn',cam:[630.3730,1.6500,1231.3576],look:[632.8716,3.0063,1211.5143],fov:62.0567,imageSize:[900,600],ref:'https://transportation.utoronto.ca/wp-content/uploads/60-St-George-St.jpg'}
+  {label:'SimonP - Russell entrance',cam:[653.2634,1.6000,1239.7823],look:[653.5101,6.0480,1219.7838],fov:41.5517,imageSize:[600,800],ref:'simonp-2009.jpg'},
+  {label:'Leaf-off Ursula Franklin oblique',cam:[645.92908,1.65,1232.59964],look:[658.8218,5.34127,1217.76211],fov:80.17368,imageSize:[978,652],ref:'ursula-leaf-off-reference.jpg'},
+  {label:'Gerry - west service landing',cam:[629.55516,2.91634,1207.10399],look:[629.97537,7.32808,1187.60118],fov:60.44037,imageSize:[1008,756],ref:'gerry-west-reference.jpg'},
+  {label:'Lot B ramp mouth and southwest turn',cam:[631.55292,1.65,1239.88687],look:[633.08297,2.17921,1219.9525],fov:44.51666,imageSize:[900,600],ref:'lot-b-reference.jpg'}
 ];
 const model:BuildingModel={
   name:'Department of Astronomy and Astrophysics',overlay:true,facades:faces,views,

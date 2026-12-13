@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College and Henry southwest corner",
+      "label": "College retained bays",
+      "a": [
+        810.4,
+        1459.21
+      ],
+      "b": [
+        822.16,
+        1459.21
+      ],
+      "view": 0,
+      "note": "August bays. No pub doors inferred. Bind part 2991. Recheck retained brick from across College after removal of scaffolding."
+    },
+    {
+      "building": "College and Henry southwest corner",
+      "label": "Henry end and pendant bay",
+      "a": [
+        822.16,
+        1460.41
+      ],
+      "b": [
+        822.16,
+        1470.45
+      ],
+      "view": 0,
+      "note": "Gable and short pendant bay. Check surviving inlay. Recheck Henry side after scaffolding removal."
+    },
+    {
+      "building": "College and Henry southwest corner",
+      "label": "West brink",
+      "a": [
+        810.411,
+        1460.42
+      ],
+      "b": [
+        810.411,
+        1461.61
+      ],
+      "view": 1,
+      "note": "West terminal only. No deeper west reconstruction. Confirm west cut from the opposite sidewalk."
+    }
+  ]
+}

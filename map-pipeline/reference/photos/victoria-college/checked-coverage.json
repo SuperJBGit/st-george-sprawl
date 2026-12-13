@@ -1,0 +1,102 @@
+{
+  "facades": [
+    {
+      "building": "Victoria College",
+      "label": "Garden entrance arch and steps",
+      "a": [
+        1282.41,
+        677.0
+      ],
+      "b": [
+        1292.02,
+        677.2
+      ],
+      "view": 0,
+      "note": "Nested round arch, recessed entry and approach steps. Individual carved motifs simplified."
+    },
+    {
+      "building": "Victoria College",
+      "label": "Southwest gabled pavilion",
+      "a": [
+        1267.34,
+        677.4
+      ],
+      "b": [
+        1279.92,
+        677.76
+      ],
+      "view": 1,
+      "note": "Three tiers, corbelled bay, arched gable and finials. Some base stones obscured."
+    },
+    {
+      "building": "Victoria College",
+      "label": "Main tower and four corner turrets",
+      "a": [
+        1292.02,
+        677.2
+      ],
+      "b": [
+        1298.68,
+        677.35
+      ],
+      "view": 0,
+      "note": "Tower shoulder and arcades, steep cap and corner turrets. Back of shaft partly concealed."
+    },
+    {
+      "building": "Victoria College",
+      "label": "East circular porch and pointed roof",
+      "a": [
+        1310.26,
+        666.11
+      ],
+      "b": [
+        1310.44,
+        657.75
+      ],
+      "view": 3,
+      "note": "Three deep arches over stone columns, steps, faceted upper glazing and pointed roof. Heights and changing radius estimated."
+    },
+    {
+      "building": "Victoria College",
+      "label": "East wall south of circular porch",
+      "a": [
+        1310.47,
+        675.26
+      ],
+      "b": [
+        1310.26,
+        666.11
+      ],
+      "view": 3,
+      "note": "Three lower lights and upper dormer south of the porch."
+    },
+    {
+      "building": "Victoria College",
+      "label": "North chapel apse",
+      "a": [
+        1293.36,
+        644.68
+      ],
+      "b": [
+        1281.96,
+        644.46
+      ],
+      "view": 5,
+      "note": "Plinth, curved base windows, arched chapel tier, checker band and roof."
+    },
+    {
+      "building": "Victoria College",
+      "label": "West garden wall and projecting bay",
+      "a": [
+        1267.34,
+        677.4
+      ],
+      "b": [
+        1268.09,
+        644.06
+      ],
+      "view": 6,
+      "note": "Rusticated base, projecting canted bay, dormers and narrow upper openings. Door grade unresolved."
+    }
+  ]
+}

@@ -33,6 +33,7 @@ export class Fleet {
   private cabin: ReturnType<typeof makeCockpit> | null = null;
   private heroTail: THREE.MeshStandardMaterial | null = null;
   private heroPaint: THREE.MeshStandardMaterial | null = null;
+  private rideY = NaN; private bank = 0; private grade = 0;
   pitch = 0; roll = 0; private pv = 0; private rv = 0; private spin = 0;
 
   constructor(private cars: Car[]) {
@@ -40,6 +41,9 @@ export class Fleet {
     for (const t of CAR_TYPES) this.geos[t] = buildCarGeo(t);
     cars.forEach((c, k) => {
       const type = typeOf(k);
+      const body = cabinDimensions(type);
+      c.halfLength = body.length/2;
+      c.halfWidth = body.width/2;
       this.slot.push({ type, i: 0, elevation: NaN, hidden: false, wasAwake: false });
       c.color = type === 'taxi' ? -1 : c.color;
     });
@@ -118,6 +122,7 @@ export class Fleet {
     });
     this.hero = root;
     scene.add(root);
+    this.rideY = NaN; this.bank = this.grade = 0;
     this.spin = this.pitch = this.roll = this.pv = this.rv = 0;
   }
 
@@ -132,8 +137,12 @@ export class Fleet {
     const targetPitch = THREE.MathUtils.clamp(c.accel * 0.0065, -0.07, 0.07);         // squat on throttle, dive on brakes
     const targetRoll = THREE.MathUtils.clamp(vF * c.yawRate * 0.0075, -0.09, 0.09);    // lean out of corners
     const k = 90, damp = 11;
-    this.pv += ((targetPitch - this.pitch) * k - this.pv * damp) * dt; this.pitch += this.pv * dt;
-    this.rv += ((targetRoll - this.roll) * k - this.rv * damp) * dt; this.roll += this.rv * dt;
+    // A missed frame must not turn the body spring into a one-frame kick.
+    const steps = Math.max(1, Math.ceil(dt * 120)), sub = dt / steps;
+    for(let i=0;i<steps;i++) {
+      this.pv += ((targetPitch - this.pitch) * k - this.pv * damp) * sub; this.pitch += this.pv * sub;
+      this.rv += ((targetRoll - this.roll) * k - this.rv * damp) * sub; this.roll += this.rv * sub;
+    }
     let lift = 0, riseX = 0, riseZ = 0, spanX = 0, spanZ = 0;
     const fx = Math.cos(c.h), fz = Math.sin(c.h);
     this.spin -= (vF / this.heroWheels[0].radius) * dt;
@@ -152,8 +161,17 @@ export class Fleet {
       (w.g.children[0] as THREE.Group).rotation.z = this.spin;
     }
     // Fit the wheel contact plane. Local +X is forward, local +Z is the right-hand side.
-    this.heroBody.rotation.set(this.roll - Math.atan2(riseZ, spanZ), 0, this.pitch + Math.atan2(riseX, spanX), 'YXZ');
-    this.heroBody.position.y = lift / this.heroWheels.length + Math.abs(this.roll) * 0.4;
+    // Keep the tyres on the sampled surface. The sprung body follows the fitted
+    // road plane instead of taking a full step when just one wheel crosses a seam.
+    const settle = 1 - Math.exp(-dt * 20);
+    this.bank += (Math.atan2(riseZ, spanZ) - this.bank) * settle;
+    this.grade += (Math.atan2(riseX, spanX) - this.grade) * settle;
+    // Smooth the world elevation, not the offset from the already damped camera.
+    const targetY = y + lift / this.heroWheels.length;
+    if (!Number.isFinite(this.rideY) || Math.abs(this.rideY - targetY) > .42) this.rideY = targetY;
+    this.rideY += (targetY - this.rideY) * settle;
+    this.heroBody.rotation.set(this.roll - this.bank, 0, this.pitch + this.grade, 'YXZ');
+    this.heroBody.position.y = this.rideY - y + Math.abs(this.roll) * 0.4;
     if (this.heroTail) this.heroTail.emissiveIntensity = braking ? 2.4 : 0.35;
   }
 }

@@ -4,9 +4,9 @@ import { laboratoryPane } from '../kit/laboratoryGlass';
 
 const brick='brick:#ac6254,#ad7465', band='brick:#995447,#a56e61';
 const green='paint:#638b83', aluminium='paint:#8c9e97', roof='slate:#4b4c51';
-const paving='ashlar:#a5a19a', dark='metal:#454746', riser='paint:#6c6b68';
+const paving='paint:#9b9a99', dark='metal:#454746', riser='paint:#6c6b68';
 const north:V2=[677.25,336.53], midStart:V2=[678.66,340.02], midEnd:V2=[678.70,347.59];
-const southBay:V2[]=[[677.45,350.24],[678.71,350.85],[678.74,353.95],[677.48,355.21],[675.06,355.09],[674.17,354.36]];
+const southBay:V2[]=[[677.45,349.83],[678.71,350.85],[678.74,353.95],[677.48,355.21],[675.06,355.09],[674.17,354.68]];
 const hub:V2=[676.59,352.77];
 
 function pane(k:Kit,f:Frame,t:number,base:number,width:number,height:number,columns:number,depth=.065,frame=aluminium,transom=false){
@@ -43,6 +43,15 @@ function outsideRange(k:Kit,a:V2,b:V2,out:V2,groups:[number,number,number][]){
   }
   return f;
 }
+function faceHead(k:Kit,f:Frame,head:V2[],top:number){
+  const ends=[head[0][0],head[head.length-1][0]];
+  k.face([...head,[ends[1],top],[ends[0],top]].map(([t,y])=>k.at(f,t,y,.19)),'paint:#8e8e83',f.n);
+  for(let i=1;i<head.length;i++){
+    const a=head[i-1],b=head[i];
+    k.quad(k.at(f,...a,.19),k.at(f,...b,.19),k.at(f,...b,.43),k.at(f,...a,.43),'paint:#77796e');
+    k.quad(k.at(f,...a,.433),k.at(f,...b,.433),k.at(f,b[0],b[1]+.038,.433),k.at(f,a[0],a[1]+.038,.433),'metal:#9d9f96');
+  }
+}
 function entrance(k:Kit,f:Frame){
   const centre=f.len*.5,left=centre-2.22,right=centre+2.22,datum=.54,reveal=.96;
   // Keep the glazed plane ahead of the City's rectangular backing. The front brick cheeks
@@ -56,47 +65,59 @@ function entrance(k:Kit,f:Frame){
     for(const t of [.28,centre+.33])pane(k,f,t,y,centre-.60,h,3,reveal+.06+z);
   }
   for(const y of [6.70,10.55])k.boxF(f,.01,y,f.len-.02,.13,reveal+.012,reveal+.052,band);
-  const opening=right-left-.14;
-  // Dark vestibule beyond clear leaves and top-light. Vertical jambs are visible through the front glazing.
-  k.boxF(f,left+.04,datum+.01,opening+.06,3.07,-.17,.02,'paint:#354039');
-  for(const t of [left+.52,centre-.81,right-.48])k.boxF(f,t,datum+.08,.085,2.87,.026,.052,'paint:#787266');
-  for(const t of [left+.57,right-.88])k.boxF(f,t,2.99,.35,.052,.029,.057,'litSurface:#ac9b73');
-  const doorBase=datum+.06, doorTop=3.51;
-  k.quad(k.at(f,left+.07,doorBase,.083),k.at(f,right-.07,doorBase,.083),
-    k.at(f,right-.07,doorTop,.083),k.at(f,left+.07,doorTop,.083),'clearGlass:#667e75',f.n);
-  for(const t of [left+.09,centre-.87,centre,centre+.87,right-.13])k.boxF(f,t-.024,doorBase,.048,doorTop-doorBase,.10,.15,aluminium);
-  k.boxF(f,left+.10,doorBase,opening-.05,.09,.11,.17,dark);
-  k.boxF(f,left+.13,2.66,opening-.12,.075,.166,.236,aluminium);
-  k.boxF(f,centre-.55,datum+.10,1.1,.11,.165,.223,aluminium);
-  for(const t of [centre-.26,centre+.26])k.boxF(f,t-.025,1.40,.05,.38,.167,.238,aluminium);
-  // Shallow arched metal head visible behind the straight street lintel.
-  const head:V2[]=[];
-  for(let i=0;i<=14;i++){
-    const t=i/14;head.push([left+.03+t*(right-left-.06),3.02+.57*Math.sin(Math.PI*t)]);
+  // The inner glazing is narrower than the street lintel. The brick splays
+  // close the opening between the straight street edge and the silver head.
+  const halfGlass=1.57,gl=centre-halfGlass,gr=centre+halfGlass;
+  for(const [outer,inner] of [[left,gl],[right,gr]]){
+    k.quad(k.at(f,outer,datum,reveal),k.at(f,inner,datum,.10),
+      k.at(f,inner,3.65,.10),k.at(f,outer,3.65,reveal),brick);
   }
-  k.face([...head,[right-.03,3.69],[left+.03,3.69]].map(([t,y])=>k.at(f,t,y,.27)),'paint:#58564e',f.n);
-  for(let i=1;i<head.length;i++)k.quad(k.at(f,...head[i-1],.27),k.at(f,...head[i],.27),k.at(f,...head[i],.78),k.at(f,...head[i-1],.78),'paint:#423f36');
+  k.boxF(f,gl,datum,2*halfGlass,3.10,-.16,.012,'paint:#62665e');
+  // A soft reflected horizon crosses the glass. The lit lintel and shadowed
+  // right-hand vestibule wall remain visible behind the silver divisions.
+  laboratoryPane(k,f,gl+.025,datum+.11,2*halfGlass-.05,2.76,.036,true);
+  const interior=(pts:V2[],mat:string)=>
+    k.face(pts.map(([t,y])=>k.at(f,t,y,.057)),mat,f.n);
+  interior([[gl+.09,3.02],[gr-.08,3.02],[gr-.43,2.71],[gl+.28,2.73]],'paint:#b0a78c');
+  interior([[gr-.05,2.80],[gr-.48,2.54],[gr-.48,1.02],[gr-.05,.76]],'paint:#494942');
+  for(const t of [gl+.19,centre+.58])k.boxF(f,t,2.79,.43,.063,.061,.073,'litSurface:#e4d2a5');
+  const doorBase=datum+.06,doorHead=2.74;
+  k.quad(k.at(f,gl,doorBase,.081),k.at(f,gr,doorBase,.081),
+    k.at(f,gr,3.53,.081),k.at(f,gl,3.53,.081),'clearGlass:#c8d0bf',f.n);
+  const silver='metal:#a7aaa2';
+  for(const t of [gl,centre-.71,centre+.35,gr])k.boxF(f,t-.022,doorBase,.044,2.84,.095,.145,silver);
+  k.boxF(f,gl,doorBase,2*halfGlass,.12,.11,.173,silver);
+  k.boxF(f,gl,doorHead,2*halfGlass,.065,.15,.21,silver);
+  for(const t of [centre-.78,centre-.64,centre+.28])k.boxF(f,t,1.33,.029,.34,.16,.225,silver);
+  const head:V2[]=[];
+  for(let i=0;i<=20;i++){
+    const frac=i/20;
+    head.push([gl+frac*2*halfGlass,3.16+.30*Math.sin(Math.PI*frac)]);
+  }
+  faceHead(k,f,head,3.64);
   const up=f.u.clone().set(0,1,0);
   const curve=(radius:number,depth:number,y:number)=>Array.from({length:17},(_,i)=>{
     const a=Math.PI*i/16;
-    return k.at(f,centre+radius*Math.cos(a),y,reveal-.02+depth*Math.sin(a));
+    return k.at(f,centre+.333+radius*Math.cos(a),y,reveal-.02+depth*Math.sin(a));
   });
   for(let i=0;i<3;i++){
-    const radius=3.13-i*.26,depth=1.91-i*.32,y=(i+1)*.177;
-    const bottom=curve(radius,depth,y-.176),top=curve(radius,depth,y),stripe=curve(radius-.037,depth-.04,y+.005);
-    const inner=i===2?[]:curve(radius-.26,depth-.32,y).reverse();
+    const radius=3.80-i*.26,depth=1.762-i*.30,y=(i+1)*.177;
+    const bottom=curve(radius,depth,y-.176),top=curve(radius,depth,y),stripe=curve(radius-.085,depth-.09,y+.005);
+    const inner=i===2?[]:curve(radius-.26,depth-.30,y).reverse();
     for(let j=1;j<top.length;j++){
       k.quad(bottom[j-1],bottom[j],top[j],top[j-1],riser);
-      k.quad(top[j-1],top[j],stripe[j],stripe[j-1],'paint:#d5ba51',up);
+      k.quad(top[j-1],top[j],stripe[j],stripe[j-1],'paint:#f1d13d',up);
     }
     k.face([...stripe,...inner],paving,up);
   }
   k.quad(k.at(f,left,datum,-.02),k.at(f,right,datum,-.02),k.at(f,right,datum,reveal-.026),k.at(f,left,datum,reveal-.026),paving,up);
   // Southern sidewalk ramp rises toward the landing beside the three curved treads.
-  const low=f.len+3.09,end=right+.26,w0=reveal+.085,w1=w0+1.18;
+  const low=f.len+3.09,w0=reveal+.035,w1=w0+.96;
+  const landingEnd=(w:number)=>centre+.333+3.28*Math.sqrt(Math.max(0,1-((w-reveal+.02)/1.162)**2));
+  const end=landingEnd(w1);
   const height=(t:number)=>.035+(low-t)/(low-end)*.494;
   const p=(t:number,w:number,dy=0)=>k.at(f,t,height(t)+dy,w);
-  k.quad(p(low,w0),p(low,w1),p(end,w1),p(end,w0),paving,up);
+  k.quad(p(low,w0),p(low,w1),p(end,w1),k.at(f,landingEnd(w0),.529,w0),paving,up);
   k.quad(k.at(f,low,.018,w1),k.at(f,end,.018,w1),p(end,w1),p(low,w1),riser);
   for(const d of [0,.46])k.quad(p(low,w1,.49+d),p(end,w1,.49+d),p(end,w1,.54+d),p(low,w1,.54+d),'iron',f.n);
   for(let i=0;i<5;i++){const t=end+(low-end)*i/4;k.boxF(f,t-.028,height(t)+.012,.056,.95,w1-.032,w1+.032,'iron');}
@@ -115,6 +136,8 @@ function turret(k:Kit){
     k.face([k.at(f,0,14.17,.07),k.at(f,f.len,14.17,.07),top],roof,up);
   }
   const a=southBay[0],b=southBay[southBay.length-1];
+  const back=k.edge(...a,...b,[-1,-1]);
+  k.boxF(back,.006,10.94,back.len-.012,3.22,-.095,-.012,green);
   k.face([k.at(k.edge(...a,...b),0,14.17),k.at(k.edge(...b,...a),0,14.17),top],roof,up);
   k.finial(hub[0],17.545,hub[1],.32,green);
 }
@@ -143,7 +166,7 @@ const model:BuildingModel={
   views:[
     {label:'Bob Krawczyk · winter street elevation',cam:[704,2.35,346.5],look:[677,7.80,345.60],fov:50,imageSize:[1000,859],ref:'https://www.acotoronto.ca/images/buildings/Large/172StGeorge.jpg'},
     {label:'SimonP · winter southeast corner',cam:[700,2.0,369],look:[674.6,8.1,347.9],fov:53,imageSize:[960,724],ref:'simonp-172-winter.jpg'},
-    {label:'Registrar · curved approach and glazed entrance',cam:[687.73,1.58,343.85],look:[678.70,4.70,344.06],fov:94,imageSize:[1024,768],ref:'https://www.registrar.utoronto.ca/wp-content/uploads/2025/05/Registrars-Office-172.jpg'},
+    {label:'Registrar · curved approach and glazed entrance',cam:[689.04095,1.95000,343.64200],look:[679.04182,5.08113,343.51038],fov:84.66023,imageSize:[1024,768],ref:'https://www.registrar.utoronto.ca/wp-content/uploads/2025/05/Registrars-Office-172.jpg'},
   ],
   build(k){
     outsideRange(k,north,[677.28,340.03],[1,0],[[1.67,2.23,2]]);
@@ -161,25 +184,28 @@ const model:BuildingModel={
     const xyz=(x:number,y:number,z:number)=>central.o.clone().set(x,y,z);
     k.face([xyz(674.40,15.45,339.13),xyz(674.40,15.45,340.00),
       xyz(670.37,15.48,339.16)],roof,up);
-    k.face([xyz(674.45,15.47,349.99),xyz(670.60,15.48,352.02),
-      xyz(666.01,15.48,352.03),xyz(670.40,16.56,346.28)],roof,up);
+    // Share each folded eave station with the south slope and turret hip.
+    // The rear City lid lies below this junction in the raised southeast view.
+    const fold=xyz(670.40,16.56,346.28);
+    const southRim=[xyz(674.45,15.43,347.61),xyz(674.44,15.44,347.66),
+      xyz(674.43,15.44,350.62),xyz(674.30,15.46,351.16),xyz(665.79,15.46,352.01)];
+    for(let i=1;i<southRim.length;i++)k.face([fold,southRim[i-1],southRim[i]],roof,up);
     roofEdge(k,[679.64,339.99],[679.68,347.62],[674.45,347.61],[674.40,340.00],10.98,15.43);
-    roofEdge(k,[677.29,347.64],[677.50,350.46],[674.43,350.62],[674.44,347.66],11.01,15.44);
+    roofEdge(k,[677.29,347.64],[677.45,349.83],[674.43,350.62],[674.44,347.66],11.01,15.44);
     // The winter front and diagonal agree on a peaked main roof behind the small green dormer.
     // Its south hip closes against the back of the turret and the south dormer's slate slope.
-    const apex=xyz(672.80,17.82,344.40);
-    k.face([xyz(674.40,15.45,340.00),xyz(674.45,15.47,347.61),apex],roof,up);
-    k.face([xyz(674.40,15.45,340.00),apex,xyz(670.37,15.48,339.16)],roof,up);
-    k.face([xyz(674.45,15.47,347.61),xyz(674.45,15.47,349.99),xyz(670.40,16.56,346.28),apex],roof,up);
-    k.face([xyz(670.37,15.48,339.16),apex,xyz(670.40,16.56,346.28)],roof,up);
-    k.face([xyz(677.50,11.01,350.46),xyz(678.62,11.02,351.05),xyz(676.38,14.08,352.33),
+    const northPeak=xyz(672.74,19.26,342.65), southPeak=xyz(672.77,19.31,345.30);
+    k.face([xyz(674.40,15.45,340.00),southRim[0],southPeak,northPeak],roof,up);
+    k.face([xyz(674.40,15.45,340.00),northPeak,xyz(670.37,15.48,339.16)],roof,up);
+    k.face([southRim[0],fold,southPeak],roof,up);
+    k.face([xyz(670.37,15.48,339.16),northPeak,southPeak,xyz(670.40,16.56,346.28)],roof,up);
+    k.face([xyz(677.45,11.01,349.83),xyz(678.62,11.02,351.05),xyz(676.38,14.08,352.33),
       xyz(674.30,15.46,351.16),xyz(674.43,15.44,350.62)],roof,up);
     k.face([xyz(674.30,15.46,351.16),xyz(676.38,14.08,352.33),xyz(675.04,11.10,354.83)],roof,up);
     for(const [z,sideX] of [[339.995,677.43],[347.625,677.29]]){
       k.face([xyz(sideX,10.99,z),xyz(679.67,10.99,z),xyz(674.44,15.43,z)],roof,up);
     }
-    const upper=k.edge(674.55,339.12,674.56,350.94,[1,0]);
-    k.boxF(upper,0,15.44,upper.len,.16,-.17,.09,green);
+
     const front=k.edge(678.75,340.18,678.78,347.44,[1,0]);
     dormer(k,front,3.63,2.76,11.68,3.89,15.11,true);
     dormer(k,side,5.49,2.36,11.20,2.82,13.47,false);

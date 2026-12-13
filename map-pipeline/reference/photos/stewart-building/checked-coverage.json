@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Stewart Building",
+      "label": "College Street main elevation",
+      "a": [
+        1038.47,
+        1459.28
+      ],
+      "b": [
+        1056.12,
+        1459.25
+      ],
+      "view": 0,
+      "note": "Paired high gables, north cornice and round-headed upper sash align in the frontal. Turret apex heights are estimated."
+    },
+    {
+      "building": "Stewart Building",
+      "label": "College twin arches and loggia",
+      "a": [
+        1044.03,
+        1459.27
+      ],
+      "b": [
+        1052.65,
+        1459.25
+      ],
+      "view": 0,
+      "note": "Two deep arches and a central pier behind a raised landing. The solid side cheeks rise from each end. The loggia above has square columns."
+    }
+  ]
+}

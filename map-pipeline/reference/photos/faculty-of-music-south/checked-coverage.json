@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Chapel cross return",
+      "a": [
+        1387.6,
+        1026.1
+      ],
+      "b": [
+        1387.6,
+        1017.7
+      ],
+      "view": 2,
+      "note": "Cross on solid return above entrance. Hedge hides low cheek."
+    },
+    {
+      "building": "Faculty of Music (South)",
+      "label": "No. 90 canopy and entry",
+      "a": [
+        1387.71,
+        1024.8
+      ],
+      "b": [
+        1394.31,
+        1024.8
+      ],
+      "view": 2,
+      "note": "Projecting flat soffit, 90 fascia and post line. Depth and threshold estimated. Requires music-shell.patch."
+    },
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Wellesley window groups",
+      "a": [
+        1394.31,
+        1017.65
+      ],
+      "b": [
+        1407.8,
+        1017.49
+      ],
+      "view": 3,
+      "note": "Paired upper openings and light ground panels. End count and HVAC uncertain."
+    }
+  ]
+}

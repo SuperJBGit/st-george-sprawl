@@ -1,3 +1,32 @@
 {
-  "facades": []
+  "facades": [
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "Lowther veranda and southwest gable",
+      "a": [
+        712.14,
+        144.28
+      ],
+      "b": [
+        717.23,
+        144.27
+      ],
+      "view": 4,
+      "note": "West ground sash and carved plaque between them, Y1.8–5.3 m. Ellingson clears the two stone sills, jambs and heads. Reveal depth is fitted."
+    },
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "North inset arched lights",
+      "a": [
+        719.43,
+        132.24
+      ],
+      "b": [
+        721.85,
+        132.24
+      ],
+      "view": 2,
+      "note": "Three arched lights above their continuous sill, Y4.73–7.79 m. Krawczyk establishes the count, shape and separation. No grade-level credit."
+    }
+  ]
 }

@@ -1,16 +1,5 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>St. George Sprawl</title>
-    <style>
-      html, body { margin: 0; height: 100%; background: #1b1d22; overflow: hidden; }
-      #game { width: 100vw; height: 100vh; }
-    </style>
-  </head>
-  <body>
-    <div id="game"></div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U of T 3D Campus Model</title><style>body{background:#172830;color:#fff;font:18px system-ui;margin:8vw}a{color:#fff}</style>
+<script>const u=new URL(location.href);u.pathname=u.pathname.replace(/[^/]*$/,new URLSearchParams(u.search).get('mode')==='2d'?'classic.html':'fp.html');location.replace(u.href);</script>
+</head><body><p>Opening the campus…</p><a href="./fp.html">Play campus</a></body></html>

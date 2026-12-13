@@ -1,3 +1,4 @@
+import { DatabaseSync } from 'node:sqlite';
 // One private Chromium process per invocation, controlled over its DevTools pipe.
 import { spawn } from 'node:child_process';
 import { access, mkdtemp, rm } from 'node:fs/promises';
@@ -70,7 +71,40 @@ function connect(browser) {
   };
 }
 
+// SQLite releases each writer lock when its owning process exits. All campus
+// checkouts on this machine share the same two slots in the user's temp folder.
+export async function withRendererSlot(action) {
+  for (;;) {
+    for (let index = 0; index < 2; index++) {
+      const slot = new DatabaseSync(join(tmpdir(), 'st-george-renderer-' + index + '.sqlite'));
+      try {
+        try {
+          slot.exec('BEGIN IMMEDIATE');
+        } catch (error) {
+          if (error.errcode === 5 || error.errcode === 6) continue;
+          throw error;
+        }
+        return await action();
+      } finally {
+        slot.close();
+      }
+    }
+    await sleep(400 + Math.random() * 200);
+  }
+}
+
 export async function withCapturePage(action) {
+  // Keep the slot until the private browser closes. Windows can take a long
+  // time removing its profile. That I/O no longer needs a renderer.
+  let cleanProfile;
+  try {
+    return await withRendererSlot(() => capturePage(action, cleanup => { cleanProfile = cleanup; }));
+  } finally {
+    await cleanProfile?.();
+  }
+}
+
+async function capturePage(action, afterClose) {
   const executable = await browserExecutable();
   const scratch = resolve(tmpdir()), prefix = 'st-george-capture-';
   const profile = await mkdtemp(join(scratch, prefix));
@@ -109,8 +143,8 @@ export async function withCapturePage(action) {
     }
     await closed;
     if (dirname(profile) === scratch && profile.startsWith(join(scratch, prefix))) {
-      await rm(profile, {recursive:true, force:true, maxRetries:5, retryDelay:250})
-        .catch(error => console.warn('Temporary browser profile:', error.message));
+      afterClose(() => rm(profile, {recursive:true, force:true, maxRetries:5, retryDelay:250})
+        .catch(error => console.warn('Temporary browser profile:', error.message)));
     }
   }
 }

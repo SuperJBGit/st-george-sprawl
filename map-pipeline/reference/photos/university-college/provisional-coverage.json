@@ -114,20 +114,6 @@
     },
     {
       "building": "University College",
-      "label": "Clark Quadrangle · north wall of West Hall",
-      "a": [
-        845.5,
-        1027.4
-      ],
-      "b": [
-        869.6,
-        1027.1
-      ],
-      "view": 14,
-      "note": "Rémi Carreiro, 2009, and ERA Architects, 2025, figure 9. Trees limit count and placement, particularly at the base. Recheck this interval from a clear side-on exterior view."
-    },
-    {
-      "building": "University College",
       "label": "Clark Quadrangle · rear stair pavilion",
       "a": [
         869.6,
@@ -139,20 +125,6 @@
       ],
       "view": 14,
       "note": "Rémi Carreiro, 2009. Gable, circular opening, paired low opening and intervening arches visible. Roof cuts and window surrounds estimated. Recheck this interval from a clear side-on exterior view."
-    },
-    {
-      "building": "University College",
-      "label": "Clark Quadrangle · north wall of East Hall",
-      "a": [
-        887.9,
-        1026.9
-      ],
-      "b": [
-        910.6,
-        1026.8
-      ],
-      "view": 14,
-      "note": "Rémi Carreiro, 2009, and Jeff Hitchcock, 2015. Short court-facing sections are visible and repeat profile inferred only within the registered run. Recheck this interval from a clear side-on exterior view."
     },
     {
       "building": "University College",
@@ -279,6 +251,216 @@
       ],
       "view": 10,
       "note": "ERA Architects, 2025, figure 8, and B Sutherland, 2011. Mapped circle and lantern volumes with photographed arches. Exact opening positions, roof pitches and lower culvert or threshold are estimated. Recheck this interval from a clear side-on exterior view."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of East Hall",
+      "a": [
+        888.5592,
+        1026.8971
+      ],
+      "b": [
+        910.188,
+        1026.8018
+      ],
+      "view": 18,
+      "note": "Visible hall from snow plinth to eave, Y0.4-12.5. Partial outer stations and basement groups behind trunks. Use this winter reference for the old v14 hall proposal."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · north wall of West Hall",
+      "a": [
+        846.2254,
+        1027.391
+      ],
+      "b": [
+        869.1164,
+        1027.106
+      ],
+      "view": 18,
+      "note": "Exposed triple/pair/triple upper rhythm, blank intermediate and basement singles/triple, Y0.4-12.5; trunks cross outer upper and low openings. Use for the old v14 hall proposal."
+    },
+    {
+      "building": "University College",
+      "label": "Croft · north terrace arches",
+      "a": [
+        816.1,
+        1029.8
+      ],
+      "b": [
+        832.3,
+        1029.7
+      ],
+      "view": 20,
+      "note": "2017 geometry only. Recheck thresholds, gable return and changes after renovation. Curved plinth retained from v10."
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Back Campus elevation",
+      "a": [
+        905.02,
+        958.807
+      ],
+      "b": [
+        901.49,
+        958.825
+      ],
+      "view": 22,
+      "note": "Segmental plinth lights and curb. West slot concealed. Keep existing limits. Recheck low details from the reverse. Previous checked wall retained."
+    },
+    {
+      "building": "University College",
+      "label": "Laidlaw · Clark Quadrangle arcade",
+      "a": [
+        866.039,
+        981.057
+      ],
+      "b": [
+        882.319,
+        980.928
+      ],
+      "view": 25,
+      "note": "Ramp and embedded guards. v26 checks west cloister collars and braces. Guard count estimated. Recheck low details from the reverse. Previous checked wall retained."
+    },
+    {
+      "building": "University College",
+      "label": "East wing · Circle range south of Senate",
+      "a": [
+        921.7,
+        1014.75
+      ],
+      "b": [
+        921.7,
+        1002.65
+      ],
+      "view": 24,
+      "note": "Provisional lower lights below registered run. Do not extend through apse. Bissell porch shown in v15. Recheck low details from the reverse. Previous checked wall retained."
+    },
+    {
+      "building": "University College",
+      "label": "South front",
+      "a": [
+        875.5,
+        1047.1
+      ],
+      "b": [
+        883.4,
+        1047.1
+      ],
+      "view": 19,
+      "note": "ERA figure 1, upper tower only. Arch relief and belfry depth remain approximate. Check from a clear telephoto view. Retain v3 for the portal."
+    },
+    {
+      "building": "University College",
+      "label": "South front",
+      "a": [
+        857.2,
+        1041.1
+      ],
+      "b": [
+        869.2,
+        1041.1
+      ],
+      "view": 3,
+      "note": "May 2026 southwest lawn view. West paired upper lights and cornice only. Tree cover masks the low course. Check lower sills from the path."
+    },
+    {
+      "building": "University College",
+      "label": "East wing · court wall south of covered entry",
+      "a": [
+        902.96,
+        1011.64
+      ],
+      "b": [
+        903,
+        1013.6
+      ],
+      "view": 18,
+      "note": "Doublespace winter view, far left upper return only. The lower turn remains screened. Check the corner in a direct court view."
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · rear stair pavilion",
+      "a": [
+        873.4,
+        1021.65847
+      ],
+      "b": [
+        881.2,
+        1021.57322
+      ],
+      "view": 18,
+      "note": "Doublespace winter view. Central stair projection, gable and copper transition only. Trunks mask portions of the lower lights. Check the base from both sides."
+    },
+    {
+      "building": "University College",
+      "label": "Joining wing, two upper lights",
+      "a": [
+        821.53,
+        959.2
+      ],
+      "b": [
+        824.26,
+        959.2
+      ],
+      "note": "Y 4.92-6.54 m. Left edge clips the western photograph panel. Check the clipped third opening from the northeast. Excludes the roof and base.",
+      "view": 9
+    },
+    {
+      "building": "University College",
+      "label": "Croft southwest drum group",
+      "a": [
+        809.927,
+        1052.475
+      ],
+      "b": [
+        808.534,
+        1050.062
+      ],
+      "note": "Y 4.54-6.97 m, three clear lights. Ends are points on the drum. Only the v16 lights on the southwest tangent. Confirm their depth and spacing from the west path. Exclude the sill below and the roof above.",
+      "view": 16
+    },
+    {
+      "building": "University College",
+      "label": "Clark Quadrangle · rear stair pavilion",
+      "a": [
+        877.71,
+        1021.61
+      ],
+      "b": [
+        879.79,
+        1021.59
+      ],
+      "note": "Y 10.21-12.29 m. Circular opening and rim only. Circular rim only. Check the setback from Clark Quadrangle. Retain the existing gable and lower-wall limits.",
+      "view": 17
+    },
+    {
+      "building": "University College",
+      "label": "Lift, north base and copper",
+      "a": [
+        871.3,
+        1021.09
+      ],
+      "b": [
+        873.55,
+        1021.09
+      ],
+      "note": "Y 1.68-3.40 m for three base lights and Y 4.25-10.6 m for the north cladding. Check the base behind the planting and the folds from the court. Exclude the upper cap.",
+      "view": 17
+    },
+    {
+      "building": "University College",
+      "label": "Lift, west return upper cladding",
+      "a": [
+        871.17,
+        1021.14
+      ],
+      "b": [
+        871.17,
+        1022.25
+      ],
+      "note": "Y 4.35-8.0 m, exposed return. Glazed link and crown remain provisional. Check the depth of the short side from the west cloister. No passage or glazing claim.",
+      "view": 17
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "St. Basil's Church",
+      "label": "Drive · east tower entrance",
+      "a": [
+        1493.9723,
+        810.791
+      ],
+      "b": [
+        1495.5261,
+        804.8612
+      ],
+      "view": 2,
+      "note": "East driveway view ties the gabled vestibule and recessed timber entrance to the tower. Exact tread geometry and paving grade need a closer public approach."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "West nave · south bay run",
+      "a": [
+        1479.4043,
+        797.9386
+      ],
+      "b": [
+        1483.4853,
+        782.3644
+      ],
+      "view": 3,
+      "note": "West side near the street. Buttressed paired lancets are visible, but the detached garage screens several lower lights and the number of southern stations is estimated."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "West entrance · gabled stone portal",
+      "a": [
+        1476.8508,
+        804.3301
+      ],
+      "b": [
+        1478.3438,
+        798.6325
+      ],
+      "view": 3,
+      "note": "The 2017 oblique ties the tall gabled door to the south side of the separate stone outbuilding. The World west jog farther north is not secure evidence for a second tall portal. Relative offset and stair width need a direct west view."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "North gable · upper edge and buttress",
+      "a": [
+        1489.8804,
+        757.9584
+      ],
+      "b": [
+        1505.4419,
+        762.5218
+      ],
+      "view": 6,
+      "note": "Oblique north court view locates ridge, gable edge and corner buttress. The north base and entrance are outside this proposal."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "East court · north nave and choir return",
+      "a": [
+        1505.4419,
+        762.5218
+      ],
+      "b": [
+        1502.6951,
+        771.8606
+      ],
+      "view": 6,
+      "note": "Courtyard reverse shows the northern east window pair and roof. Trees hide exact lower sills and Odette masks the transition to the offset."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "Odette junction · church roof only",
+      "a": [
+        1504.2438,
+        781.8493
+      ],
+      "b": [
+        1511.9053,
+        784.0533
+      ],
+      "view": 6,
+      "note": "Only the upper joining roof is proposed on the church side. The 2017 courtyard and drive angles establish the right-angle relationship. Precise pitch and the point of contact remain estimated."
+    }
+  ]
+}

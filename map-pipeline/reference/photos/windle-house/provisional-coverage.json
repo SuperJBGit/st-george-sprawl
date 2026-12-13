@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Angled wing",
+      "a": [
+        1460.62,
+        815.874
+      ],
+      "b": [
+        1456.52,
+        815.61
+      ],
+      "view": 0,
+      "note": "Institute 2016. Short shuttered sash fragment only. Confirm count and end from path 424.",
+      "building": "Windle House"
+    }
+  ]
+}

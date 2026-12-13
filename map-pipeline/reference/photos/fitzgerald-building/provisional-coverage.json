@@ -2,17 +2,31 @@
   "uncertainFacades": [
     {
       "building": "Fitzgerald Building",
-      "label": "Taddle Creek · historic portal and southwest wall",
+      "label": "College · restored nine-bay block",
       "a": [
-        1030.02,
-        1411.55
+        1030.7,
+        1411.54
       ],
       "b": [
-        1029.51,
-        1372.29
+        1041.61,
+        1411.42
       ],
-      "view": 1,
-      "note": "Evans’s historic entrance photo supports the portal axis. The broken pediment and balcony profile are simplified. Register the flanking bay edges and stair foot before crediting the west wall."
+      "view": 0,
+      "note": "Evans MG 2191 and Spudgun67 August 2026 locate two stair lights and two doorways. The interior stair, lateral steps, apron limits and threshold levels need a low oblique across the west end."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "Taddle Creek · portal and two flanking bays",
+      "a": [
+        1029.73,
+        1389.2
+      ],
+      "b": [
+        1029.66,
+        1384
+      ],
+      "view": 6,
+      "note": "Evans MG 2172 and v6 establish the historic portal and rails. Confirm riser/landing heights, curved stair toe and moulding projection from a near-side profile with a grade control."
     },
     {
       "building": "Fitzgerald Building",
@@ -25,8 +39,120 @@
         1055.9,
         1388.97
       ],
-      "view": 3,
-      "note": "The south-court photograph supports the enclosure location; the roof glazing and entry reveal remain approximate. Check the glazed roof, threshold and paired hardware from the court."
+      "view": 7,
+      "note": "Evans MG 2366 and v7 establish tinted glazing, roof grid and vestibule. A second diagonal from the opposite jamb would constrain reflectance, roof slope, upper backing and reveal depth."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North court · stepped east-facing end",
+      "a": [
+        1056.335,
+        1355.16
+      ],
+      "b": [
+        1056.294,
+        1352.05
+      ],
+      "view": 9,
+      "note": "Visible central sash and horizontal courses on the perpendicular return. The near tree obscures the lower level, the photo does not measure the end setback. Use east-looking-back northern diagonal for its far end."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North court · inner sash beside blind arch",
+      "a": [
+        1044.577,
+        1365.16
+      ],
+      "b": [
+        1044.507,
+        1361.49
+      ],
+      "view": 9,
+      "note": "Two exposed sash bays on the east-facing spine left of the blind stack, above the garden. The foreground wing cuts off the outer edge."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North court · planted approach and near wing end",
+      "a": [
+        1056.053,
+        1375.7
+      ],
+      "b": [
+        1056.087,
+        1372.73
+      ],
+      "view": 9,
+      "note": "One large near-wing light checks the tall frame and sill at the left of Evans. The other levels, base vent and hidden flank remain uncertain."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "Taddle Creek · northwest well and sash run",
+      "a": [
+        1027.69,
+        1343.04
+      ],
+      "b": [
+        1028.07,
+        1372.3
+      ],
+      "view": 11,
+      "note": "Provisional only. 641284 to 641286. Northwest stacked lights, stone base and guard rail. Confirm far bay widths, pavement and actual well drop."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North · western two bays",
+      "a": [
+        1027.69,
+        1343.04
+      ],
+      "b": [
+        1035.8,
+        1342.95
+      ],
+      "view": 10,
+      "note": "Provisional only. 641284. Two western bays and corner above the well. Check base and guard return from the north link."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North · projecting entrance and crest",
+      "a": [
+        1035.79,
+        1341.57
+      ],
+      "b": [
+        1048,
+        1341.44
+      ],
+      "view": 10,
+      "note": "Provisional only. 641284. Projecting gable, crest, three attic lights and stone entrance. Check exact door station, relief and threshold from (1054,1335)."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "North · first two bays beyond entrance",
+      "a": [
+        1048.02,
+        1342.83
+      ],
+      "b": [
+        1054.41,
+        1342.7614
+      ],
+      "view": 10,
+      "note": "Provisional only. 641284. Two partly screened upper groups only. Verify east extent, roof step and lower grade from the north link."
+    },
+    {
+      "building": "Fitzgerald Building",
+      "label": "Southeast court · exposed masonry at glazed joint",
+      "a": [
+        1055.91,
+        1388.1
+      ],
+      "b": [
+        1055.946,
+        1385.08
+      ],
+      "view": 7,
+      "note": "Provisional only. Evans MG 2366. Only the exposed tall opening and upper sash beside the glazing. Verify sill and lower wall from the Pharmacy side."
     }
   ]
 }

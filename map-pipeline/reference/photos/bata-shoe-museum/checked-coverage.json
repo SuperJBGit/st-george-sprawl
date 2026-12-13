@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Bata Shoe Museum",
+      "label": "Bloor · canted limestone and display strip",
+      "a": [
+        666.65,
+        434.41
+      ],
+      "b": [
+        686.02,
+        434.474
+      ],
+      "view": 0,
+      "note": "Lower display strip and inclined limestone above it, from glazing sill to eave. The display graphics vary. The permanent frame and wall plane are proposed."
+    },
+    {
+      "building": "Bata Shoe Museum",
+      "label": "Bloor · glazed wedge and lobby",
+      "a": [
+        650.4,
+        434.356
+      ],
+      "b": [
+        662.41,
+        434.396
+      ],
+      "view": 4,
+      "note": "Toe, diagonal head, sloped mullions and open lobby edge of the triangular glass screen. Exact interior depth and operable door hardware remain estimates."
+    },
+    {
+      "building": "Bata Shoe Museum",
+      "label": "St. George · east limestone and corner glazing",
+      "a": [
+        687.77,
+        436.4
+      ],
+      "b": [
+        687.96,
+        448.4
+      ],
+      "view": 1,
+      "note": "Canted St. George stone plane, its horizontal lower-glazing head and copper-toned lid. Temporary signs and concealed base panels excluded."
+    }
+  ]
+}

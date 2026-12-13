@@ -10,6 +10,8 @@ export interface CampusVisit {
   car?: [number, number, number];
 }
 export const campusVisits: CampusVisit[] = [
+  {place:'campus-traffic',label:'St. George and Harbord traffic',x:688.7,y:811.1,heading:.50,pitch:-.055,match:/st\. george and harbord traffic/i},
+  {place:'college-spadina',label:'College and Spadina streetcars',x:402.9,y:1421,heading:2.73,pitch:-.02,match:/college and spadina streetcars/i},
   {place:'trinity-quad',label:'Trinity Quad driving approach',x:999.2,y:813.3,heading:-Math.PI/2,pitch:0,
     car:[1001,813.3,-Math.PI/2],match:/trinity quad|henderson tower courtyard gateway/i},
   {place:'landmark-garage',label:'Landmark garage ramp',x:1006.8,y:1072.45,heading:3.10,pitch:-.13,

@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "School of Continuing Studies",
+      "label": "South projection and lane ribbons",
+      "a": [
+        671.29,
+        510.64
+      ],
+      "b": [
+        680.96,
+        510.61
+      ],
+      "view": 0,
+      "note": "To the lane step only. Lower divisions and projection provisional."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "Lobby north cheek",
+      "a": [
+        679.25,
+        499.59
+      ],
+      "b": [
+        682.51,
+        499.63
+      ],
+      "view": 1,
+      "note": "Glazed turn only. Confirm against north neighbour."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "Upper brick setback",
+      "a": [
+        679.25,
+        499.59
+      ],
+      "b": [
+        679.25,
+        510.61
+      ],
+      "view": 0,
+      "note": "Two upper ribbons. Roof elevation estimated from average, no plant inferred."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "West rear and clad stair stack",
+      "a": [
+        642.69,
+        508.63
+      ],
+      "b": [
+        642.67,
+        499.6
+      ],
+      "view": 12,
+      "note": "Four bands, inset, guard and return. Grade and position provisional. Check grade and junctions from the rear lane and the St George approach."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "North corridor from bpNichol",
+      "a": [
+        642.67,
+        499.6
+      ],
+      "b": [
+        651.61,
+        499.6
+      ],
+      "view": 13,
+      "note": "First group only. No middle schedule visible. Check grade and junctions from the rear lane and the St George approach."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "South flank behind stack",
+      "a": [
+        644.18,
+        508.63
+      ],
+      "b": [
+        658.17,
+        508.625
+      ],
+      "view": 14,
+      "note": "Southwest opaque to glazed transition near stack. Ends and sill estimates provisional. Check grade and junctions from the rear lane and the St George approach."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "South flank at eastern step",
+      "a": [
+        665.62,
+        508.621
+      ],
+      "b": [
+        671.27,
+        508.62
+      ],
+      "view": 4,
+      "note": "Eastern strip only. Lower part hidden by projection. Check grade and junctions from the rear lane and the St George approach."
+    },
+    {
+      "building": "School of Continuing Studies",
+      "label": "Northern approach to atrium",
+      "a": [
+        675.51,
+        499.59
+      ],
+      "b": [
+        679.25,
+        499.59
+      ],
+      "view": 11,
+      "note": "Pale turn at street end, fence and side screen. No claim to concealed windows. Check grade and junctions from the rear lane and the St George approach."
+    }
+  ]
+}

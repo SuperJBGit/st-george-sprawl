@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "School of Continuing Studies",
+      "label": "St George lobby and recessed doors",
+      "a": [
+        682.51,
+        499.63
+      ],
+      "b": [
+        682.64,
+        508.58
+      ],
+      "view": 10,
+      "note": "Glass front, inset door, rail and canopy. Verify exact stair width and door leaves. V10 looks across the street at the canopy and lobby. Retain v1 for the door detail."
+    }
+  ]
+}

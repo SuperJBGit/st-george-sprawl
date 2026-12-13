@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "College west neighbour of 175",
+      "label": "College terrace and 177",
+      "a": [
+        872.42,
+        1459.38
+      ],
+      "b": [
+        878.62,
+        1459.38
+      ],
+      "view": 0,
+      "note": "Projected bays and paired entrance. Finial profile and exact stair rise estimated."
+    },
+    {
+      "building": "College west neighbour of 175",
+      "label": "179 cafe",
+      "a": [
+        867,
+        1459.54
+      ],
+      "b": [
+        872.42,
+        1459.54
+      ],
+      "view": 8,
+      "note": "Second Cup at 179. Fascia and glazing measured in perspective."
+    }
+  ]
+}

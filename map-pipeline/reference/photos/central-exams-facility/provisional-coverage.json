@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Central Exams Facility",
+      "label": "North · raised lane walk",
+      "view": 6,
+      "a": [
+        942.07,
+        1506.4533
+      ],
+      "b": [
+        966.0983,
+        1506.169
+      ],
+      "note": "Raised north walk, dark industrial glazing, louvres and piers. Height of retaining wall and end of the clear window run are estimated. Exclude the far bridge landing."
+    }
+  ]
+}

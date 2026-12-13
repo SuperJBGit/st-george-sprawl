@@ -1,0 +1,52 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Student Commons passage west office wall",
+      "a": [
+        593.45,
+        1393.5
+      ],
+      "b": [
+        593.34,
+        1406.65
+      ],
+      "minY": 0.42,
+      "maxY": 15.21,
+      "view": 6,
+      "note": "AlbertC’s 2021 southward passage frame exposes the west limestone openings and office sashes. This is the legible middle of the west run. Individual north and south end openings and current planting remain unverified."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Northwest tower passage cheek",
+      "a": [
+        595.57,
+        1387.02
+      ],
+      "b": [
+        595.6,
+        1383.05
+      ],
+      "minY": 1.2,
+      "maxY": 16.71,
+      "view": 7,
+      "note": "The farther AlbertC reverse exposes the northwest tower cheek, coating joints and the low louvre area. The exact panel widths at its transition to the west brick remain approximate."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Northwest tower front above planting",
+      "a": [
+        595.6,
+        1383.05
+      ],
+      "b": [
+        601.21,
+        1383.11
+      ],
+      "minY": 2.79,
+      "maxY": 18.63,
+      "view": 5,
+      "note": "The Amos court photograph shows the panel seams and cap on the other side of the screen. Planting and rail interrupt the plinth. Single primary view, verify widths from court."
+    }
+  ]
+}

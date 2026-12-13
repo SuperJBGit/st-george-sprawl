@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "label": "Elmsley front",
+      "a": [
+        1455.53,
+        817.5
+      ],
+      "b": [
+        1440.06,
+        807.91
+      ],
+      "view": 0,
+      "note": "Institute 2016 and City 2005. Shuttered sash, bowed group and upper oriel.",
+      "building": "Windle House"
+    },
+    {
+      "label": "West end",
+      "a": [
+        1440.06,
+        807.91
+      ],
+      "b": [
+        1444.96,
+        800.09
+      ],
+      "view": 2,
+      "note": "Easement frame 2000. One-storey angled glazed bay, roof, chimney and upper sash.",
+      "building": "Windle House"
+    },
+    {
+      "label": "Portico",
+      "a": [
+        1447.88,
+        812.76
+      ],
+      "b": [
+        1440.06,
+        807.91
+      ],
+      "view": 1,
+      "note": "City 2005 and institute 2022. Columns, shallow flight, door, sidelights and fanlight.",
+      "building": "Windle House"
+    }
+  ]
+}

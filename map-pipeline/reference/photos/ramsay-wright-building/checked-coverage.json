@@ -4,15 +4,29 @@
       "building": "Ramsay Wright Building",
       "label": "St. George tall end",
       "a": [
-        679.5,
-        893
+        679.48,
+        892.95
       ],
       "b": [
-        679.5,
+        679.71,
         913.45
       ],
       "view": 1,
-      "note": "HRCx street reference. Brick cheeks and location of the recessed vertical slit; glazing divisions and its lower end remain approximate."
+      "note": "Checked for the two brick flanks and the slit’s position between them. Retain the existing checked frontage at this scope. Follow up from an unobstructed oblique showing jamb and glass together. HRCx also confirms the location. The slit glazing divisions and lower end are still estimates."
+    },
+    {
+      "building": "Ramsay Wright Building",
+      "label": "North return of street bar",
+      "a": [
+        656.9,
+        893.12
+      ],
+      "b": [
+        679.48,
+        892.95
+      ],
+      "view": 3,
+      "note": "Checked for the turn, upper punched rows and the order of pale piers in front of lower glazing. Publish as provisional on this same trace for the glazing at Y1.16–3.68 and Y5.95–7.35. Its model planes sit 0.215–0.220 m inside the wall datum, about 0.34 m behind the pier noses. Foreshortening, foliage and the v3 lamp limit bay-by-bay and depth claims. Follow up from an unobstructed oblique showing jamb and glass together."
     }
   ]
 }

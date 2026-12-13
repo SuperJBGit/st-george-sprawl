@@ -3,13 +3,18 @@ import { readFile, readdir, rename, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 
+const scope = process.argv[2] === '--building' ? process.argv[3] : undefined;
+if (process.argv.includes('--building') && (!scope?.trim() || process.argv.length !== 4)) {
+  throw Error('Use --building "Building name" for a read-only facade check.');
+}
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => readFile(new URL('../public/' + name, import.meta.url), 'utf8').then(JSON.parse);
 const [world, evidence] = await Promise.all([read('world.json'), read('coverage-evidence.json')]);
 // Only these two names are final review packets. Candidate and proposed records stay local.
 const photos = new URL('../../map-pipeline/reference/photos/', import.meta.url);
 const key = row => JSON.stringify([row.building, row.label, row.a, row.b, row.view]);
-const published = new Set(evidence.facades.map(key));
+const published = new Map(evidence.facades.map(row => [key(row), row]));
+let notesChanged = false;
 const additions = [];
 const provisional = new Map((evidence.uncertainFacades ?? []).map(row => [key(row), row]));
 const originalProvisional = JSON.stringify([...provisional.values()]);
@@ -19,9 +24,13 @@ for (const folder of (await readdir(photos, {withFileTypes:true})).filter(d => d
     try { raw = await readFile(new URL(folder.name + '/' + file, photos), 'utf8'); }
     catch (error) { if (error.code === 'ENOENT') continue; throw error; }
     for (const row of JSON.parse(raw).facades) {
-      if (!published.has(key(row))) {
+      const existing = published.get(key(row));
+      if (existing && file === 'checked-coverage.json' && row.note?.trim() && row.note !== existing.note) {
+        existing.note = row.note;
+        notesChanged = true;
+      } else if (!existing) {
         additions.push(row);
-        published.add(key(row));
+        published.set(key(row), row);
       }
     }
   }
@@ -51,34 +60,41 @@ try {
   const [{MODELS}, {faceInterval, streetRoute}] = await Promise.all([
     vite.ssrLoadModule('/src/fp/kit/models.ts'), vite.ssrLoadModule('/src/fp/progressGeometry.ts'),
   ]);
-  for (const entry of [...evidence.facades, ...additions, ...provisional.values()]) {
+  const rows = [...evidence.facades, ...additions, ...provisional.values()]
+    .filter(row => !scope || row.building === scope);
+  if (scope && !rows.length) throw Error('No coverage records for ' + scope);
+  for (const entry of rows) {
     const model = MODELS.find(m => m.name === entry.building);
     const matches = model?.facades?.filter(f => f.label === entry.label && faceInterval(f.a, f.b, entry)) ?? [];
     if (matches.length !== 1) throw Error(`${entry.building} / ${entry.label} resolves to ${matches.length} wall segments`);
     if (entry.view !== undefined && !model.views?.[entry.view]) throw Error('Missing inspection view for ' + entry.label);
   }
-  for (const entry of evidence.streets) {
-    const route = streetRoute(world.roads, entry);
-    if (!route || route.length < 2) throw Error('Disconnected street range: ' + entry.name + ' ' + entry.a);
-    const len = route.slice(1).reduce((m, p, i) => m + Math.hypot(p[0]-route[i][0], p[1]-route[i][1]), 0);
-    if (!Number.isFinite(len) || len < 0.1 || !['detailed','checked'].includes(entry.stage)) {
-      throw Error('Invalid street range: ' + entry.name);
+  if (scope) {
+    console.log('Matched ' + rows.length + ' wall records for ' + scope + '.');
+  } else {
+    for (const entry of evidence.streets) {
+      const route = streetRoute(world.roads, entry);
+      if (!route || route.length < 2) throw Error('Disconnected street range: ' + entry.name + ' ' + entry.a);
+      const len = route.slice(1).reduce((m, p, i) => m + Math.hypot(p[0]-route[i][0], p[1]-route[i][1]), 0);
+      if (!Number.isFinite(len) || len < 0.1 || !['detailed','checked'].includes(entry.stage)) {
+        throw Error('Invalid street range: ' + entry.name);
+      }
+      console.log(entry.name, entry.stage, len.toFixed(1) + ' m', entry.work ?? '');
     }
-    console.log(entry.name, entry.stage, len.toFixed(1) + ' m', entry.work ?? '');
+    if (additions.length || notesChanged || provisionalChanged) {
+      const names = [...new Set(additions.map(row => row.building))].join(', ');
+      if (!process.argv.includes('--sync')) throw Error('Coverage packets have pending changes. Run check-coverage.mjs --sync.');
+      evidence.facades.push(...additions);
+      if (provisionalChanged) evidence.uncertainFacades = [...provisional.values()];
+      const target = new URL('../public/coverage-evidence.json', import.meta.url);
+      const temporary = new URL('coverage-evidence.' + process.pid + '.tmp', target);
+      await writeFile(temporary, JSON.stringify(evidence, null, 2) + '\n', {flag:'wx'});
+      await rename(temporary, target);
+      if (additions.length) console.log(`Published ${additions.length} checked intervals for ${names}.`);
+      if (provisionalChanged) console.log(`Updated map uncertainty markers (${provisional.size} total).`);
+    }
+    console.log(`Matched ${evidence.facades.length} wall reviews and ${evidence.streets.length} street records.`);
   }
-  if (additions.length || provisionalChanged) {
-    const names = [...new Set(additions.map(row => row.building))].join(', ');
-    if (!process.argv.includes('--sync')) throw Error('Coverage packets have pending changes. Run check-coverage.mjs --sync.');
-    evidence.facades.push(...additions);
-    if (provisionalChanged) evidence.uncertainFacades = [...provisional.values()];
-    const target = new URL('../public/coverage-evidence.json', import.meta.url);
-    const temporary = new URL('coverage-evidence.' + process.pid + '.tmp', target);
-    await writeFile(temporary, JSON.stringify(evidence, null, 2) + '\n', {flag:'wx'});
-    await rename(temporary, target);
-    if (additions.length) console.log(`Published ${additions.length} checked intervals for ${names}.`);
-    if (provisionalChanged) console.log(`Updated map uncertainty markers (${provisional.size} total).`);
-  }
-  console.log(`Matched ${evidence.facades.length} wall reviews and ${evidence.streets.length} street records.`);
 } finally {
   await vite.close();
 }

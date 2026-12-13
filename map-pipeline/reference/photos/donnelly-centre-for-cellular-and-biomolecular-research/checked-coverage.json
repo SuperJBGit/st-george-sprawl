@@ -27,6 +27,48 @@
       ],
       "view": 2,
       "note": "East upper ribbon field only, Y 34–60. Individual colour pattern and all lower floors remain provisional."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "College forecourt · glass tower and vestibule",
+      "a": [
+        999.37,
+        1388.81
+      ],
+      "b": [
+        1005.19,
+        1388.78
+      ],
+      "view": 1,
+      "note": "Ground-level transparent entrance and fixed transom, dark projecting canopy and raised landing. Positions of individual pulls, steps and adjacent ramp grades are estimates."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "West · lower glazed tier above Rosebrugh",
+      "a": [
+        993.731,
+        1332
+      ],
+      "b": [
+        993.832,
+        1347
+      ],
+      "view": 5,
+      "note": "West glass tier between the neighbour roof and the mechanical band, y22.02–28.50. The broadside shows a dark end and the lighter glass beyond. Upper and lower lips stand about 0.20 m ahead of the central glass."
+    },
+    {
+      "building": "Donnelly Centre for Cellular and Biomolecular Research",
+      "label": "West · lower glazed tier above Rosebrugh",
+      "a": [
+        993.907,
+        1358
+      ],
+      "b": [
+        994.095,
+        1386
+      ],
+      "view": 5,
+      "note": "Southern photo-visible portion of the west lower glass tier. Clear field and dark terminal compartment; lower datum and transom heights are estimated. The chimney interrupts the central run."
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Founders House",
+      "label": "South dormer and eave",
+      "a": [
+        1444.13,
+        875.01
+      ],
+      "b": [
+        1453.99,
+        874.69
+      ],
+      "view": 1,
+      "note": "Upper corner and dormer. Verify far upper bays from southeast."
+    },
+    {
+      "building": "Founders House",
+      "label": "North stepped gable",
+      "a": [
+        1445.18,
+        856.76
+      ],
+      "b": [
+        1453.89,
+        856.6
+      ],
+      "view": 2,
+      "note": "Near windows and high gable. Door location unseen."
+    }
+  ]
+}

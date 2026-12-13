@@ -1,3 +1,88 @@
 {
-  "facades": []
+  "facades": [
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Bailey House porch and west gable",
+      "a": [
+        716.11,
+        518.65
+      ],
+      "b": [
+        716.11,
+        522.34
+      ],
+      "view": 0,
+      "note": "v0, ACO. The heavy horizontal stone header sits immediately over the porch opening. Limit to Y 4.71–5.60."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "West stone sash group",
+      "a": [
+        716.21,
+        521.12
+      ],
+      "b": [
+        716.21,
+        525.64
+      ],
+      "view": 0,
+      "note": "v0/v1, ACO and SimonP. Three tall ground lights sit between heavy stone piers. The dark base behind the shrubs is outside this decision."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Projecting upper bay, west sash",
+      "a": [
+        716.842,
+        521.36
+      ],
+      "b": [
+        716.842,
+        523.29
+      ],
+      "view": 0,
+      "note": "v0, ACO. Central projecting upper light stands over the stone group. Limit to its front face. Cheek depth needs an oblique."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Recessed attic gable",
+      "a": [
+        717.43,
+        518.3
+      ],
+      "b": [
+        717.43,
+        526.46
+      ],
+      "view": 0,
+      "note": "v0, ACO. The steep recessed gable and paired lights register above the bay. Shingle pattern and verge thickness read more weakly in game."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "Low west annex, first range",
+      "a": [
+        719.56128,
+        530.14055
+      ],
+      "b": [
+        719.56353,
+        531.16055
+      ],
+      "view": 0,
+      "note": "v0/v1, ACO and SimonP. One tall light in the short flat-topped west range follows the bay. The next light is behind the street tree."
+    },
+    {
+      "building": "Centre for Industrial Relations and Human Resources",
+      "label": "South passage cornice",
+      "a": [
+        720.86,
+        536.98
+      ],
+      "b": [
+        725.31,
+        536.98
+      ],
+      "view": 3,
+      "note": "v3, City fig. 28. The high horizontal edge on the left of the passage runs back from the low front. Check applies to the roofline only."
+    }
+  ]
 }

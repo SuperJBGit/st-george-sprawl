@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Oddfellows Building",
+      "label": "College three bays",
+      "a": [
+        581.17,
+        1457.85
+      ],
+      "b": [
+        602.48,
+        1457.81
+      ],
+      "view": 0,
+      "note": "Front from College and City winter. Porch stair grade and stone depth estimated."
+    },
+    {
+      "building": "Oddfellows Building",
+      "label": "Paired column porch",
+      "a": [
+        588.39,
+        1457.84
+      ],
+      "b": [
+        595.29,
+        1457.82
+      ],
+      "view": 7,
+      "note": "Paired columns, transom and rail. Verify threshold height."
+    },
+    {
+      "building": "Oddfellows Building",
+      "label": "East front block",
+      "a": [
+        602.48,
+        1457.81
+      ],
+      "b": [
+        602.53,
+        1471.23
+      ],
+      "view": 8,
+      "note": "First two east stacks and upper band only. See v8 for winter context. Ross view blocked."
+    },
+    {
+      "building": "Oddfellows Building",
+      "label": "East front block",
+      "a": [
+        602.48,
+        1457.81
+      ],
+      "b": [
+        602.485,
+        1459.152
+      ],
+      "view": 3,
+      "note": "East corner and upper edge against Gage only. v3 establishes occlusion, v8 controls visible openings. No claim for the hidden rear or Ross connection."
+    }
+  ]
+}

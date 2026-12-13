@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Goldring Centre",
+      "label": "Devonshire fitness glass",
+      "a": [
+        808.58,
+        485.58
+      ],
+      "b": [
+        808.83,
+        536.75
+      ],
+      "view": 0,
+      "note": "Varsity dusk. Checked suspended screen, ribbon, diagonal frame and curtain grid. Brace pitch estimated."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "Sports doors",
+      "a": [
+        808.83,
+        536.75
+      ],
+      "b": [
+        808.89,
+        552.5
+      ],
+      "view": 1,
+      "note": "Guatto 2015. Checked location and recessed door bank under the diagonal. Leaf widths estimated."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Bancroft Hall",
+      "label": "Brown House · south stone arches and porch",
+      "a": [
+        512.04,
+        1136.05
+      ],
+      "b": [
+        520.85,
+        1136.05
+      ],
+      "view": 0,
+      "note": "South stair, porch arch, stone lower windows, corbelled oriel, eaves and dormer. The winter approach and archival frontage agree on these features. The concealed door leaf is estimated."
+    }
+  ]
+}

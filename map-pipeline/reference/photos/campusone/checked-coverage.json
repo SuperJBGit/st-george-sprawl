@@ -1,0 +1,130 @@
+{
+  "facades": [
+    {
+      "building": "CampusOne",
+      "label": "College shops, stepped brick podium and recessed residence entrance",
+      "a": [
+        444.26,
+        1454.81
+      ],
+      "b": [
+        456.96,
+        1454.81
+      ],
+      "view": 0,
+      "note": "North edge only. Two unequal brick blocks, low shop glazing and atrium. Vestibule is at the City step between X462.56 and 465.07. Older tenant lettering is excluded."
+    },
+    {
+      "building": "CampusOne",
+      "label": "College shops, stepped brick podium and recessed residence entrance",
+      "a": [
+        457,
+        1454.47
+      ],
+      "b": [
+        462.56,
+        1454.47
+      ],
+      "view": 0,
+      "note": "North edge only. Two unequal brick blocks, low shop glazing and atrium. Vestibule is at the City step between X462.56 and 465.07. Older tenant lettering is excluded."
+    },
+    {
+      "building": "CampusOne",
+      "label": "College shops, stepped brick podium and recessed residence entrance",
+      "a": [
+        462.56,
+        1457.19
+      ],
+      "b": [
+        465.07,
+        1457.19
+      ],
+      "view": 0,
+      "note": "North edge only. Two unequal brick blocks, low shop glazing and atrium. Vestibule is at the City step between X462.56 and 465.07. Older tenant lettering is excluded."
+    },
+    {
+      "building": "CampusOne",
+      "label": "College shops, stepped brick podium and recessed residence entrance",
+      "a": [
+        465.06,
+        1454.72
+      ],
+      "b": [
+        477.86,
+        1454.72
+      ],
+      "view": 0,
+      "note": "North edge only. Two unequal brick blocks, low shop glazing and atrium. Vestibule is at the City step between X462.56 and 465.07. Older tenant lettering is excluded."
+    },
+    {
+      "building": "CampusOne",
+      "label": "College shops, stepped brick podium and recessed residence entrance",
+      "a": [
+        477.88,
+        1457.66
+      ],
+      "b": [
+        483.91,
+        1457.66
+      ],
+      "view": 0,
+      "note": "North edge only. Two unequal brick blocks, low shop glazing and atrium. Vestibule is at the City step between X462.56 and 465.07. Older tenant lettering is excluded."
+    },
+    {
+      "building": "CampusOne",
+      "label": "North tower shoulders and inset glass slot",
+      "a": [
+        450.24,
+        1457.79
+      ],
+      "b": [
+        459.91,
+        1457.77
+      ],
+      "view": 0,
+      "note": "Pale cladding and dark central slot above the College podium. City records the 72.9 m shoulders and 77.9 m centre. Slot spacing on distant upper levels is estimated."
+    },
+    {
+      "building": "CampusOne",
+      "label": "North tower shoulders and inset glass slot",
+      "a": [
+        459.92,
+        1459.74
+      ],
+      "b": [
+        465.09,
+        1459.72
+      ],
+      "view": 0,
+      "note": "Pale cladding and dark central slot above the College podium. City records the 72.9 m shoulders and 77.9 m centre. Slot spacing on distant upper levels is estimated."
+    },
+    {
+      "building": "CampusOne",
+      "label": "North tower shoulders and inset glass slot",
+      "a": [
+        465.08,
+        1457.75
+      ],
+      "b": [
+        477.88,
+        1457.68
+      ],
+      "view": 0,
+      "note": "Pale cladding and dark central slot above the College podium. City records the 72.9 m shoulders and 77.9 m centre. Slot spacing on distant upper levels is estimated."
+    },
+    {
+      "building": "CampusOne",
+      "label": "North tower shoulders and inset glass slot",
+      "a": [
+        462.62,
+        1467.64
+      ],
+      "b": [
+        470.32,
+        1467.61
+      ],
+      "view": 0,
+      "note": "Pale cladding and dark central slot above the College podium. City records the 72.9 m shoulders and 77.9 m centre. Slot spacing on distant upper levels is estimated."
+    }
+  ]
+}

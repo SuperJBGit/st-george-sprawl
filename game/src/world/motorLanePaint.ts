@@ -1,4 +1,5 @@
 import data from './motorLanePaint.data.json';
+import { registerHarbordPocket } from './spadinaHarbordPocket';
 import { bboxOf, type Road } from './types';
 
 export interface MotorLaneWay {
@@ -10,19 +11,19 @@ export interface MotorLaneWay {
   forward: number;
   backward: number;
   tags: Partial<Record<string, string>>;
-  features: { kind: 'centre' | 'divider' | 'turn-arrow'; runs: number[][] }[];
+  features: { kind: 'centre' | 'divider' | 'turn-arrow'; pattern?: 'solid'; runs: number[][] }[];
 }
 
-export const motorLaneWays = data.ways as MotorLaneWay[];
+export const motorLaneWays = (data.ways as MotorLaneWay[]).map(registerHarbordPocket);
 /** Each open run is one continuous stroke (individual dashes included).
  * Turn-arrow runs are closed filled outlines. The map and deck use these same cuts. */
 function wayFeatures(way: MotorLaneWay) {
-  return way.features.map(({ kind, runs }) => ({
+  return way.features.map(({ kind, runs, pattern }) => ({
     street: way.street, wayId: way.wayId, kind, runs,
     options: {
       colour: kind === 'centre' ? 'yellow' : 'white',
       width: kind === 'turn-arrow' ? 0 : 0.10,
-      pattern: kind === 'centre' ? 'solid' : kind === 'divider' ? 'dashed' : 'filled',
+      pattern: pattern ?? (kind === 'centre' ? 'solid' : kind === 'divider' ? 'dashed' : 'filled'),
       deckWidth: way.deckWidth, forward: way.forward, backward: way.backward, tags: way.tags,
     },
   }));

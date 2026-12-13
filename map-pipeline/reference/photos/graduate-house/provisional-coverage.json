@@ -27,6 +27,161 @@
       ],
       "view": 2,
       "note": "U of T lane image shows the upper screen. Tree and neighbouring houses obscure the lower service floor. Seek public leaf-off views."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Spadina café bank and glazed entry",
+      "a": [
+        406.84,
+        807.8
+      ],
+      "b": [
+        406.85,
+        825.85
+      ],
+      "view": 10,
+      "note": "Y 3.09 to 15.52 m along the bank. Glazing and the slatted café rail below are visible toward the southern half. Door station Z 816.13–817.36 is estimated. Furniture crosses its sill.",
+      "disposition": "provisional pending additional evidence",
+      "heightRange": [
+        3.09,
+        15.52
+      ]
+    },
+    {
+      "building": "Graduate House",
+      "label": "East lane upper screen south portion",
+      "a": [
+        448.31,
+        830.07
+      ],
+      "b": [
+        448.3,
+        808.02
+      ],
+      "view": 2,
+      "note": "Y 19.3 to 27.9 m. Narrow unequal lights and top of larger glazed field show between branches. The lower service bays are unverified. The window depths and spacing across the large field are provisional.",
+      "disposition": "provisional pending additional evidence",
+      "heightRange": [
+        19.3,
+        27.9
+      ]
+    },
+    {
+      "building": "Graduate House",
+      "label": "Glen Morris sloping outer canopy",
+      "a": [
+        405.84,
+        763.49
+      ],
+      "b": [
+        422.04,
+        762.93
+      ],
+      "view": 3,
+      "note": "Visible fascia and top plane at approximately Y 10.35 to 13.93 m. The canopy projects past the near City corner. Its far end and roof depth are estimated.",
+      "disposition": "provisional pending additional evidence",
+      "heightRange": [
+        10.35,
+        13.93
+      ]
+    },
+    {
+      "building": "Graduate House",
+      "label": "Glen Morris ribbons",
+      "a": [
+        409.4,
+        763.36
+      ],
+      "b": [
+        449.92,
+        762
+      ],
+      "note": "North bands across connector, end stack retained. Sash count and operable distribution approximate. Check the visible returns and depths from the service lane in winter.",
+      "view": 12
+    },
+    {
+      "building": "Graduate House",
+      "label": "Service recess",
+      "a": [
+        440.04,
+        762.33
+      ],
+      "b": [
+        449.92,
+        762
+      ],
+      "note": "Lane end service door, grille, garage shadow, shallow projection. Width inferred. Check the visible returns and depths from the service lane in winter.",
+      "view": 15
+    },
+    {
+      "building": "Graduate House",
+      "label": "Far lane slots",
+      "a": [
+        448.27,
+        766.97
+      ],
+      "b": [
+        448.29,
+        799.07
+      ],
+      "note": "Upper strip groups. Lower levels hidden by trees and intervening volumes. Check the visible returns and depths from the service lane in winter.",
+      "view": 16
+    },
+    {
+      "building": "Graduate House",
+      "label": "Tall slab north termination above low connector",
+      "a": [
+        444.2,
+        766.967
+      ],
+      "b": [
+        448.27,
+        766.97
+      ],
+      "view": 12,
+      "note": "Upper terminal corner only. Check the end return above the connector. No extension to the screened base."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Harbord corrugated screen, deep slot and landing",
+      "a": [
+        423.5,
+        830.133
+      ],
+      "b": [
+        428.6,
+        830.14
+      ],
+      "view": 18,
+      "note": "Only the sign and landing. Check the current sign stand-off, seating and entry clearance."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Spadina café bank and glazed entry",
+      "a": [
+        406.842,
+        812
+      ],
+      "b": [
+        406.847,
+        819.16
+      ],
+      "view": 21,
+      "note": "Café door, return and planters only. Verify the screen ends and door clearance on site."
+    },
+    {
+      "building": "Graduate House",
+      "label": "Court north connector",
+      "a": [
+        426,
+        778.647
+      ],
+      "b": [
+        434.7,
+        778.4
+      ],
+      "view": 22,
+      "note": "Only the upper hoods above the planted court. Check their projection from inside the court. No additional ground glazing."
     }
   ]
 }

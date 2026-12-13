@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Law House",
+      "label": "Charles Street · No. 65",
+      "a": [
+        1471.01,
+        604.87
+      ],
+      "b": [
+        1478.11,
+        604.81
+      ],
+      "view": 0,
+      "note": "City part 54 north only. Entry level and party seam provisional. Recheck 65 Charles at grade from both directions with Stephenson House next door."
+    }
+  ]
+}

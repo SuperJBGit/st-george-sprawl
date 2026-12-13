@@ -2,6 +2,18 @@
 
 The [building production queue](building-queue.md) lists current owners, handoffs and the path from photo research to published walls.
 
+## Missing sides of existing buildings
+
+Bernoulli's queue checks outer and court footprint edges against bounded map records. Runs of at least six metres without a matching interval are leads. Compare each lead to the actual model, the last build and unpublished packets. A missing map label may describe an already-built wall. Group real missing walls into one new research packet with the exact building name and a fresh filename. For each supported wall record sources, endpoints, visible height, occlusions and a matched view. Use finish for a mixed packet with buildable evidence. Use field when a specific new photograph is needed. Builders implement supported intervals on the existing model and record them in the gallery and progress map; the coordinator handles already-built intervals that only lack map evidence.
+
+## Builder assignment order
+
+Above five open corrections, builders take eligible repairs. Otherwise, after three ordinary claims an eligible repair takes the next automatic slot. On other claims the dispatcher takes the next eligible packet in the featured list in `game/tools/campus-roster.mjs`, then first exterior models, then further passes. Within the same class, owner-tagged packets and then the oldest ready packet go first. Each featured entry names one specific packet and expires when claimed. Active claims are recovered before ranking.
+
+## Builder self-check and coordinator release
+
+The builder compares the final views to the photographs once and sends the coordinator the verified checkpoint, gallery, proposed checked and provisional intervals, and any gaps. The coordinator reuses this evidence, verifies integrated geometry and map records, and records the release. Re-render a changed view or investigate a specific visible defect. Ask Volta for a second opinion only when the question changes a release decision. An existing independent report or amendment still applies to its checkpoint. The two renderer slots limit simultaneous browser processes and are shared across workers.
+
 ## Recovering staged and archived work
 
 The coordinator runs `game/tools/audit-release.py` each production check and again after recovery. The [release queue](../../handoff/release-audit/README.md) lists model dispositions and shared runtime differences. The [per-file inventory](../../handoff/release-audit/inventory.json) gives staging or checkpoint provenance, saved hashes and outstanding wall intervals. Reviewed model work can predate the builder ledger. Look in building photo subfolders for west-passage, court and block-review packets. An old board decision can still require integration.
@@ -17,7 +29,7 @@ npm --prefix game ci
 npm --prefix game run dev
 ```
 
-Open `/fp.html` and choose **Play with the City 3D model (free)**, or open `/fp.html?mode=city` directly. The normal start is beside a car on King’s College Road by Sandford Fleming. Click the scene to look, use WASD to move or drive, E to enter or leave a car, C to change driving camera and R to respawn. The site root opens the earlier 2D game. The saved inspection cameras use `/model.html`.
+Open the site root or `/fp.html` and choose **Play campus**, or open `/fp.html?mode=city` directly. The normal start is beside a car on King’s College Road by Sandford Fleming. Click the scene to look, use WASD to move or drive, E to enter or leave a car, C to change driving camera and R to respawn. Settings contains graphics quality and the optional Google tiles mode. The earlier 2D game is available at `/classic.html` or `/?mode=2d`. The saved inspection cameras use `/model.html`.
 
 | Start on foot | Path on the same server |
 | --- | --- |
@@ -91,7 +103,7 @@ The [motor-lane source and review log](motor-lane-paint.md) explains directional
 
 ### Close-range ground clarity
 
-The deployed City renderer uses 3 pixels per metre across the map and 24 nearby. Ground and crowned asphalt share a 48 × 48 m window of four world-aligned tiles. Each texture is 580 × 580 pixels including its two-pixel border. The RGBA colour payload is about 6.8 MiB including mipmaps, calculated from the dimensions. Walking or driving refreshes at most one missing tile per frame. The first ground-level view, a jump of two or more tile cells, and a saved model camera fill the missing tiles immediately. Above 80 m the renderer uses the base map. Keep raster changes in the shared painter so both resolutions inherit the sidewalk masks, road-paint exclusions and grass coverage. [Near-ground renderer](../src/fp/nearGround.ts) · [Shared ground paint](../src/fp/massing.ts)
+City uses 3 pixels per metre across the map, 9.6 in the 120 m middle window and 24 in the central 48 m. Ground and crowned asphalt share the same detail windows. Each window binds four 580 × 580 pixel textures, about 6.8 MiB per set including mipmaps, plus the separate spare slots. A normal update uploads at most one tile per callback. Cold starts and teleports can fill the foreground immediately, and saved model views can request both windows at once. Above 80 m both windows yield to the base map. Keep raster changes in the shared painter so both windows inherit sidewalk masks, road paint exclusions and grass. [Near-ground renderer](../src/fp/nearGround.ts) · [Shared ground paint](../src/fp/massing.ts)
 
 The saved comparison shows distinct College railheads, a readable bicycle stencil and a sharper boundary between the Back Campus path and turf after a camera jump. The cockpit pair shows the markings at driving height. These views cover those surfaces and camera positions. [Before and after images](../.renders/near-ground-clarity.jpg)
 
@@ -185,3 +197,17 @@ node game/tools/capture-progress-map.mjs 5173
 The exporter writes `game/.renders/campus-progress-map.png` and `game/.renders/campus-progress-engineering.png`. Inspect the legend, extent and review notes before sharing. The worklist’s artifact status reports which logs and comparisons exist. The dated review describes what was actually checked. [Worklist generator](../tools/building-worklist.mjs) · [Progress-map exporter](../tools/capture-progress-map.mjs)
 
 Physical 3D printing is a separate, pending stage. The game uses open surfaces, overlays and intersecting trim. A fabrication pass still needs closed solids, manifold and wall-thickness checks at the intended scale, an export and a physical test print.
+
+## College and Spadina streetcars
+
+Open `fp.html?mode=city&place=college-spadina` for the northeast sidewalk at the intersection (baked path 139). Four five-section vehicles follow the directed tram ways in `world.rails`. Both College ends and the south Spadina end clip vehicles at the playable boundary. The north Spadina tracks descend at the mapped tunnel approach, with an estimated vertical profile. The crossing uses a simple two-phase cycle. Streetcars are moving scenery with no boarding or player collision.
+
+After a rail rebake, run `node game/tools/check-streetcars.mjs`. It traces each route, checks direction, articulation on the crescent, intersection conflicts and fully hidden resets. If the map boundary or portal moves, update the anchors in `src/fp/streetcars.ts`.
+
+## Road detail distance and loading
+
+The moving near window is 48 m across at 24 pixels per metre. The new middle window is 120 m across at 9.6 pixels per metre, 2.5 times the old span. Both snap to grid cells, so these dimensions describe the width of the square, not a fixed radius. The detailed Spadina strip retains precedence over the middle layer. The base texture, road triangles, sidewalk height, camera clipping distance and crossing paint stay independent.
+
+The two windows share a painter, worker and upload scheduler in [nearGround.ts](../src/fp/nearGround.ts). Each tile carries 576 interior pixels, plus a two-pixel sampling border on each side. The outer window adds eight 580-pixel-square canvases including its spares. Four are bound at once. The foreground has priority, and the first four foreground textures can be prepared immediately. During ordinary movement, upload at most one new tile per callback. Keep the old window until all four replacement cells are ready. If the worker fails, the idle fallback uses the same limits. The analytic lane shader in [motorLaneMesh.ts](../src/fp/motorLaneMesh.ts) fades later while keeping subpixel coverage.
+
+Run `node game/tools/check-ground-streaming.mjs` and `node game/tools/check-crosswalks.mjs` and the full production build. Drive across two grid boundaries and reverse on a marked street. Look for abrupt changes in lane width, missing crossing stripes, seams and suspension kicks. Inspect the St. George and Harbord and Spadina and College approaches. In City, the terrain group exposes detailStats for foreground and middle uploads, background work and fallback work. A cold start or teleport can load multiple foreground tiles immediately. A routine drive should not.

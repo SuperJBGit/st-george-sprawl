@@ -23,6 +23,19 @@ const segments = [
   {label:'East pavilion inward return',a:[1224.73,1172.34],b:[1224.62,1164.61],photos:2},
   {label:'East pavilion setback south face',a:[1217.89,1164.69],b:[1224.62,1164.61],photos:2},
   {label:'East pavilion setback inward return',a:[1217.89,1164.69],b:[1217.80,1157.81],photos:1},
+  {"label":"Gouinlock north portal","a":[1167.93,1063.86],"b":[1180.98,1063.71],"photos":1},
+  {"label":"North west flank","a":[1158.04,1061.67],"b":[1167.9,1061.55],"photos":1},
+  {"label":"North east flank","a":[1180.96,1061.64],"b":[1190.97,1061.52],"photos":1},
+  {"label":"Library west stacks","a":[1156.49,1073.99],"b":[1156.35,1063.94],"photos":1},
+  {"label":"West library drum","a":[1155.24,1090.98],"b":[1155.1,1081.24],"photos":1},
+  {"label":"East library drum","a":[1195.01,1080.69],"b":[1195.27,1090.39],"photos":1},
+  {"label":"West court dormer range","a":[1132.3,1133.39],"b":[1157.64,1133.09],"photos":1},
+  {"label":"East court glazed hip","a":[1198.69,1132.2],"b":[1213.81,1132.02],"photos":1},
+  {"label":"East court gable","a":[1216.56,1094.47],"b":[1232.39,1094.28],"photos":1},
+  {"label":"Crescent East porch","a":[1251.28,1137.8],"b":[1251.43,1148.5],"photos":1},
+  {"label":"West Drive porch","a":[1103.26,1150.53],"b":[1103.12,1140.12],"photos":1},
+  {"label":"East perimeter gable","a":[1240.87,1096],"b":[1241.13,1115.42],"photos":1},
+  {"label":"Visitor canopy","a":[1133.74,1164.8],"b":[1158.8,1164.8],"photos":1},
 ] satisfies NonNullable<BuildingModel['facades']>;
 
 function plane(k: Kit, f: Frame, pts: V2[], depth: number, material: string) {
@@ -313,6 +326,297 @@ function pavilion(k: Kit, east: boolean) {
   }
 }
 
+
+// Wellesley library and drive elevations. Part 6 runs clockwise in map space.
+const red='rubble:#c08a74,#d59880', band='ashlar:#d49e83', clay='paint:#be826b';
+const old='rubble:#b58e7d,#aa8877', iron='paint:#26252a', pane='glass:#38444b';
+function offset(k:Kit,f:Frame,d:number):Frame {return {...f,o:k.at(f,0,0,d)}}
+function sash(k:Kit,f:Frame,x:number,y:number,w:number,h:number,round=false,n=1,mat=band) {
+  k.window(f,x-w/2,y,w,h,{shape:round?'round':'rect',glass:pane,frame:timber,panes:[n,2],
+    surround:mat,sw:.135,proj:.29,recess:.24,sill:mat});
+  if(y<10) bar(k,f,x-w/2,y+h*.77,x+w/2,y+h*.77,.065,.132,iron);
+}
+function library(k:Kit,f:Frame,x:number,w:number) {
+  sash(k,f,x,1.04,w,2.48);
+  sash(k,f,x,5.66,w,2.73);
+  sash(k,f,x,10.45,w+.12,3.76,false,2);
+  sash(k,f,x,16.85,w+.12,4.24,false,2);
+  const r=w/2+.09;
+  plane(k,f,opening({x,radius:r,spring:21.42},21.29),.11,clay);
+  for(let j=0;j<12;j++){
+    const p=(i:number):V2=>[x+r*Math.cos(i*Math.PI/12),21.42+r*Math.sin(i*Math.PI/12)];
+    bar(k,f,...p(j),...p(j+1),.19,.24,band);
+  }
+  k.boxF(f,x-w/2,14.64,w,1.72,.01,.115,clay);
+  ring(k,f,x,15.5,.45,.09,.16,band);
+  for(const sign of [-1,1]) k.boxF(f,x+sign*(w/2+.32)-.12,10.06,.24,11.33,.01,.34,band);
+}
+function shell(k:Kit,f:Frame,lib:boolean){
+  k.boxF(f,-.11,.012,f.len+.22,26.29,-.22,0,lib?red:old);
+  for(const y of (lib?[.36,4.19,4.47,9.74,21.5,24.61,25.83]:[.48,2.31,8.4,15.06,23.84,25.76]))
+    course(k,f,y,.22,y>23?.36:.2,lib?band:sill);
+}
+function crest(k:Kit,f:Frame,c:number){
+  // Shield, cross, maple sprig and supporters from the conservation oblique.
+  const relief=(p:V2[],z:number,mat:string)=>plane(k,f,p.map(([u,v])=>[u+c,v+5.98]),z,mat);
+  relief([[-.66,.66],[.66,.66],[.56,-.28],[.34,-.56],[0,-.79],[-.34,-.56],[-.56,-.28]],.59,clay);
+  const line=(x:number,y:number,u:number,v:number,w:number,z=.64)=>bar(k,f,c+x,5.98+y,c+u,5.98+v,w,z,sill);
+  line(-.61,.37,.61,.37,.095);line(0,.64,0,.09,.1,.66);
+  for(const s of [-1,1]){
+    const pts:V2[]=[[.62,.22],[.99,.33],[1.05,.72],[.87,.78],[1.1,.96],[1.13,1.15],[1.21,.96],[1.34,.95],[1.23,.7],[1.43,.22],[1.62,-.07],[1.53,-.29],[1.75,-.64],[1.59,-.65],[1.28,-.23],[1.12,-.57],[1,-.56],[1.16,-.03],[.99,.22],[.63,.12]];
+    relief(pts.map(([u,v])=>[s*u,v]),.52,band);
+    for(let i=0;i<5;i++)line(s*1.48,-.16,s*(1.78+i*.095),.05+i*.12,.08,.48);
+    line(0,-.52,s*.34,-.12,.06);
+    line(s*.28,-.2,s*.44,-.23,.1);
+    line(s*.12,-.96,s*1.99,-.71,.23,.56);
+    ring(k,f,c+s*1.92,5.27,.17,.07,.62,clay);
+  }
+  line(0,-.52,0,-.02,.09);
+  relief([[-.44,.72],[-.32,.98],[.38,1.02],[.54,.83],[.22,.79],[.13,.7]],.57,band);
+}
+function porch(k:Kit,f:Frame,north:boolean,east=false) {
+  const c=f.len/2, low=north?.94:east?.11:.58;
+  const arches:Arch[]=north?[{x:c-4.84,radius:.86,spring:2.21},{x:c,radius:2.08,spring:2.42},{x:c+4.84,radius:.86,spring:2.21}]:[{x:c,radius:3.16,spring:3.52}];
+  const back=north?-1.82:-1.33, top=north?6.83:8.02;
+  const coords=(p:V2[],d:number)=>p.map(([x,y])=>k.at(f,x,y,d));
+  const holes=arches.map(a=>opening(a,low));
+  k.face(coords([[0,.01],[f.len,.01],[f.len,top],[0,top]],0),north?red:old,f.n,holes.map(h=>coords(h,0)));
+  for(const [i,a] of arches.entries()){
+    const {x,radius:r,spring:y}=a, p=holes[i];
+    plane(k,f,p,back,dark);
+    for(let j=1;j<p.length;j++){
+      const u=p[j-1],v=p[j];
+      k.quad(k.at(f,...u,.29),k.at(f,...v,.29),k.at(f,...v,back),k.at(f,...u,back),band);
+    }
+    const width=r<1?.44:.96;
+    for(let j=0;j<32;j++){
+      const point=(t:number,h:number):V2=>[x-(r+h)*Math.cos(t*Math.PI/32),y+(r+h)*Math.sin(t*Math.PI/32)];
+      for(const [u,v,z] of [[0,.12,.31],[.12,width,.2],[width,width+.13,.33]])
+        plane(k,f,[point(j,u),point(j+1,u),point(j+1,v),point(j,v)],z,j%4===0?band:trim);
+      if(north&&r>1){
+        const [u,v]=point(j+.5,.4);
+        ring(k,f,u,v,.105,.044,.36,clay);
+        bar(k,f,...point(j,.09),...point(j+.5,.19),.048,.39,sill);
+        bar(k,f,...point(j+.5,.19),...point(j+1,.09),.048,.39,sill);
+      }
+    }
+    for(const s of [-1,1]){
+      const u=x+s*(r+width/2);
+      k.boxF(f,u-width/2,low,width,y-low,.01,.23,band);
+      k.boxF(f,u-width/2-.05,y-.2,width+.1,.18,.235,.38,trim);
+    }
+    if(north&&r>1){
+      for(const s of [-1,1]){
+        const u=x+s*.52;
+        k.boxF(f,u-.5,low,1,2.4,back+.01,back+.12,timber);
+        k.boxF(f,u-.37,low+.43,.74,1.71,back+.13,back+.16,pane);
+        k.boxF(f,u-s*.32-.03,low+.83,.06,.38,back+.17,back+.26,sill);
+        k.boxF(f,x+s*3.26-.12,3.03,.24,.83,.23,.54,iron);
+      }
+      crest(k,f,c);
+    }
+  }
+  k.boxF(f,0,.009,f.len,low-.009,back,.86,band);
+  for(const x of [0,f.len-.18]) k.boxF(f,x,.02,.18,top-.067,back,-.01,north?red:old);
+  k.boxF(f,0,top-.04,f.len,.21,back,.35,trim);
+  for(let x=.22;x<f.len-.1;x+=.44)k.boxF(f,x-.08,top+.17,.16,.72,-.12,.16,band);
+  k.boxF(f,0,top+.89,f.len,.18,-.22,.3,trim);
+  if(!east){
+    const count=north?6:4;
+    for(let j=0;j<count;j++)k.boxF(f,c-4.22,.006,8.44,low*(count-j)/count,.86+j*.37,1.23+j*.37,band);
+    for(const s of [-1,1]){
+      k.boxF(f,c+s*4.54-.3,.02,.6,low+.16,.87,3.07,band);
+      ring(k,offset(k,f,3.08),c+s*4.54,.67,.28,.09,.02,sill);
+      for(let i=0;i<=2;i++)k.boxF(f,c+s*2.28-.03,low*(1-i/2),.06,.9,.86+i*1.1,.93+i*1.1,iron);
+      for(const y of [.78,.91]) k.quad(k.at(f,c+s*2.28,low+y,.86),k.at(f,c+s*2.28,y,3.1),k.at(f,c+s*2.28,y+.05,3.1),k.at(f,c+s*2.28,low+y+.05,.86),iron);
+    }
+  }
+}
+
+function additions(k:Kit,r:number[]){
+  const edge=(i:number,j=i+1)=>k.edge(r[2*i],r[2*i+1],r[2*j],r[2*j+1]);
+  for(let i=170;i<=184;i++){
+    const f=offset(k,edge(i),.175);
+    if(i===177){
+      k.boxF(f,0,.012,f.len,26.29,-.22,0,red);
+      for(const y of [9.74,21.5,24.61,25.83])course(k,f,y,.22,.25,band);
+    }else shell(k,f,true);
+    if([175,179,172].includes(i))for(const dx of [-2.41,0,2.41]) library(k,f,f.len/2+dx,1.18);
+    if(i===170||i===184)for(const u of [.31,.69])library(k,f,f.len*u,1.15);
+    if(i!==177)continue;
+    const c=f.len/2;
+    porch(k,offset(k,f,2.15),true);
+    for(const dx of [-3.71,0,3.71]){
+      const x=c+dx;
+      sash(k,f,x,8.24,1.55,1.42);
+      sash(k,f,x,10.5,2.6,3.68,false,3);
+      sash(k,f,x,16.86,2.58,4.25,false,3);
+      plane(k,f,opening({x,radius:1.37,spring:21.39},21.25),.22,clay);
+      for(let j=0;j<20;j++){
+        const point=(t:number,h:number):V2=>[x-h*Math.cos(t*Math.PI/20),21.39+h*Math.sin(t*Math.PI/20)];
+        plane(k,f,[point(j,1.38),point(j+1,1.38),point(j+1,1.85),point(j,1.85)],.38,band);
+      }
+      for(const y of [15.5,21.88])for(const u of [-.59,0,.59])ring(k,f,x+u,y,.26,.08,.33,trim);
+    }
+    for(const dx of [-5.56,-1.85,1.85,5.56])for(const u of [-.21,.05,.31])
+      k.boxF(f,c+dx+u-.11,10.04,.22,11.38,.02,.46,band);
+    plane(k,f,[[0,26],[c,28.32],[f.len,26]],.08,red);
+    for(let j=-3;j<=3;j++)plane(k,f,opening({x:c+j*1.05,radius:.38,spring:27.31-Math.abs(j)*.32},26.18),.18,clay);
+    k.boxF(f,c-.78,28,1.56,.68,-.31,.35,band);
+  }
+  // Faceted stair drums follow surveyed arcs, independent of the straight stacks.
+  for(const [first,last,lib] of [[145,168,1],[187,209,1],[4,24,0]]){
+    for(let j=0;j<5;j++){
+      const f=offset(k,edge(first+Math.round(j*(last-first)/5),first+Math.round((j+1)*(last-first)/5)),.4);
+      shell(k,f,!!lib);
+      if(lib)library(k,f,f.len/2,1.19);
+      else for(const y of [3.04,9.44,16.23])sash(k,f,f.len/2,y,1.42,4.32,false,2,sill);
+    }
+  }
+  for(const i of [25,26,27,28,29,30,31,32,33,34,35,37,38,39,40,41,105,106,107,108,109,110,112,113,114,115,116,117,118,134,135,136,220,221,222]){
+    const f=offset(k,edge(i),.188);
+    if(i===112){
+      // Keep the rusticated courses behind the side aperture below its sill.
+      k.boxF(f,-.11,.012,f.len+.22,26.29,-.22,0,old);
+      for(const y of [8.4,15.06,23.84,25.76])course(k,f,y,.22,.2,sill);
+    }else shell(k,f,false);
+    const court=[134,136,220,222].includes(i);
+    if(court||i===25||i===27||i===28||i===39||i===105||i===113||i===30){
+      const xs=i===25?[4.1,7.93,9.48,11.03,12.58]:i===134?[3,6.7,11.9,14.5,19.4,23]:i===222?[2.6,6.4,10,13.34]:i===28?[2.3,5.5,11.8,15.1]:i===105?[2.7,6.3,14.7,18.2]:i===30?[9.5,13.6]:i===39?[2.3,5.8]:[f.len*.32,f.len*.68];
+      for(const x of xs){
+        const w=i===25?1.08:1.53;
+        if((!court||i===134)&&i!==30&&(i!==25||x<6))sash(k,f,x,.66,w,1.12,false,1,sill);
+        for(const y of [3.37,9.66,16.08]){
+          if((i===105&&y>9)||(i===25&&x>6&&y<9)||(i===30&&y<9)||(i===220&&y<9))continue;
+          sash(k,f,x,y,w,y>16?4.53:3.96,y>16&&i!==25&&i!==28,1,sill);
+        }
+      }
+    }
+    if(i===25||i===28){
+      const c=f.len/2;
+      plane(k,f,[[0,25.99],[c,32.9],[f.len,25.99]],.09,old);
+      for(const u of [-1.62,0,1.62])sash(k,f,c+u,26.53,1.09,2.04,true,1,sill);
+      for(const u of [0,f.len])bar(k,f,u,26,c,33,.32,.35,sill);
+      k.boxF(f,f.len-2.9,26,1.31,6.83,-4.2,-2.82,old);
+    }
+    if(court&&f.len>9){
+      roofFront(k,f,26.32,30.1,6.8,f.len-8);
+      if(i===134)for(const x of [5,14,22]){
+        k.boxF(f,x-1.42,26.13,2.84,2.96,-4,.08,old);
+        plane(k,f,[[x-1.65,29.09],[x,31.12],[x+1.65,29.09]],.1,old);
+        sash(k,offset(k,f,.12),x,26.62,1.55,2.63,true,2,sill);
+      }
+      if(i===222) k.boxF(f,4.21,30.13,f.len-8.42,.86,-7.52,-6.72,pane);
+    }
+  }
+  for(const i of [36,111]){
+    const f=offset(k,edge(i),1.74);
+    porch(k,f,false,i===36);
+    const wall=offset(k,edge(i),.19);
+    const c=wall.len/2;
+    k.boxF(wall,0,7.98,wall.len,18.32,-.23,0,old);
+    for(const y of [9.76,15.25,22.22,25.86])course(k,wall,y,.21,.29,sill);
+    plane(k,wall,[[0,26.27],[c,32.25],[wall.len,26.27]],.12,old);
+    for(const u of [0,wall.len])bar(k,wall,u,26.27,c,32.25,.37,.39,sill);
+    for(const x of [0,wall.len-.13])k.boxF(f,x,.03,.13,7.94,-1.65,-1.335,old);
+    if(i===111){
+      for(const dx of [-3.36,0,3.36]){
+        sash(k,wall,c+dx,10.62,1.52,3.65,false,2,sill);
+        sash(k,wall,c+dx,15.82,1.55,4.81,true,2,sill);
+        if(dx)for(const s of [-.51,.51])sash(k,wall,c+dx+s,22.93,.69,1.79,false,1,sill);
+        else sash(k,wall,c,22.94,1.9,4.35,true,2,sill);
+      }
+      const side=offset(k,edge(112),1.58);
+      const x=side.len*.49, a={x,radius:1.84,spring:3.48};
+      const p=opening(a,.61);
+      k.face([[0,.02],[side.len,.02],[side.len,7.8],[0,7.8]].map(([u,y])=>k.at(side,u,y,0)),old,side.n,[p.map(([u,y])=>k.at(side,u,y,0))]);
+      plane(k,side,p,-1.22,dark);
+      for(let j=1;j<p.length;j++)k.quad(k.at(side,...p[j-1],.04),k.at(side,...p[j],.04),k.at(side,...p[j],-1.22),k.at(side,...p[j-1],-1.22),band);
+      k.boxF(side,0,7.8,side.len,.21,-1.5,.18,sill);
+      k.boxF(side,0,.04,side.len,.57,-1.47,.07,old);
+      for(const u of [0,side.len-.15])k.boxF(side,u,.61,.15,7.18,-1.46,-.01,old);
+    }else{
+      for(const dx of [-3.4,0,1.6,3.2]){
+        sash(k,wall,c+dx,16.02,1.12,3.91,true,1,sill);
+        sash(k,wall,c+dx,22.81,1.09,2.57,false,1,sill);
+      }
+      // Oblique from Crescent East: stairs rising under a shallow slate hood.
+      const side=offset(k,edge(33),1.39);
+      k.boxF(side,0,6.59,side.len,.32,-1.44,.32,old);
+      k.quad(k.at(side,0,6.92,.35),k.at(side,side.len,6.92,.35),k.at(side,side.len,8.36,-1.11),k.at(side,0,8.36,-1.11),slate);
+      for(let j=0;j<10;j++)k.boxF(side,j*.69,.015,.69,(10-j)*.32,-1.17,.1,band);
+      for(const x of [.11,2.3,4.5,6.63]){
+        k.boxF(side,x,.03,.29,6.08,-.33,.06,band);
+        k.boxF(side,x-.09,6.11,.47,.48,-.37,.12,trim);
+      }
+    }
+  }
+  for(const i of [119,120,121,122,123,124,125,126,127,128,129]){
+    const f=offset(k,edge(i),.205);
+    shell(k,f,false);
+    if(i===119){
+      for(const x of [1.92,3.83])for(const y of [3.12,9.51])sash(k,f,x,y,1.36,4.18,false,1,sill);
+    }
+    if(i===119||i===124){
+      const c=f.len/2;
+      plane(k,f,[[0,26.24],[c,32.2],[f.len,26.24]],.14,old);
+      for(const u of [-2.1,-.77,.77,2.1])sash(k,f,c+u,21.91,.86,2.84,true,1,sill);
+      for(const u of [-.64,.64])sash(k,f,c+u,26.65,.89,1.52,true,1,sill);
+      k.boxF(f,1,26.18,1.17,6.78,-5.6,-4.25,old);
+    }
+  }
+  for(const i of [140,142,168,169,185,186,210,212,214]){
+    const f=offset(k,edge(i),.19);
+    shell(k,f,true);
+    // The reverse stack count is hidden by the drums.
+  }
+  for(let j=0;j<5;j++){
+    const pt=(i:number):V2=>[1134.75+4.08*Math.sin(i*Math.PI/5),1107.82-4.16*Math.cos(i*Math.PI/5)];
+    const f=k.edge(...pt(j),...pt(j+1));
+    shell(k,f,false);
+    for(const y of [3.26,9.72,16.22])sash(k,f,f.len/2,y,1.34,4.32,false,2,sill);
+    k.face([k.at(f,0,26.34,0),k.at(f,f.len,26.34,0),k.at(f,f.len/2,28.6,-3.31)],slate);
+  }
+  // Close the gable slopes back to the roof ridges.
+  for(const [i,peak,run] of [[119,32.2,9],[124,32.2,8],[25,32.9,8],[28,32.9,8],[36,32.25,6],[111,32.25,6]]){
+    const f=edge(i);
+    for(const x of [0,f.len])k.quad(k.at(f,x,26.32,.19),k.at(f,f.len/2,peak,.19),k.at(f,f.len/2,peak,-run),k.at(f,x,26.32,-run),slate);
+  }
+  roofFront(k,edge(115),26.33,30.55,5.35,12.2);
+  const west=offset(k,edge(105),.18);
+  roofFront(k,west,26.34,36.6,8.3,5.15);
+  for(const x of [3.22,5.21,7.2,11.56,13.53,17.42,19.41,21.4]){
+    sash(k,west,x,10.12,1.24,9.71,true,1,sill);
+    sash(k,west,x,22.3,1.12,2.03,false,1,sill);
+  }
+  for(const x of [1.8,6.8,11.8]){
+    const f=offset(k,edge(115),.17);
+    k.boxF(f,x,26.19,2.41,3.3,-2.2,.05,old);
+    plane(k,f,[[x,29.49],[x+1.2,31.15],[x+2.41,29.49]],.09,old);
+    sash(k,offset(k,f,.08),x+1.2,26.69,1.25,2.81,true,1,sill);
+  }
+  // Visitor canopy at pavement datum. The City ground hides the excavated floor.
+  const a=k.edge(1133.74,1164.8,1158.8,1164.8,[0,1]);
+  k.boxF(a,0,.025,18.1,.87,-2.85,0,'ashlar:#d3b899');
+  k.boxF(a,0,.9,18.1,.99,-2.83,-.15,pane);
+  k.boxF(a,0,1.9,18.1,.195,-3.29,.91,timber);
+  for(let i=0;i<45;i++)k.boxF(a,i*.4,1.82,.055,.08,-.15,.9,clay);
+  k.boxF(a,18.1,.018,6.94,2.17,-3.12,-3,pane);
+  for(let i=0;i<6;i++){
+    k.boxF(a,18.14+i*1.34,.014,.08,2.18,-3,-2.89,iron);
+    k.boxF(a,18.14+i*1.34,2.2,.09,.12,-3.23,1.1,iron);
+  }
+  for(const u of [19.51,20.85,22.19]){
+    k.boxF(a,u,.03,1.25,.12,-2.89,-2.82,iron);
+    k.boxF(a,u,1.84,1.25,.1,-2.89,-2.82,iron);
+    k.boxF(a,u+.14,.8,.04,.55,-2.81,-2.74,sill);
+  }
+  k.boxF(a,18.1,2.33,6.94,.06,-3.23,1.1,'glass:#83999c');
+  k.boxF(a,18.1,2.15,6.94,.045,-3.18,-1.86,sill);
+  k.boxF(a,18.34,.02,.14,2.12,-1.74,-1.6,trim);
+}
+
+
 const model: BuildingModel = {
   name:'Ontario Legislative Building',overlay:true,facades:segments,
   views:[
@@ -320,7 +624,24 @@ const model: BuildingModel = {
     {label:'Southwest lawn, November 2021 · Maksim Sokolov',cam:[1158.653,1.65,1279.985],look:[1176,21,1170],fov:60,ref:'https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building.jpg'},
     {label:'South arcade, September 2016 · Ken Lund',cam:[1178.93,1.65,1238.43],look:[1177.023,13.846,1200.382],fov:73.192,ref:'https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building,_Toronto,_Ontario_(30003267185).jpg'},
     {label:'South approach · full exterior game render',cam:[1178.2,1.65,1248.4],look:[1177,19.4,1178.8],fov:85},
+    {"label":"Library north","ref":"north-fit.jpg","cam":[1175,1.65,1034],"look":[1175,11,1062],"fov":73,"imageSize":[1094,730]},
+    {"label":"West court","ref":"court1.jpg","cam":[1141,1.65,1058],"look":[1147,12,1102],"fov":46,"imageSize":[720,900]},
+    {"label":"East court","ref":"eastcourt.jpg","cam":[1206,1.65,1028],"look":[1204,13,1096],"fov":59,"imageSize":[1000,800]},
+    {"label":"East perimeter","ref":"eastside.jpg","cam":[1279,1.65,1075],"look":[1242,12,1115],"fov":78,"imageSize":[1100,660]},
+    {"label":"East porch","ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=5QA5zttyK2_M0EkO190fZw&heading=266&pitch=4&fov=80","cam":[1282,1.45,1147],"look":[1252,5,1143],"fov":80,"imageSize":[960,720]},
+    {"label":"West porch","ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=NOcLI26ON_btwtd66ZjiOQ&heading=98&pitch=4&fov=85","cam":[1077,1.45,1140],"look":[1103,5,1145],"fov":85,"imageSize":[960,720]},
+    {"label":"Visitor approach","ref":"ref9.jpg","cam":[1158,1.5,1176],"look":[1152,2,1163],"fov":81,"imageSize":[960,720]},
+    {"label":"Visitor soffit","ref":"ref8.jpg","cam":[1158,1.4,1164.95],"look":[1152,1.5,1164.5],"fov":90,"imageSize":[960,720]},
+    {"label":"North carving","ref":"ref1.jpg","cam":[1169.6,1.45,1055],"look":[1174.5,5.7,1061],"fov":56,"imageSize":[960,720]},
+    {"label":"North east approach","ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=-ZjQiP48Zi0cxm2zyJ9gpg&heading=147&pitch=4&fov=85","cam":[1194,1.45,1045],"look":[1175,5,1061],"fov":85,"imageSize":[960,720]},
+    {"label":"North west approach","ref":"north-ola.jpg","cam":[1157,1.45,1047],"look":[1174,5,1061],"fov":79,"imageSize":[960,720]},
+    {"label":"East return","ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=5QA5zttyK2_M0EkO190fZw&heading=266&pitch=4&fov=80","cam":[1264,1.45,1130],"look":[1250,4,1142],"fov":82,"imageSize":[960,720]},
+    {"label":"West return","ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=NOcLI26ON_btwtd66ZjiOQ&heading=98&pitch=4&fov=85","cam":[1091,1.45,1158],"look":[1103,4,1145],"fov":82,"imageSize":[960,720]},
+    {"label":"Portal intrados","ref":"north-ola.jpg","cam":[1175,1.4,1059],"look":[1174.5,3.8,1062],"fov":95,"imageSize":[960,720]},
+    {label:'West upper range, Butler 1987',ref:'west87.jpg',cam:[1007,39,1078],look:[1146,17,1127],fov:67,imageSize:[1000,666]},
+    {label:'West arch side opening',ref:'west87.jpg',cam:[1096,1.5,1129],look:[1107,4,1140],fov:78,imageSize:[960,720]},
+    {label:'East stair underside',ref:'eastside.jpg',cam:[1255,1.5,1129],look:[1247,4,1136],fov:86,imageSize:[960,720]},
   ],
-  build(k) { centre(k); for(const east of [false,true]) { tower(k,east); range(k,east); pavilion(k,east); } },
+  build(k,{parts}) { additions(k,parts[0].r[0]); centre(k); for(const east of [false,true]) { tower(k,east); range(k,east); pavilion(k,east); } },
 };
 export default model;

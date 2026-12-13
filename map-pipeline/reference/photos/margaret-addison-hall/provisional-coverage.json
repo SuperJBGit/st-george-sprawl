@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Margaret Addison Hall",
+      "label": "Court head",
+      "a": [
+        1259.57,
+        508.24
+      ],
+      "b": [
+        1278.57,
+        508.16
+      ],
+      "view": 0,
+      "note": "Five rows in the winter and archive images. End bay, band alignment and lower enclosure remain uncertain."
+    },
+    {
+      "building": "Margaret Addison Hall",
+      "label": "Court elbow",
+      "a": [
+        1278.57,
+        508.16
+      ],
+      "b": [
+        1285.56,
+        509.68
+      ],
+      "view": 0,
+      "note": "Five rows in the winter and archive images. End bay, band alignment and lower enclosure remain uncertain."
+    },
+    {
+      "building": "Margaret Addison Hall",
+      "label": "Inner turn",
+      "a": [
+        1285.56,
+        509.68
+      ],
+      "b": [
+        1291.94,
+        517.42
+      ],
+      "view": 0,
+      "note": "The open sheltered walk is visible. The map locates the approach only. Verify door station, ramp and grade before promotion."
+    },
+    {
+      "building": "Margaret Addison Hall",
+      "label": "Entry wing",
+      "a": [
+        1291.94,
+        517.42
+      ],
+      "b": [
+        1300.16,
+        547.08
+      ],
+      "view": 0,
+      "note": "The open sheltered walk is visible. The map locates the approach only. Verify door station, ramp and grade before promotion."
+    },
+    {
+      "building": "Margaret Addison Hall",
+      "label": "South end",
+      "a": [
+        1300.16,
+        547.08
+      ],
+      "b": [
+        1311.88,
+        543.73
+      ],
+      "view": 0,
+      "note": "Both photos show three lights between brick cheeks. Goldring now obstructs the historical angle. Verify the lower recess from the gap."
+    }
+  ]
+}

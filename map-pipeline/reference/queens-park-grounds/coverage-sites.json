@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Queen's Park - North plaza, Edward VII",
+    "x": 1174.35,
+    "z": 911,
+    "note": "Two current stepped rings, plant beds, plaques and north-facing horse. Approximate sculpture and heights."
+  },
+  {
+    "name": "Queen's Park - North plaza, curved seating",
+    "x": 1185.39,
+    "z": 892.57,
+    "note": "Exposed northeast run traced from 2025 City imagery. Bench bracket spacing estimated."
+  },
+  {
+    "name": "Queen's Park - Wellesley east park gate",
+    "x": 1270.4,
+    "z": 1024.35,
+    "note": "Rim sectors along the mapped public gateway. Current road break retained."
+  },
+  {
+    "name": "Queen's Park - Library approaches",
+    "x": 1174.2,
+    "z": 1056.2,
+    "note": "Two sloping paths and central steps traced from paths 393 and 391. Degrees of slope and pale stone cuts estimated."
+  },
+  {
+    "name": "Queen's Park - East precinct walk",
+    "x": 1245.4,
+    "z": 1166.0,
+    "note": "Path 505 and the cross path 390 meet the side lawn. Canopy-clipped porch segment omitted."
+  },
+  {
+    "name": "Queen's Park - Southwest forecourt fan",
+    "x": 1142,
+    "z": 1195.7,
+    "note": "Pale paving joins the transverse walk. Doors and annex threshold outside this check."
+  },
+  {
+    "name": "Queen's Park - Rear court aprons",
+    "x": 1210.8,
+    "z": 1052.0,
+    "note": "Exposed north aprons at both parking courts. Inner shadowed and parked edges excluded."
+  }
+]

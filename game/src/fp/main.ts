@@ -1,17 +1,28 @@
+import {sameLevel,type Surroundings} from './trainContact';
+import {makeTraffic} from './traffic';
+import { burwashGateCuts } from './buildings/burwash-hall.model';
+import {campusData,currentQuality,paintStep,stage} from './launchProgress';
+import { masseyWalls } from './masseyCourt';
+import { lawsonGroundRing, lawsonWalkingHeight } from './lawsonSite';
 import { addKeystonePorchWalls, keystoneWalkHeight } from './keystoneEntry';
 import { addCawthraEntryWalls, cawthraStepHeight } from './cawthraEntry';
 import { addMowatGardenWalls, mowatWalkHeight } from './mowatEntry';
 import { addShoulderStairWalls, shoulderWalkingHeight } from './sandfordShoulderStair';
+import { addUrbanStudiesWalls } from './urbanStudiesEntry';
+import { addFlavelleWalls, flavelleFloor } from './flavellePorches';
+import { addFieldsWalls, fieldsWalkHeight } from './fieldsEntry';
 import { addGraduateWalkWalls, graduateWalkHeight } from './graduateCourt';
 import { addJackmanEntryWalls } from './jackmanEntry';
 import { addBaileyEntryWalls, baileyEntryHeight } from './baileyHouseEntry';
 import { addRotmanForecourtWalls } from './rotmanForecourt';
+import { towerPassage } from './towerPassage';
 import { addTrinityWalls, isTrinityGatewayPart } from './trinityGateway';
 import { campusVisits } from './campusVisits';
 import { campusParkingRamps } from './parkingLocations';
 import { addParkingWalls } from './parkingRamps';
 import { sidneySmithWalkingHeight } from './sidneySmithStairs';
 import { addRobartsStairWalls, robartsStairCarBarrier, robartsStairHeight } from './robartsHarbordStair';
+import { hartCircleWalkingHeight, hartHouseQuad, isHartQuadPart } from './hartHouseQuad';
 import { addGalbraithEdge, galbraithWalkingHeight, isGalbraithWestEdge } from "./galbraithCourt";
 import { addWilsonPassageWalls, isWilsonPassagePart, makeWilsonCarBarrier, wilsonWalkingHeight } from './wilsonPassage';
 import * as THREE from 'three';
@@ -27,6 +38,7 @@ import { Player } from '../entities/Player';
 import { carVsCar, carVsWalls, playerVsCar, playerVsWalls } from '../entities/physics';
 import { MapPainter } from '../world/MapPainter';
 import { makeStyles } from '../world/palette';
+import { addMusicBridgeRails } from './musicBridge';
 import { SegmentGrid } from '../world/SegmentGrid';
 import { type World } from '../world/types';
 import { createNearbyBuildingLookup } from '../world/nearbyBuilding';
@@ -34,13 +46,17 @@ import { buildBlocks } from './blocks';
 import { AdaptivePixelRatio } from './adaptivePixelRatio';
 import { CarAudio } from './audio';
 import { Fleet } from './fleet';
+import { makeStreetcars } from './streetcars';
+import { buildSpadinaApproach } from './spadinaApproach';
+import type { BikeRental } from './bikeRental';
 import { buildStreetscape, type Street } from './streetscape';
 import { buildMcLennanCourtyard } from './mclennanCourtyard';
 import { buildMcLennanCourtRail } from './mclennanCourtRail';
 import { MaterialLib } from './kit/materials';
 import { buildModels, replacedNames } from './kit/models';
 import { aimSun, setupGraphics, upgradeMaterials } from './graphics';
-import { buildMassing, type Massing } from './massing';
+import { buildMassing, romGroundProfile, type Massing } from './massing';
+import { bancroftContact, addBancroftFixtures } from './bancroftContact';
 import { buildGroundWithCrossings } from './collegeCrossings';
 import { buildRoads, type RoadMeshData } from './roads';
 import { installNearGround } from './nearGround';
@@ -56,11 +72,14 @@ const EYE = 1.7;
 const KEY_STORE = 'sgs.googleKey';
 const $ = (id: string) => document.getElementById(id)!;
 
-const world: World = await (await fetch('world.json')).json();
+stage(1,'Loading the campus map…');
+const world=await campusData<World>('world.json','the campus map');
+await paintStep(2,'Preparing graphics and walkable boundaries…');
 const styles = makeStyles(world);
 
 // ---------- collision + lookup (same as 2D) ----------
 let walls = new SegmentGrid(8);
+let musicBridgeCarBarrier: SegmentGrid | undefined;
 let wilsonCarBarrier:ReturnType<typeof makeWilsonCarBarrier>|undefined;
 for (const b of world.buildings) if (b.s !== 0) for (const r of b.r) walls.addPolyline(r, true);
 walls.addPolyline([0, 0, world.w, 0, world.w, world.h, 0, world.h], true);
@@ -75,9 +94,11 @@ const nearbyBuilding = createNearbyBuildingLookup(world.buildings);
 // ---------- three.js ----------
 const canvas = $('view') as HTMLCanvasElement;
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, logarithmicDepthBuffer: true });
-const resolution = new AdaptivePixelRatio(devicePixelRatio);
+const displayRatio=()=>currentQuality()==='performance'?Math.min(.85,devicePixelRatio):devicePixelRatio;
+const resolution = new AdaptivePixelRatio(displayRatio());
+resolution.setDisplayRatio(displayRatio());
 renderer.setDrawingBufferSize(innerWidth, innerHeight, resolution.ratio);
-renderer.shadowMap.enabled = true;
+renderer.shadowMap.enabled = currentQuality()==='balanced';
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x9fb6cc);
@@ -102,7 +123,7 @@ const shadowTarget = new THREE.Vector3();
 const shadowTexel = (sun.shadow.camera.right - sun.shadow.camera.left) / sun.shadow.mapSize.x;
 void RoomEnvironment;
 addEventListener('resize', () => {
-  resolution.setDisplayRatio(devicePixelRatio);
+  resolution.setDisplayRatio(displayRatio());
   resolution.resetTiming();
   renderer.setDrawingBufferSize(innerWidth, innerHeight, resolution.ratio);
   camera.aspect = innerWidth / innerHeight;
@@ -117,6 +138,7 @@ const visit = params.get('mode') === 'city' ? places.get(params.get('place') ?? 
 const startPoint = visit ?? world.spawn;
 const player = new Player(startPoint.x, startPoint.y);
 const cars = world.cars.map((c) => new Car(c.x, c.y, c.h, c.c));
+const traffic=params.get("mode")==="city"?makeTraffic(world,cars):undefined;
 if (visit?.car) {
   const [x, z, heading] = visit.car;
   cars.push(new Car(x, z, heading, 3));
@@ -177,32 +199,91 @@ function startBlocks() {
 }
 
 /** Free mode: City of Toronto 3D Massing with procedural facades; its footprints become the walls. */
+let bikeRental: BikeRental | undefined;
+let syncSignals: ((time:number)=>void)|undefined;
+let movingStreetcars: ReturnType<typeof makeStreetcars> | undefined;
 async function startCity() {
-  const [m, st, roadData]: [Massing, Street, RoadMeshData] = await Promise.all([
-    fetch('massing.json').then(r => r.json()), fetch('street.json').then(r => r.json()),
-    fetch('road-mesh.json').then(r => r.json()),
+  let complete=0;
+  async function layer<T>(file:string,label:string) {
+    const data=await campusData<T>(file,label);
+    complete++;
+    stage(3+complete/4,'Loaded '+complete+' of 3 City data files');
+    return data;
+  }
+  await paintStep(3,'Loading buildings, streets and road heights…');
+  const [m,st,roadData]=await Promise.all([
+    layer<Massing>('massing.json','building massing'),layer<Street>('street.json','street fixtures'),
+    layer<RoadMeshData>('road-mesh.json','road heights'),
   ]);
+  await paintStep(4,'Building terrain and roads…');
   const terrain = buildGroundWithCrossings(world, st.crossings, roadData);
   const roads = buildRoads(roadData, terrain);
   roadHeight = roads.heightAt;
   geoRoot.add(terrain, roads.group);
+  movingStreetcars=makeStreetcars(world,roads.heightAt);
+  geoRoot.add(movingStreetcars.group);
   cars.forEach((car, i) => { carY[i] = roads.heightAt(car.x, car.y); });
   groundY = roads.heightAt(player.x, player.y);
+  await paintStep(5,'Placing campus buildings…');
   geoRoot.add(buildMassing(m, renderer.capabilities.getMaxAnisotropy(), replacedNames()));
   geoRoot.add(buildModels(world, m, new MaterialLib(renderer.capabilities.getMaxAnisotropy(), envMap)));
   const g = new SegmentGrid(8);
   addParkingWalls(g,campusParkingRamps);
   addRobartsStairWalls(g);
+  const arcade = replacedNames().has("Soldiers' Tower west arcade") ? m.parts[177] : undefined;
+  const arcadeWalls = (walls:SegmentGrid) => {
+  for (const ring of [[916.56,961.66,916.41,949.63,918.87,948.31,921.62,948.31,921.62,949.1,918.69,949.1,918.69,960.7,920.9,960.7,920.9,961.3,919.6,961.3,919.6,962.2,918.56,962.2,918.56,961.66],
+    [923.88,948.3,926.5,948.3,926.5,949.1,923.88,949.1],[918.56,965.5,919.6,965.5,919.6,966.3,918.56,966.3]]) walls.addPolyline(ring,true);
+  for (const z of [952.95,956.75]) walls.addPolyline([920.4,z-.24,920.94,z-.24,920.94,z+.24,920.4,z+.24],true);
+  };
   addMowatGardenWalls(g);
   addShoulderStairWalls(g);
-  for (const p of m.parts) if (p.h > 2) {
+  if (replacedNames().has('Edward Johnson Building')) musicBridgeCarBarrier = addMusicBridgeRails(g);
+  const detailedBancroft = replacedNames().has('Bancroft Hall');
+  const contactParts = m.parts.map(p => romGroundProfile(detailedBancroft ? bancroftContact(p) : p));
+  if (detailedBancroft) addBancroftFixtures(g);
+  for (const p of contactParts) if (p.h > 2) {
+    if (p.n === 'School of Continuing Studies' && p.r[0][0] === 642.69 && p.h === 12.48) {
+      g.addPolyline([642.69,508.63,642.67,499.60,682.64,499.59,682.64,507.51,
+        679.91,507.51,679.91,510.25,681.18,510.25,681.18,510.64,671.29,510.64,671.27,508.62],true);
+      continue;
+    }
+    if (p === arcade && !p.n && p.h === 8.75 && p.r[0][0] === 916.56 && p.r[0][1] === 961.66) { arcadeWalls(g); continue; }
+    // Walk under the UTS auditorium up to the recessed library glazing.
+    if (p.n === 'University of Toronto Schools' && p.h === 20.2 && p.r[0][0] === 493.31 && p.r[0][16] === 518.63) {
+      g.addPolyline([...p.r[0].slice(0,18),514.55,488.97,514.55,510.66,501.66,510.66,501.66,515.75,493.31,515.75],true);
+      continue;
+    }
+    if (p.n === 'Oak House') {
+      if (p.r[0][0] === 358.28) g.addPolyline([331.1,610.5,364.3,610.6,364.3,638.8,
+        360.18,638.8,360.18,645,364.6,645,364.6,652.7,348.6,652.7,348.6,655.7,331,655.7],true);
+      continue;
+    }
+    if (isHartQuadPart(p)) g.addPolyline(hartHouseQuad,true);
     if (addKeystonePorchWalls(g,p)) continue;
     if (addCawthraEntryWalls(g,p)) continue;
     if (addGraduateWalkWalls(g,p)) continue;
+    if (addUrbanStudiesWalls(g,p)) continue;
+    if (addFlavelleWalls(g,p)) continue;
+    if (addFieldsWalls(g,p)) continue;
     if (addJackmanEntryWalls(g,p)) continue;
     if (addBaileyEntryWalls(g,p)) continue;
     if (addRotmanForecourtWalls(g,p)) continue;
-    if (isTrinityGatewayPart(p)) addTrinityWalls(g,p);
+    const gateCuts=burwashGateCuts(p);
+    if (gateCuts) {
+      for (const r of gateCuts) for(let i=0;i<r.length;i+=2){
+        const j=(i+2)%r.length;
+        g.add(r[i],r[i+1],r[j],r[j+1]);
+      }
+      if (p.h===19.61) for(const x of [1351.56,1357.16]) for(const z of [677.22,683.34]){
+        const a=x+.69,b=z+1.86;
+        g.add(x,z,a,z);g.add(a,z,a,b);g.add(a,b,x,b);g.add(x,b,x,z);
+      }
+      continue;
+    }
+    if (p.n === 'Massey College') masseyWalls(g,p);
+    else if (towerPassage(g,p)) continue;
+    else if (isTrinityGatewayPart(p)) addTrinityWalls(g,p);
     else if (isWilsonPassagePart(p)) addWilsonPassageWalls(g,p);
     else if (p.n === 'Galbraith Building') {
       const r=p.r[0];
@@ -217,16 +298,32 @@ async function startCity() {
   wilsonCarBarrier=makeWilsonCarBarrier(m.parts);
   const cw = new SegmentGrid(8);
   addParkingWalls(cw,campusParkingRamps);
-  for (const p of m.parts) if (p.h > 4) {
-    if (isTrinityGatewayPart(p)) addTrinityWalls(cw,p);
+  for (const p of contactParts) if (p.h > 4) {
+    if (p === arcade && !p.n && p.h === 8.75 && p.r[0][0] === 916.56 && p.r[0][1] === 961.66) { arcadeWalls(cw); continue; }
+    if (addFieldsWalls(cw,p)) continue;
+    const cuts=burwashGateCuts(p);
+    if (cuts) {
+      for(const ring of cuts)cw.addPolyline(ring,true);
+      continue;
+    }
+    if (isHartQuadPart(p)) cw.addPolyline(hartHouseQuad,true);
+    if (p.n === 'Massey College') masseyWalls(cw,p);
+    else if (towerPassage(cw,p)) continue;
+    else if (isTrinityGatewayPart(p)) addTrinityWalls(cw,p);
     else cw.addPolyline(p.r[0],true);
   }
+  cw.addPolyline(lawsonGroundRing,true);
   cw.finalize();
   camWalls = cw;
-  geoRoot.add(buildStreetscape(st, g));   // trees, lamps, signals... (solid ones join the walls)
+  await paintStep(6,'Placing trees, lights and transit…');
+  const fixtures = buildStreetscape(st, g, terrain, rental => { bikeRental=rental; geoRoot.add(rental.mesh); });
+  syncSignals=fixtures.userData.syncSignals;
+  geoRoot.add(fixtures, buildSpadinaApproach(world, st, fixtures, roads.heightAt));   // trees, lamps, signals... (solid ones join the walls)
   geoRoot.add(buildMcLennanCourtyard(world), buildMcLennanCourtRail(g));
+  await paintStep(7,'Preparing street materials…');
   upgradeMaterials(geoRoot);
-  updateNearGround = installNearGround(terrain, roads.group);
+  updateNearGround = installNearGround(terrain, roads.group, renderer, world);
+  g.addPolyline(lawsonGroundRing,true);
   g.addPolyline([0, 0, world.w, 0, world.w, world.h, 0, world.h], true);
   g.finalize();
   walls = g;
@@ -253,10 +350,11 @@ function groundAt(x: number, z: number, near: number, maxStep = 1.2): number | n
 const keys = new Set<string>();
 const pressed = new Set<string>();
 function releaseControls() { keys.clear(); pressed.clear(); resolution.resetTiming(); }
+window.addEventListener('campus-settings-open',releaseControls);
 document.addEventListener('visibilitychange', releaseControls);
 addEventListener('blur', releaseControls);
 addEventListener('keydown', (e) => {
-  if (e.target instanceof HTMLInputElement || $('start').style.display !== 'none') return;
+  if (e.target instanceof HTMLInputElement || ($('settings') as HTMLDialogElement).open || $('start').style.display !== 'none') return;
   audio.unlock();
   if (!e.repeat && !keys.has(e.code)) pressed.add(e.code);
   keys.add(e.code);
@@ -271,7 +369,7 @@ canvas.addEventListener('click', () => {
 });
 addEventListener('mousemove', (e) => {
   if (document.pointerLockElement !== canvas) return;
-  if (driving) {   // look around the car; eases back behind it when you stop moving the mouse
+  if (driving || bikeRental?.mounted) {   // look around the car; eases back behind it when you stop moving the mouse
     camYawOff = THREE.MathUtils.clamp(camYawOff + e.movementX * 0.003, -Math.PI, Math.PI);
     camPitchOff = THREE.MathUtils.clamp(camPitchOff - e.movementY * 0.002, -0.3, 0.6);
     lastMouse = performance.now();
@@ -286,10 +384,20 @@ const hit = (c: string) => pressed.has(c);
 function nearestCar(): Car | null {
   const barrier = roadHeight && overpassWalls(player.x,player.y,groundY);
   const reachable = barrier ? cars.filter((_,i) => Math.abs(carY[i]-groundY)<2) : cars;
-  return nearbyCar(player, reachable, walls, 2.4, barrier);
+  return nearbyCar(player, traffic?reachable.filter(c=>!traffic.moving.has(c)):reachable, walls, 2.4, barrier);
+}
+
+function bikeBarrier() { return roadHeight ? overpassWalls(player.x,player.y,groundY) : undefined; }
+
+function interact() {
+  if (!driving && bikeRental?.interact(player,walls,bikeBarrier())) {
+    yaw=bikeRental.heading; pitch=-.11; camYawOff=camPitchOff=0; return;
+  }
+  toggleCar();
 }
 
 function toggleCar() {
+  if (bikeRental?.mounted) return;
   if (!driving) {
     const car = nearestCar();
     if (!car) return;
@@ -322,11 +430,12 @@ let helpUntil = performance.now() + 15000;
 
 function hud(frame: number) {
   const f = driving ?? player;
-  const heading = driving ? driving.h : yaw;
-  $('speed').textContent = driving ? `${Math.round(Math.abs(driving.forward) * 3.6)}` : '';
-  $('unit').style.display = driving ? '' : 'none';
+  const riding=bikeRental?.mounted;
+  const heading = driving ? driving.h : riding ? bikeRental!.heading : yaw;
+  $('speed').textContent = driving ? `${Math.round(Math.abs(driving.forward) * 3.6)}` : riding ? String(Math.round(bikeRental!.speed*3.6)) : '';
+  $('unit').style.display = driving || riding ? '' : 'none';
   const pr = driving && performance.now() < exitBlockedUntil ? 'Move the car to get out'
-    : driving ? (driving.speed > 6 ? 'E  Bail out' : 'E  Get out') : nearestCar() ? 'E  Get in' : '';
+    : driving ? (driving.speed > 6 ? 'E  Bail out' : 'E  Get out') : bikeRental?.prompt(player,walls,bikeBarrier()) || (nearestCar() ? 'E  Get in' : '');
   $('prompt').textContent = pr; $('prompt').style.display = pr ? '' : 'none';
   $('help').style.display = performance.now() < helpUntil ? '' : 'none';
   $('cross').style.display = driving ? 'none' : '';
@@ -363,25 +472,26 @@ const lookTmp = new THREE.Vector3();
 function tick(now: number) {
   if (!document.hidden && document.hasFocus()) {
     // Moving between displays can change DPR even when the CSS viewport keeps its size.
-    resolution.setDisplayRatio(devicePixelRatio);
+    resolution.setDisplayRatio(displayRatio());
     const ratio = resolution.sample(now);
     if (ratio !== renderer.getPixelRatio()) renderer.setPixelRatio(ratio);
   }
   const dt = Math.min((now - last) / 1000, 0.1);
   last = now; frame++;
 
-  if (hit('KeyE')) toggleCar();
+  if (hit('KeyE')) interact();
   if (hit('KeyC')) camMode = camMode === 'chase' ? 'cockpit' : 'chase';
   if (hit('KeyH')) helpUntil = performance.now() < helpUntil ? 0 : Infinity;
   if (hit('KeyM')) audio.toggleMute();
   if (hit('KeyR')) {
+    bikeRental?.reset();
     if (driving) { driving.driven = false; driving = null; fleet.setHero(null, scene); }
     player.x = startPoint.x; player.y = startPoint.y; player.vx = player.vy = player.stun = 0;
     if (visit) { yaw = visit.heading; pitch = visit.pitch; }
     if (visit?.car) {
       const demo = cars[cars.length - 1];
       const [x, z, heading] = visit.car;
-      Object.assign(demo, new Car(x, z, heading, demo.color));
+      Object.assign(demo, new Car(x, z, heading, demo.color), {halfLength:demo.halfLength,halfWidth:demo.halfWidth});
       carY[cars.length - 1] = roadHeight?.(x, z, 0) ?? 0;
       fleet.update(carY, false);
     }
@@ -403,15 +513,22 @@ function tick(now: number) {
   let steps = 0, impact = 0;
   while (ready && acc >= STEP && steps < 12) {
     acc -= STEP; steps++;
-    for (const car of cars) { if (car === driving) car.step(STEP, input); else if (car.awake) car.step(STEP, null); }
+    if (movingStreetcars) {
+      traffic?.step(STEP,movingStreetcars,driving??player,carY,groundY);
+
+    }
+    for (const car of cars) { if (traffic?.moving.has(car)) continue; if (car === driving) car.step(STEP, input); else if (car.awake) car.step(STEP, null); }
     for (let i = 0; i < cars.length; i++) {
       const a = cars[i];
       if (!a.awake && a !== driving) continue;
       const barrier = roadHeight && overpassWalls(a.x,a.y,carY[i]);
       const stairBarrier = roadHeight && robartsStairCarBarrier(a.x,a.y);
       const residenceBarrier = wilsonCarBarrier?.(a.x,a.y);
-      let wi = Math.max(carVsWalls(a, walls), barrier ? carVsWalls(a,barrier) : 0,
+      // Only through traffic can cross the invisible world perimeter.
+      const leaving=traffic?.moving.has(a)&&Math.min(a.x,a.y,world.w-a.x,world.h-a.y)<4;
+      let wi = Math.max(leaving?0:carVsWalls(a, walls), barrier ? carVsWalls(a,barrier) : 0,
         stairBarrier ? carVsWalls(a,stairBarrier) : 0,
+        musicBridgeCarBarrier && Math.abs(a.x-1031.32)<6 && Math.abs(a.y-647.5)<6 ? carVsWalls(a,musicBridgeCarBarrier) : 0,
         residenceBarrier ? carVsWalls(a,residenceBarrier) : 0);
       // Keep the original City barrier for cars at the pedestrian entrance.
       if (roadHeight && a.x>720 && a.x<734 && a.y>1299 && a.y<1325)
@@ -420,7 +537,8 @@ function tick(now: number) {
         wi = Math.max(wi, carVsWalls(a, camWalls));
       if (a === driving) impact = Math.max(impact, wi);
       for (let j = 0; j < cars.length; j++) if (j !== i && !(cars[j].awake && j < i)) {
-        if (barrier && Math.abs(carY[i]-carY[j]) >= 2) continue;
+        // Same broad phase as carVsCar, before height and contact checks.
+        if (Math.abs(a.x-cars[j].x)>5.5 || Math.abs(a.y-cars[j].y)>5.5 || !sameLevel(carY[i],carY[j])) continue;
         const ci = carVsCar(a, cars[j]);
         if (a === driving || cars[j] === driving) impact = Math.max(impact, ci);
       }
@@ -428,11 +546,24 @@ function tick(now: number) {
     if (!driving) {
       const f = (up ? 1 : 0) - (back ? 1 : 0), s = (right ? 1 : 0) - (left ? 1 : 0);
       const cx = Math.cos(yaw), cy = Math.sin(yaw);
-      player.step(STEP, f * cx - s * cy, f * cy + s * cx, down('ShiftLeft', 'ShiftRight'));
+      if (bikeRental?.mounted) {
+        bikeRental.step(player,STEP,up,back || down('Space'),s);
+        bikeRental.resolveWheels(player,walls,bikeBarrier());
+        yaw=bikeRental.heading;
+      } else player.step(STEP, f * cx - s * cy, f * cy + s * cx, down('ShiftLeft', 'ShiftRight'));
       playerVsWalls(player, walls);
       const barrier = roadHeight && overpassWalls(player.x,player.y,groundY);
       if (barrier) playerVsWalls(player,barrier);
-      for (let i=0;i<cars.length;i++) if (!barrier || Math.abs(carY[i]-groundY)<2) playerVsCar(player,cars[i]);
+      for (let i=0;i<cars.length;i++) if (sameLevel(carY[i],groundY)) {
+        if (bikeRental?.mounted) bikeRental.contactCar(player,cars[i]);
+        else playerVsCar(player,cars[i]);
+      }
+    }
+    if(movingStreetcars){
+      const env:Surroundings={cars,heights:carY,ground:groundY,walker:driving?undefined:player,
+        driver:driving,bike:bikeRental??undefined,impact:0};
+      movingStreetcars.update(STEP,env);
+      impact=Math.max(impact,env.impact);
     }
   }
   if (!ready) acc = 0;
@@ -443,15 +574,20 @@ function tick(now: number) {
   const focus = driving ?? player;
   if (ready) {
     const stair = roadHeight && !driving ?
-      robartsStairHeight(focus.x,focus.y) ?? shoulderWalkingHeight(focus.x,focus.y) ?? keystoneWalkHeight(focus.x,focus.y) ?? cawthraStepHeight(focus.x,focus.y) ?? mowatWalkHeight(focus.x,focus.y) ?? graduateWalkHeight(focus.x,focus.y) ?? galbraithWalkingHeight(focus.x,focus.y) ?? baileyEntryHeight(focus.x,focus.y) ?? wilsonWalkingHeight(focus.x,focus.y) ?? sidneySmithWalkingHeight(focus.x,focus.y) : undefined;
+      flavelleFloor(focus.x,focus.y) ?? fieldsWalkHeight(focus.x,focus.y) ?? robartsStairHeight(focus.x,focus.y) ?? lawsonWalkingHeight(focus.x,focus.y) ?? shoulderWalkingHeight(focus.x,focus.y) ?? keystoneWalkHeight(focus.x,focus.y) ?? cawthraStepHeight(focus.x,focus.y) ?? mowatWalkHeight(focus.x,focus.y) ?? graduateWalkHeight(focus.x,focus.y) ?? hartCircleWalkingHeight(focus.x,focus.y) ?? galbraithWalkingHeight(focus.x,focus.y) ?? baileyEntryHeight(focus.x,focus.y) ?? wilsonWalkingHeight(focus.x,focus.y) ?? sidneySmithWalkingHeight(focus.x,focus.y) : undefined;
     const g = stair ?? groundAt(focus.x, focus.y, groundY);
-    if (g !== null) groundY += (g - groundY) * Math.min(1, dt * 12);
-    if (frame % 20 === 0) cars.forEach((c, i) => {
-      if (c === driving || Math.abs(c.x - focus.x) > 250 || Math.abs(c.y - focus.y) > 250) return;
+    if (g !== null) groundY += (g - groundY) * (1 - Math.exp(-dt * 12));
+    // Stagger parked-car height probes instead of resampling a whole neighbourhood at once.
+    for (let i=frame%20;i<cars.length;i+=20) {
+      const c=cars[i];
+      if (c === driving || Math.abs(c.x - focus.x) > 250 || Math.abs(c.y - focus.y) > 250) continue;
       const y = groundAt(c.x, c.y, roadHeight ? carY[i] : carY[i] || groundY, 3); if (y !== null) carY[i] = y;
-    });
+    }
   }
   if (driving) carY[cars.indexOf(driving)] = groundY;
+  bikeRental?.sync(player,groundY,camMode==='chase');
+  if(traffic && roadHeight) for(const {car,index} of traffic.agents) carY[index]=roadHeight(car.x,car.y,carY[index]);
+  if(movingStreetcars) syncSignals?.(movingStreetcars.time);
   fleet.update(carY, frame > 2);
   const braking = !!driving && ((input.brake > 0 && driving.forward > 0.5) || input.handbrake);
   fleet.updateHero(dt, groundY, braking, true, roadHeight && ((x,z) => roadHeight!(x,z,groundY)));
@@ -493,6 +629,22 @@ function tick(now: number) {
     if (Math.abs(camera.fov - fov) > 0.05) { camera.fov += (fov - camera.fov) * Math.min(1, dt * 3); camera.updateProjectionMatrix(); }
     if (shake > 0.01) camera.position.add(new THREE.Vector3((Math.random() - 0.5) * shake * 0.5, (Math.random() - 0.5) * shake * 0.3, (Math.random() - 0.5) * shake * 0.5));
     camera.lookAt(lookTmp);
+  } else if (bikeRental?.mounted) {
+    if (camera.fov !== 72) { camera.fov=72;camera.updateProjectionMatrix(); }
+    const angle=bikeRental.heading+camYawOff, dx=Math.cos(angle),dz=Math.sin(angle);
+    if(camMode==='chase'){
+      const behind=3.4, barrier=bikeBarrier();
+      const bx=player.x-behind*dx,bz=player.y-behind*dz;
+      const t=Math.min(camWalls.raycast(player.x,player.y,bx,bz),barrier?.raycast(player.x,player.y,bx,bz)??1);
+      const reach=Math.max(0,behind*t-.15);
+      camera.position.set(player.x-dx*reach,groundY+1.95+camPitchOff*2,player.y-dz*reach);
+      lookTmp.set(player.x+dx*2,groundY+.97,player.y+dz*2);
+    } else {
+      camera.position.set(player.x-.24*dx,groundY+1.55,player.y-.24*dz);
+      lookTmp.set(player.x+dx*4,groundY+1.04+camPitchOff*4,player.y+dz*4);
+    }
+    camera.lookAt(lookTmp);
+    if(performance.now()-lastMouse>1500){camYawOff*=Math.exp(-dt*3);camPitchOff*=Math.exp(-dt*3);}
   } else {
     if (camera.fov !== 72) { camera.fov = 72; camera.updateProjectionMatrix(); }
     camPos.set(player.x, groundY + EYE, player.y);
@@ -516,21 +668,31 @@ function tick(now: number) {
 }
 
 // ---------- start screen ----------
-const keyInput = $('key') as HTMLInputElement;
-try { keyInput.value = localStorage.getItem(KEY_STORE) ?? ''; } catch { /* storage blocked */ }
-async function begin(mode: 'google' | 'osm' | 'city') {
-  $('start').style.display = 'none';
-  if (mode === 'google') {
-    const k = keyInput.value.trim();
-    try { localStorage.setItem(KEY_STORE, k); } catch { /* storage blocked */ }
+window.addEventListener('campus-quality-change',()=>{
+  const shadows=currentQuality()==='balanced';
+  if(renderer.shadowMap.enabled!==shadows){
+    renderer.shadowMap.enabled=shadows;
+    const materials=new Set<THREE.Material>();
+    scene.traverse(object=>{
+      const m=(object as THREE.Mesh).material;
+      if(m)for(const material of Array.isArray(m)?m:[m])materials.add(material);
+    });
+    for(const material of materials)material.needsUpdate=true;
+  }
+  resolution.setDisplayRatio(displayRatio());resolution.resetTiming();
+  renderer.setDrawingBufferSize(innerWidth,innerHeight,resolution.ratio);
+});
+export async function begin(mode:'google'|'osm'|'city'){
+  if(mode==='google'){
+    const k=($('key') as HTMLInputElement).value.trim();
+    try{localStorage.setItem(KEY_STORE,k);}catch{ /* session only */ }
     startGoogle(k);
-  } else if (mode === 'city') { $('attrib').textContent = 'Building the city…'; await startCity(); }
+  }else if(mode==='city')await startCity();
   else startBlocks();
-  requestAnimationFrame((t) => { last = t; tick(t); });
+  await paintStep(8,'Drawing the first campus view…');
+  await new Promise<void>((resolve,reject)=>requestAnimationFrame(t=>{
+    try{last=t;tick(t);stage(9,'Campus ready');resolve();}catch(error){reject(error);}
+  }));
 }
-$('go-google').addEventListener('click', () => { if (keyInput.value.trim()) begin('google'); else keyInput.focus(); });
-$('go-osm').addEventListener('click', () => begin('city'));
-const mode = params.get('mode');
-if (mode === 'osm' || mode === 'city') begin(mode);
 
-(window as unknown as { __fp: unknown }).__fp = { world, player, cars, camera, scene, get driving() { return driving; }, toggleCar, keys, fleet, audio, renderer, look(y: number, p: number) { yaw = y; pitch = p; }, get tiles() { return tiles; } };
+(window as unknown as { __fp: unknown }).__fp = { world, player, cars, traffic, camera, scene, get driving() { return driving; }, get bikes() { return bikeRental; }, toggleCar, keys, fleet, audio, renderer, look(y: number, p: number) { yaw = y; pitch = p; }, get tiles() { return tiles; } };

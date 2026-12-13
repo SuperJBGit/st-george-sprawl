@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Anthropology Building",
+      "label": "Steam Plant gap · upper east window grid",
+      "view": 2,
+      "a": [
+        582.7491,
+        1250.86
+      ],
+      "b": [
+        582.7411,
+        1276.58
+      ],
+      "note": "Only the upper east face is assigned. The university aerial resolves tall panes with opaque lower sections between brick separators. The winter view identifies their return behind the plant. The low east wall and terminal threshold are unverified."
+    },
+    {
+      "building": "Anthropology Building",
+      "label": "Huron northwest glazed strip and end frame",
+      "a": [
+        550.43,
+        1247.87
+      ],
+      "b": [
+        550.428,
+        1253.54
+      ],
+      "view": 1,
+      "note": "LSM glass and corner frame above the hedge, measured on the near end only. Video could not be independently played. Lower visible glazing only. Verify the shaded base from Huron in winter. No credit for grade behind the hedge."
+    },
+    {
+      "building": "Anthropology Building",
+      "label": "Huron first three upper modules",
+      "a": [
+        550.43,
+        1247.9
+      ],
+      "b": [
+        550.428,
+        1253.53
+      ],
+      "view": 1,
+      "note": "Three paired openings per tier fitted to the narrow return in AP.JPG. Extent and divisions provisional. Upper windows only. Check the third bay and rearward extent on Huron before extending."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "New Residence (New College)",
+      "label": "Willcocks, stair and grade door",
+      "a": [
+        411.55,
+        1066.53
+      ],
+      "b": [
+        423.92,
+        1066.53
+      ],
+      "view": 0,
+      "note": "Recessed north public entrance, stair, concrete support, grade door and illuminated soffit. Stair risers, the vestibule depth and sign dimensions are estimates."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "Willcocks, zinc end and suspended brick cheek",
+      "a": [
+        405.11,
+        1062.55
+      ],
+      "b": [
+        428.73,
+        1062.65
+      ],
+      "view": 2,
+      "note": "Willcocks terminal of separate brick and zinc bars and reflective bridge. Concrete podium, raised brick cheek, glazed connector and metal-panel proportions are source visible."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "Spadina, staggered brick casements",
+      "a": [
+        405.11,
+        1062.55
+      ],
+      "b": [
+        405.28,
+        1117.59
+      ],
+      "view": 3,
+      "note": "Spadina west wall with staggered brick openings and operable casements. Fixed glass about 0.18 m behind brick, with outer casement edge about 0.185 m proud."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "Spadina, upper garden cut",
+      "a": [
+        405.15,
+        1073.99
+      ],
+      "b": [
+        405.18,
+        1085.22
+      ],
+      "view": 3,
+      "note": "Levels five through eight open behind the west brick plate. Flanking exposed garden sides, low parapet and set-back glazed bridge are visible. Internal garden depth is estimated."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "East court, zinc and window bands",
+      "a": [
+        428.73,
+        1062.66
+      ],
+      "b": [
+        428.79,
+        1125.95
+      ],
+      "view": 6,
+      "note": "Repeated zinc wall grid above the east court, with room windows and contrasting inserts. Photographs show a nearly flush glazed system beneath raised metal mullions."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "East court, elevated garden",
+      "a": [
+        428.76,
+        1094.7
+      ],
+      "b": [
+        428.78,
+        1109.83
+      ],
+      "view": 7,
+      "note": "Upper east garden has two side jambs, deep soffit, terrace rail and one round support. Return depth estimated from the obliques and City footprint."
+    }
+  ]
+}

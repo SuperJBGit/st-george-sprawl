@@ -13,6 +13,48 @@
       ],
       "view": 30,
       "note": "Upper sash pair and masonry rhythm only. Lower arches and landing remain provisional."
+    },
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "Chadwick street gable and landing",
+      "a": [
+        680.222,
+        1268.56
+      ],
+      "b": [
+        680.319,
+        1264.29
+      ],
+      "view": 30,
+      "note": "Ground level only. Two buff arch heads, divided sash and narrower dark glazed leaf under the transom. Landing and tread depths remain provisional."
+    },
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "College court service leaf and glazed entrance bank",
+      "a": [
+        600.85,
+        1353.6
+      ],
+      "b": [
+        615.44,
+        1353.6
+      ],
+      "view": 32,
+      "note": "Street-level service leaf and four pairs of entrance doors with a shared threshold. Registration and openings only. Hardware and reveal dimensions are estimated."
+    },
+    {
+      "building": "Bahen Centre for Information Technology",
+      "label": "North wing",
+      "a": [
+        672.09,
+        1251.59
+      ],
+      "b": [
+        677.11,
+        1251.58
+      ],
+      "view": 19,
+      "note": "Russell portrait and close-up, 25 November. This 5.02 m portion contains the projecting lower display and recessed upper glass between Y 2.84 and 10.14 m. Projection is estimated. The dark north lighting and background roofline still differ from the photograph."
     }
   ]
 }

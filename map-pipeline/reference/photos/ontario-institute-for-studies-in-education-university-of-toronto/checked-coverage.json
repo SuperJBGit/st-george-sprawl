@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Ontario Institute for Studies in Education (University of Toronto)",
+      "label": "Bloor podium and sheltered approach",
+      "a": [
+        804.7,
+        406.9
+      ],
+      "b": [
+        837.4,
+        406.8
+      ],
+      "view": 3,
+      "note": "Renewed OISE sign, steps, ramp and glazing. The west door is inset behind the signed pier. Exact leaves uncertain. V3 faces the entrance. Keep v1 as the west approach."
+    }
+  ]
+}

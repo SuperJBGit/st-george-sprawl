@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Bora Laskin Law Library",
+      "label": "Northwest fin turn and stair cheek",
+      "a": [
+        1043.79,
+        711.2
+      ],
+      "b": [
+        1053.97,
+        711.17
+      ],
+      "view": 2,
+      "note": "The seven-bay north turn, solid stair cheek, sloping metal rail and west louvre are visible. The stair toe, orientation and final grade remain estimates. Survey from the public northwest landing with both stair ends and the glass turn in frame."
+    },
+    {
+      "building": "Bora Laskin Law Library",
+      "label": "North terrace glass",
+      "a": [
+        1055.1,
+        711.17
+      ],
+      "b": [
+        1086.8,
+        711.07
+      ],
+      "view": 3,
+      "note": "Full-height reflective glass above the raised north path. Pane divisions and sill line resolve, but the grade and last door opening toward the Forum do not. Check from path 58 facing SSE."
+    },
+    {
+      "building": "Bora Laskin Law Library",
+      "label": "Hoskin-facing library fin return",
+      "a": [
+        1068.04,
+        754.64
+      ],
+      "b": [
+        1044,
+        754.71
+      ],
+      "view": 0,
+      "note": "The short south terminal carries the same fin construction above a retaining wall. The planted southeast corner hides the lower face. Photograph from path 2113 at (1057.2,775) facing NNE."
+    },
+    {
+      "building": "Bora Laskin Law Library",
+      "label": "Forum passage library panels",
+      "a": [
+        1067.97,
+        740.65
+      ],
+      "b": [
+        1068.035,
+        753.9
+      ],
+      "view": 6,
+      "note": "The right side of the Forum reverse has shallow bronze-grey fields and narrow split glazing over the raised planter. Check the first and last panes and the perpendicular return from (1086.5,737.5) looking southwest."
+    }
+  ]
+}

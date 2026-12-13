@@ -1,6 +1,6 @@
 import { laboratoryPane } from '../kit/laboratoryGlass';
 import { drawFacadeBays, type FacadeRun } from '../kit/facadeBays';
-import type { Kit, V2 } from '../kit/kit';
+import type { Frame, Kit, V2 } from '../kit/kit';
 import type { BuildingModel } from '../kit/models';
 
 const BRONZE = 'paint:#746456', MULLION = 'paint:#747674', SCREEN = 'paint:#7e7062';
@@ -134,10 +134,21 @@ function crossWing(k: Kit) {
   // floors. Stop the courses at the visible bays instead of filling that wall.
   const starts=[3*pitch,2*pitch,2*pitch,pitch,0];
   const last=4*pitch;
-  k.boxF(f,last,1.35,f.len-last,3.37,.39,.50,COURT_BRICK);
-  for(let i=0;i<7;i++){
-    const t=last+i*pitch+.18;
-    k.window(f,t,1.97,pitch-.33,2.09,{z:.48,glass:'glass:#778484',frame:PALE,panes:[2,1]});
+  k.boxF(f,last,.035,f.len-last,4.685,.39,.50,COURT_BRICK);
+  // The repeated louvre at x622.72 fixes the horizontal scale in Marc-Ali's
+  // nearly frontal view. The pale enclosure aligns below it; the red door
+  // is three modules east. The left foreground pavilion belongs to the court.
+  k.boxF(f,last,3.97,f.len-last,.54,.51,.56,GREEN);
+  const enclosure = 622.72 - CROSS.a[0];
+  k.boxF(f,enclosure-.99,.08,1.98,3.32,.54,.95,'paint:#e1ded4');
+  k.boxF(f,enclosure-1.48,3.41,2.50,.22,.51,1.26,PALE);
+  const door = enclosure + 3*pitch;
+  k.window(f,door-.66,.13,1.32,2.52,{z:.54,glass:LOBBY,
+    surround:'paint:#915049',sw:.11,proj:.16});
+  k.boxF(f,door-.78,2.82,1.56,1.01,.54,.59,GREEN);
+  for (let i=0;i<3;i++) {
+    const t=door+3.45+i*pitch;
+    k.window(f,t,1.62,pitch-.37,2.18,{z:.54,glass:'glass:#899b9c',frame:PALE,panes:[2,1]});
   }
   for(let row=0;row<5;row++){
     const sill=5.12+row*4.43;
@@ -173,7 +184,7 @@ function crossWing(k: Kit) {
 function davenport(k:Kit) {
   const f=k.edge(...DAVENPORT.a,...DAVENPORT.b,[-1,0]);
   const span=f.len, grid=span/23;
-  k.boxF(f,0,1.72,span,7.92,.22,.39,COURT_BRICK);
+  k.boxF(f,0,.04,span,9.60,.22,.39,COURT_BRICK);
   for(const [y,h] of [[2.72,1.05],[8.20,1.30]]){
     laboratoryPane(k,f,0,y,span,h,.43,true);
     for(let j=0;j<47;j++) k.boxF(f,j*span/47,y,.047,h,.45,.50,PALE);
@@ -183,12 +194,12 @@ function davenport(k:Kit) {
   // The installed curtain hangs forward of the clerestory; the visible base
   // and underside run to the brown projecting bay at the north turn.
   k.boxF(f,0,9.67,span,.17,.28,.87,BRONZE);
-  const top=18.7;
+  const top=23.43;
   laboratoryPane(k,f,0,9.84,span,top-9.84,.78,false);
   for(let i=0;i<=23;i++){
     k.boxF(f,Math.min(i*grid,span-.083),9.84,.083,top-9.84,.79,.92,PALE);
   }
-  for(const y of [10.86,13.08,15.16,17.44,top]) k.boxF(f,0,y,span,.072,.80,.88,PALE);
+  for(const y of [10.86,13.08,15.16,17.44,19.52,21.67,top]) k.boxF(f,0,y,span,.072,.80,.88,PALE);
 
   // Partial City arc; the underside and two narrow slit bands are visible.
   // The radial offset and band elevations are approximate in both photographs.
@@ -197,7 +208,8 @@ function davenport(k:Kit) {
   for(let i=1;i<outer.length;i++){
     const g=k.edge(...outer[i-1],...outer[i],[-1,0]);
     const bronze='paint:#685047';
-    for(const [y,h] of [[7.14,1.55],[9.85,4.37],[15.53,3.13]]){
+    k.boxF(g,.002,.05,g.len-.004,7.085,-.55,-.39,COURT_BRICK);
+    for(const [y,h] of [[7.14,1.55],[9.85,4.37],[15.53,7.91]]){
       k.boxF(g,0,y,g.len,h,-.14,0,bronze);
       const strips=Math.ceil(g.len/.27);
       for(let j=0;j<strips;j++) k.boxF(g,(j+.36)*g.len/strips,y,.035,h,.01,.047,BRONZE);
@@ -209,10 +221,135 @@ function davenport(k:Kit) {
   }
 }
 
+// City 1896, east perimeter clockwise through the entrance and garden blade.
+// Each strip is mitred at the actual turn; the short returns stay separate.
+const SOUTH_RING: V2[] = [[681.47,1095.88],[682.01,1152.91],[678.50,1152.94],
+  [678.49,1151.78],[672.95,1151.82],[673.02,1159.22],[668.49,1159.25],
+  [668.47,1156.60],[656.18,1156.69],[656.14,1151.94],[646.01,1152.01],
+  [645.98,1149.11],[644.11,1149.13],[644.08,1145.46],DAVENPORT.b];
+const SOUTH_LABELS = ['Davenport, east brick and projecting glazing',
+  'Davenport, silver end bay','Davenport, silver bay reveal','Davenport, bronze entrance and steps',
+  'Davenport, east side of louvred tower','Davenport, louvred tower front','Davenport, tower west return',
+  'Davenport, pale south laboratory wall','Davenport, inset glazed garden return',
+  'Davenport, garden south bays','Davenport, bronze garden corner','Davenport, bronze corner return',
+  'Davenport, projecting garden blade','Davenport, blade north return'];
+const WING_FACADES = SOUTH_LABELS.map((label,i)=>({label,a:SOUTH_RING[i],b:SOUTH_RING[i+1],photos:2}));
+const SILVER='paint:#c7d2d0', COPPER='paint:#745043', SAND='stucco:#c7b9a7';
+
+function davenportEnd(k: Kit) {
+  const edges = WING_FACADES.map(({a,b})=>k.edge(...a,...b));
+  // The perimeter runs clockwise in X/Z, so its right normals point outside.
+  function insetCorner(i:number, d:number):V2 {
+    const prev=edges[Math.max(0,i-1)].n, next=edges[Math.min(i,edges.length-1)].n;
+    const scale=d/(1+prev.dot(next)), [x,z]=SOUTH_RING[i];
+    return [x+(prev.x+next.x)*scale,z+(prev.z+next.z)*scale];
+  }
+  function plane(i:number,d:number) {
+    return k.edge(...insetCorner(i,d),...insetCorner(i+1,d));
+  }
+  function skin(i:number,low:number,high:number,d:number,material:string,start=0) {
+    const f=plane(i,d);
+    k.quad(k.at(f,start,low),k.at(f,f.len,low),k.at(f,f.len,high),k.at(f,start,high),material,f.n);
+  }
+  function underside(i:number,y:number,back:number,front:number,start=0) {
+    const f=plane(i,front), b=plane(i,back);
+    k.quad(k.at(b,start,y),k.at(b,b.len,y),k.at(f,f.len,y),k.at(f,start,y),SOFFIT,f.n.clone().set(0,-1,0));
+  }
+  function bars(f:Frame,low:number,high:number,step:number,depth:number,mat:string) {
+    for(let t=step;t<f.len-.1;t+=step) k.boxF(f,t,low,.075,high-low,.015,depth,mat);
+  }
+  // The street photograph loses individual lights toward the north. Carry
+  // only the photographed upper envelope beyond the last resolved modules.
+  const eastStart=37.10;
+  for(const i of [0,1,2]) {
+    const start=i===0?eastStart:0;
+    skin(i,.04,10.55,.47,COURT_BRICK,start);
+    skin(i,10.55,23.43,1.10,SILVER);
+    underside(i,10.55,.43,1.10);
+    const f=plane(i,1.12);
+    for(const y of [12.1,17.35]) {
+      if(i===0) laboratoryPane(k,f,0,y,f.len,3.65,.02,false);
+      else skin(i,y,y+3.65,1.145,'glass:#547d80');
+      if(i!==2) k.boxF(f,start,y+1.60,f.len-start,.075,.043,.11,SILVER);
+    }
+    const pitch=i===0?2.12:Math.max(1,f.len/3);
+    for(let t=start+.10;t<f.len-.09;t+=pitch)
+      k.boxF(f,t,10.58,.092,12.72,.13,.26,SILVER);
+    skin(i,23.43,23.60,1.16,SILVER);
+  }
+  const east=plane(0,.49);
+  for(const [y,h] of [[2.72,1.08],[8.53,1.24]]) {
+    laboratoryPane(k,east,eastStart,y,east.len-eastStart,h,.04,true);
+    for(let t=eastStart+.10;t<east.len-.08;t+=1.10)
+      k.boxF(east,t,y,.052,h,.095,.15,SILVER);
+    k.boxF(east,eastStart,y-.09,east.len-eastStart,.075,.03,.22,PALE);
+  }
+  // Bronze canopy: doorway on the recessed brick plane, with a separate
+  // projecting lip, shaded soffit and landing on the south approach.
+  // Keep the brick jamb behind the whole box. A mitre at the canopy depth
+  // would narrow its front between these two re-entrant corners and expose
+  // the City's stock window pattern down its sides in the walking view.
+  for(const i of [2,3,4]) skin(i,.037,23.46,.405,COURT_BRICK);
+  skin(3,.04,23.47,.46,COURT_BRICK);
+  const entry=plane(3,.49);
+  k.window(entry,entry.len-2.06,.78,1.55,2.72,{glass:'paint:#344448',frame:BRONZE,
+    panes:[2,1],surround:COPPER,sw:.12,proj:.30});
+  k.boxF(entry,0,3.87,entry.len,19.60,-.019,1.06,COPPER);
+  const box={...entry,o:entry.o.clone().addScaledVector(entry.n,1.08)};
+  bars(box,3.94,23.43,.53,.052,'paint:#65493d');
+  for(const y of [13.2,18.5])
+    k.window(box,.24,y,box.len*.54,2.13,{z:.09,glass:'glass:#557777',frame:BRONZE,panes:[2,1]});
+  const stair=k.edge(678.23,1153.85,673.50,1153.89,[0,1]);
+  k.boxF(stair,0,.04,stair.len,.72,-1.63,.05,SOFFIT);
+  for(let j=0;j<5;j++)
+    k.boxF(stair,0,.03+j*.002,stair.len,.60-j*.12,.06+j*.35,.40+j*.35,SOFFIT);
+  for(const t of [-.38,stair.len+.02]) k.boxF(stair,t,.025,.34,.79,-1.58,1.85,SOFFIT);
+
+  // ACO shows daylight beneath the louvres on both planes of the tower.
+  for(const i of [4,5,6]) {
+    skin(i,.04,10.42,.45,COURT_BRICK);
+    skin(i,10.42,25.12,1.02,'glass:#496d71');
+    underside(i,10.42,.44,1.02);
+    const f=plane(i,1.035);
+    bars(f,10.48,25.08,1.45,.12,SILVER);
+    for(let y=10.58;y<25;y+=.55) k.boxF(f,.02,y,f.len-.04,.092,.15,.45,SILVER);
+    skin(i,25.12,25.34,1.08,SILVER);
+  }
+  for(const i of [7,8,9]) {
+    skin(i,.04,9.72,.48,COURT_BRICK);
+    skin(i,9.72,23.47,.74,SAND);
+    underside(i,9.72,.46,.74);
+    const f=plane(i,.76);
+    for(const y of [13.15,18.72]) {
+      if(i===8) {
+        laboratoryPane(k,f,0,y,f.len,2.45,.027,false);
+        k.boxF(f,.03,y+1.38,f.len-.06,.082,.06,.13,SILVER);
+      } else {
+        for(const frac of [0.25,0.49])
+          k.window(f,f.len*frac,y,1.35,2.07,{glass:'glass:#557673',surround:SAND,
+            frame:PALE,panes:[1,1],sw:.065,proj:.13});
+      }
+    }
+  }
+  for(const i of [10,11,12,13]) {
+    skin(i,.04,4.18,.48,COURT_BRICK);
+    skin(i,4.18,23.49,.89,COPPER);
+    underside(i,4.18,.46,.89);
+    const f=plane(i,.91);
+    bars(f,4.24,23.44,.30,.057,'paint:#5d463c');
+    if(i===10 || i===11) for(const y of [13.1,18.65])
+      laboratoryPane(k,f,.03,y,f.len-.06,2.26,.085,false);
+  }
+  // The separate 1900 rooftop screen is visible behind the pale south bays.
+  const roof=k.edge(658.51,1151.86,670.21,1151.77,[0,1]);
+  k.boxF(roof,0,23.64,roof.len,4.30,.36,.45,MULLION);
+  for(let y=23.80;y<27.9;y+=.23) k.boxF(roof,.03,y,roof.len-.06,.07,.47,.58,SILVER);
+}
+
 const model: BuildingModel = {
   name: 'Lash Miller Chemical Laboratories',
   overlay: true,
-  facades: [...ADDITION.map(({ label, a, b, photos }) => ({ label, a, b, photos })), ORIGINAL, CROSS, DAVENPORT],
+  facades: [...ADDITION.map(({ label, a, b, photos }) => ({ label, a, b, photos })), ORIGINAL, CROSS, DAVENPORT, ...WING_FACADES],
   views: [
     { label: 'Willcocks wall during cladding, 14 August 2026', imageSize: [1280,960],
       cam: [675.83,1.35,1019.73], look: [669.89,10.78,1049.13], fov: 69.37, ref: AUGUST + '20260814_182015-jpg.758423/' },
@@ -228,12 +365,28 @@ const model: BuildingModel = {
     { label:'Manek, Davenport west and original south wing', imageSize:[2016,1512],
       cam:[638.64,1.67,1167.28], look:[622.25,3.61,1130.84], fov:72.64,
       ref:'https://www.physics.utoronto.ca/media/images/Sheela_Manek_MP_UG_Wing_2.original.jpg' },
+    { label: 'Thomaidis, Davenport street and south end, December 2012', imageSize: [750, 420],
+      cam: [691.62, 1.65, 1182.81], look: [677.84, 12.16, 1156.16], fov: 69.64,
+      ref: 'https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT13382_20121206_CampusImages_-7.jpg' },
+    { label: 'ACO, stair and suspended bays from southeast', imageSize: [836, 1000],
+      cam: [691.55, 1.65, 1189.33], look: [678.36, 10.93, 1162.39], fov: 36.68,
+      ref: 'https://tobuilt.acontario.ca/images/buildings/Large/LashMiller2.jpg' },
+    { label: 'Thomaidis, west glass and stepped south end, December 2012', imageSize: [750, 420],
+      cam: [624, 1.65, 1172], look: [644, 8.6, 1150], fov: 81,
+      ref: 'https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT13383_20121206_CampusImages_-8.jpg' },
+    { label: 'Marc-Ali, Davenport garden and cross-wing base, August 2006', imageSize: [750, 420],
+      cam: [634, 1.65, 1162.5], look: [634.8, 3.05, 1132.5], fov: 49,
+      ref: 'https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT323_20060822_DavenportGarden_9916.jpg' },
+    { label: 'ACO entrance detail, closer sidewalk check of jamb, stair and soffit', imageSize: [836, 1000],
+      cam: [682.5, 1.7, 1165.2], look: [676.8, 3.3, 1153.2], fov: 63,
+      ref: 'https://tobuilt.acontario.ca/images/buildings/Large/LashMiller2.jpg' },
   ],
   build(k) {
     for (const span of ADDITION) curtainWall(k, span);
     originalWall(k);
     crossWing(k);
     davenport(k);
+    davenportEnd(k);
   },
 };
 export default model;

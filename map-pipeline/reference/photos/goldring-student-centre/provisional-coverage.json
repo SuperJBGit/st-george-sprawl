@@ -1,0 +1,144 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Goldring Student Centre",
+      "label": "Entrance inner limestone",
+      "a": [
+        1295.11,
+        574.09
+      ],
+      "b": [
+        1295.1,
+        573.1
+      ],
+      "view": 0,
+      "note": "Entrance corner only. City 1587 hides lower inner return."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Signed atrium",
+      "a": [
+        1295.11,
+        574.09
+      ],
+      "b": [
+        1286.9,
+        574.15
+      ],
+      "view": 0,
+      "note": "Canopy, door bank and full-height atrium. Projected to City 1587 and door spacing approximate."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Atrium west jamb",
+      "a": [
+        1286.9,
+        574.15
+      ],
+      "b": [
+        1286.89,
+        574.73
+      ],
+      "view": 0,
+      "note": "Short visible jamb only. Joint masked by chimney."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Wymilwood stair",
+      "a": [
+        1260.62,
+        576.47
+      ],
+      "b": [
+        1248.41,
+        580.55
+      ],
+      "view": 5,
+      "note": "Brick enclosure, stair and canopy. Grade, western upper backing and landing dimensions uncertain."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "North end of addition",
+      "a": [
+        1295.65,
+        550.35
+      ],
+      "b": [
+        1309.01,
+        550.21
+      ],
+      "view": 2,
+      "note": "North service recess and corner openings. Neighbour masks the base and far end."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Court picture bay",
+      "a": [
+        1295.74,
+        557.5
+      ],
+      "b": [
+        1295.65,
+        550.35
+      ],
+      "view": 3,
+      "note": "Glazed corner and visible pairs above lower glazing. Depth approximate."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Court atrium",
+      "a": [
+        1286.09,
+        561
+      ],
+      "b": [
+        1294.9,
+        559.5
+      ],
+      "view": 3,
+      "note": "Recessed curtain link, mullions approximate. See actual stepped proposal in findings."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Court gables",
+      "a": [
+        1260.83,
+        543.02
+      ],
+      "b": [
+        1261.19,
+        561.28
+      ],
+      "view": 3,
+      "note": "Sawtooth bays and brick spandrels only. Peak spacing and count estimated, court grade unresolved."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Court stone cheek",
+      "a": [
+        1285.99,
+        557.32
+      ],
+      "b": [
+        1285.99,
+        560.79
+      ],
+      "view": 3,
+      "note": "Short stone return beside connector. Hidden base not independently resolved."
+    },
+    {
+      "building": "Goldring Student Centre",
+      "label": "Court inset",
+      "a": [
+        1294.9,
+        559.5
+      ],
+      "b": [
+        1294.9,
+        557.51
+      ],
+      "view": 3,
+      "note": "Glazed short return behind projecting corner. Mullion spacing uncertain."
+    }
+  ]
+}

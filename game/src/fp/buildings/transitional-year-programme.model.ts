@@ -64,25 +64,41 @@ function archedPorch(k:Kit,f:Frame,centre:number){
   for(const x of [centre-half-.26,centre+half]){
     k.boxF(f,x+.009,datum,.241,spring-datum,.04,z+.11,stone);
     k.boxF(f,x-.095,spring-.14,.45,.20,z+.12,z+.24,stone);
-    for(let j=0;j<3;j++)k.boxF(f,x+.016+j*.074,spring-.098,.034,.10,z+.25,z+.29,finish);
+    k.boxF(f,x-.112,spring+.067,.484,.052,z+.13,z+.29,'ashlar:#aa806b');
+    for(let j=0;j<3;j++){
+      const t=x-.042+j*.142;
+      const relief:V2[]=[[t,spring-.063],[t+.048,spring-.101],[t+.102,spring-.046],[t+.069,spring+.031]];
+      k.face(points(relief,z+.252),'paint:#b38d78',f.n);
+    }
   }
-  k.face(points(inner,.35),'paint:#634838',f.n);
-  k.boxF(f,centre-.74,datum+.025,1.48,2.34,.356,.39,'paint:#624934');
-  laboratoryPane(k,f,centre-.58,datum+.76,1.16,1.39,.40,true);
-  k.boxF(f,centre-.64,datum+.15,1.28,.47,.402,.425,'paint:#775746');
-  k.boxF(f,centre-.66,datum+.65,1.32,.09,.405,.443,shadow);
-  k.boxF(f,centre-.66,datum+1.08,.052,.30,.409,.491,'metal:#af9874');
-  k.boxF(f,centre-.73,datum+2.36,1.47,.11,.356,.41,stone);
-  k.boxF(f,centre-.87,datum+.035,1.74,.23,.101,.15,'paint:#614b39');
+  const key:V2[]=[[centre-.125,3.86],[centre+.125,3.86],[centre+.215,4.245],[centre-.215,4.245]];
+  k.face(points(key,z+.215),'paint:#aa816c',f.n);
+  for(let i=0;i<key.length;i++){
+    const a=key[i],b=key[(i+1)%key.length];
+    k.quad(k.at(f,...a,z+.132),k.at(f,...b,z+.132),k.at(f,...b,z+.215),k.at(f,...a,z+.215),stone);
+  }
+  k.boxF(f,centre-.234,4.25,.468,.064,z+.11,z+.255,stone);
+  // Keep the recessed timber lining ahead of the retained City wall, including both jambs.
+  const lining=plane(f,.31);
+  k.face(points(inner,.644),'paint:#654b3d',f.n);
+  for(const t of [centre-half+.008,centre+.78]){
+    k.boxF(lining,t,datum+.011,.39,2.30,.338,.398,'ashlar:#956e5b');
+    for(let j=1;j<6;j++)k.boxF(lining,t+.007,datum+j*.37,.376,.014,.40,.407,'paint:#785a4b');
+  }
+  k.boxF(lining,centre-.74,datum+.025,1.48,2.34,.356,.39,'paint:#624934');
+  k.boxF(lining,centre-.57,datum+.55,1.14,1.63,.396,.406,'glass:#343c3a');
+  k.boxF(lining,centre-.62,datum+.08,1.24,.36,.412,.444,'metal:#c3bda8');
+  k.boxF(lining,centre-.66,datum+1.08,.052,.30,.449,.514,'metal:#af9874');
+  k.boxF(lining,centre-.73,datum+2.36,1.47,.11,.356,.41,stone);
   for(let i=0;i<4;i++)k.boxF(f,centre-1.27,.026+i*.185,2.54,.183,.12,z+1.52-i*.34,stone);
   for(const t of [centre-1.49,centre+1.29])for(let i=0;i<4;i++)k.boxF(f,t,.035+i*.17,.20,.30,.13,z+1.59-i*.34,stone);
 }
 function bracket(k:Kit,f:Frame,t:number){
-  const profile:V2[]=[[0,3.82],[.08,3.80],[.15,3.90],[.14,4.0],[.33,4.01],[.46,4.18],[.70,4.26],[.71,4.43],[0,4.43]];
-  for(const x of [t-.095,t+.095])k.face(profile.map(([w,y])=>k.at(f,x,y,w)),stone,f.u);
+  const profile:V2[]=[[0,3.62],[.13,3.62],[.22,3.71],[.20,3.84],[.32,3.87],[.40,4.01],[.53,4.05],[.65,4.18],[.86,4.24],[.89,4.43],[0,4.43]];
+  for(const x of [t-.15,t+.15])k.face(profile.map(([w,y])=>k.at(f,x,y,w)),stone,f.u);
   for(let i=0;i<profile.length;i++){
     const [a,y]=profile[i],[b,h]=profile[(i+1)%profile.length];
-    k.quad(k.at(f,t-.095,y,a),k.at(f,t+.095,y,a),k.at(f,t+.095,h,b),k.at(f,t-.095,h,b),stone);
+    k.quad(k.at(f,t-.15,y,a),k.at(f,t+.15,y,a),k.at(f,t+.15,h,b),k.at(f,t-.15,h,b),stone);
   }
 }
 function upperBow(k:Kit,f:Frame,c:number,w:number,depth:number,y:number,h:number){
@@ -98,6 +114,10 @@ function front(k:Kit){
   const f=k.edge(...streetNorth,...streetSouth,[-1,0]), projected=plane(f,1.10);
   archedPorch(k,f,2.71);
   const steps:V2[]=[[715.88,496.66],[715.52,497.48],[715.56,501.72],[716.05,502.57],[716.35,505.99]];
+  // Close the oblique return between the projecting arch and the first angled bay.
+  const porchEdge=k.at(f,4.29,0,1.025);
+  const joint=k.edge(porchEdge.x,porchEdge.z,715.85,496.78,[-1,1]);
+  k.boxF(joint,0,.031,joint.len,4.32,-.025,.036,wall);
   for(let i=1;i<steps.length;i++){
     const g=k.edge(...steps[i-1],...steps[i],[-1,0]);wallFace(k,g,4.43);
     if(g.len>2.8)framedTransom(k,g,g.len/2,i===2?2.04:1.53,1.11);
@@ -175,7 +195,7 @@ function roofsAndSouth(k:Kit){
   wallFace(k,sw,7.48);
   windowUnit(k,sw,2.86,5.41,1.27,1.64);
   const short=k.edge(721.40,506.28,721.39,508.38,[-1,0]);
-  k.boxF(short,0,3.08,short.len,4.40,-.20,0,wall);
+  k.boxF(short,0,3.14,short.len,4.34,-.20,0,wall);
   const south=k.edge(721.60,508.49,729.86,508.28,[0,1]);
   wallFace(k,south,7.49);
   windowUnit(k,south,1.61,5.46,1.14,1.59);
@@ -186,7 +206,15 @@ function roofsAndSouth(k:Kit){
   for(const t of [3,3.76])windowUnit(k,near,t,8.16,.53,.79,1,2,.11);
   k.boxF(near,0,7.49,near.len,.15,-.15,.36,finish);
   k.crossGable(south,2.86,5.61,7.54,10.18,shingles,tile,finish,3.88);
-  k.boxF(south,.017,7.48,south.len-.033,.18,-.1,.34,finish);
+  k.boxF(south,.017,7.48,2.81,.18,-.1,.34,finish);
+  // Project the far gable's two rakes and close the underside visible in the southwest photograph.
+  const rake=(t:number,y:number,u:number,h:number)=>{
+    k.quad(k.at(south,t,y,.24),k.at(south,u,h,.24),k.at(south,u,h,.77),k.at(south,t,y,.77),tile);
+    k.quad(k.at(south,t,y-.16,.77),k.at(south,u,h-.16,.77),k.at(south,u,h,.77),k.at(south,t,y,.77),finish,south.n);
+    k.quad(k.at(south,t,y-.16,.77),k.at(south,u,h-.16,.77),k.at(south,u,h-.16,.02),k.at(south,t,y-.16,.02),shadow);
+  };
+  rake(2.61,7.49,5.665,10.35); rake(5.665,10.35,8.72,7.49);
+  k.boxF(south,2.84,7.29,5.65,.22,-.08,.74,'paint:#7b6656');
   windowUnit(k,south,5.68,8.22,.58,.75,1,2,.12);
   k.chimney(722.09,496.14,.61,.84,9.8,11.95,wall,stone);
   sunroom(k);
@@ -195,7 +223,10 @@ const model:BuildingModel={
   name:'Transitional Year Programme',overlay:true,
   facades:[
     {label:'St. George · arched porch and shingled west elevation',a:streetNorth,b:streetSouth,photos:3},
-    {label:'Southwest · glazed sunroom and stone base',a:sunTrace[0],b:sunTrace[sunTrace.length-1],photos:2},
+    ...sunTrace.slice(1).map((b, i) => ({
+      label: 'Southwest · glazed sunroom and stone base · facet ' + (i + 1),
+      a: sunTrace[i], b, photos: 2,
+    })),
     {label:'South · near upper wall and transverse gables',a:[716.39,506.01],b:[729.86,508.28],photos:1},
   ],
   views:[

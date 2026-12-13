@@ -26,11 +26,11 @@ function bar(k:Kit,f:Frame,a:V2,b:V2,width:number,d:number,mat:string) {
   const dx=b[0]-a[0],dy=b[1]-a[1],s=width/(2*Math.hypot(dx,dy)), nx=-dy*s,ny=dx*s;
   panel(k,f,[[a[0]+nx,a[1]+ny],[b[0]+nx,b[1]+ny],[b[0]-nx,b[1]-ny],[a[0]-nx,a[1]-ny]],d,mat);
 }
-type Opening={x:number;y:number;w:number;h:number;door?:boolean;vent?:boolean};
+type Opening={x:number;y:number;w:number;h:number;door?:boolean;vent?:boolean;depth?:number;plainSash?:boolean};
 function hole(o:Opening) {return rect(o.x-o.w/2,o.y,o.w,o.h);}
 function joinery(k:Kit,f:Frame,o:Opening,d=0) {
   const {x,y,w,h,door}=o, left=x-w/2, outline=hole(o);
-  const recess=door?.16:.085;
+  const recess=o.depth ?? (door?.16:.085);
   if(o.vent){
     panel(k,f,outline,d-.076,dark);
     for(let i=0;i<4;i++){
@@ -54,6 +54,9 @@ function joinery(k:Kit,f:Frame,o:Opening,d=0) {
       panel(k,f,rect(x+w*t-w*.14,y+lo+.045,w*.28,hh-.09),d-recess+.027,wood);
     }
     k.boxF(f,x+w*.27,y+.94,.08,.1,d-.13,d-.05,'metal:#a49669');
+  } else if(o.plainSash) {
+    panel(k,f,outline,d-recess+.025,sash,[rect(left+.046,y+.045,w-.092,h-.09)]);
+    panel(k,f,rect(left+.046,y+h*.50,w-.092,.047),d-recess+.041,sash);
   } else {
     for(const t of [1/3,2/3])panel(k,f,rect(left+w*t-.011,y,.022,h),d-recess+.021,sash);
     for(const t of [.25,.50,.75])panel(k,f,rect(left,y+h*t-.018,w,t===.50?.053:.028),d-recess+.039,sash);
@@ -311,6 +314,16 @@ function streetRange(k:Kit,w:Frame,start:number,end:number,axes:number[],entry:n
     sashBank(k,r,r.len,[],[2.90,5.22],0,7.83,3.64,{roofOnly:true,hipStart:true});
   }
 }
+// The ACO southwest view fixes the blank corner pier and the separate window axes on each face.
+function southwestRooms(k:Kit,w:Frame) {
+  const end=k.at(w,28.55,0,-.05),corner=k.at(w,46.03,0,-.05);
+  const street=k.edge(corner.x,corner.z,end.x,end.z,[w.n.x,w.n.z]);
+  const side=k.edge(corner.x,corner.z,corner.x+8.52,corner.z-.078,[0,1]);
+  for(const [f,axes] of [[street,[4.99,8.11,11.20,14.30]],[side,[2.74,5.74]]] as const){
+    const openings=axes.flatMap(x=>[{x,y:2.27,w:1.12,h:1.90,depth:.15},{x,y:4.98,w:1.10,h:1.83,depth:.15}]);
+    sashBank(k,f,f.len,[],[...axes],0,7.83,3.64,{hipStart:true,openings});
+  }
+}
 function tower(k:Kit) {
   const cx=723.53,cz=1003.32;
   const r={cx,cz,w:4.36,d:4.38,rot:-.011};
@@ -403,7 +416,15 @@ function northCourt(k:Kit,f:Frame) {
   const lights:Opening[]=[20.16,23.08,27.43,30.05,32.62].map(t=>({x:t-5.83,y:1.37,w:1.02,h:1.78}));
   lights.push({x:entrance,y:.78,w:.98,h:2.18,door:true},{x:entrance,y:3.00,w:.98,h:.33});
   panel(k,wall,rect(0,.09,wall.len,4.05),0,brick,lights.map(hole));
-  lights.forEach(o=>joinery(k,wall,o));courtEntry(k,wall,entrance);courtBow(k,wall,9.76-5.83,3.24,.45);
+  lights.forEach(o=>joinery(k,wall,o));
+  const upper=[13.94,20.16,23.08,27.43,30.05,32.62].map(t=>({x:t-5.83,y:4.79,w:1.06,h:1.81,depth:.14,plainSash:true}));
+  for(const dx of [-.39,.39])upper.push({x:9.76-5.83+dx,y:4.79,w:.70,h:1.81,depth:.14,plainSash:true});
+  panel(k,wall,rect(0,4.14,wall.len,3.68),0,brick,upper.map(hole));
+  upper.forEach(o=>joinery(k,wall,o));
+  // On the university oblique the shed dormers repeat above the occupied upper row.
+  const dormers=[9.76,13.94,16.75,20.16,23.08,27.43,30.05,31.77].map(t=>t-5.83);
+  sashBank(k,wall,wall.len,[],dormers,0,7.83,3.64,{roofOnly:true});
+  courtEntry(k,wall,entrance);courtBow(k,wall,9.76-5.83,3.24,.45);
   // Only a jamb and part of the next sill emerge immediately left of the
   // trunk. Leave the unseen light on its existing backing.
   k.boxF(wall,16.75-5.83,1.39,.09,1.73,.013,.059,sash);
@@ -413,7 +434,8 @@ function northCourt(k:Kit,f:Frame) {
   // internal seam, is the photographed wall. Morrison begins at x739.1.
   const ret=k.edge(729.60,969.89,739.08,969.81,[0,1]);
   const axis=8.17,cuts=[{x:axis,y:1.38,w:1.04,h:1.79},{x:axis,y:4.80,w:1.06,h:1.77},
-    {x:4.83,y:4.80,w:1.65,h:1.77}];
+    {x:4.83-.58,y:4.80,w:.50,h:1.77,depth:.14},{x:4.83,y:4.80,w:.54,h:1.77,depth:.14},
+    {x:4.83+.58,y:4.80,w:.50,h:1.77,depth:.14}];
   sashBank(k,ret,ret.len,[],[8.23],1.40,7.82,3.62,{openings:cuts});
   courtBow(k,ret,4.83,2.92,.47);
 }
@@ -474,9 +496,13 @@ const model:BuildingModel={
     {label:'Sidney Smith approach, long north bank registered to both ends',ref:source+'west-oblique-menal.jpg',imageSize:[960,720],cam:[667.942,3.214,1029.173],look:[684.517,7.067,1017.981],fov:44.680},
     {label:'Autumn quadrangle path, east clock block and north-wing junction',ref:'https://live.staticflickr.com/4133/5087415587_51e5a3896c_b.jpg',imageSize:[1024,680],cam:[780.309,1.719,994.170],look:[760.328,2.073,993.291],fov:58.086},
     {label:'Winter south-wing path, bedroom sashes and southwest inside corner',ref:'https://live.staticflickr.com/5176/5484695386_71008f406c_b.jpg',imageSize:[1024,680],cam:[790.341,1.618,1031.124],look:[770.419,2.536,1029.356],fov:74.625},
-    {label:'Convocation guide, south wing from the west edge of the quadrangle',ref:'https://www.utoronto.ca/sites/default/files/2024-10/wilson-quad.png',imageSize:[540,298],cam:[735.382,2.076,1007.499],look:[743.218,5.874,1025.900],fov:78.944}
+    {label:'Convocation guide, south wing from the west edge of the quadrangle',ref:'https://www.utoronto.ca/sites/default/files/2024-10/wilson-quad.png',imageSize:[540,298],cam:[735.382,2.076,1007.499],look:[743.218,5.874,1025.900],fov:78.944},
+    {label:'ACO southwest oblique, street range and first two south stacks',ref:'https://tobuilt.acontario.ca/images/buildings/Large/SirDanielWilson3.jpg',imageSize:[1000,437],cam:[697.4,1.65,1069.7],look:[713.0,5.70,1049.4],fov:62},
+    {label:'University College courtyard, upper bedroom sashes beyond the arch',ref:'https://www.uc.utoronto.ca/sites/default/files/assets/banners/branding/Sir%20Dans%20Quad.png',imageSize:[1168,400],cam:[733.317,1.302,1012.525],look:[711.294,6.850,1002.074],fov:132.513}
   ],
   facades:[
+    {label:'St George bedrooms at the southwest hip',a:[718.01,1031.99],b:[718.20,1049.01],photos:2},
+    {label:'Outer south wall, first two bedroom stacks',a:[718.20,1049.01],b:[726.72,1048.932],photos:1},
     {label:'Courtyard clock block, east face',a:[729.58,997.47],b:[729.70,1009.14],photos:2},
     {label:'South court door and bow beside the clock block',a:[729.76,1014.40],b:[729.70,1009.14],photos:2},
     {label:'East-facing north rooms inside the quadrangle',a:[729.58,997.47],b:[729.27,969.56],photos:1},
@@ -498,7 +524,7 @@ const model:BuildingModel={
     streetRange(k,w,5.83,28.55,[7.30,10.45,13.30,16.45,19.32,22.18,27.46],
       25.12,[10.45,16.45,22.18,27.46],false);
     streetFence(k,w,-24.58,-8.105);streetFence(k,w,8.105,28.55);
-    tower(k);courtyard(k);
+    southwestRooms(k,w);tower(k);courtyard(k);
     const inner=front(k,east,-1);eastClockBlock(k,inner);northCourt(k,inner);
   }
 };

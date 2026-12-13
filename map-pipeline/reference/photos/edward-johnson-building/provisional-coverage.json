@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Edward Johnson Building",
+      "label": "East north bays",
+      "a": [
+        1095.25,
+        615.7
+      ],
+      "b": [
+        1095.6,
+        637.36
+      ],
+      "view": 5,
+      "note": "Columns and glazing up to tower. Confirm last bays from lane."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "East south bays",
+      "a": [
+        1095.93,
+        657.34
+      ],
+      "b": [
+        1096.19,
+        672.93
+      ],
+      "view": 0,
+      "note": "Short return at left crop. Verify far south cadence from court."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "Northeast loading platform",
+      "a": [
+        1087,
+        596.6
+      ],
+      "b": [
+        1094.44,
+        596.49
+      ],
+      "view": 1,
+      "note": "Dark opening and neighbour. Verify platform extent from public path."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "Southwest glazed return",
+      "a": [
+        1054.14,
+        672.99
+      ],
+      "b": [
+        1067.16,
+        672.84
+      ],
+      "view": 4,
+      "note": "Two tiers and lower band. Check mullion stations behind planting."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Daniels Architecture Commons",
+      "label": "Birdcage stone junction",
+      "a": [
+        405.71,
+        681.75
+      ],
+      "b": [
+        405.1,
+        685.11
+      ],
+      "view": 0,
+      "note": "Low stone joint and slot window only. Parcel division and parapet height uncertain. Photograph the seam square on."
+    }
+  ]
+}

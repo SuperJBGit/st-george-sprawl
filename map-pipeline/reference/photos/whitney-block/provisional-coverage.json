@@ -1,0 +1,158 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Northwest pavilion",
+      "a": [
+        1313.08,
+        1075.22
+      ],
+      "b": [
+        1313.04,
+        1059.04
+      ],
+      "view": 1,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "Crescent north screen",
+      "a": [
+        1313.08,
+        1075.22
+      ],
+      "b": [
+        1313.21,
+        1091.81
+      ],
+      "view": 2,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "Crescent entrance",
+      "a": [
+        1313.21,
+        1091.81
+      ],
+      "b": [
+        1313.41,
+        1108.26
+      ],
+      "view": 2,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "Crescent south screen",
+      "a": [
+        1313.41,
+        1108.26
+      ],
+      "b": [
+        1313.64,
+        1124.77
+      ],
+      "view": 12,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "West open court north wing",
+      "a": [
+        1313.51,
+        1140.3
+      ],
+      "b": [
+        1313.64,
+        1124.77
+      ],
+      "view": 3,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "West open court tower foot",
+      "a": [
+        1337.21,
+        1157.13
+      ],
+      "b": [
+        1336.94,
+        1140.73
+      ],
+      "view": 3,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "North portal",
+      "a": [
+        1336.34,
+        1057.75
+      ],
+      "b": [
+        1352.77,
+        1057.55
+      ],
+      "view": 4,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "South lawn frontage",
+      "a": [
+        1315.19,
+        1174.29
+      ],
+      "b": [
+        1379.19,
+        1173.34
+      ],
+      "view": 7,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "Southwest pavilion",
+      "a": [
+        1315.19,
+        1174.29
+      ],
+      "b": [
+        1314.91,
+        1157.6
+      ],
+      "view": 5,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "East raised portal",
+      "a": [
+        1377.12,
+        1091.06
+      ],
+      "b": [
+        1377.4,
+        1107.32
+      ],
+      "view": 6,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    },
+    {
+      "label": "Tower south crown",
+      "a": [
+        1352.92,
+        1154.93
+      ],
+      "b": [
+        1341,
+        1155.19
+      ],
+      "view": 11,
+      "building": "Whitney Block",
+      "note": "See findings. Fitted field, hidden edges excluded."
+    }
+  ]
+}

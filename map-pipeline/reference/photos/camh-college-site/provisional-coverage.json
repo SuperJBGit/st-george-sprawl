@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "view": 0,
+      "a": [
+        517.11,
+        1405.14
+      ],
+      "b": [
+        464.44,
+        1404.12
+      ],
+      "label": "College tower",
+      "note": "Piers and grid match the College view. Verify the concealed join above the canopy and the west return.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 3,
+      "a": [
+        463.11,
+        1402.93
+      ],
+      "b": [
+        463.36,
+        1380.66
+      ],
+      "label": "West slab",
+      "note": "Upper only. Accessible entrance hidden.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 5,
+      "a": [
+        456.63,
+        1345.43
+      ],
+      "b": [
+        526.29,
+        1346.45
+      ],
+      "label": "North low range",
+      "note": "North wing, hedge and fence. Ground obscured.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 6,
+      "a": [
+        526.81,
+        1347.06
+      ],
+      "b": [
+        526.55,
+        1367.48
+      ],
+      "label": "East low return",
+      "note": "Eastern low return. Sill and shrubs provisional.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 2,
+      "a": [
+        486.5,
+        1417.22
+      ],
+      "b": [
+        474.61,
+        1417.04
+      ],
+      "label": "250 vestibule",
+      "note": "v2 confirms the glass returns and the grille. Check canopy depth and height against a side photograph. The City plinth is masked below the glazing.",
+      "building": "CAMH College Site"
+    },
+    {
+      "view": 14,
+      "a": [
+        464.36,
+        1410.02
+      ],
+      "b": [
+        452.11,
+        1409.85
+      ],
+      "label": "Low College wing",
+      "note": "Five openings and coping visible in the west view. Check setback depth and grade from the western approach. Rear volume retained.",
+      "building": "CAMH College Site"
+    }
+  ]
+}

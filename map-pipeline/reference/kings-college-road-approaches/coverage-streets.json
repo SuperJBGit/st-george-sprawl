@@ -1,0 +1,62 @@
+[
+  {
+    "name": "King's College Road",
+    "a": [
+      881.1,
+      1267.3
+    ],
+    "b": [
+      881.35,
+      1294.93
+    ],
+    "work": "Fleming north road section and shoulder path",
+    "note": "Verified exposed road, shallow centre dip, west/east raised inner walks and lowered west path mouth. The 2025 plan anchors its banks. Ordinary City north approach and low profiles. Outer tree-covered bed edges are approximate. Retain the earlier z1295–1304 record.",
+    "stage": "checked",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "King's College Road",
+    "a": [
+      881.55,
+      1322.2
+    ],
+    "b": [
+      882.52,
+      1428.04
+    ],
+    "work": "Centre drainage, raised walks and Engineering approaches",
+    "note": "Baker, SimonP (2007), B Sutherland (2011), Elias+ and City 2025 aerial. Raised dark curb cap, pale shoulder setts, tapered side lanes and terminal table. Road and collider share the triangles. West/east reveals are estimated. Apron stops before the unregistered Fleming south stair.",
+    "stage": "checked",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "King's College Road",
+    "a": [
+      882.53,
+      1428.04
+    ],
+    "b": [
+      882.62,
+      1437.58
+    ],
+    "work": "College gate fan and flush plaza joins",
+    "note": "West/east plaza fields, transverse bands and curved road borders. Compared to 松林 Ｌ 2007, Elias+ later plaza views and the 2025 aerial. Eastern stripe stations under canopy are provisional; checked only to x895.",
+    "stage": "checked",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "College Street",
+    "a": [
+      867.94,
+      1445.7
+    ],
+    "b": [
+      895,
+      1445.73
+    ],
+    "work": "College at King's College Road, cycle crossing and rail deck",
+    "note": "Marker follows named College graph. Actual asphalt/paint x867.94–895, z1437.58–1439.90. 2025 aerial controls, westbound chevrons, diamond and cycle symbol. The game walk, ride and drive pass the gate arrival. Existing College cycling evidence retained. Added roadway through south sidewalk at z1456. Both lane dash runs, rail bed, south cycle strip, gutters and estimated 80 mm south curb. No marked north-south pedestrian crossing visible here in 2025. Boundary blends and heights provisional.",
+    "stage": "checked",
+    "date": "2026-12-12"
+  }
+]

@@ -1,13 +1,16 @@
+import { outsideCrossing, paintBands, paintBoarding } from './stopPaving';
 import { bboxOf } from '../world/types';
 import { boundaries, symbols } from './collegeCycleways.data';
 
-const runs = boundaries.map(([, , style, points]) => ({ style, points, box: bboxOf(points, .2) }));
+const runs = boundaries.filter(row => outsideCrossing(row[3])).map(([, , style, points]) => ({ style, points, box: bboxOf(points, .2) }));
 
 /** Paint after MapPainter.paint and before paintCrossings on the 3D ground canvases. */
 export function paintCollegeCycleways(ctx: CanvasRenderingContext2D, x0: number, z0: number,
   w: number, h: number, ppm: number) {
+  paintBoarding(ctx,x0,z0,w,h,ppm);
   ctx.save();
   ctx.setTransform(ppm, 0, 0, ppm, -x0 * ppm, -z0 * ppm);
+  paintBands(ctx,x0,z0,w,h);
   ctx.lineJoin = 'round';
   ctx.lineCap = 'butt';
   ctx.strokeStyle = '#e0dfd3';

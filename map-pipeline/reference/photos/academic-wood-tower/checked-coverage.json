@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Academic Wood Tower",
+      "label": "North glass",
+      "a": [
+        775.95,
+        470.9
+      ],
+      "b": [
+        807.75,
+        470.9
+      ],
+      "view": 0,
+      "note": "December glazing, mullions and crown frame. July north aerial fixes alignment over independent Munk building. Final crown envelope is provisional."
+    },
+    {
+      "building": "Academic Wood Tower",
+      "label": "Devonshire panels",
+      "a": [
+        807.75,
+        470.9
+      ],
+      "b": [
+        807.75,
+        495.2
+      ],
+      "view": 2,
+      "note": "Grey panel field, narrow slit, staggered projection and lower joint above hoarding. May reverse view verifies the independent old podium and Munk."
+    }
+  ]
+}

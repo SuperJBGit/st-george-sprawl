@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "199 College Street",
+      "label": "Retained gables 197 and 199",
+      "a": [
+        785,
+        1459.29
+      ],
+      "b": [
+        796.8,
+        1459.29
+      ],
+      "view": 0,
+      "note": "August 2026 retained gables and hoarding only. Check door locations after the barriers come down."
+    },
+    {
+      "building": "199 College Street",
+      "label": "Theory edge",
+      "a": [
+        785,
+        1460.33
+      ],
+      "b": [
+        785,
+        1461.35
+      ],
+      "view": 1,
+      "note": "Short street edge only. Check steel seats and the end of the lane beside Theory from the sidewalk."
+    },
+    {
+      "building": "199 College Street",
+      "label": "195 edge",
+      "a": [
+        796.8,
+        1460.33
+      ],
+      "b": [
+        796.8,
+        1461.35
+      ],
+      "view": 0,
+      "note": "Only the street edge is retained in the image. Check clear gap to 195."
+    }
+  ]
+}

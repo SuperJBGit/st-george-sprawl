@@ -12,7 +12,7 @@
         347.59
       ],
       "view": 0,
-      "note": "Krawczyk winter elevation: floor divisions, upper bay rhythm and entrance placement. The roof and threshold depth remain approximate."
+      "note": "Krawczyk winter front. Floor divisions and opening rhythm through the eaves. Chord spans the central projection. Confirm actual setbacks with a measured plan."
     },
     {
       "building": "Enrolment Services",
@@ -26,7 +26,35 @@
         355.21
       ],
       "view": 1,
-      "note": "SimonP winter 2010: turning glazed facets, spandrel levels and cap form only. Cap fit and the roof junction need revision."
+      "note": "SimonP, 16 January 2010, corroborated by v0. Corner turn and three stacked window levels with brick spandrels. Cap projection and facets have a separate provisional marker."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "Jackman side · south return and dormer",
+      "a": [
+        672.61,
+        354.9051
+      ],
+      "b": [
+        671.23,
+        354.8187
+      ],
+      "view": 1,
+      "note": "SimonP 2010, south-facing stack. Placement of the two upper openings at Y 4.29–6.68 and 7.82–10.25 m. See ground-level reverse for sill and grade. Coordinates project the opening onto the registered return."
+    },
+    {
+      "building": "Enrolment Services",
+      "label": "Jackman side · south return and dormer",
+      "a": [
+        669.275,
+        354.6963
+      ],
+      "b": [
+        667.865,
+        354.608
+      ],
+      "view": 1,
+      "note": "SimonP 2010, south-facing stack. Placement of the two upper openings at Y 4.29–6.68 and 7.82–10.25 m. See ground-level reverse for sill and grade. Coordinates project the opening onto the registered return."
     }
   ]
 }

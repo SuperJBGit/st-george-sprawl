@@ -2,7 +2,7 @@
   "uncertainFacades": [
     {
       "building": "Athletic Centre",
-      "label": "Harbord \u00b7 arcade and recessed entrance",
+      "label": "Harbord · arcade and recessed entrance",
       "a": [
         432.25,
         859.39
@@ -12,11 +12,11 @@
         859.32
       ],
       "view": 4,
-      "note": "2026-11-26 \u00b7 Swim Club winter guide shows dark recessed doors, ramp guard with vertical infill and a return. Obtain front and side photos for soffit and rail return depth."
+      "note": "2026-11-26 · Swim Club winter guide shows dark recessed doors, ramp guard with vertical infill and a return. Obtain front and side photos for soffit and rail return depth."
     },
     {
       "building": "Athletic Centre",
-      "label": "Harbord and Spadina \u00b7 splayed corner pier",
+      "label": "Harbord and Spadina · splayed corner pier",
       "a": [
         419,
         860.32
@@ -26,11 +26,11 @@
         862.36
       ],
       "view": 0,
-      "note": "2026-11-26 \u00b7 Pale pier is continuous to the cornice; photographed taper differs from faceted model transition. Confirm profile from a closer oblique."
+      "note": "2026-11-26 · Pale pier is continuous to the cornice; photographed taper differs from faceted model transition. Confirm profile from a closer oblique."
     },
     {
       "building": "Athletic Centre",
-      "label": "Classic \u00b7 east entrance bay",
+      "label": "Classic · east entrance bay",
       "a": [
         470,
         929.83
@@ -40,11 +40,11 @@
         929.8
       ],
       "view": 5,
-      "note": "2026-11-26 \u00b7 Entrance silhouette is visible beyond Clara Benson. Grade and door divisions need a square photograph."
+      "note": "2026-11-26 · Entrance silhouette is visible beyond Clara Benson. Grade and door divisions need a square photograph."
     },
     {
       "building": "Athletic Centre",
-      "label": "Classic \u00b7 upper red band and fins",
+      "label": "Classic · upper red band and fins",
       "a": [
         475,
         929.82
@@ -54,11 +54,11 @@
         929.78
       ],
       "view": 5,
-      "note": "2026-11-26 \u00b7 Upper band and returns visible above junction. Western fin spacing needs an independent view."
+      "note": "2026-11-26 · Upper band and returns visible above junction. Western fin spacing needs an independent view."
     },
     {
       "building": "Athletic Centre",
-      "label": "Classic junction \u00b7 upper corner return",
+      "label": "Classic junction · upper corner return",
       "a": [
         494.7,
         929.77
@@ -68,7 +68,35 @@
         928.25
       ],
       "view": 5,
-      "note": "2026-11-26 \u00b7 Only roof lip and red upper return exposed above the separate adjoining building. Obtain elevated street oblique for the return depth."
+      "note": "2026-11-26 · Only roof lip and red upper return exposed above the separate adjoining building. Obtain elevated street oblique for the return depth."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Classic · lower concrete wall west of entrance",
+      "a": [
+        414.0,
+        929.9737
+      ],
+      "b": [
+        464.71,
+        929.8457
+      ],
+      "view": 10,
+      "note": "Grade to concrete lip Y0.1–12.05, photo-backed opaque run including the shaded far pocket, upper framed lights and near service panel. Tree and perspective limit counts, jambs and pocket depth."
+    },
+    {
+      "building": "Athletic Centre",
+      "label": "Classic · upper red band and fins",
+      "a": [
+        454.2,
+        929.8722
+      ],
+      "b": [
+        483.7,
+        929.7978
+      ],
+      "view": 10,
+      "note": "Visible inclined collector edge Y12.26–14.52 only. Bounds of individual thermal modules and current installation are unconfirmed; red corrugation remains visible behind and above."
     }
   ]
 }

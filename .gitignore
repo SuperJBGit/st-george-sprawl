@@ -12,3 +12,31 @@ map-pipeline/reference/photos/**/*.webp
 map-pipeline/reference/models/*.jpg
 # City of Toronto 3D Massing shapefile (large); download it to re-run bake_massing.py
 map-pipeline/raw/massing2025/
+# Local working data, worker checkouts and credentials
+.env
+.env.*
+*.local
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+*.tmp
+*.pem
+*.key
+*.pfx
+*.har
+*.pdf
+handoff/
+game/docs/worker-status/
+game/.vite/
+**/builder-review/
+**/render-review/
+**/node_modules/
+map-pipeline/reference/**/*.gif
+map-pipeline/reference/**/*.jpg
+map-pipeline/reference/**/*.jpeg
+map-pipeline/reference/**/*.webp
+map-pipeline/reference/**/*.png
+map-pipeline/reference/**/*.avif
+map-pipeline/raw/**/*.tif
+map-pipeline/raw/**/*.tiff

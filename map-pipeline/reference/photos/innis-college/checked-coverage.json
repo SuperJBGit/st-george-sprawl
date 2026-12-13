@@ -11,8 +11,8 @@
         678.5,
         649.07
       ],
-      "view": 1,
-      "note": "Grouped upper openings, corner glazing and exposed piers only. The approach and threshold need a separate match to the directions photo."
+      "view": 0,
+      "note": "Grouped upper openings, corner glazing and exposed piers only. The approach and threshold need a separate match to the directions photo. Use the Eriksson winter v0 for the full face and v1 for the oblique end. No change to checked bounds."
     },
     {
       "building": "Innis College",
@@ -27,6 +27,20 @@
       ],
       "view": 3,
       "note": "Visible corner turn, soffit and deep pier returns. Construction conceals the thresholds."
+    },
+    {
+      "building": "Innis College",
+      "label": "St. George recessed entrance",
+      "a": [
+        676.013,
+        636.154
+      ],
+      "b": [
+        675.981,
+        633.984
+      ],
+      "view": 5,
+      "note": "Checked (676.013,636.154) to (675.981,633.984), Y 0.486–3.393. In v5 the paired leaves, transom and inner wall sit behind the short brick pier range. The sidewalk camera crops part of the opening. An independent oblique at normal eye level shows both leaves and the stair approach. Depth is estimated."
     }
   ]
 }

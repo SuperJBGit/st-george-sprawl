@@ -121,6 +121,8 @@ function entrance(k: Kit, F: Frame, center: number) {
       k.at(F, t, head, front - 0.48), k.at(F, t, threshold, front - 0.48),
       BASE, F.u.clone().multiplyScalar(t === left ? 1 : -1));
   }
+  for(let j=0;j<=4;j++)k.boxF(recess,t+j*.825-.024,.09,.048,2.77,.122,.153,DOOR_METAL);
+  for(const y of [.45,1.04,1.72,2.23])k.boxF(recess,t,y,3.30,.042,.156,.188,DOOR_METAL);
   const cap = k.outline(left - 0.82, head + 0.18, right - left + 1.33, 0.09);
   face(k, F, cap, COPING, [], back - 0.03);
   // Thin ribs and two small lights are below the solid canopy soffit.
@@ -169,7 +171,7 @@ function modernFront(k: Kit) {
   // Open-ended wall contour keeps the entry clear down to the threshold.
   face(k, lower, [[0, 0], [center - 2.58, 0], [center - 2.58, 3.37], [0, 3.37]], BASE, baseHoles);
   face(k, lower, k.outline(center + 2.58, 0, lower.len - center - 2.58, 3.37), STONE);
-  k.boxF(F, 0, 3.23, center - 2.83, 0.14, -0.52, -0.016, TRIM);
+  k.boxF(F, 0, 3.23, center - 2.56, 0.14, -0.52, .002, TRIM);
   k.boxF(F, 0, 3.197, center - 3.68, 0.016, -0.49, -0.015, METAL);
   for(const t of [1.1,4.76,8.42]){
     // Small divisions underneath the fascia follow the ground bay stations.
@@ -352,6 +354,22 @@ function historicDoor(k: Kit, F: Frame, center: number) {
   depthReturn(k, F, surround, 0.19, 0, PORTAL_REVEAL, true);
   depthReturn(k, F, opening, 0.19, -0.19, PORTAL_REVEAL);
 
+  // Solid masonry back to the projecting key stones.
+  const bed:V2[]=[[center-1.37,2.64],[center,2.873],[center+1.37,2.64],[center+1.37,3.34],[center,3.65],[center-1.37,3.34]];
+  face(k,F,bed,HISTORIC_STONE,[],.153);
+  depthReturn(k,F,bed,.153,-.02,PORTAL_REVEAL,true);
+  // Recessed vent grilles and plaque from the Sethi door close-up.
+  for(const dx of [-2.70,2.68]){
+    k.boxF(F,center+dx-.292,.642,.584,.425,-.195,.073,DOOR_METAL);
+    k.boxF(F,center+dx-.24,.684,.48,.344,.075,.082,METAL);
+    for(let i=0;i<6;i++)k.boxF(F,center+dx-.0023,.71+.052*i,.45,.013,.083,.092,OLD_SASH);
+  }
+  k.boxF(F,center-.15,3.31,.30,.25,.36,.512,METAL);
+  k.boxF(F,center-.117,3.365,.234,.15,.514,.525,'paint:#cecbbc');
+  k.boxF(F,center-1.45,4.01,2.9,.126,-.018,.282,HISTORIC_STONE);
+  k.boxF(F,center-1.48,4.142,2.96,.049,-.04,.3,'paint:#668878');
+  k.boxF(F,center-.34,3.925,.68,.181,.17,.359,PORTAL_DOOR);
+  for(const y of [3.977,4.047])k.boxF(F,center-.266,y,.532,.023,.361,.367,TRIM);
   const door = { ...F, o: k.at(F, 0, 0, -0.19) };
   const lights = [-0.84, 0.15].map(offset => k.outline(center + offset, 1.04, 0.69, 1.17));
   face(k, door, opening, PORTAL_DOOR, lights);
@@ -421,6 +439,11 @@ function thermodynamicsPortal(k: Kit) {
     return [center - 0.26 + Math.cos(angle) * r, 15.40 + Math.sin(angle) * r];
   });
   face(k, F, ring(0.62), HISTORIC_STONE, [ring(0.43)], 0.11);
+  depthReturn(k,F,ring(.43),.11,.045,HISTORIC_STONE);
+  for(let i=-3;i<=3;i++){
+    const dy=i*.102,half=Math.sqrt(.41*.41-dy*dy);
+    k.boxF(F,center-.26-half,15.39+dy,half*2,.028,.049,.086,ARCH);
+  }
   face(k, F, ring(0.43), DARK, [], 0.045);
   joinCorner(k, F, 0, R, R.len, 0, cheekEave, BRICK);
   const frontShoulder = k.at(F, 0, eave);
@@ -469,15 +492,87 @@ function thermodynamicsPortal(k: Kit) {
   k.boxF(R, 0.21, 3.94, 0.075, cheekEave - 3.94, 0.045, 0.13, 'copper:#537369');
 }
 
+const hydraulic:Wall={label:'Hydraulic lab east stack',a:[973.24,1318.13],b:[973.282,1323.26],out:[1,0],photos:1};
+
+function hydraulicEnd(k:Kit){
+  // A1965-0004/010. One end bay, independent of the seven north openings.
+  const N=frame(k,hall,.39), E=frame(k,hydraulic,.0836);
+  const tip={...N,o:k.at(N,N.len,0)};
+  face(k,tip,k.outline(0,-.04,1.019,14.59),BRICK);
+  joinCorner(k,tip,1.019,E,0,-.04,14.55,BRICK);
+  const c=2.56,w=2.68,h=8.78,t=c-w/2;
+  const arch=k.outline(t,.8,w,h,'round');
+  const holes=[arch];
+  depthReturn(k,E,arch,.004,-.0023,PORTAL_REVEAL);
+  const border=k.outline(t,.8,w,h,'round',.32);
+  face(k,E,border,ARCH,[arch],.004);
+  depthReturn(k,E,border,.004,0,ARCH,true);
+  face(k,E,arch,'paint:#343e3b',[],-.0023);
+  for(let i=1;i<6;i++){
+    const u=i*w/6,top=.8+h-w/2+Math.sqrt((w/2)**2-(u-w/2)**2);
+    k.boxF(E,t+u-.026,.8,.052,top-.81,-.002,.0002,OLD_SASH);
+  }
+  for(const y of [1.65,2.5,3.34,4.18,5.02,5.86,6.7,7.54,8.38]){
+    const span=y<8.3?w:2.61;
+    k.boxF(E,c-span/2,y,span,Math.abs(y-1.65)%1.68<.4?.094:.05,.00035,.0029,OLD_SASH);
+  }
+  k.boxF(E,t-.15,.676,w+.3,.117,-.002,.0048,HISTORIC_STONE);
+  for(let i=0;i<3;i++){
+    const x=c-1.49+i*1.055,cut=k.outline(x,10.55,.87,1.86);
+    holes.push(cut);
+    depthReturn(k,E,cut,.082,-.002,HISTORIC_STONE);
+    face(k,E,cut,OLD_GLASS,[],-.002);
+    k.boxF(E,x,11.45,.87,.047,-.025,.005,OLD_SASH);
+    k.boxF(E,x-.04,10.464,.95,.081,-.04,.11,HISTORIC_STONE);
+  }
+  face(k,E,k.outline(0,-.04,E.len,14.59),BRICK,holes);
+  for(const x of [.095,E.len-.605]){
+    k.boxF(E,x,-.03,.51,14.69,-.018,.0014,BRICK);
+    k.boxF(E,x,2.53,.51,12.112,.002,.072,BRICK);
+    for(const dx of [.045,.205,.365])k.boxF(E,x+dx,12.86,.087,1.78,.021,.088,ARCH);
+    k.boxF(E,x-.04,14.665,.59,.16,-.04,.295,HISTORIC_STONE);
+  }
+  for(const y of [10.14,12.78,14.23])k.boxF(E,.62,y,E.len-1.24,.13,-.04,.155,ARCH);
+  k.boxF(E,.76,13.005,E.len-1.52,1.03,.008,.067,HISTORIC_STONE);
+  for(let i=0;i<5;i++){
+    const x=1.16+i*.7;
+    face(k,E,[[x-.29,13.53],[x,13.89],[x+.29,13.53],[x,13.17]],ARCH,[],.075);
+  }
+  k.boxF(E,0,14.44,E.len,.126,-.38,.15,COPING);
+  k.boxF(tip,.04,.01,.69,14.57,-.02,.26,BRICK);
+  k.boxF(tip,.032,14.59,.71,.194,-.028,.28,HISTORIC_STONE);
+  k.quad(k.at(E,E.len,-.04),k.at(E,E.len,14.55),k.at(E,E.len,14.55,-.101),k.at(E,E.len,-.04,-.39),BRICK);
+}
+function forecourt(k:Kit){
+  // The two entry walls stop short of the stair axis and the lamp bases.
+  const A=k.edge(896.44,1324,896.44,1382,[-1,0]);
+  for(const [z,len] of [[1345.7,6.7],[1358.2,4.47]]){
+    k.boxF(A,z-1324,-.04,len,.704,-.18,.19,BASE);
+    k.boxF(A,z-1324-.04,.668,len+.08,.116,-.24,.25,TRIM);
+  }
+  const P=k.edge(892.14,1324,892.14,1382,[-1,0]);
+  for(const [z,end] of [[1344.1,1351.65],[1358.72,1380.03]]){
+    k.boxF(P,z-1324,-.06,end-z,.585,-.25,.15,BASE);
+    k.boxF(P,z-1324-.04,.53,end-z+.08,.08,-.29,.19,TRIM);
+    for(let u=z+.35;u<end;u+=1.36)k.boxF(P,u-1324,.605,.035,.53,-.13,-.087,METAL);
+    for(const y of [.795,1.119])k.boxF(P,z-1324,y,end-z,.034,-.14,-.08,METAL);
+  }
+  // North tree near the lamp, separate from 1400-03 to the south.
+  k.ngon(890.48,1348.47,.16,-.06,5.63,'paint:#504339',7);
+  k.ngon(890.48,1348.47,1.94,2.75,5.86,'paint:#394d30',8);
+  k.ngon(890.25,1348.35,1.53,5.85,7.32,'paint:#435538',7);
+  k.boxF(P,21.88,-.03,4.99,.115,.38,2.86,'paint:#534839');
+  k.boxF(P,21.8,-.03,5.15,.16,2.87,2.99,BASE);
+  for(const u of [21.75,26.98])k.boxF(P,u,-.03,.12,.165,.33,2.86,BASE);
+}
+
 const views: View[] = [
   { label: 'King’s College Road entry and clock (SimonP)', cam: [876.46, 1.86, 1365.62], look: [895, 7.22, 1360.38], fov: 38.96, imageSize: [1600, 2133],
     ref: 'https://commons.wikimedia.org/wiki/File:Mechanical_Engineering_Building.JPG' },
   { label: 'King’s College Road southwest oblique (bksutherland)', cam: [865, 2.25, 1397.53], look: [879.77, 4.81, 1384.29], fov: 42.36, imageSize: [960, 717],
     ref: 'https://commons.wikimedia.org/wiki/File:Mechanical_Engineering_Building_(5770369936).jpg' },
-  { label: 'Discovery Lane northwest corner (Krawczyk / ACO Toronto)', cam: [864.00, 2.82, 1293.55], look: [877.84, 5.85, 1307.66], fov: 45.46, imageSize: [900, 547],
-    ref: 'https://www.acotoronto.ca/images/buildings/Large/06107509.jpg' },
-  { label: 'Discovery Lane Thermodynamics hall and portal (Krawczyk / ACO Toronto)', cam: [908.00, 2.18, 1304.05], look: [924.66, 6.96, 1313.59], fov: 36.87, imageSize: [983, 1000],
-    ref: 'https://www.acotoronto.ca/images/buildings/Large/MechEngBldg.jpg' },
+  {"label": "North stone bend", "cam": [889.5, 1.46, 1310], "look": [904, 5, 1325], "fov": 65, "ref": "https://wearcam.org/MersivitySymposium2023.pdf#page=25", "imageSize": [920, 620]},
+  {"label": "North hall looking west", "cam": [976.3, 1.6, 1311], "look": [954, 6.5, 1318], "fov": 54, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [920, 620]},
   { label: 'Haultain alley from King’s College Road (U of T Engineering Science)', cam: [895.61, 1.04, 1384.37], look: [914.96, 1.16, 1389.44], fov: 77.11, imageSize: [1648, 870],
     ref: 'https://orientation.engsci.utoronto.ca/wp-content/uploads/2024/08/ha_alley.png' },
   { label: 'No. 5 recessed doorway from the walk (ClassFind MC102)', cam: [889.7, 1.63, 1355.20], look: [901.62, 1.48, 1355.20], fov: 97, imageSize: [1920, 1280],
@@ -498,15 +593,27 @@ const views: View[] = [
   { label: 'A-Frame, Thermodynamics portal and adjoining lower bays', imageSize: [1213, 1820],
     cam: [935.0016, 1.65, 1303.0174], look: [933.9967, 3.3213, 1322.9921], fov: 52.3876,
     ref: 'https://monocle.com/wp-content/uploads/2026/02/08-5_CROP.jpg' },
+  {"label": "Archive northeast", "cam": [982, 1.65, 1311], "look": [969, 6.8, 1319], "fov": 76, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [960, 670]},
+  {"label": "Discovery east approach", "cam": [977.9, 1.44, 1311.88], "look": [972.8, 6.9, 1319.2], "fov": 87, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [920, 620]},
+  {"label": "East upper panel", "cam": [977.75, 1.57, 1320], "look": [973.49, 11.88, 1320.7], "fov": 34, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [920, 620]},
+  {"label": "East reverse grade", "cam": [975.6, 1.33, 1325], "look": [973.52, 2.23, 1321], "fov": 70, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [920, 620]},
+  {"label": "North arch from below", "cam": [970, 1.29, 1315], "look": [973, 6.9, 1318], "fov": 86, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/fa15e95d3fab19363382f2f5d2429e01.jpg", "imageSize": [920, 620]},
+  {"label": "No 5 from north", "cam": [896, 1.3, 1346], "look": [901, 2, 1355], "fov": 61, "ref": "https://www.classfind.com/toronto/1080/mc1.jpg", "imageSize": [920, 620]},
+  {"label": "No 5 from south", "cam": [896, 1.29, 1364], "look": [901, 2, 1355], "fov": 62, "ref": "https://orientation.engsci.utoronto.ca/wp-content/uploads/2025/05/mcparrot-scaled-e1747859116653.jpg", "imageSize": [920, 620]},
+  {"label": "Under the canopy", "cam": [899.23, 1.39, 1354], "look": [901.6, 3.14, 1355], "fov": 83, "ref": "https://orientation.engsci.utoronto.ca/wp-content/uploads/2025/05/mcparrot-scaled-e1747859116653.jpg", "imageSize": [920, 620]},
+  {"label": "Door keys", "cam": [933.49, 1.42, 1314], "look": [934, 3.07, 1316.6], "fov": 73, "ref": "https://exhibits.library.utoronto.ca/files/fullsize/406a564ce5b7bb0c4cb3d95339d5d75b.jpg", "imageSize": [920, 620]},
+  {"label": "Clock stair from grade", "cam": [890.73, 1.45, 1357.2], "look": [900, 15.25, 1360.5], "fov": 41, "ref": "https://commons.wikimedia.org/wiki/File:Mechanical_Engineering_Building.JPG", "imageSize": [920, 620]},
 ];
 
 const model: BuildingModel = {
   name: 'Mechanical Engineering Building',
   overlay: true,
-  facades: [west, corner, clock, clockNorth, clockSouth, westSouth, north, service, gable, gableReturn, westOfPortal, hall]
+  facades: [west, corner, clock, clockNorth, clockSouth, westSouth, north, service, gable, gableReturn, westOfPortal, hall, hydraulic]
     .map(({ label, a, b, photos }) => ({ label, a, b, photos })),
   views,
   build(k) {
+    forecourt(k);
+    hydraulicEnd(k);
     modernFront(k);
     clockTower(k);
     serviceEnd(k);

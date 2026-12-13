@@ -13,6 +13,11 @@ export interface DriveInput { throttle: number; brake: number; steer: number; ha
 
 export class Car {
   vx = 0; vy = 0; w = 0; steer = 0;
+  // Fleet supplies the visible body size. Classic cars retain the original envelope.
+  halfLength = CAR.R + CAR.OFFS[2];
+  halfWidth = CAR.R;
+  // Last fixed-step translation, for distinguishing bumper hits from side scrapes.
+  stepX = 0; stepY = 0;
   driven = false;
   awake = false;
   skidding = false;
@@ -64,8 +69,8 @@ export class Car {
     this.vx = fx * vF + rx * vL;
     this.vy = fy * vF + ry * vL;
     this.h += (yaw + this.w) * dt;
-    this.x += this.vx * dt;
-    this.y += this.vy * dt;
+    this.stepX = this.vx * dt; this.stepY = this.vy * dt;
+    this.x += this.stepX; this.y += this.stepY;
 
     if (!this.driven && this.speed < 0.04 && Math.abs(this.w) < 0.02) {
       this.vx = this.vy = this.w = 0;

@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Queen’s Park north",
+      "a": [
+        1146.1,
+        448.7
+      ],
+      "b": [
+        1146.6,
+        508.2
+      ],
+      "view": 7,
+      "note": "Weston arch, steps, screens, carved readers and banner mounts. Relief and inscriptions simplified."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Weston portal",
+      "a": [
+        1150.9,
+        508.8
+      ],
+      "b": [
+        1151.1,
+        527.6
+      ],
+      "view": 6,
+      "note": "Weston arch, steps, screens, carved readers and banner mounts. Relief and inscriptions simplified."
+    }
+  ]
+}

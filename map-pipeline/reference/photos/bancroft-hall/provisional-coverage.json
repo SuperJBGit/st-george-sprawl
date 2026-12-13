@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Bancroft Hall",
+      "label": "Brown House · west gable and porch return",
+      "a": [
+        512.01,
+        1129.86
+      ],
+      "b": [
+        512.04,
+        1136.05
+      ],
+      "view": 0,
+      "note": "Visible southern portion of the west return. Stone arcade, short upper sash and tile gable are supported. The exact join, north end of the tall group and concealed foundation remain uncertain."
+    },
+    {
+      "building": "Bancroft Hall",
+      "label": "Academic wing · east street bays",
+      "a": [
+        494.1,
+        1130.14
+      ],
+      "b": [
+        507.04,
+        1130.14
+      ],
+      "view": 2,
+      "note": "Two eastern broad academic stacks and their lower stone glazing frames. The photograph crops the western stack. Setback relative to the City front is estimated to reconcile the exposed Brown House wall."
+    },
+    {
+      "building": "Bancroft Hall",
+      "label": "Academic tower · upper east return and south slots",
+      "a": [
+        512.01,
+        1126.66
+      ],
+      "b": [
+        512.03,
+        1130.98
+      ],
+      "view": 2,
+      "note": "Upper metal return and stepped brick parapet above the porch, tied to the narrow south lights. The exact return depth and lower academic threshold need a second photograph."
+    },
+    {
+      "building": "Bancroft Hall",
+      "label": "Academic wing · west glazed strip and recesses",
+      "a": [
+        485.93,
+        1130.14
+      ],
+      "b": [
+        494.1,
+        1130.14
+      ],
+      "view": 5,
+      "note": "BF.JPG, v5. West strip and narrow slots only. Both City returns trimmed behind the glazing. Verify threshold depth, approach and use from the south walk."
+    }
+  ]
+}

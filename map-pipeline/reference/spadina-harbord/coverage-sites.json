@@ -1,0 +1,64 @@
+{
+  "sites": [
+    {
+      "name": "Spadina–Harbord north crosswalk",
+      "x": 383.62,
+      "z": 833.56,
+      "note": "30.36 m from (368.44, 833.24) to (398.79, 833.88). Paved band registered on the Toronto 2025 orthophoto; centre/edge finish estimated."
+    },
+    {
+      "name": "Spadina–Harbord south crosswalk",
+      "x": 384.52,
+      "z": 852.07,
+      "note": "30.85 m from (369.10, 851.70) to (399.94, 852.45). Paved band registered on the Toronto 2025 orthophoto; centre/edge finish estimated."
+    },
+    {
+      "name": "Spadina–Harbord east crosswalk",
+      "x": 399.6,
+      "z": 843.77,
+      "note": "17.99 m from (399.45, 834.77) to (399.76, 852.76). Paved band registered on the Toronto 2025 orthophoto; centre/edge finish estimated."
+    },
+    {
+      "name": "Spadina–Harbord west crosswalk",
+      "x": 369.25,
+      "z": 842.14,
+      "note": "19.62 m from (369.15, 832.33) to (369.35, 851.95). Paved band registered on the Toronto 2025 orthophoto; centre/edge finish estimated."
+    },
+    {
+      "name": "Spadina–Harbord NW landing",
+      "x": 368.79,
+      "z": 832.79,
+      "note": "Joined curb mouths at (368.44, 833.24) and (369.15, 832.33). Visible curve traced from the City 2025 orthophoto; rise estimated."
+    },
+    {
+      "name": "Spadina–Harbord NE landing",
+      "x": 399.12,
+      "z": 834.33,
+      "note": "Joined curb mouths at (398.79, 833.88) and (399.45, 834.77). Visible curve traced from the City 2025 orthophoto; rise estimated."
+    },
+    {
+      "name": "Spadina–Harbord SW landing",
+      "x": 369.23,
+      "z": 851.83,
+      "note": "Joined curb mouths at (369.10, 851.70) and (369.35, 851.95). Visible curve traced from the City 2025 orthophoto; rise estimated."
+    },
+    {
+      "name": "Spadina–Harbord SE landing",
+      "x": 399.85,
+      "z": 852.6,
+      "note": "Joined curb mouths at (399.94, 852.45) and (399.76, 852.76). Visible curve traced from the City 2025 orthophoto; rise estimated. Southeast dock row limits straight travel beyond the toe."
+    },
+    {
+      "name": "Spadina–Harbord north refuge approach",
+      "x": 387.5,
+      "z": 831.8,
+      "note": "Photographed tip. Concrete trimmed to 1.405 m from the nearest baked rail axis. Height and taper estimated."
+    },
+    {
+      "name": "Spadina–Harbord south refuge approach",
+      "x": 380.9,
+      "z": 853.9,
+      "note": "Photographed tip. Concrete trimmed to 1.405 m from the nearest baked rail axis. Height and taper estimated."
+    }
+  ]
+}

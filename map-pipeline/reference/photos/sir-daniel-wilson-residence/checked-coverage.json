@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "St George bedrooms at the southwest hip",
+      "a": [
+        718.035,
+        1034.1
+      ],
+      "b": [
+        718.147,
+        1044.16
+      ],
+      "view": 11,
+      "note": "Four stacked window axes approaching the southwest hip, with pale sills and projecting shed dormers. The fence and trees interrupt grade. Glass depth of 0.15 m is estimated."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "Main block east wall, southwest courtyard",
+      "a": [
+        729.79,
+        1015.32
+      ],
+      "b": [
+        729.86,
+        1023.35
+      ],
+      "view": 3,
+      "note": "Three existing two-storey sash stations in the southern court. Heath locates them between the corner and the bow; inspect the close ordinary view for the lower masonry."
+    }
+  ]
+}

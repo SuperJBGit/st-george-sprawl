@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "label": "St Joseph five bays",
+      "a": [
+        1374.38,
+        911.25
+      ],
+      "b": [
+        1354.2,
+        912.13
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 0,
+      "note": "SimonP 2009 and December 2012. Five tall openings per tier and balustrade grouping."
+    },
+    {
+      "label": "West cheek",
+      "a": [
+        1354.2,
+        912.13
+      ],
+      "b": [
+        1354.26,
+        920.99
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 0,
+      "note": "SimonP 2009. Two bays above belt. Basement partly hidden."
+    },
+    {
+      "label": "121 entrance",
+      "a": [
+        1354.26,
+        920.99
+      ],
+      "b": [
+        1350.34,
+        921.16
+      ],
+      "building": "Muzzo Family Alumni Hall",
+      "view": 1,
+      "note": "December 2012. Paired wooden doors, lanterns, lattice and broad stair."
+    }
+  ]
+}

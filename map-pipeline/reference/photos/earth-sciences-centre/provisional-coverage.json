@@ -1,0 +1,144 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Willcocks · west porthole run",
+      "view": 0,
+      "a": [
+        462.01,
+        1063.2
+      ],
+      "b": [
+        476.43,
+        1063.2
+      ],
+      "note": "West porthole run is present in the long view; base positions behind trees and end count are approximate."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Rotunda · southwest court bays",
+      "view": 7,
+      "a": [
+        507.3707,
+        1173.9166
+      ],
+      "b": [
+        504.9927,
+        1167.0466
+      ],
+      "note": "Three short arc proposals avoid a chord across the court. Curved brick portions, two rows of broad windows, high louvres and the columned undercroft are visible. Terminal sectors and inner passage depth remain approximate."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Rotunda · northwest court bays",
+      "view": 7,
+      "a": [
+        505.137,
+        1162.4244
+      ],
+      "b": [
+        509.2671,
+        1154.7786
+      ],
+      "note": "Three short arc proposals avoid a chord across the court. Curved brick portions, two rows of broad windows, high louvres and the columned undercroft are visible. Terminal sectors and inner passage depth remain approximate."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Rotunda · north entry bays",
+      "view": 6,
+      "a": [
+        510.3575,
+        1153.7866
+      ],
+      "b": [
+        517.4127,
+        1152.2529
+      ],
+      "note": "Three short arc proposals avoid a chord across the court. Curved brick portions, two rows of broad windows, high louvres and the columned undercroft are visible. Terminal sectors and inner passage depth remain approximate."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Huron geology portholes and basement arches",
+      "a": [
+        546.26,
+        1155.25
+      ],
+      "b": [
+        546.49,
+        1219.54
+      ],
+      "view": 9,
+      "note": "Taylor 1991 upper plate. Portholes, recessed sash and low arches as far as the notch. Check the count, last bay and grade from Huron at the midpoint and Bancroft end."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Ursula Franklin red east arcade",
+      "a": [
+        514.98,
+        1225.12
+      ],
+      "b": [
+        531.34,
+        1225.11
+      ],
+      "view": 9,
+      "note": "Taylor 1991 upper plate. Five upper bays and the visible arcade front only. The City shell backs the openings. Inspect the present doorway, reveals and grade looking north from Ursula Franklin. No through route confirmed."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Ursula Franklin pale end and low retaining walls",
+      "a": [
+        533.66,
+        1219.54
+      ],
+      "b": [
+        546.49,
+        1219.54
+      ],
+      "view": 9,
+      "note": "Taylor 1991 upper plate. Nearly blind pale end, small square openings and retaining wall pair. Supersedes v8, which showed an unconfirmed forestry entrance. Verify current wall heights and setback from Huron."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Carolinian library gable and glazed seam",
+      "a": [
+        496.31,
+        1208.44
+      ],
+      "b": [
+        505.34,
+        1206.65
+      ],
+      "view": 11,
+      "note": "Taylor 1991 lower right. Gable, divided round light and glazed seam only. Check from the open path south of the court. The old sightline is obstructed today."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Rotunda south court bays",
+      "a": [
+        512.06,
+        1178
+      ],
+      "b": [
+        518.9,
+        1178.2
+      ],
+      "view": 11,
+      "note": "Taylor 1991 lower right. South arc only. Confirm terminal bays and column feet from both sides of the open path. No change to circulation."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Willcocks · west porthole run",
+      "a": [
+        472.6,
+        1063.2
+      ],
+      "b": [
+        476.43,
+        1063.2
+      ],
+      "view": 10,
+      "note": "Historical upper porthole rhythm at the east end of the west run only. Retain v0 for the present greenhouse. Check the glazed seam from Willcocks and exclude the historical red neighbour."
+    }
+  ]
+}

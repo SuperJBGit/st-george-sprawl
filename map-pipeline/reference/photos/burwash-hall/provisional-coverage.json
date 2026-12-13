@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Burwash Hall",
+      "label": "Gate House passage",
+      "a": [
+        1351.62,
+        681.23
+      ],
+      "b": [
+        1371.42,
+        681.23
+      ],
+      "view": 2,
+      "note": "Clear passage, east ornament unresolved. Check steps and paving in the game."
+    },
+    {
+      "building": "Burwash Hall",
+      "label": "Upper quad west bays",
+      "a": [
+        1357.4,
+        611.87
+      ],
+      "b": [
+        1357.83,
+        676.92
+      ],
+      "view": 3,
+      "note": "Quad upper range, projected sash. Confirm stations and bay count on a leaf-off walk."
+    },
+    {
+      "building": "Burwash Hall",
+      "label": "Lower quad near gate",
+      "a": [
+        1357.69,
+        685.54
+      ],
+      "b": [
+        1357.71,
+        704.56
+      ],
+      "view": 2,
+      "note": "First south range only, doors approximate. Stop at return."
+    },
+    {
+      "building": "Burwash Hall",
+      "label": "Charles path four-light and adjacent group",
+      "a": [
+        1369.01,
+        604.78
+      ],
+      "b": [
+        1369.264,
+        618.82
+      ],
+      "view": 4,
+      "note": "Isolated four lights and two neighbouring groups only. Upper blind mass and plinth alignment provisional. No Charles doorway assigned. Confirm the lower bays and sill heights from a clear path or garden view."
+    },
+    {
+      "building": "Burwash Hall",
+      "label": "Field path stepped east bays",
+      "a": [
+        1370.77,
+        650.76
+      ],
+      "b": [
+        1369.776,
+        672.91
+      ],
+      "view": 7,
+      "note": "Two eastern steps, deep paired lights, side entry and bracketed two-tier oriel. Verify offsets and threshold on site."
+    },
+    {
+      "building": "Burwash Hall",
+      "label": "Lower Houses garden front",
+      "a": [
+        1358.14,
+        713.84
+      ],
+      "b": [
+        1359.06,
+        764.92
+      ],
+      "view": 13,
+      "note": "Gabled garden wall, grouped upper bays and visible low windows. Farthest gables, placement and masked lower tier provisional. Confirm the lower bays and sill heights from a clear path or garden view."
+    }
+  ]
+}

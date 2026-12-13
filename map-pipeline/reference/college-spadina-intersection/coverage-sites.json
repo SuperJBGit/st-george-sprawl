@@ -1,0 +1,52 @@
+{
+  "sites": [
+    {
+      "name": "College–Spadina north crosswalk",
+      "x": 385.79,
+      "z": 1417.42,
+      "note": "29.33 m between sidewalk landings (371.91, 1412.67) and (399.66, 1422.17). City of Toronto 2025 orthophoto. Stripe ends under vehicles estimated."
+    },
+    {
+      "name": "College–Spadina east crosswalk",
+      "x": 403.51,
+      "z": 1437.21,
+      "note": "20.46 m between sidewalk landings (402.81, 1427.00) and (404.20, 1447.41). City of Toronto 2025 orthophoto. Stripe ends under vehicles estimated."
+    },
+    {
+      "name": "College–Spadina south crosswalk",
+      "x": 386.63,
+      "z": 1445.87,
+      "note": "29.94 m between sidewalk landings (372.16, 1442.00) and (401.09, 1449.73). City of Toronto 2025 orthophoto. Stripe ends under vehicles estimated."
+    },
+    {
+      "name": "College–Spadina west crosswalk",
+      "x": 368.44,
+      "z": 1427.88,
+      "note": "21.30 m between sidewalk landings (367.60, 1417.26) and (369.27, 1438.50). City of Toronto 2025 orthophoto. Stripe ends under vehicles estimated."
+    },
+    {
+      "name": "College–Spadina NW corner landing",
+      "x": 369.76,
+      "z": 1414.96,
+      "note": "Two connected corner ramps at (371.91, 1412.67), (367.60, 1417.26). City of Toronto 2025 curb trace. Warning-band width and raised profile estimated."
+    },
+    {
+      "name": "College–Spadina NE corner landing",
+      "x": 401.24,
+      "z": 1424.59,
+      "note": "Two connected corner ramps at (399.66, 1422.17), (402.81, 1427.00). City of Toronto 2025 curb trace. Warning-band width and raised profile estimated."
+    },
+    {
+      "name": "College–Spadina SW corner landing",
+      "x": 370.72,
+      "z": 1440.25,
+      "note": "Two connected corner ramps at (372.16, 1442.00), (369.27, 1438.50). City of Toronto 2025 curb trace. Warning-band width and raised profile estimated."
+    },
+    {
+      "name": "College–Spadina SE corner landing",
+      "x": 402.64,
+      "z": 1448.57,
+      "note": "Two connected corner ramps at (404.20, 1447.41), (401.09, 1449.73). City of Toronto 2025 curb trace. Warning-band width and raised profile estimated."
+    }
+  ]
+}

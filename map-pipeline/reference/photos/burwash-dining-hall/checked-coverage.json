@@ -1,0 +1,68 @@
+{
+  "facades": [
+    {
+      "label": "Quad six great hall tracery bays",
+      "a": [
+        1316.5,
+        615.6
+      ],
+      "b": [
+        1344.93,
+        615.16
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 0,
+      "minY": 5.87,
+      "maxY": 14.15,
+      "note": "Six four-light pointed stations above the kitchen. The 28.43 m registered stretch ends at the east great-hall buttress, before the lower gable."
+    },
+    {
+      "label": "Kitchen screen west wall",
+      "a": [
+        1316.58,
+        619.77
+      ],
+      "b": [
+        1328.07,
+        619.59
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 1,
+      "minY": 0.3,
+      "maxY": 6.21,
+      "note": "Two kitchen-window levels and the raised central pediment. The left and right fronts stand behind the short central projection. Hedges obscure some bottom sills."
+    },
+    {
+      "label": "Kitchen screen raised middle",
+      "a": [
+        1328.13,
+        622.81
+      ],
+      "b": [
+        1333.5,
+        622.73
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 0,
+      "minY": 3.9,
+      "maxY": 7.08,
+      "note": "Two kitchen-window levels and the raised central pediment. The left and right fronts stand behind the short central projection. Hedges obscure some bottom sills."
+    },
+    {
+      "label": "Kitchen screen east wall",
+      "a": [
+        1333.45,
+        620.04
+      ],
+      "b": [
+        1344.93,
+        619.86
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 0,
+      "minY": 0.3,
+      "maxY": 6.21,
+      "note": "Two kitchen-window levels and the raised central pediment. The left and right fronts stand behind the short central projection. Hedges obscure some bottom sills."
+    }
+  ]
+}

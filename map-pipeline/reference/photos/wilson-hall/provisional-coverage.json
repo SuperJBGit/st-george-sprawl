@@ -1,0 +1,508 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        428.46,
+        965.95
+      ],
+      "b": [
+        431.18,
+        970.08
+      ],
+      "view": 3,
+      "note": "Upper connected curve to Z965.95 follows City 1079. The overhead constrains its junction. Repeat module and part of the arcade are obscured in the west arm."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        431.18,
+        970.08
+      ],
+      "b": [
+        433.68,
+        979.5
+      ],
+      "view": 3,
+      "note": "Upper connected curve to Z965.95 follows City 1079. The overhead constrains its junction. Repeat module and part of the arcade are obscured in the west arm."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        484.36,
+        1005.33
+      ],
+      "b": [
+        488.1,
+        1003.08
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        488.1,
+        1003.08
+      ],
+      "b": [
+        490.25,
+        999.5
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        490.25,
+        999.5
+      ],
+      "b": [
+        492.51,
+        991.8
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        492.51,
+        991.8
+      ],
+      "b": [
+        501.02,
+        991.79
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        501.02,
+        991.79
+      ],
+      "b": [
+        501,
+        988.29
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Court-facing toe beside the pedestrian approach",
+      "a": [
+        501.7,
+        988.29
+      ],
+      "b": [
+        501.75,
+        1003.93
+      ],
+      "view": 3,
+      "note": "Four upper bands turn beside the path. Exact bay spacing, eastward termination and the lower glass are only visible in oblique views."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        420.16,
+        1019.9
+      ],
+      "b": [
+        417.13,
+        1019.9
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        417.13,
+        1019.9
+      ],
+      "b": [
+        417.13,
+        1014.95
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        417.13,
+        1014.95
+      ],
+      "b": [
+        417.13,
+        1010.7
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        418.62,
+        1010.75
+      ],
+      "b": [
+        418.57,
+        1001.64
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        419.92,
+        1001.73
+      ],
+      "b": [
+        419.92,
+        996.44
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        419.92,
+        996.44
+      ],
+      "b": [
+        423.79,
+        996.44
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        423.79,
+        996.44
+      ],
+      "b": [
+        423.74,
+        979.34
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        423.74,
+        979.34
+      ],
+      "b": [
+        421.03,
+        979.15
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina upper service wing",
+      "a": [
+        421.03,
+        979.06
+      ],
+      "b": [
+        421.17,
+        965.86
+      ],
+      "view": 8,
+      "note": "Stepped plain brick above lower roofs on the closed Spadina side. Photo and City roof heights constrain profile. Doors and vents below those roofs are unsourced."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Classic Avenue low north roof edge",
+      "a": [
+        412.07,
+        954.14
+      ],
+      "b": [
+        417.4,
+        954.18
+      ],
+      "view": 6,
+      "note": "City 1072 fascia and roof cap at 4.43 m along the Classic toe. The overhead cannot establish grade-level openings."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Classic Avenue low north roof edge",
+      "a": [
+        417.4,
+        954.18
+      ],
+      "b": [
+        417.7,
+        951.09
+      ],
+      "view": 6,
+      "note": "City 1072 fascia and roof cap at 4.43 m along the Classic toe. The overhead cannot establish grade-level openings."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Classic Avenue low north roof edge",
+      "a": [
+        417.7,
+        951.09
+      ],
+      "b": [
+        428.06,
+        951.07
+      ],
+      "view": 6,
+      "note": "City 1072 fascia and roof cap at 4.43 m along the Classic toe. The overhead cannot establish grade-level openings."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Classic Avenue low north roof edge",
+      "a": [
+        428.06,
+        951.07
+      ],
+      "b": [
+        431.56,
+        966.88
+      ],
+      "view": 6,
+      "note": "City 1072 fascia and roof cap at 4.43 m along the Classic toe. The overhead cannot establish grade-level openings."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West arm roof at the Wetmore junction",
+      "a": [
+        421.17,
+        965.86
+      ],
+      "b": [
+        428.46,
+        965.95
+      ],
+      "view": 6,
+      "note": "Narrow upper roof transition above the 1079 to 1072 junction, seen in plan. The vertical party-wall division toward Wetmore remains unresolved."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        433.68,
+        979.5
+      ],
+      "b": [
+        435.68,
+        987.08
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        435.68,
+        987.08
+      ],
+      "b": [
+        436.59,
+        991.25
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        436.59,
+        991.25
+      ],
+      "b": [
+        436.03,
+        995.43
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        436.03,
+        995.43
+      ],
+      "b": [
+        434.57,
+        999.31
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        434.57,
+        999.31
+      ],
+      "b": [
+        431.93,
+        1003.48
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        431.93,
+        1003.48
+      ],
+      "b": [
+        430.79,
+        1007.62
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        430.79,
+        1007.62
+      ],
+      "b": [
+        431.62,
+        1011.82
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "West courtyard residence ribbons",
+      "a": [
+        431.62,
+        1011.82
+      ],
+      "b": [
+        433.66,
+        1014.16
+      ],
+      "view": 11,
+      "note": "U of T Circuit and Admissions reverse. Lower deck, round supports and pale panels. Signed recess station and slope estimated. Need a frontal lower path shot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina low brick, stair and service recess",
+      "a": [
+        412.1,
+        964.94
+      ],
+      "b": [
+        412.13,
+        979.04
+      ],
+      "view": 9,
+      "note": "October 2020 Spadina. Low brick and pale stair with two narrow window stacks. Check northern limit on foot."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina low brick, stair and service recess",
+      "a": [
+        412.13,
+        979.04
+      ],
+      "b": [
+        411.26,
+        979.05
+      ],
+      "view": 9,
+      "note": "October 2020 Spadina. Short return at stair. Obtain unobstructed side for depth."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina low brick, stair and service recess",
+      "a": [
+        411.26,
+        979.05
+      ],
+      "b": [
+        411.16,
+        1001.06
+      ],
+      "view": 9,
+      "note": "October 2020 Spadina. Slot and framed band. Fir masks some divisions. Confirm joints from opposite sidewalk."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina low brick, stair and service recess",
+      "a": [
+        411.16,
+        1001.06
+      ],
+      "b": [
+        410.99,
+        1014.46
+      ],
+      "view": 8,
+      "note": "v8 gives the southwest context. See v9 for the low brick and service recess. Tree-obscured details and extent remain provisional."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Willcocks west range and nine-metre setback",
+      "a": [
+        468.5,
+        1035.39
+      ],
+      "b": [
+        468.42,
+        1026.5
+      ],
+      "view": 14,
+      "note": "ClassFind historical number and paired door only. Retain checked structure. Confirm present leaf and jambs facing west from setback."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Ivey Library wing, south and east return",
+      "a": [
+        502.59,
+        1026.53
+      ],
+      "b": [
+        502.82,
+        1003.93
+      ],
+      "view": 1,
+      "note": "East return and number 20 lintel follow the 2011 photograph. Current entrance leaves and recess depth need an east approach photo."
+    }
+  ]
+}

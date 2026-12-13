@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Factor-Inwentash Faculty of Social Work",
+      "label": "Bloor entrance and upper loggia",
+      "a": [
+        870.2,
+        403.9
+      ],
+      "b": [
+        890.8,
+        403.8
+      ],
+      "view": 0,
+      "note": "Winter southwest photograph v0 and v1 for the sign. Main Bloor entrance and six stacks. Sign distinct from the door. See v2 for the Bloor view."
+    }
+  ]
+}

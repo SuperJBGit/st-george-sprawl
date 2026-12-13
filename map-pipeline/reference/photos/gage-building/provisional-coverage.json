@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Gage Building",
+      "label": "West · two exposed sash stacks",
+      "view": 3,
+      "a": [
+        607.9361,
+        1460.98
+      ],
+      "b": [
+        607.8807,
+        1467.1197
+      ],
+      "note": "Snowy 229 frame shows two exposed groups of paired upper sash and part of a lower arched light on Gage at far left. Partial arch terminates at foreground equipment. Bay registration, widths and rear cut-off approximate."
+    }
+  ]
+}

@@ -41,6 +41,104 @@
       ],
       "view": 7,
       "note": "St George lower entrance. Y 1.16-5.51 m. Door reveal, stone arch, landing and lower oriel soffit. December 2023 and v13 December 2008. This lies below the earlier v2 upper tower interval. Check stair spread, rail height and the landing edge from eye level."
+    },
+    {
+      "building": "Knox College",
+      "label": "North court, east-facing residence",
+      "a": [
+        736.08,
+        1125.62
+      ],
+      "b": [
+        736.084,
+        1123.8
+      ],
+      "view": 15,
+      "note": "Northern portion of third division beside the checked stretch. Y 1.47 to 8.35. Last pier and grade provisional. Check the last pier from the north court."
+    },
+    {
+      "building": "Knox College",
+      "label": "South residence gable",
+      "a": [
+        723.4,
+        1178.416
+      ],
+      "b": [
+        729.94,
+        1178.309
+      ],
+      "view": 16,
+      "note": "PMT excavation. Three paired groups and attic pair above screening, Y 5.6 to 17.7. Use cut-v16 for present occluder. Use the clipped v16 gallery for the pre-Myhal sightline. Verify the base and ends from path 159."
+    },
+    {
+      "building": "Knox College",
+      "label": "South residence upper west",
+      "a": [
+        733.3,
+        1177.013
+      ],
+      "b": [
+        744.5,
+        1176.821
+      ],
+      "view": 16,
+      "note": "PMT upper sash groups and dormers. Y 5.6 to 14.7 with interruptions. No claim for grade. Use the clipped v16 gallery for the pre-Myhal sightline. Verify the base and ends from path 159."
+    },
+    {
+      "building": "Knox College",
+      "label": "South residence upper bay",
+      "a": [
+        745.45,
+        1177.476
+      ],
+      "b": [
+        750.56,
+        1177.394
+      ],
+      "view": 16,
+      "note": "PMT crenellation and shallow bow. Y 8.7 to 16. No evidence for its foot. Use the clipped v16 gallery for the pre-Myhal sightline. Verify the base and ends from path 159."
+    },
+    {
+      "building": "Knox College",
+      "label": "South residence upper east",
+      "a": [
+        751.28,
+        1177.032
+      ],
+      "b": [
+        766.42,
+        1176.781
+      ],
+      "view": 16,
+      "note": "PMT high sash row and dormers only. Y 9 to 14.7. Last opening and pipes approximate. Use the clipped v16 gallery for the pre-Myhal sightline. Verify the base and ends from path 159."
+    },
+    {
+      "building": "Knox College",
+      "label": "Chapel east gable and shoulder",
+      "a": [
+        783.45,
+        1175.82
+      ],
+      "b": [
+        783.704,
+        1166.45
+      ],
+      "view": 17,
+      "note": "Ridout east portal of Myhal passage. Narrow light, tall five-light window, dressed bands and stepped pier. Far right cut off. Y 1.5 to 17.1. Confirm the shoulder from the east approach."
+    },
+    {
+      "building": "Knox College",
+      "label": "Connecting cloister, north arcade",
+      "a": [
+        736.31,
+        1136.726
+      ],
+      "b": [
+        742.184,
+        1136.625
+      ],
+      "view": 15,
+      "note": "MarcusObal north court view at the residence end. Inner lining, reveal depth and soffit are estimates. Inspect the underside in person. Retain the checked v11 opening sequence."
     }
   ]
 }

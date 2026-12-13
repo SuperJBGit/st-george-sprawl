@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Luella Massey Studio Theatre",
+      "label": "Glen Morris gable",
+      "a": [
+        493.36,
+        739.2
+      ],
+      "b": [
+        503.49,
+        739.37
+      ],
+      "view": 0,
+      "note": "Front rhythm, three pointed openings and two low lights. Gable crown estimated."
+    },
+    {
+      "building": "Luella Massey Studio Theatre",
+      "label": "Mel Watkins four lancets",
+      "a": [
+        503.49,
+        739.37
+      ],
+      "b": [
+        503.74,
+        722.62
+      ],
+      "view": 3,
+      "note": "Four lancets and four low lights. Width and pitch estimated from 2021 oblique."
+    }
+  ]
+}

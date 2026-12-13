@@ -13,26 +13,27 @@ const wall=(k:Kit,a:V2,b:V2,n:V2,d=.24)=>{
 function pane(k:Kit,f:Frame,[t,y,w,h]:Band,d:number,mat:string) {
   k.quad(k.at(f,t,y,d),k.at(f,t+w,y,d),k.at(f,t+w,y+h,d),k.at(f,t,y+h,d),mat,f.n);
 }
-function curtain(k:Kit,f:Frame,r:Band,count:number,rows:number,kind:'old'|'hall'|'tower',d=.06){
+function curtain(k:Kit,f:Frame,r:Band,count:number,rows:number,kind:'old'|'court'|'hall'|'tower',d=.06,palette?:string[]){
   const [t,y,w,h]=r, pitch=w/count, floor=h/rows;
-  const colours=kind==='tower'?['glass:#496d88','glass:#718da0','glass:#597a92','glass:#587990','glass:#8b9fab']:
+  const colours=palette??(kind==='tower'?['glass:#496d88','glass:#718da0','glass:#597a92','glass:#587990','glass:#8b9fab']:
     kind==='hall'?['glass:#596258','glass:#7b7c65','glass:#696e5f','glass:#525e58']:
-    ['glass:#738183','glass:#849393','glass:#647578','glass:#86918e'];
+    ['glass:#738183','glass:#849393','glass:#647578','glass:#86918e']);
   const fw=kind==='tower'?.046:kind==='hall'?.092:.071;
+  const mullion=kind==='court'?'paint:#65716c':kind==='old'?steel:black;
   // The glass units stop at the metal grid. Frame depth is visible at street height.
-  pane(k,f,r,d,kind==='old'?steel:black);
+  pane(k,f,r,d,mullion);
   for(let j=0;j<count;j++)for(let l=0;l<rows;l++){
     const a=t+j*pitch+fw/2,b=y+l*floor+fw/2;
-    pane(k,f,[a,b,pitch-fw,floor-fw],d+.014,colours[(j+Math.floor(j/4)+(kind==='tower'?0:Math.floor(l/3)))%colours.length]);
+    pane(k,f,[a,b,pitch-fw,floor-fw],d+.014,colours[(j+Math.floor(j/4)+(kind==='tower'?0:kind==='court'?l:Math.floor(l/3)))%colours.length]);
     if(kind==='tower' && (j+2*l)%4===1) {
       pane(k,f,[a+.08,b+.12,Math.min(pitch*.25,.34),floor-.23],d+.037,'glass:#4a5a62');
     }
   }
   for(let j=0;j<=count;j++){
     const a=t+j*pitch;
-    k.boxF(f,a-fw*.5,y,fw,h,d+.02,d+(kind==='hall'?.20:.105),kind==='old'?steel:black);
+    k.boxF(f,a-fw*.5,y,fw,h,d+.02,d+(kind==='hall'?.20:.105),mullion);
   }
-  for(let l=1;l<rows;l++)pane(k,f,[t,y+l*floor-.033,w,.066],d+.123,kind==='old'?steel:black);
+  for(let l=1;l<rows;l++)pane(k,f,[t,y+l*floor-.033,w,.066],d+.123,mullion);
 }
 function original(k:Kit){
   const first=wall(k,[715.51,673.81],[715.71,691.87],[-1,0]);
@@ -96,17 +97,22 @@ function original(k:Kit){
   curtain(k,gable,[10.25,15.11,6.9,3.76],6,2,'old',.087);
 }
 function originalEntrance(k:Kit){
+  const courtBrick='longBrick:#ac7360,#a18676';
   const f=wall(k,[721.14,654.37],[721.99,666.34],[-1,0],.210);
-  pane(k,f,[0,.06,f.len,18.29],.004,brick);
+  pane(k,f,[0,.06,f.len,18.29],.004,courtBrick);
   pane(k,f,[0,.07,f.len,1.0],.025,limestone);
   for(const y of [4.92,8.83,12.83])pane(k,f,[0,y,f.len,.36],.037,limestone);
-  curtain(k,f,[.86,5.56,4.47,11.74],6,8,'old',.40);
-  k.boxF(f,.80,5.01,4.57,.55,.095,.69,steel);
-  for(const y of [5.60,9.52,13.50])curtain(k,f,[6.29,y,5.31,1.94],8,2,'old',.06);
+  curtain(k,f,[.86,5.56,4.47,11.74],6,8,'court',.40);
+  // Sutherland's 2011 court view shows two blue-grey panel courses below the glass.
+  const fascia = 'paint:#586777', joint = 'paint:#364350';
+  k.boxF(f,.80,5.01,4.57,.55,.095,.69,fascia);
+  pane(k,f,[.80,5.28,4.57,.018],.695,joint);
+  for(const t of [1.95,3.09,4.23])pane(k,f,[t,5.01,.016,.55],.698,joint);
+  for(const y of [5.60,9.52,13.50])curtain(k,f,[6.29,y,5.31,1.94],8,2,'court',.06);
   pane(k,f,[.60,.14,4.15,3.53],.09,'paint:#403d3a');
-  curtain(k,f,[.92,1.28,3.18,2.37],4,2,'old',.13);
+  curtain(k,f,[.92,1.28,3.18,2.37],4,2,'court',.13);
   k.boxF(f,.72,.09,3.81,.53,.12,.57,limestone);
-  for (const t of [.68,4.42])k.boxF(f,t,.64,.14,3.16,.12,.52,brick);
+  for (const t of [.68,4.42])k.boxF(f,t,.64,.14,3.16,.12,.52,courtBrick);
   // Dark recess with two glazed door leaves and the visible transom.
   pane(k,f,[6.34,.08,4.98,3.24],.051,'paint:#393e3f');
   pane(k,f,[6.53,.16,4.53,2.75],.084,'glass:#354143');
@@ -122,20 +128,45 @@ function originalEntrance(k:Kit){
     k.box(bed,.091,.245,limestone,limestone);
     k.face(k.corners({...bed,w:2.11,d:.99},.25),'paint:#655b4b');
   }
+  // The 2011 elevation turns through a narrow, dark glazed strip. Its lower
+  // panes are obscured by the sign; the image resolves the grid above the canopy.
+  const junction=wall(k,[721.78,666.32],[722.01,668.72],[-1,0],.038);
+  pane(k,junction,[0,.09,junction.len,14.15],.011,'paint:#354140');
+  const linkGlass='glass:#455456', linkFrame='paint:#525e5d';
+  for(const [bottom,height,rows] of [[.17,3.48,2],[3.82,4.06,3],[8.27,3.37,3],[11.93,1.52,2]]){
+    const pitch=junction.len/3,rise=height/rows;
+    for(let bay=0;bay<3;bay++)for(let level=0;level<rows;level++)
+      pane(k,junction,[bay*pitch+.035,bottom+level*rise+.035,pitch-.07,rise-.07],.043,linkGlass);
+    for(let bay=0;bay<=3;bay++)
+      k.boxF(junction,bay*pitch-.025,bottom,.05,height,.052,.12,linkFrame);
+    for(let level=1;level<rows;level++)
+      pane(k,junction,[0,bottom+level*rise-.026,junction.len,.052],.125,linkFrame);
+  }
+  k.boxF(junction,0,13.53,junction.len,.69,.025,.135,'paint:#687074');
   const cheek=wall(k,[719.89,669.01],[724.44,669.04],[0,-1],.30);
-  pane(k,cheek,[0,.07,cheek.len,16.56],.01,brick);
+  pane(k,cheek,[0,.07,cheek.len,16.56],.01,courtBrick);
   pane(k,cheek,[0,.08,cheek.len,1.12],.028,limestone);
-  for(const y of [5.03,9.01,13.06])pane(k,cheek,[0,y,cheek.len,.38],.041,limestone);
-  curtain(k,cheek,[.10,1.24,1.67,2.32],2,2,'old');
-  curtain(k,cheek,[.08,10.14,.94,5.74],1,3,'old');
+  for(const y of [9.01])pane(k,cheek,[0,y,cheek.len,.38],.041,limestone);
+  // The back return is uninterrupted brick beside the glazed link.
   const wingReturn=wall(k,[717.23,667.78],[719.12,669.75],[0,-1],.30);
-  pane(k,wingReturn,[0,.06,wingReturn.len,16.55],.01,brick);
-  curtain(k,wingReturn,[.14,4.86,wingReturn.len-.28,11.48],3,6,'old');
+  pane(k,wingReturn,[0,.06,wingReturn.len,16.55],.01,courtBrick);
+  curtain(k,wingReturn,[.14,4.86,wingReturn.len-.28,11.48],3,6,'court');
+  const pierReturn=wall(k,[719.12,669.75],[719.89,669.01],[-1,-1],.44);
+  pane(k,pierReturn,[0,.07,pierReturn.len,16.55],.007,courtBrick);
+  pane(k,pierReturn,[0,.08,pierReturn.len,1.12],.027,limestone);
+  for(const y of [9.01])pane(k,pierReturn,[0,y,pierReturn.len,.38],.041,limestone);
+  curtain(k,pierReturn,[.03,1.24,pierReturn.len-.06,2.32],2,2,'court');
   const end=wall(k,[715.29,669.30],[717.23,667.78],[-.617,-.787],.32);
-  pane(k,end,[0,.07,end.len,12.50],.01,brick);
+  pane(k,end,[0,.07,end.len,12.50],.01,courtBrick);
   for(const y of [4.94,8.93])pane(k,end,[0,y,end.len,.32],.04,limestone);
-  curtain(k,end,[.11,1.14,.92,2.66],2,2,'old');
-  curtain(k,end,[.09,8.08,.79,4.20],1,4,'old');
+  curtain(k,end,[.11,1.14,.92,2.66],2,2,'court');
+  curtain(k,end,[.09,8.08,.79,4.20],1,4,'court');
+  // Face offsets leave narrow open joints at the angled City corners.
+  // Each reveal joins the actual skin endpoints; stock windows otherwise show through.
+  for(const [one,t,two,u] of [[end,end.len,wingReturn,0],[pierReturn,pierReturn.len,cheek,0]] as const){
+    for(const [y,top,d,material] of [[.07,1.20,.029,limestone],[1.205,16.60,.011,courtBrick]] as const)
+      k.quad(k.at(one,t,y,d),k.at(two,u,y,d),k.at(two,u,top,d),k.at(one,t,top,d),material);
+  }
   // Glass canopy projects along the approach; six roof panels span the walkway.
   const width=3.61,start=7.12,inner=.34,outer=10.56,bays=6;
   const canopyFrame = 'paint:#424944';
@@ -319,16 +350,85 @@ function upperGlass(k:Kit){
   const terrace=wall(k,[735.74,756.28],[748.02,756.20],[0,1],.12);
   curtain(k,terrace,[0,17.08,terrace.len,2.06],9,1,'hall');
 }
+// Factsheet p6, object 23. Both banks look inward over the 14.4 m roof.
+// The street entrance and the exterior east service lane are separate faces.
+const roofCourt = [
+  {label:'Original roof court, east range facing west',a:[749.60,668.82],b:[749.58,691.82],out:[-1,0],bays:19,run:6.25},
+  {label:'Original roof court, north range facing south',a:[723.31,666.34],b:[740.01,666.26],out:[0,1],bays:14,run:6.12},
+] satisfies {label:string;a:V2;b:V2;out:V2;bays:number;run:number}[];
+const shaft = [
+  {label:'Original roof court, brick shaft south face',a:[740.01,666.26],b:[746.73,666.28],out:[0,1]},
+  {label:'Original roof court, brick shaft west face',a:[740.02,660.21],b:[740.01,666.26],out:[-1,0]},
+] satisfies {label:string;a:V2;b:V2;out:V2}[];
+
+function originalRoofCourt(k:Kit) {
+  for(const side of roofCourt) {
+    const f=wall(k,side.a,side.b,side.out,.43);
+    const lights=side.out[0]<0?['paint:#63716f','glass:#606f6a','paint:#78827d','paint:#52615f']:
+      ['paint:#465359','paint:#525e63','glass:#5a686c','paint:#3e494c'];
+    pane(k,f,[0,14.43,f.len,7.64],.012,brick);
+    for(const [base,height] of [[15.23,1.32],[19.08,2.17]]) {
+      curtain(k,f,[.12,base,f.len-.24,height],side.bays,2,'old',.054,lights);
+      k.boxF(f,.045,base-.17,f.len-.09,.145,.024,.25,limestone);
+      k.boxF(f,.045,base+height+.015,f.len-.09,.12,.027,.16,zinc);
+    }
+    k.boxF(f,0,21.46,f.len,.66,.036,.24,zinc);
+    k.quad(k.at(f,0,22.14,.25),k.at(f,f.len,22.14,.25),
+      k.at(f,f.len,24.33,-side.run),k.at(f,0,24.33,-side.run),zinc);
+    for(let t=.57;t<f.len-.15;t+=.63) {
+      k.quad(k.at(f,t,22.17,.24),k.at(f,t+.033,22.17,.24),
+        k.at(f,t+.033,24.36,-side.run),k.at(f,t,24.36,-side.run),'paint:#737e80');
+    }
+  }
+  for(const side of shaft) {
+    const f=wall(k,side.a,side.b,side.out,.41);
+    pane(k,f,[0,14.46,f.len,9.97],.012,brick);
+    k.boxF(f,0,20.88,f.len,.36,.024,.135,limestone);
+    k.boxF(f,0,22.94,f.len,1.23,.018,.105,'concrete:#b2a496');
+    k.boxF(f,0,24.19,f.len,.28,.025,.22,'paint:#a49c92');
+  }
+  // Shadowed folded return between the shaft and east bank. The aerial
+  // resolves the dark break, but individual service openings are indistinct.
+  const joint:V2[]=[[746.73,666.28],[746.73,664.88],[749.57,664.88],
+    [749.57,666.09],[750.71,666.09],[750.71,668.82],[749.60,668.82]];
+  for(let i=1;i<joint.length;i++) {
+    const a=joint[i-1],b=joint[i],out:V2=[a[1]-b[1],b[0]-a[0]];
+    const j=wall(k,a,b,out,.36);
+    pane(k,j,[0,14.46,j.len,7.59],.018,'paint:#4d595d');
+  }
+  // Two low roof forms visible between the banks. Their footprint and pitch
+  // are estimates from the calibrated aerial, so neither carries wall credit.
+  const light={cx:738.8,cz:673.8,w:9.2,d:11.1,rot:-.008};
+  k.box(light,14.48,14.66,steel);
+  k.hip(light,14.68,16.46,'glass:#a9c0bd',.025);
+  const corners=k.corners(light,14.715);
+  const peak=k.rp(light,0,0,16.50);
+  for(let i=0;i<4;i++) {
+    const a=corners[i],b=corners[(i+1)%4],half=.043/a.distanceTo(b);
+    for(const t of [.02,.25,.5,.75,.98])
+      k.face([a.clone().lerp(b,t-half),a.clone().lerp(b,t+half),peak],steel);
+  }
+  const metalRoof={cx:734.1,cz:684.4,w:10.6,d:19.0,rot:-.009};
+  k.hip(metalRoof,14.50,16.12,'paint:#99a3a7',.025);
+}
+
 const model:BuildingModel={
  name:'Rotman School of Management',overlay:true,
+ // X/Z traces are measured on the visible glass, gable or canopy attachment.
  facades:[
-  {label:'Original entrance, canopy and glazed court',a:[722.18,654.37],b:[723.31,666.34],photos:2},
-  {label:'Original north street bank',a:[715.51,673.81],b:[715.71,691.87],photos:2},
-  {label:'Original southern street bank',a:[716.73,694.49],b:[716.93,712.58],photos:3},
-  {label:'Original south corner',a:[716.93,712.58],b:[726.34,712.42],photos:2},
-  {label:'Downey gable and south return',a:[716.57,721.15],b:[716.69,731.84],photos:3},
-  {label:'Event Hall street and sheltered approach',a:[716.32,742.31],b:[716.71,771.49],photos:3},
-  {label:'Upper glass west facade',a:[733.40,716.69],b:[733.76,756.08],photos:4},
+  ...[...roofCourt,...shaft].map(({label,a,b})=>({label,a,b,photos:1})),
+  {label:'Original court projecting bay',a:[720.5785, 655.272],b:[720.8951, 659.7308],photos:1},
+  {label:'Original entrance door plane',a:[721.3093, 660.9044],b:[721.6301, 665.423],photos:1},
+  {label:'Original north street bank',a:[715.196, 673.8135],b:[715.396, 691.8735],photos:2},
+  {label:'Original southern street bank',a:[716.384, 694.4938],b:[716.584, 712.5838],photos:3},
+  {label:'Original south corner',a:[716.9358, 712.921],b:[726.3458, 712.761],photos:2},
+  {label:'Downey west gable',a:[716.503, 721.0492],b:[716.5672, 731.739],photos:3},
+  {label:'Downey south link, west lancets',a:[727.2165, 731.5739],b:[727.2838, 737.1835],photos:1},
+  {label:'Event Hall street and sheltered approach',a:[716.1532, 742.2833],b:[716.4738, 771.4315],photos:3},
+  {label:'North vestibule recessed door plane',a:[717.2615, 742.7831],b:[717.2984, 744.4532],photos:1},
+  {label:'Upper glass west facade',a:[733.074, 716.693],b:[733.434, 756.083],photos:4},
+  {label:'Original court dark glazed link',a:[721.6994, 666.3277],b:[721.9294, 668.7277],photos:1},
+  {label:'Original entrance, canopy and glazed court',a:[721.0957, 661.5111],b:[721.3514, 665.112],photos:1},
   {label:'Upper glass south terrace return',a:[733.76,756.08],b:[747.77,755.98],photos:2}
  ],
  views:[
@@ -464,8 +564,13 @@ const model:BuildingModel={
     ],
     "label": "Library terrace glazing, Rotman (provisional camera)",
     "ref": "https://pxl-rotmanutorontoca.terminalfour.net/prod01/prod01/media/rotman/content-assets/images/rotman-building---interior-exterior-and-facilities/Rotman20Building20Summer_1.jpg"
+  },
+  {
+    cam:[677.745,50.857,746.805],look:[704.794,42.662,733.830],fov:73.716,imageSize:[1109,880],
+    label:'Original upper roof court from southwest, Rotman exchange factsheet p6',
+    ref:'https://coller.tau.ac.il/sites/coller.tau.ac.il/files/media_server/Recanati/management/student-exchange/outgoing/Factsheets%202020-21/Rotman2020-21.pdf#page=6'
   }
 ],
- build(k){original(k);originalEntrance(k);downey(k);eventHall(k);upperGlass(k);}
+ build(k){original(k);originalEntrance(k);downey(k);eventHall(k);upperGlass(k);originalRoofCourt(k);}
 };
 export default model;

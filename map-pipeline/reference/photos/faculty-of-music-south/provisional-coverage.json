@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Chapel panels and setback",
+      "a": [
+        1358.03,
+        1026.55
+      ],
+      "b": [
+        1387.41,
+        1026.1
+      ],
+      "view": 0,
+      "note": "Oblique confirms parapet and panel rhythm. Depth, count and far upper lights estimated."
+    },
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Regis end grille",
+      "a": [
+        1357.9,
+        1017.9
+      ],
+      "b": [
+        1357.9,
+        1026.54
+      ],
+      "view": 1,
+      "note": "Grille and cap only. Existing Regis model owns the glass link."
+    },
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Coach yard west lights",
+      "a": [
+        1382.42,
+        975
+      ],
+      "b": [
+        1382.42,
+        985.53
+      ],
+      "view": 5,
+      "note": "Partial upper dark grouped lights only. Lower openings and station count screened."
+    },
+    {
+      "building": "Faculty of Music (South)",
+      "label": "Coach yard south bar",
+      "a": [
+        1382.29,
+        1005.16
+      ],
+      "b": [
+        1371.76,
+        1005.34
+      ],
+      "view": 6,
+      "note": "Upper sliver and horizontal strip. Window stations estimated from the reverse."
+    }
+  ]
+}

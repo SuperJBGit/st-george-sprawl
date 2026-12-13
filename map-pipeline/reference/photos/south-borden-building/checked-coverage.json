@@ -1,0 +1,68 @@
+{
+  "facades": [
+    {
+      "building": "South Borden Building",
+      "label": "Spadina north projecting bay",
+      "a": [
+        461.13,
+        1202.32
+      ],
+      "b": [
+        462.69,
+        1208.51
+      ],
+      "view": 0,
+      "minY": 1.4,
+      "maxY": 13.62,
+      "note": "North projecting west bay. Paired narrow sidelights, low glazed arch and pink belt."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Spadina recessed central sash bays",
+      "a": [
+        463.39,
+        1208.43
+      ],
+      "b": [
+        465.55,
+        1220.19
+      ],
+      "view": 0,
+      "minY": 1.4,
+      "maxY": 13.62,
+      "note": "Three coplanar upper groups. Estimated glass setback 0.23 m. Vehicles and planting screen parts of the basement."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Spadina south projecting bay",
+      "a": [
+        464.51,
+        1220.36
+      ],
+      "b": [
+        465.84,
+        1226.42
+      ],
+      "view": 0,
+      "minY": 1.4,
+      "maxY": 13.62,
+      "note": "South projecting west bay. Brick infill in the formerly open arch."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Ursula Franklin projecting masonry bay",
+      "a": [
+        470.65,
+        1227.49
+      ],
+      "b": [
+        476.48,
+        1227.73
+      ],
+      "view": 0,
+      "minY": 1.4,
+      "maxY": 13.62,
+      "note": "Ursula Franklin projecting bay with bricked arch and two upper sash rows."
+    }
+  ]
+}

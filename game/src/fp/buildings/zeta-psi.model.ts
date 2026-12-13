@@ -24,9 +24,20 @@ function archStones(k:Kit,f:Frame,cx:number,cy:number,r:number,thick:number,d:nu
     face(k,f,[point(a,r),point(b,r),point(b,r+thick),point(a,r+thick)],d, j%3===1?trim:carved);
   }
 }
-function windowBay(k:Kit,f:Frame,t:number,y:number,w:number,h:number,round=false,z=.04){
-  k.window(f,t,y,w,h,{z,shape:round?'round':'rect',glass,frame:sash,panes:[1,2],surround:plinth,sw:.10,sill:trim});
-  if(round)archStones(k,f,t+w/2,y+h-w/2,w/2+.085,.18,z+.153,11);
+type Light=[number,number,number,number];
+const gableLights:Light[]=[[.97,2.12,1.17,2.22],[4.55,2.12,1.17,2.22],[1.18,5.86,1.11,2.14],[4.76,5.86,1.11,2.14]];
+const gableSlots:Light[]=[[1.17,.26,.54,.58],[4.75,.26,.54,.58]];
+function recessed(k:Kit,f:Frame,o:Light,wall:number,depth:number,barred=false,arched=false,divided=true){
+  const [t,y,w,h]=o, path=k.outline(t,y,w,h,arched?'round':'rect'),back=wall-depth;
+  jambs(k,f,path,wall,back,plinth);
+  face(k,f,path,back,barred?'glass:#262727':glass);
+  for(const u of [t+.013,t+w-.058])k.boxF(f,u,y+.012,.045,h-(arched?w*.5:.026),back+.009,back+.061,sash);
+  if(barred){
+    for(let n=1;n<5;n++)k.boxF(f,t+w*n/5-.014,y+.014,.028,h-.029,back+.029,back+.064,iron);
+  }else if(divided){
+    k.boxF(f,t+.042,y+h*.65,w-.084,.062,back+.018,back+.076,sash);
+  }
+  k.boxF(f,t-.045,y-.073,w+.09,.07,wall-.018,wall+.09,trim);
 }
 function stair(k:Kit,f:Frame,t:number){
   const width=2.18,run=2.76,landing=1.55;
@@ -60,7 +71,8 @@ function stair(k:Kit,f:Frame,t:number){
 function entry(k:Kit,f:Frame){
   const t=10.07,w=2.19,y=1.53,h=3.38;
   const opening=k.outline(t,y,w,h,'round'),loggia=k.outline(9.87,5.26,2.67,2.73);
-  face(k,f,[[0,.025],[15.77,.025],[15.77,8.99],[0,8.99]],.065,stone,[opening,loggia]);
+  face(k,f,[[0,.025],[15.77,.025],[15.77,8.99],[0,8.99]],.065,stone,[opening,loggia,...[...gableLights,...gableSlots].map(o=>k.outline(...o)),
+    ...[8.09,13.39].flatMap(t=>[k.outline(t,2.75,1,1.31,'round'),k.outline(t+.10,6.48,.80,1.28,'round')])]);
   jambs(k,f,opening,.07,-1.18,plinth);jambs(k,f,loggia,.07,-1.22,plinth);
   face(k,f,opening,-1.21,shade);face(k,f,loggia,-1.25,shade);
   archStones(k,f,t+w/2,y+h-w/2,w/2,.43,.101,17);
@@ -80,10 +92,11 @@ function entry(k:Kit,f:Frame){
     }
   }
   for(const lt of [8.09,13.39]){
-    windowBay(k,f,lt,2.75,1.00,1.31,true,.10);
+    recessed(k,f,[lt,2.75,1,1.31],.065,.17,false,true);
+    archStones(k,f,lt+.50,3.56,.51,.12,.11,11);
     k.boxF(f,lt-.14,2.63,1.28,.12,.09,.31,trim);
     k.boxF(f,lt+.23,2.37,.53,.25,.07,.27,carved);
-    windowBay(k,f,lt+.10,6.48,.80,1.28,true,.10);
+    recessed(k,f,[lt+.10,6.48,.80,1.28],.065,.15,false,true);
   }
   for(const lt of [10.66,11.85]){
     const foot=k.at(f,lt,0,.06);
@@ -93,7 +106,13 @@ function entry(k:Kit,f:Frame){
   }
   for(let j=0;j<9;j++)k.boxF(f,9.89+j*.312,5.23,.14,.49,-.14,.14,plinth);
   k.boxF(f,9.79,5.72,2.87,.105,-.19,.18,trim);
-  k.boxF(f,t+.27,4.02,w-.54,.075,-1.14,-1.06,sash);
+  k.boxF(f,t+.16,3.985,w-.32,.12,-1.18,-1.035,sash);
+  for(const u of [t+.083,t+w-.26]){
+    k.boxF(f,u,1.63,.177,2.32,-1.19,-1.125,'glass:#544a3e');
+    k.boxF(f,u+.072,1.64,.025,2.30,-1.11,-1.08,sash);
+  }
+  // The solid ledge carries both ends of each baluster above the portal arch.
+  k.boxF(f,9.79,5.155,2.87,.112,-.24,.185,trim);
   for(const lt of [t+.31,t+w-.35])k.boxF(f,lt,1.57,.09,2.42,-1.15,-1.06,trim);
   stair(k,f,t);
   // The public approach rises from Prince Arthur to the entrance landing.
@@ -112,71 +131,106 @@ function entry(k:Kit,f:Frame){
 }
 function wing(k:Kit){
   const f=k.edge(648.74,268.30,657.73,268.36,[0,1]);
-  k.boxF(f,-.045,.03,9.06,5.17,-.12,.09,stone);
+  const bays=[1.11,3.32,5.53];
+  const slots:Light[]=bays.map(t=>[t+.32,.23,.56,.53]);
+  const apertures=bays.map(t=>k.outline(t,1.57,1.99,2.91,'round'));
+  face(k,f,k.outline(-.045,.03,9.06,5.17),.09,stone,[...apertures,...slots.map(o=>k.outline(...o))]);
   k.boxF(f,-.09,5.21,9.17,.16,-6.59,.16,plinth);
-  for(let j=0;j<3;j++){
-    const t=1.11+j*2.21,w=1.99;
-    k.window(f,t,1.57,w,2.91,{z:.14,shape:'round',glass:'paint:#806653',surround:trim,sw:.105,sill:plinth});
-    for(const dx of [.07,.99,1.91]){
-      const col=k.at(f,t+dx,0,.42);
-      k.ngon(col.x,col.z,.069,1.66,3.57,'ashlar:#a47861',12);
-      k.ngon(col.x,col.z,.111,3.50,3.67,'ashlar:#a47861',12);
+  for(const o of slots)recessed(k,f,o,.09,.18,true);
+  const terra='ashlar:#a3725e';
+  for(const [i,t] of bays.entries()){
+    const path=apertures[i], spring=3.485;
+    jambs(k,f,path,.092,-.17,terra);
+    const panes:Light[]=[[t+.15,1.68,.76,1.84],[t+1.077,1.68,.76,1.84]];
+    face(k,f,path,-.092,'rubble:#a27968,#936d5d',panes.map(o=>k.outline(...o)));
+    for(const o of panes)recessed(k,f,o,-.092,.108,false,false,false);
+    // Two concentric mouldings surround the three twin-light groups.
+    for(const [rad,width,depth] of [[1,.085,.157],[1.089,.074,.113]]){
+      const outline:V2[]=[];
+      for(let j=0;j<=32;j++){const a=Math.PI*j/32;outline.push([t+.995+Math.cos(a)*rad,spring+Math.sin(a)*rad]);}
+      for(let j=32;j>=0;j--){const a=Math.PI*j/32;outline.push([t+.995+Math.cos(a)*(rad+width),spring+Math.sin(a)*(rad+width)]);}
+      face(k,f,outline,depth,terra);jambs(k,f,outline,depth,.094,terra);
     }
-    for(const dx of [.15,1.06])k.window(f,t+dx,1.68,.75,1.86,{z:.31,glass,frame:sash,panes:[1,1],surround:plinth,sw:.046,sill:''});
-    archStones(k,f,t+w/2,3.485,1.00,.17,.357,13);
-    k.boxF(f,t+.929,1.60,.14,2.06,.28,.44,trim);
-    k.boxF(f,t+.84,3.63,.32,.20,.28,.46,carved);
-    windowBay(k,f,t+.24,.23,.79,.59,false,.14);
+    for(const u of [t-.167,t+1.994])k.boxF(f,u,1.57,.163,1.912,.092,.154,terra);
+    for(const dx of [.074,.995,1.916]){
+      const c=k.at(f,t+dx,0,.045);
+      k.ngon(c.x,c.z,.083,1.66,3.40,terra,14);
+      k.ngon(c.x,c.z,.118,1.59,1.72,terra,14);
+      k.ngon(c.x,c.z,.118,3.40,3.55,terra,14);
+    }
+    k.boxF(f,t-.065,1.455,2.12,.115,-.052,.197,terra);
   }
   const cheek=k.edge(657.74,268.29,657.36,266.36,[1,0]);
   k.boxF(cheek,0,.04,cheek.len,5.11,-.10,.08,stone);
 }
 function tower(k:Kit){
   const x=675.18,z=264.61,r=3.32;
-  k.ngon(x,z,r,.034,9.14,stone,48,plinth);
-  k.ngon(x,z,r-.15,9.15,12.76,stone,48,plinth);
+  const angles=[-14,45,101,158];
+  const radians=(d:number)=>d*Math.PI/180;
+  for(const [radius,lo,hi] of [[r,.034,9.14],[r-.15,9.15,12.76]]){
+    const half=Math.asin(.84/radius);
+    const point=(a:number):V2=>[x+radius*Math.cos(a),z+radius*Math.sin(a)];
+    for(const [j,degrees] of angles.entries()){
+      const a=radians(degrees),next=radians(angles[j+1]??angles[0]+360);
+      const f=k.edge(...point(a-half),...point(a+half),[Math.cos(a),Math.sin(a)]);
+      const openings:Light[]=degrees===158 && lo<1?[]:lo<1?[[.40,.24,.86,.72],[.21,2.04,1.26,2.16],[.21,6.02,1.26,2.25]]:[[.21,10.01,1.26,1.88]];
+      face(k,f,k.outline(0,lo,f.len,hi-lo),0,stone,openings.map(o=>k.outline(...o)));
+      for(const o of openings)recessed(k,f,o,0,o[1]<1?.18:.165,o[1]<1);
+      const gap=next-a-2*half,n=Math.ceil(gap/radians(7.5));
+      for(let i=0;i<n;i++){
+        const b=a+half+gap*i/n,c=b+gap/n;
+        const edge=k.edge(...point(b),...point(c),[Math.cos((b+c)/2),Math.sin((b+c)/2)]);
+        face(k,edge,k.outline(0,lo,edge.len,hi-lo),0,stone);
+      }
+    }
+  }
   for(const [y,h,rad,mat] of [[1.36,.14,r+.08,plinth],[8.97,.19,r+.12,plinth],[9.18,.19,r+.20,copper],[12.75,.19,r+.20,copper],[12.96,.16,r+.31,copper]] as const)
     k.ngon(x,z,rad,y,y+h,mat,48,mat);
   k.cone(x,z,r+.27,13.13,18.12,tile,48);
   k.cone(x,z,.52,17.41,18.40,copper,32);k.finial(x,18.39,z,.44,copper);
-  // Alternate window stacks follow the tangent at each exposed quarter of the tower.
-  for(const degrees of [-14,45,101,158]){
-    const angle=degrees*Math.PI/180, nx=Math.cos(angle),nz=Math.sin(angle);
-    const cx=x+r*nx,cz=z+r*nz;
-    const f=k.edge(cx+.80*nz,cz-.80*nx,cx-.80*nz,cz+.80*nx,[nx,nz]);
-    windowBay(k,f,.28,.22,1.00,.87,false,.025);
-    for(const [y,h] of [[2.04,2.16],[6.02,2.25]])windowBay(k,f,.15,y,1.27,h,false,.034);
-    windowBay(k,f,.15,10.01,1.27,1.88,false,-.12);
-    for(const y of [2.03,6.01])k.boxF(f,.07,y+1.55,1.42,.095,.14,.24,sash);
-  }
+  for(const [y,rad] of [[9.05,r+.16],[9.24,r+.25],[12.69,r+.12],[13.04,r+.34]])
+    k.ngon(x,z,rad,y,y+.072,copper,48,copper);
   const east=k.edge(676.63,254.18,676.60,262.1,[1,0]);
-  k.boxF(east,-.015,.026,7.96,8.97,-.10,.045,stone);
-  windowBay(k,east,1.48,.26,.65,.62,false,.08);
+  const low:Light=[1.48,.26,.65,.62];
+  face(k,east,k.outline(-.015,.026,7.96,8.97),.045,stone,[k.outline(...low)]);
+  recessed(k,east,low,.045,.15,true);
   k.crossGable(east,.09,5.94,8.98,11.36,stone,tile,plinth,3.24);
   k.chimney(674.13,257.86,.79,.86,9.05,13.24,'brick:#825a49,#755248',plinth);
   k.boxF(east,-.04,8.94,7.94,.13,-.22,.12,copper);
 }
 function mainRoof(k:Kit,f:Frame){
   k.hip({cx:667.00,cz:260.25,w:19.47,d:12.70},8.97,12.24,tile,.23);
-  k.crossGable(f,-.11,7.72,8.98,13.43,stone,tile,plinth,4.85);
-  for(const t of [2.61,4.05])windowBay(k,f,t,9.67,.96,1.53,true,.095);
-  for(const t of [1.18,4.76]){
-    windowBay(k,f,t,5.86,1.11,2.14,false,.11);
-    windowBay(k,f,t-.21,2.12,1.17,2.22,false,.11);
-    windowBay(k,f,t-.10,.26,.84,.68,false,.11);
+  const attic:Light[]=[[2.61,9.67,.96,1.53],[4.05,9.67,.96,1.53]];
+  face(k,f,[[-.11,8.98],[7.61,8.98],[3.75,13.43]],.065,stone,attic.map(o=>k.outline(...o,'round')));
+  for(const o of attic)recessed(k,f,o,.065,.16,false,true);
+  for(const end of [-.36,7.86]){
+    k.quad(k.at(f,end,8.78,.25),k.at(f,3.75,13.58,.25),k.at(f,3.75,13.58,-4.60),k.at(f,end,8.78,-4.60),tile);
+    k.quad(k.at(f,end,8.78,.25),k.at(f,3.75,13.58,.25),k.at(f,3.75,13.76,.25),k.at(f,end,8.96,.25),plinth,f.n);
   }
+  for(const o of gableLights)recessed(k,f,o,.065,.16);
+  for(const o of gableSlots)recessed(k,f,o,.065,.18,true);
   k.boxF(f,6.18,3.15,1.40,10.77,-1.34,.19,stone);
   k.boxF(f,6.12,13.94,1.52,.18,-1.40,.25,plinth);
   for(let j=0;j<4;j++)k.boxF(f,6.18+j*.35,2.93,.26,.21,-.04,.17,carved);
   k.boxF(f,7.70,8.93,7.84,.16,-.24,.22,copper);
   const dorm=k.edge(667.09,265.48,670.79,265.55,[0,1]);
-  k.boxF(dorm,0,9.31,3.71,1.95,-2.04,.08,'siding:#ad7161');
-  for(const t of [.42,1.99])windowBay(k,dorm,t,9.54,1.02,1.33,false,.14);
+  const dormLights:Light[]=[[.42,9.54,1.02,1.33],[1.99,9.54,1.02,1.33]];
+  face(k,dorm,k.outline(0,9.31,3.71,1.95),.08,'siding:#ad7161',dormLights.map(o=>k.outline(...o)));
+  for(const o of dormLights)recessed(k,dorm,o,.08,.12);
+  for(const t of [0,3.71])k.quad(k.at(dorm,t,9.31,.08),k.at(dorm,t,11.26,.08),
+    k.at(dorm,t,11.26,-2.04),k.at(dorm,t,9.31,-2.04),'siding:#ad7161');
   k.hip({cx:668.94,cz:264.57,w:4.07,d:2.52},11.29,12.04,tile,.12);
   k.boxF(dorm,-.17,11.14,4.06,.13,-2.17,.29,copper);
 }
 
-const model:BuildingModel={name:'Zeta Psi',overlay:true,facades:[{"label": "Prince Arthur gable and chimney", "a": [657.35, 266.36], "b": [665.05, 266.54], "photos": 3}, {"label": "Prince Arthur portal and loggia", "a": [665.05, 266.54], "b": [673.02, 266.72], "photos": 4}, {"label": "1907 wing paired arches", "a": [648.74, 268.22], "b": [657.73, 268.28], "photos": 3}, {"label": "Southeast tower and St George return", "a": [676.54, 254.19], "b": [673.02, 266.72], "photos": 4}],views:[
+const model:BuildingModel={name:'Zeta Psi',overlay:true,facades:[
+  {label:'St George short east return',a:[676.63,254.18],b:[676.60,262.1],photos:2},
+  ...[-14,45,101,158].map(deg=>{
+    const a=deg*Math.PI/180,h=Math.asin(.84/3.32);
+    const p=(v:number):V2=>[675.18+3.32*Math.cos(v),264.61+3.32*Math.sin(v)];
+    return {label:'Southeast tower sash bay '+deg,a:p(a-h),b:p(a+h),photos:3};
+  }),
+  {"label": "Prince Arthur gable and chimney", "a": [657.35, 266.36], "b": [665.05, 266.54], "photos": 3}, {"label": "Prince Arthur portal and loggia", "a": [665.05, 266.54], "b": [673.02, 266.72], "photos": 4}, {"label": "1907 wing paired arches", "a": [648.74, 268.22], "b": [657.73, 268.28], "photos": 3}, {"label": "Southeast tower and St George return", "a": [676.54, 254.19], "b": [673.02, 266.72], "photos": 4}],views:[
   {
     "label": "Sisco Prince Arthur elevation",
     "cam": [
@@ -218,16 +272,16 @@ const model:BuildingModel={name:'Zeta Psi',overlay:true,facades:[{"label": "Prin
   {
     "label": "Sisco paired wing lights",
     "cam": [
-      653.97,
+      653.77,
       1.49,
-      274.47
+      273.95
     ],
     "look": [
-      653.15,
-      3.09,
+      653.25,
+      3.15,
       268.25
     ],
-    "fov": 65,
+    "fov": 65.5,
     "imageSize": [
       2048,
       1536

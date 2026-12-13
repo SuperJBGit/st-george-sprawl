@@ -1,0 +1,298 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal west return",
+      "a": [
+        1061.2,
+        470.1
+      ],
+      "b": [
+        1051.3,
+        449.5
+      ],
+      "view": 15,
+      "note": "Folded metal and diagonal glazing. Upper nodes, inclined glass depths and blade outlines estimated."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal west point",
+      "a": [
+        1051.3,
+        449.5
+      ],
+      "b": [
+        1063.5,
+        447.6
+      ],
+      "view": 1,
+      "note": "Folded metal and diagonal glazing. Upper nodes, inclined glass depths and blade outlines estimated."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal west fold",
+      "a": [
+        1063.5,
+        447.6
+      ],
+      "b": [
+        1083.4,
+        451.4
+      ],
+      "view": 3,
+      "note": "November 2026 construction state only. Stair, revolving enclosures, exposed canopy frame. Final entrance pending."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Hennick canopy",
+      "a": [
+        1083.4,
+        451.4
+      ],
+      "b": [
+        1099.3,
+        440
+      ],
+      "view": 3,
+      "note": "November 2026 construction state only. Stair, revolving enclosures, exposed canopy frame. Final entrance pending."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal entrance cheek",
+      "a": [
+        1099.3,
+        440
+      ],
+      "b": [
+        1102,
+        445.5
+      ],
+      "view": 16,
+      "note": "Folded metal and diagonal glazing. Upper nodes, inclined glass depths and blade outlines estimated."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal central spear",
+      "a": [
+        1102,
+        445.5
+      ],
+      "b": [
+        1124.2,
+        438.7
+      ],
+      "view": 16,
+      "note": "Folded metal and diagonal glazing. Upper nodes, inclined glass depths and blade outlines estimated. Estimated base below the overhang. Recheck the heel and tip in a measured three-quarter view."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal eastern blades",
+      "a": [
+        1124.2,
+        438.7
+      ],
+      "b": [
+        1134.3,
+        439.5
+      ],
+      "view": 2,
+      "note": "Folded metal and diagonal glazing. Upper nodes, inclined glass depths and blade outlines estimated. Estimated base below the overhang. Recheck the heel and tip in a measured three-quarter view."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Crystal east junction",
+      "a": [
+        1134.3,
+        439.5
+      ],
+      "b": [
+        1132.1,
+        448.8
+      ],
+      "view": 5,
+      "note": "Stone piers at the Crystal joints. Work barriers and planting hide part of the interchange."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Northeast stone end",
+      "a": [
+        1132.1,
+        448.8
+      ],
+      "b": [
+        1146.1,
+        448.7
+      ],
+      "view": 2,
+      "note": "Stone piers at the Crystal joints. Work barriers and planting hide part of the interchange."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "School approach",
+      "a": [
+        1147.6,
+        587.5
+      ],
+      "b": [
+        1127.4,
+        587.8
+      ],
+      "view": 11,
+      "note": "Repeating triple openings and south end canopy. School use and lower ramp extents uncertain."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "South glass connection",
+      "a": [
+        1127.4,
+        587.8
+      ],
+      "b": [
+        1124.3,
+        587.9
+      ],
+      "view": 11,
+      "note": "Sliver of glass at the south joint only. No depth evidence for the recess."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Original north portal",
+      "a": [
+        1048.8,
+        470.3
+      ],
+      "b": [
+        1061.2,
+        470.1
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk north arcade",
+      "a": [
+        1049,
+        483.9
+      ],
+      "b": [
+        1048.8,
+        470.3
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk middle arcade",
+      "a": [
+        1049.3,
+        515.9
+      ],
+      "b": [
+        1049.1,
+        491.2
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk south arcade",
+      "a": [
+        1049.8,
+        547.6
+      ],
+      "b": [
+        1049.4,
+        522.8
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk first bay",
+      "a": [
+        1046.6,
+        489.9
+      ],
+      "b": [
+        1046.4,
+        485.1
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk second bay",
+      "a": [
+        1046.8,
+        521.8
+      ],
+      "b": [
+        1046.7,
+        517
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Walk third bay",
+      "a": [
+        1047.2,
+        553.7
+      ],
+      "b": [
+        1047.1,
+        549.1
+      ],
+      "view": 12,
+      "note": "Historic portal and arcades from archive. Modern lower windows and recessed returns provisional."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Weston north cheek",
+      "a": [
+        1146.9,
+        508.9
+      ],
+      "b": [
+        1150.9,
+        508.8
+      ],
+      "view": 7,
+      "note": "Weston arch, steps, screens, carved readers and banner mounts. Relief and inscriptions simplified."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Weston south cheek",
+      "a": [
+        1151.1,
+        527.6
+      ],
+      "b": [
+        1146.9,
+        527.7
+      ],
+      "view": 6,
+      "note": "Weston arch, steps, screens, carved readers and banner mounts. Relief and inscriptions simplified."
+    },
+    {
+      "building": "Royal Ontario Museum",
+      "label": "Queen’s Park south",
+      "a": [
+        1146.5,
+        528.4
+      ],
+      "b": [
+        1147.6,
+        587.5
+      ],
+      "view": 14,
+      "note": "Repeating triple openings and south end canopy. School use and lower ramp extents uncertain."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Annesley Hall",
+      "label": "Avenue entrance court",
+      "a": [
+        1226.39,
+        538.56
+      ],
+      "b": [
+        1226.55,
+        554.77
+      ],
+      "view": 0,
+      "note": "The two Commons obliques show the dark curved canopy over the central west entry, red brick dressed with buff trim, pale multi-light glazing, and separate curved Flemish gables with tall ground-level bay windows. They also expose different sides of the gabled forecourt projections. Parked cars, planting and foliage hide the threshold and some low bays. Fit the entrance to the recess in the City footprint and fit the main gable sequence before detailing sash subdivisions."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Koffler House",
+      "label": "Spadina entrance and bands",
+      "a": [
+        409.3,
+        1129
+      ],
+      "b": [
+        409.32,
+        1147.44
+      ],
+      "view": 0,
+      "note": "Stone frame, recessed entrance and two paired band levels. Northern crop and bay spacing estimated."
+    },
+    {
+      "building": "Koffler House",
+      "label": "Southwest brick arc",
+      "a": [
+        409.32,
+        1147.44
+      ],
+      "b": [
+        418.91,
+        1158.95
+      ],
+      "view": 0,
+      "note": "Faceted continuation with tall glazing and blank lower spandrels. Radius and station widths estimated from City 70."
+    },
+    {
+      "building": "Koffler House",
+      "label": "Bancroft north bow",
+      "a": [
+        431.73,
+        1141
+      ],
+      "b": [
+        438.56,
+        1140.48
+      ],
+      "view": 1,
+      "note": "Shorter bow and supporting pier. Radius, supports and soffit need a closer view from the southeast."
+    }
+  ]
+}

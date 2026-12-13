@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Central Exams Facility",
+      "label": "McCaul · industrial sash",
+      "view": 2,
+      "a": [
+        941.5179,
+        1507.5098
+      ],
+      "b": [
+        942.5865,
+        1570.2107
+      ],
+      "note": "Industrial basements, tall punched sash, wider upper ribbons, brick piers and stone bands. The tower and door pair have separate evidence."
+    },
+    {
+      "building": "Central Exams Facility",
+      "label": "McCaul · loading bay and 255 doors",
+      "view": 0,
+      "a": [
+        941.7721,
+        1522.82
+      ],
+      "b": [
+        942.0209,
+        1535.7576
+      ],
+      "note": "Former loading bay and address door with independent returns, transom, dark canopy and carved stone. Depths estimated from frontal and oblique views."
+    },
+    {
+      "building": "Central Exams Facility",
+      "label": "Orde · south doors and sash",
+      "view": 3,
+      "a": [
+        943.3999,
+        1571.5805
+      ],
+      "b": [
+        973.4878,
+        1571.2185
+      ],
+      "note": "Four Orde window tiers, lower bands and both framed entrances. Exclude the last base panel and the east-facing wrap."
+    },
+    {
+      "building": "Central Exams Facility",
+      "label": "McCaul · round-window tower",
+      "view": 5,
+      "a": [
+        941.8091,
+        1529.17
+      ],
+      "b": [
+        941.7609,
+        1532.3396
+      ],
+      "note": "Raised brick tower, radial round light and coping. Rear mechanical roof shells and lane crossings are outside the proposal."
+    }
+  ]
+}

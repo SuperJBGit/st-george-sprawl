@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Koffler House",
+      "label": "Bancroft glazed portal",
+      "a": [
+        429.23,
+        1146.83
+      ],
+      "b": [
+        429.23,
+        1141.17
+      ],
+      "view": 1,
+      "note": "Three-storey curved grid, paired doors and arched stone surround. Check form only. Rail ends, grade, signage and arch profile approximate."
+    },
+    {
+      "building": "Koffler House",
+      "label": "Bancroft south shoulder",
+      "a": [
+        428.74,
+        1150.36
+      ],
+      "b": [
+        428.74,
+        1146.83
+      ],
+      "view": 1,
+      "note": "Brick return with stacked punched openings. Check visible stack only. Shrubs and grade conceal base."
+    }
+  ]
+}

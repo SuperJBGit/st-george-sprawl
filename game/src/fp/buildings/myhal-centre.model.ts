@@ -100,6 +100,12 @@ function streetBase(k: Kit, west: Frame) {
     { a: [721.81, 1232.79], b: [721.83, 1235.97], out: [-1, 0] },
   ] satisfies Pick<Wall, 'a' | 'b' | 'out'>[]) {
     const end = frame(k, edge, 0.34);
+    if (edge.a[1] < 1188) {
+      // North end of the short St George return only.
+      k.boxF(end,0,.004,end.len,.096,-.36,.008,MULL);
+      k.boxF(end,0,.10,.075,4.25,-.36,-.07,MULL);
+      k.boxF(end,0,4.35,.075,1.74,-.36,-.07,COL);
+    }
     k.boxF(end, 0, 0.10, end.len, 4.25, -0.07, 0, GROUND);
     k.boxF(end, 0, 4.36, end.len, 1.73, -0.07, 0.015, COL);
     k.boxF(end, 0, 4.35, end.len, 0.12, 0.022, 0.14, BAND);
@@ -180,7 +186,19 @@ function eastEntrance(k: Kit) {
   k.boxF(F,0,4.53,F.len,.15,-.09,.87,SOFFIT);
   k.boxF(F,0,4.69,F.len,.18,-.12,.90,BAND);
   const door = frame(k,NORTH_DOOR,.29), glassStart = door.len-5.24;
-  k.boxF(door,0,.10,glassStart,4.47,-.04,0,PALE_BRICK);
+  // DSC5659: return the offset skin into 1906, leaving the recessed walk open.
+  k.boxF(door,0,.10,.08,4.48,-.35,-.04,PALE_BRICK);
+  k.boxF(door,0,.004,glassStart,.096,-.32,.004,PLINTH);
+  // Narrow dark inset separated from the glass by a buff pier (NAK DSC5659).
+  const inset = glassStart-1.47;
+  k.boxF(door,0,.10,inset,4.48,-.04,0,PALE_BRICK);
+  k.boxF(door,inset+.91,.10,.56,4.48,-.04,0,PALE_BRICK);
+  k.boxF(door,inset,.10,.91,4.48,-.18,-.12,MULL);
+  for (const t of [inset,inset+.87])
+    k.boxF(door,t,.10,.04,4.48,-.12,-.002,PALE_BRICK);
+  k.boxF(door,inset+.04,4.51,.83,.07,-.12,-.002,SOFFIT);
+  k.boxF(door,glassStart,.004,5.24,.086,-.31,.015,MULL);
+  k.boxF(F,0,.004,pitch,.086,-.39,.45,PLINTH);
   k.boxF(door,glassStart,.09,5.24,4.48,-.06,0,GROUND);
   const start = glassStart+1.98, width=1.94;
   for (const t of [glassStart, start-.075, start+width, door.len-.08])
@@ -204,7 +222,21 @@ function eastEntrance(k: Kit) {
     k.boxF(F,t,3.34,.019,.078,.09,.096,BAND);
     k.boxF(F,t+.078,3.24,.019,.077,.09,.096,BAND);
   }
-  join(k,F,0,door,door.len,.09,4.57,MULL);
+  // Fold the base and canopy around the glazed corner, sharing the end
+  // profiles of the two boxes. No overlapping end caps or walkway fill.
+  join(k,F,0,door,door.len,.004,4.58,MULL);
+  k.boxF(F,0,4.50,pitch,.03,-.09,0,MULL);
+  k.boxF(door,glassStart,4.57,5.24,.01,-.06,0,MULL);
+  const corner = (y: number, top: number, n: number, e: number, mat: string) => {
+    const a = k.at(door,door.len,y,n), b = k.at(F,0,y,e);
+    const c = k.at(door,door.len,y,-.29);
+    const up = F.n.clone().set(0,1,0);
+    k.face([a,b,c],mat,up.clone().negate());
+    k.face([a,b,c].map(p=>p.clone().setY(top)),mat,up);
+    k.quad(a,b,b.clone().setY(top),a.clone().setY(top),mat,door.n.clone().add(F.n));
+  };
+  corner(4.53,4.68,.93,.87,SOFFIT);
+  corner(4.689,4.859,.96,.90,BAND);
 }
 
 function upperContinuation(k: Kit) {
@@ -264,7 +296,7 @@ const model: BuildingModel = {
       imageSize: [800,775], ref: PHOTO_DIR + 'st_May-2019_h55_p25_015.jpg' },
     { label: 'SV 49 St George St, May 2019, h20 p30 fov90', lat: 43.6605996, lon: -79.3969912, heading: 20, pitch: 30, fov: 90, eye: 2.5,
       imageSize: [800,775], ref: PHOTO_DIR + 'st_May-2019_h20_p30_017.jpg' },
-    { label: 'St. George and south passage southwest oblique (architects’ gallery)', cam: [685.38, 1.50, 1240.48], look: [720.71, 2.57, 1221.75], fov: 85.95,
+    { label: 'St. George and south passage southwest oblique (architects’ gallery)', cam: [685.38, 1.50, 1240.48], look: [720.71, 17.4, 1221.75], fov: 85.95,
       imageSize: [2048,1491], ref: ARCH + '2018/12/010A8376.jpg' },
     { label: 'South passage and timber doors (Maksim Sokolov, 2022)', cam: [765.98, 3.02, 1241.75], look: [746.15, 4.17, 1241.39], fov: 46.815,
       imageSize: [960,640], ref: '../map-pipeline/reference/photos/physical-geography-building/sokolov-myhal-passage.jpg' },
@@ -278,6 +310,26 @@ const model: BuildingModel = {
       imageSize: [1200,675], ref: 'https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg' },
     { label: 'Front Campus opening photograph, east terrace and north crown', cam: [912,10,1108], look: [895.03,12.15,1118.49], fov: 24.2,
       imageSize: [1140,760], ref: 'https://www.utoronto.ca/sites/default/files/2018-04-27-CIE_0.jpg' },
+    {"label":"NW from St George","cam":[716,1.2,1183],"look":[729,2,1187],"fov":80,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"West step","cam":[736,1.2,1184.3],"look":[731.7,2,1187.7],"fov":87,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"North frontal","cam":[744.55,1.2,1177],"look":[744.55,2,1188.5],"fov":99,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"North eastward","cam":[730,1.2,1185],"look":[757,2,1188],"fov":78,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"North westward","cam":[758,1.2,1185],"look":[730,2,1188],"fov":76,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"Low west return","cam":[734,0.45,1185.9],"look":[731,1.4,1187.87],"fov":93,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"Low east return","cam":[754,0.45,1185.7],"look":[758,1.4,1187.9],"fov":94,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"East step","cam":[751,1.2,1183],"look":[758,2.12,1187.6],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"Door from link","cam":[769,1.2,1185],"look":[760,2.06,1187],"fov":85,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"Link reverse","cam":[769,0.45,1194],"look":[766,2,1187],"fov":88,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"West front","cam":[727,1.2,1180.6],"look":[727,2.2,1187],"fov":88,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"East front","cam":[761,1.2,1180],"look":[761,2,1187],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"West brick termination","cam":[755.46,0.45,1186.95],"look":[757.7,0.46,1186.89],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"North threshold","cam":[762.68,0.45,1185.4],"look":[762.9,0.08,1186.9],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"Northeast seam","cam":[767.27,0.45,1186.02],"look":[766.19,0.17,1186.87],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"Looking up at junction","cam":[766.66,1.2,1186.03],"look":[766.35,4.53,1186.69],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"Low looking west","cam":[765.7,0.45,1186.38],"look":[758.5,0.06,1186.85],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
+    {"label":"West glazing junction","cam":[720,0.45,1185.93],"look":[721.45,0.19,1187.22],"fov":86,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"Low west end","cam":[721.04,1.2,1186.17],"look":[721.47,4.42,1187.22],"fov":86,"imageSize":[880,560],"ref":"https://www.montgomerysisam.com/wp-content/uploads/2019/01/UL-UOFTBUILDINGS40170_v3.jpg"},
+    {"label":"East jamb looking back","cam":[767.39,1.2,1187.7],"look":[766.25,1.5,1186.88],"fov":86,"imageSize":[880,560],"ref":"https://www.nakdesignstrategies.com/cms/wp-content/uploads/2019/01/DSC5659-1200x675.jpg"},
   ],
   build(k) {
     const west = upperScreen(k, WEST, 15, WEST_LEVELS);

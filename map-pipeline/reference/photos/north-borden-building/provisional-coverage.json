@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "North Borden Building",
+      "label": "563 Spadina three-arch entrance",
+      "a": [
+        445,
+        1178
+      ],
+      "b": [
+        437.25,
+        1169.82
+      ],
+      "view": 1,
+      "note": "The porch has three open arches, two separate glazed bays to the south and a real overhead slab. The current photos resolve the green double doors and steps. The setback and grade are estimated."
+    },
+    {
+      "building": "North Borden Building",
+      "label": "Bancroft historic terminal",
+      "a": [
+        430.81,
+        1164.38
+      ],
+      "b": [
+        436.83,
+        1158.97
+      ],
+      "view": 3,
+      "note": "Archive registration supports the two-bay high return rather than every wall extending toward Earth Sciences. Check the lower door and modern plant screening from Bancroft."
+    },
+    {
+      "building": "North Borden Building",
+      "label": "North wall above bridge mouth",
+      "a": [
+        458.65,
+        1186.44
+      ],
+      "b": [
+        455.82,
+        1189.21
+      ],
+      "view": 4,
+      "note": "Inspect the North Borden shoulder above the passage. The span is supplied once by the South Borden model. The 125-pixel archived photo limits jamb and sill detail."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "St George - north window group",
+      "a": [
+        686.22,
+        1346.91
+      ],
+      "b": [
+        686.342,
+        1334.55
+      ],
+      "view": 8,
+      "note": "Four photographed sash pairs only, June 2026. The northern endpoint is an estimate ahead of the jog. No completed-ramp claim. Recheck the permanent entrance, jog and toe after the scaffold comes down."
+    },
+    {
+      "building": "Koffler Student Services Centre",
+      "label": "Fields passage - northern pair",
+      "a": [
+        630.85,
+        1394.77
+      ],
+      "b": [
+        630.746,
+        1405.13
+      ],
+      "view": 10,
+      "note": "Upper wall only following the right edge of the Bahen approach photograph. Two blind panels over segmental openings and one visible lower light. Endpoint and grade provisional. Recheck the two openings and ground from the College end of the passage."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "MaRS Phase 2",
+      "label": "College jewel box",
+      "a": [
+        1220.9,
+        1474.92
+      ],
+      "b": [
+        1251.13,
+        1474.54
+      ],
+      "view": 0,
+      "note": "Jewel box corners, projected top and two glazed faces. Lower corner furniture obscures the foot."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Jewel box west return",
+      "a": [
+        1220.9,
+        1474.92
+      ],
+      "b": [
+        1221.34,
+        1492.17
+      ],
+      "view": 0,
+      "note": "Jewel box corners, projected top and two glazed faces. Lower corner furniture obscures the foot."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "University lobby and screen",
+      "a": [
+        1221.34,
+        1492.17
+      ],
+      "b": [
+        1222.62,
+        1556.6
+      ],
+      "view": 1,
+      "note": "Door position and louvre extent estimated. Confirm both ends at grade."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "College tower",
+      "a": [
+        1222.44,
+        1479.56
+      ],
+      "b": [
+        1255.05,
+        1479.15
+      ],
+      "view": 0,
+      "note": "Blue high blocks, recessed glass and dark soffits. Apparent heights estimated."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "University tower",
+      "a": [
+        1222.44,
+        1479.56
+      ],
+      "b": [
+        1223.47,
+        1550.89
+      ],
+      "view": 0,
+      "note": "Blue high blocks, recessed glass and dark soffits. Apparent heights estimated."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "South tower west block",
+      "a": [
+        1223.47,
+        1550.89
+      ],
+      "b": [
+        1255.81,
+        1550.16
+      ],
+      "view": 19,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "South tower east block",
+      "a": [
+        1263.67,
+        1558.16
+      ],
+      "b": [
+        1283.67,
+        1557.86
+      ],
+      "view": 19,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Exposed east return",
+      "a": [
+        1283.67,
+        1557.86
+      ],
+      "b": [
+        1282.96,
+        1505.45
+      ],
+      "view": 21,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Upper setback behind heritage",
+      "a": [
+        1253.82,
+        1505.87
+      ],
+      "b": [
+        1282.96,
+        1505.45
+      ],
+      "view": 17,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Hospital lane podium",
+      "a": [
+        1222.71,
+        1562.81
+      ],
+      "b": [
+        1241.93,
+        1562.57
+      ],
+      "view": 16,
+      "note": "Three recessed bays at the drive. Verify exact width and depth, garage path and sill."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Receiving approach",
+      "a": [
+        1241.94,
+        1563.65
+      ],
+      "b": [
+        1263.67,
+        1563.38
+      ],
+      "view": 4,
+      "note": "Three recessed bays at the drive. Verify exact width and depth, garage path and sill."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Recess beside brick wing",
+      "a": [
+        1251.19,
+        1477.6
+      ],
+      "b": [
+        1254.35,
+        1477.55
+      ],
+      "view": 2,
+      "note": "Narrow glazed seam only. Keep heritage brick and its sill separate."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "College east cheek",
+      "a": [
+        1255.05,
+        1479.15
+      ],
+      "b": [
+        1255.34,
+        1505.85
+      ],
+      "view": 2,
+      "note": "Blue high blocks, recessed glass and dark soffits. Apparent heights estimated."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Service corner return",
+      "a": [
+        1222.62,
+        1556.6
+      ],
+      "b": [
+        1222.71,
+        1562.81
+      ],
+      "view": 24,
+      "note": "Three recessed bays at the drive. Verify exact width and depth, garage path and sill."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "Lane bridge west glazing",
+      "a": [
+        1263.18,
+        1558
+      ],
+      "b": [
+        1263.18,
+        1575
+      ],
+      "view": 16,
+      "note": "B+H southwest views show a glazed link. Assigned 2017 panorama unavailable. Confirm bearing and clearance before promotion."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "South step",
+      "a": [
+        1263.61,
+        1550.1
+      ],
+      "b": [
+        1263.67,
+        1558.16
+      ],
+      "view": 19,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    },
+    {
+      "building": "MaRS Phase 2",
+      "label": "South inner shoulder",
+      "a": [
+        1255.81,
+        1550.16
+      ],
+      "b": [
+        1263.61,
+        1549.98
+      ],
+      "view": 19,
+      "note": "The assigned Commons views could not be opened. Substitute architect evidence for exposed upper glazing only. Confirm east ribs and south height."
+    }
+  ]
+}

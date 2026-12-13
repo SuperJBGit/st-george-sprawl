@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Bloor heritage range",
+      "a": [
+        965.46,
+        451.52
+      ],
+      "b": [
+        1004.72,
+        451.08
+      ],
+      "view": 1,
+      "note": "Bloor roof and west bays v0/v1. Porch and gables additionally checked against v5 and v6."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "TELUS public entrance and drive",
+      "a": [
+        947.31,
+        439.9
+      ],
+      "b": [
+        962.98,
+        439.92
+      ],
+      "view": 0,
+      "note": "Three bays over split pier, drive and glass. Dark underpass also checked from west in v7."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Mazzoleni north gable",
+      "a": [
+        1008.18,
+        441.93
+      ],
+      "b": [
+        1023.06,
+        441.65
+      ],
+      "view": 9,
+      "note": "Gable and arched east wall only. Tree cover limits doors. See v9 and v8 for north details."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Castle Memorial doorway",
+      "a": [
+        1003.46,
+        442.84
+      ],
+      "b": [
+        1003.47,
+        447.62
+      ],
+      "view": 8,
+      "note": "Gable and arched east wall only. Tree cover limits doors. See v9 and v8 for north details."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Walk stone hall",
+      "a": [
+        1023.06,
+        441.65
+      ],
+      "b": [
+        1023.07,
+        464.86
+      ],
+      "view": 2,
+      "note": "Gable and arched east wall only. Tree cover limits doors. See v9 and v8 for north details."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Koerner glass and balcony",
+      "a": [
+        1022.35,
+        473.53
+      ],
+      "b": [
+        1022.36,
+        506.22
+      ],
+      "view": 4,
+      "note": "Finned glazing, masonry lights and balcony edge. Ground level and glazing depth estimated."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Court glass return",
+      "a": [
+        1004.53,
+        473.5
+      ],
+      "b": [
+        1022.35,
+        473.53
+      ],
+      "view": 3,
+      "note": "Corner, steps and stone return. Recessed doors obscured."
+    },
+    {
+      "building": "TELUS Centre for Performance and Learning",
+      "label": "Court stone return",
+      "a": [
+        1023.07,
+        464.86
+      ],
+      "b": [
+        1008.2,
+        464.49
+      ],
+      "view": 3,
+      "note": "Corner, steps and stone return. Recessed doors obscured."
+    }
+  ]
+}

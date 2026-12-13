@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "C. David Naylor Building",
+      "label": "Queen’s Park chamfer, carved balcony and raised entrance",
+      "a": [
+        1098.04,
+        1341.67
+      ],
+      "b": [
+        1109.68,
+        1352.57
+      ],
+      "view": 4,
+      "note": "Three sash axes, chamfered entrance and broad two-flight stair. Relief profiles and tread dimensions are estimated from summer frontal and snowy oblique views."
+    },
+    {
+      "building": "C. David Naylor Building",
+      "label": "East wall, pedimented sash and basement plinth",
+      "a": [
+        1109.68,
+        1352.57
+      ],
+      "b": [
+        1109.59,
+        1379.29
+      ],
+      "view": 2,
+      "note": "Eight axes from Wintle, including six pediments between simpler ends. Basement openings behind fencing and trees are approximate."
+    }
+  ]
+}

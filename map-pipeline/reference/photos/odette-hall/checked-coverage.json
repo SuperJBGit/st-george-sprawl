@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "label": "Timber entrance",
+      "a": [
+        1512.65,
+        799.78
+      ],
+      "b": [
+        1507.62,
+        798.3
+      ],
+      "view": 0,
+      "note": "U of T close and City 2021. Portal, steps, oriel. Dimensions estimated.",
+      "building": "Odette Hall"
+    },
+    {
+      "label": "Eastern oriel",
+      "a": [
+        1528.01,
+        803.65
+      ],
+      "b": [
+        1522.54,
+        802.22
+      ],
+      "view": 0,
+      "note": "U of T close. Second copper cap and bay. Low light partly visible.",
+      "building": "Odette Hall"
+    }
+  ]
+}

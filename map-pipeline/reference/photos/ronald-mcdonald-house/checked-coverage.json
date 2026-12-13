@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "label": "McCaul arrival",
+      "a": [
+        920,
+        1540.17
+      ],
+      "b": [
+        918.86,
+        1559.86
+      ],
+      "building": "Ronald McDonald House",
+      "view": 0,
+      "note": "Portfolio front and SABMag 2015. Checked brick ends and hanging upper floors. Confirm doorway and blade-wall offset."
+    },
+    {
+      "label": "Court ribbons",
+      "a": [
+        855.74,
+        1514.23
+      ],
+      "b": [
+        856.21,
+        1547.52
+      ],
+      "building": "Ronald McDonald House",
+      "view": 2,
+      "note": "Doublespace. Checked four ribbons and six primary divisions. Pavilion depth approximate."
+    }
+  ]
+}

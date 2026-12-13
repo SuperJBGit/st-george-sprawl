@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College west neighbour of 175",
+      "label": "Clinic cheek",
+      "a": [
+        878.65,
+        1460.62
+      ],
+      "b": [
+        878.65,
+        1469.38
+      ],
+      "view": 15,
+      "note": "Painted brick near stair. No mid-wall openings inferred."
+    },
+    {
+      "building": "College west neighbour of 175",
+      "label": "West gate side",
+      "a": [
+        866.98,
+        1459.55
+      ],
+      "b": [
+        867.01,
+        1469.18
+      ],
+      "view": 11,
+      "note": "Gate seen from College. Party line depth unknown."
+    },
+    {
+      "building": "College west neighbour of 175",
+      "label": "Lane brick",
+      "a": [
+        867.81,
+        1478.31
+      ],
+      "b": [
+        878.01,
+        1478.31
+      ],
+      "view": 3,
+      "note": "Colour divide and upper lights seen in April. Lower west obscured."
+    },
+    {
+      "building": "College west neighbour of 175",
+      "label": "Lane extension",
+      "a": [
+        867.54,
+        1482.65
+      ],
+      "b": [
+        873.09,
+        1482.65
+      ],
+      "view": 12,
+      "note": "Barred window and raised door. Side and equipment depth estimated."
+    }
+  ]
+}

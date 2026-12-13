@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Emmanuel College",
+      "label": "Queen’s Park entrance and clerestory",
+      "a": [
+        1210.87,
+        665.25
+      ],
+      "b": [
+        1210.94,
+        658.93
+      ],
+      "view": 0,
+      "note": "Nested pointed reveals, recessed leaf, seven-light porch and higher five-light traceried opening. Verify grade and jamb depth from a current close oblique."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "South chapel mullioned bays",
+      "a": [
+        1243.53,
+        690.34
+      ],
+      "b": [
+        1226.49,
+        690.12
+      ],
+      "view": 5,
+      "note": "Southwest corner and 2017 frontal view resolve pointed upper lights over tall square-headed stacks and the step into the portal. Check low sills hidden by shrubs."
+    }
+  ]
+}

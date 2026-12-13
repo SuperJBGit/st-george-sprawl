@@ -41,8 +41,14 @@ function porch(k:Kit) {
   for(const t of [2.70,4.36,6.02])sash(k,f,t,2.11,1.20,2.34);
   k.boxF(f,2.24,1.56,5.81,.26,.071,.22,rock);
   k.boxF(f,0,4.71,f.len,.63,-1.98,.15,rock);
-  k.boxF(f,-.04,5.35,f.len+.08,.16,-1.99,.23,redStone);
-  k.boxF(f,-.08,5.52,f.len+.16,.085,-1.98,.29,copper);
+  k.boxF(f,-.04,5.35,f.len+.08,.195,-1.99,.23,redStone);
+  k.boxF(f,-.06,5.545,f.len+.12,.055,-1.98,.265,copper);
+  // Slightly proud rock-faced header blocks. The copper edge stays continuous.
+  const joints=[0,1.14,2.25,3.68,4.82,6.05,7.13,f.len];
+  for(let i=1;i<joints.length;i++){
+    const left=joints[i-1]+.012,right=joints[i]-.012;
+    k.boxF(f,left,4.73,right-left,.57,.154,i%2?.196:.182,rock);
+  }
   const mouth=wall(k,[718.09,518.43],[718.09,520.77],[-1,0],.035);
   panel(k,mouth,0,.99,mouth.len,3.79,'paint:#554239');
   k.window(mouth,.22,1.20,1.81,3.24,{shape:'round',glass:'paint:#393230',sw:.17,surround:redStone,proj:.12});
@@ -75,7 +81,7 @@ function projectingBay(k:Kit) {
   for(const [i,f] of faces.entries()) {
     if(i===1){sash(k,f,.28,5.82,1.93,2.42,true);windowUnit(k,f,.97,7.62);}
     else sash(k,f,.085,5.82,f.len-.17,2.42,true);
-    course(k,f,8.44,.22,.22,wood);
+    course(k,f,8.46,.17,.18,wood);
   }
 }
 function crossRoof(k:Kit,f:Frame,ridgeT:number,depth:number,eave:number,ridge:number) {
@@ -194,12 +200,19 @@ function frontGarden(k:Kit) {
 }
 const model:BuildingModel={
  name:'Centre for Industrial Relations and Human Resources', overlay:true,
+ // Each line follows one emitted surface. The header, glass, and attic have separate setbacks.
  facades:[
-  {label:'Bailey House porch and west gable',a:[716.42,518.42],b:[716.42,526.47],photos:3},
-  {label:'Northern front bay',a:[717.67,515.45],b:[717.67,518.42],photos:2},
-  {label:'Southwest polygonal bay',a:[717.33,526.47],b:[719.81,529.56],photos:2},
-  {label:'Low west annex',a:[719.81,529.56],b:[720.68,536.62],photos:2},
-  {label:'South passage cornice',a:[720.68,536.62],b:[728.94,536.62],photos:1}
+  {label:'Bailey House porch and west gable',a:[716.11, 518.42],b:[716.11, 526.47],photos:3},
+  {label:'West stone sash group',a:[716.21, 518.42],b:[716.21, 526.47],photos:2},
+  {label:'Projecting upper bay, west sash',a:[716.842, 521.08],b:[716.842, 523.57],photos:2},
+  {label:'Recessed attic gable',a:[717.43, 518.12],b:[717.43, 526.62],photos:2},
+  {label:'Polygonal bay, west facet',a:[717.12239, 528.33947],b:[717.15452, 525.52274],photos:2},
+  {label:'Polygonal bay, southwest facet',a:[718.37267, 529.74879],b:[717.14102, 528.38862],photos:2},
+  {label:'Low west annex, first range',a:[719.56, 529.56055],b:[719.57, 534.09055],photos:2},
+  {label:'South passage cornice',a:[720.68, 536.98],b:[728.94, 536.98],photos:1},
+  {label:'Northern front bay',a:[717.408, 515.45],b:[717.408, 518.42],photos:2},
+  {label:'Polygonal bay, southern facet',a:[719.84939, 529.79387],b:[718.42496, 529.77245],photos:1},
+  {label:'Low west annex, stepped end',a:[720.468, 534.09],b:[720.468, 536.62],photos:1},
  ],
  views:[
   {

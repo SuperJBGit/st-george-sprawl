@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "North portico",
+      "a": [
+        1443.67,
+        831.2
+      ],
+      "b": [
+        1443.59,
+        833.4
+      ],
+      "building": "Phelan House",
+      "view": 2,
+      "note": "City 2021. Check arch depths and landing behind tree."
+    },
+    {
+      "label": "Sunporch",
+      "a": [
+        1444.42,
+        840.38
+      ],
+      "b": [
+        1444.39,
+        844.85
+      ],
+      "building": "Phelan House",
+      "view": 1,
+      "note": "2010 southwest oblique. Confirm polygonal apron angles and sash widths on site."
+    },
+    {
+      "label": "Path return",
+      "a": [
+        1444.39,
+        844.85
+      ],
+      "b": [
+        1453.1,
+        844.92
+      ],
+      "building": "Phelan House",
+      "view": 3,
+      "note": "Residence guide. Confirm eastern limit from path."
+    },
+    {
+      "label": "Elmsley gable",
+      "a": [
+        1443.67,
+        831.2
+      ],
+      "b": [
+        1443.32,
+        840.37
+      ],
+      "building": "Phelan House",
+      "view": 1,
+      "note": "2010 oblique. Verify bracket shape and exact projection."
+    }
+  ]
+}

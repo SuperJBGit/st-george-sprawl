@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Court west ribbon",
+      "a": [
+        1240.41,
+        700.13
+      ],
+      "b": [
+        1249.1,
+        700.146
+      ],
+      "view": 0,
+      "note": "Daderot 2013. Three tiers and bronze groups, far end cropped."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Street stack",
+      "a": [
+        1240.41,
+        714.75
+      ],
+      "b": [
+        1240.41,
+        700.13
+      ],
+      "view": 1,
+      "note": "v1 Krawczyk winter. Short window fragments north of the core. Check their lower extent and the screened strip in a leaf-off view."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Street core",
+      "a": [
+        1236.84,
+        720.48
+      ],
+      "b": [
+        1236.84,
+        714.74
+      ],
+      "view": 1,
+      "note": "v1 Krawczyk winter. The low opening is north of the projecting core. Confirm offsets and the sill at grade from the west."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "South ribbons",
+      "a": [
+        1265,
+        722.327
+      ],
+      "b": [
+        1240.52,
+        722.28
+      ],
+      "view": 1,
+      "note": "Krawczyk winter. Three ribbons over low strip. Low door and spacing estimated."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "East entry cheek",
+      "a": [
+        1268.21,
+        697.11
+      ],
+      "b": [
+        1268.21,
+        699.97
+      ],
+      "view": 0,
+      "note": "City 17. East projection depth only, finish uncertain."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "South ribbons",
+      "a": [
+        1277.34,
+        722.35
+      ],
+      "b": [
+        1265,
+        722.327
+      ],
+      "view": 2,
+      "note": "Southeast corner to earlier interval. Continuous overhang, upper ribbons, bronze end and recessed glass. Confirm pitch and door location in field."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Pratt end",
+      "a": [
+        1277.35,
+        720.47
+      ],
+      "b": [
+        1277.34,
+        722.35
+      ],
+      "view": 2,
+      "note": "Retained City e7. Pale cladding, aggregate base and corner termination under projecting bands. Check the corner joints and lower finish from the Pratt walk without extending the claim behind the hedge."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Pratt end",
+      "a": [
+        1277.46,
+        699.98
+      ],
+      "b": [
+        1277.35,
+        720.47
+      ],
+      "view": 4,
+      "note": "Three glazed stacks apparent from Pratt. Endpoint behind hedge and bottom of recess unverified. See v3 and v4. Check the corner joints and lower finish from the Pratt walk without extending the claim behind the hedge."
+    }
+  ]
+}

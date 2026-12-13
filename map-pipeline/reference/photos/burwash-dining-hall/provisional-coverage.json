@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Quad tall southwest oriel",
+      "a": [
+        1312.61,
+        620.71
+      ],
+      "b": [
+        1316.6,
+        620.64
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 1,
+      "minY": 2.16,
+      "maxY": 11.77,
+      "note": "The 1925 frame shows the tall southwest oriel and the old arched doors of the low adjoining wing. Current planting conceals much of the base. Door use remains uncertain."
+    },
+    {
+      "label": "Quad west wing arched doors",
+      "a": [
+        1295.06,
+        616.49
+      ],
+      "b": [
+        1311.67,
+        616.23
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 1,
+      "minY": 0.08,
+      "maxY": 8.66,
+      "note": "The 1925 frame shows the tall southwest oriel and the old arched doors of the low adjoining wing. Current planting conceals much of the base. Door use remains uncertain."
+    },
+    {
+      "label": "Quad smaller east gable",
+      "a": [
+        1344.93,
+        616.15
+      ],
+      "b": [
+        1348.75,
+        616.09
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 0,
+      "minY": 6.47,
+      "maxY": 10.59,
+      "note": "Small southeast gable and narrower pointed light on the return of City 1544. Low east contact and continuation toward residence remain uncertain."
+    },
+    {
+      "label": "Charles great hall masonry and tracery",
+      "a": [
+        1321.18,
+        604.32
+      ],
+      "b": [
+        1344.26,
+        604.5
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 4,
+      "minY": 5.87,
+      "maxY": 14.15,
+      "note": "Charles Street buttress line and groups of tall traceried lights. The close-up supports light divisions but has no landmarks to establish its absolute station."
+    },
+    {
+      "label": "Charles guest room wing",
+      "a": [
+        1294.86,
+        604.9
+      ],
+      "b": [
+        1311.74,
+        605.01
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 3,
+      "minY": 5.34,
+      "maxY": 8.66,
+      "note": "Ivy and trees partly conceal the guest-room sash row. The low pitched roof and visible upper openings are supported."
+    },
+    {
+      "label": "Guest room west gable",
+      "a": [
+        1295.06,
+        616.49
+      ],
+      "b": [
+        1294.86,
+        604.9
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 3,
+      "minY": 5.2,
+      "maxY": 11.28,
+      "note": "West-facing guest gable, roof pitch and one visible upper opening. Current entrance position and exterior grade are screened."
+    },
+    {
+      "label": "Quad six great hall tracery bays",
+      "a": [
+        1316.5,
+        615.6
+      ],
+      "b": [
+        1344.93,
+        615.16
+      ],
+      "building": "Burwash Dining Hall",
+      "view": 1,
+      "minY": 14.15,
+      "maxY": 15.0,
+      "note": "Stone coping, raised piers and their small gabled caps. Both exterior views establish the silhouette. The roof pitch, chimney stack height and back faces are estimated."
+    }
+  ]
+}

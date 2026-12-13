@@ -12,7 +12,63 @@
         144.3
       ],
       "view": 4,
-      "note": "2026-11-26 \u00b7 Ellingson shows an opaque basement opening below the western sash. Recheck the sill, backing and depth from a front-on walk-level photo."
+      "note": "Retain Volta’s opaque basement light, Y0.19–0.96 m. Confirm backing and sill depth from eye level."
+    },
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "Lowther veranda front",
+      "a": [
+        717.44,
+        146.62
+      ],
+      "b": [
+        723.43,
+        146.62
+      ],
+      "view": 4,
+      "note": "Ellingson and Storeys show the cheek, grilles, column line and balcony. Stair fit, door setback and grille depth are estimates. Seek a frontal shot including landing and grade."
+    },
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "North driveway fire escape wall",
+      "a": [
+        726.26,
+        131.52
+      ],
+      "b": [
+        731.5,
+        131.51
+      ],
+      "view": 2,
+      "note": "Krawczyk resolves the elevated flights, stringers and brackets. Landing heights and foot station are foreshortened. Seek an oblique along the north wall. Lower extension beyond this registered interval is uncredited."
+    },
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "South bow and green room",
+      "a": [
+        723.41,
+        145.88
+      ],
+      "b": [
+        728.41,
+        145.88
+      ],
+      "view": 0,
+      "note": "Bow face Y2–9 m. Winter image shows blind panels and sash on the facets. Ivy and cars limit lower detail."
+    },
+    {
+      "building": "Delta Kappa Epsilon",
+      "label": "Lowther green room return",
+      "a": [
+        733.86,
+        139.43
+      ],
+      "b": [
+        737.11,
+        139.43
+      ],
+      "view": 0,
+      "note": "Green framed glazing Y5.5–7.6 m from Storeys. Fence screens the base. Verify the join between the frame and roof lip."
     }
   ]
 }

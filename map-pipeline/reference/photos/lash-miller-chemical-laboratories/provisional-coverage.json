@@ -1,0 +1,158 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, east brick and projecting glazing",
+      "a": [
+        681.82,
+        1133
+      ],
+      "b": [
+        682.01,
+        1152.91
+      ],
+      "view": 6,
+      "note": "Thomaidis 2012 and ACO. Brick, ribbon and pale suspended curtain on the southern 20 m. Glazing profile, pitch and lower east openings approximate. Shoot WSW from (697,1112) with the whole east base."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, silver end bay",
+      "a": [
+        682.01,
+        1152.91
+      ],
+      "b": [
+        678.5,
+        1152.94
+      ],
+      "view": 7,
+      "note": "ACO. Two upper banks of glass in pale panels, y10.55–23.43. Recheck spandrel widths and underside depth from both south corners."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, bronze entrance and steps",
+      "a": [
+        678.49,
+        1151.78
+      ],
+      "b": [
+        672.95,
+        1151.82
+      ],
+      "view": 10,
+      "note": "ACO. Brick threshold, stair cheeks and bronze canopy through y3.87, plus two glazed slots above. Obtain a square-on shot with a stair nosing and both jambs for dimensions."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, east side of louvred tower",
+      "a": [
+        672.95,
+        1151.82
+      ],
+      "b": [
+        673.02,
+        1159.22
+      ],
+      "view": 7,
+      "note": "ACO. Elevated glass behind horizontal blades at y10.42–25.34. Pitch, projection and cap height estimated. Photograph the side square-on and include underside."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, louvred tower front",
+      "a": [
+        673.02,
+        1159.22
+      ],
+      "b": [
+        668.49,
+        1159.25
+      ],
+      "view": 7,
+      "note": "ACO. Pale blades return across the south face. Y10.42–25.34. Confirm pitch and corner termination with a leaf-off frontal shot."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, pale south laboratory wall",
+      "a": [
+        668.47,
+        1156.6
+      ],
+      "b": [
+        656.18,
+        1156.69
+      ],
+      "view": 8,
+      "note": "Thomaidis garden and street 2012. Two tiers of small green lights, y9.72–23.47. Separate twinned lights and lower masonry are partly hidden. Photograph from the southern walk."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, inset glazed garden return",
+      "a": [
+        656.18,
+        1156.69
+      ],
+      "b": [
+        656.14,
+        1151.94
+      ],
+      "view": 8,
+      "note": "Thomaidis 2012. Two glazed levels of garden-facing return, y13.15–21.17. Post positions estimated. Shoot east across garden."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, garden south bays",
+      "a": [
+        656.14,
+        1151.94
+      ],
+      "b": [
+        646.01,
+        1152.01
+      ],
+      "view": 8,
+      "note": "Thomaidis garden 2012. Paired small upper lights and pale infill, y9.72–23.47. Check exact spacing and base below trees from southwestern path."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Davenport, projecting garden blade",
+      "a": [
+        644.11,
+        1149.13
+      ],
+      "b": [
+        644.08,
+        1145.46
+      ],
+      "view": 8,
+      "note": "Thomaidis garden 2012. Tall bronze end blade ahead of west glass from y4.18. Top, width and joint estimated. Photograph blade underside from north and south."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Original laboratory, courtyard south window grid",
+      "a": [
+        621.55,
+        1090.279
+      ],
+      "b": [
+        623.92,
+        1090.261
+      ],
+      "view": 9,
+      "note": "Marc-Ali 2006. Pale enclosure and hood below repeated louvre, y0.08–3.63. Garden edge masks its base. Face north from fountain's east walk; include the hood in profile and upper louvre."
+    },
+    {
+      "building": "Lash Miller Chemical Laboratories",
+      "label": "Original laboratory, courtyard south window grid",
+      "a": [
+        632.06,
+        1090.199
+      ],
+      "b": [
+        633.66,
+        1090.187
+      ],
+      "view": 9,
+      "note": "Marc-Ali 2006. Red-framed entry and green transom three bays east of louvre, y0.13–3.83. Check current door and pavement from beside fountain."
+    }
+  ]
+}

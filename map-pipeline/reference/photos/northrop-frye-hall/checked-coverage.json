@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Signed entrance",
+      "a": [
+        1261.6,
+        697.09
+      ],
+      "b": [
+        1268.21,
+        697.11
+      ],
+      "view": 0,
+      "note": "Daderot 2013. Full-height stone portal, fluted reveals and level doors. Setback estimated."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Court east ribbon",
+      "a": [
+        1268.21,
+        699.97
+      ],
+      "b": [
+        1277.46,
+        699.98
+      ],
+      "view": 0,
+      "note": "Daderot 2013. Three short bands, corner obscured at grade."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "West entry cheek",
+      "a": [
+        1261.6,
+        700.17
+      ],
+      "b": [
+        1261.6,
+        697.09
+      ],
+      "view": 0,
+      "note": "Daderot west cheek. Flat return above soffit."
+    },
+    {
+      "building": "Northrop Frye Hall",
+      "label": "Court west ribbon",
+      "a": [
+        1249.1,
+        700.146
+      ],
+      "b": [
+        1261.6,
+        700.17
+      ],
+      "view": 0,
+      "note": "Daderot. Three horizontal tiers, pairing and visible plinth beside entrance."
+    }
+  ]
+}

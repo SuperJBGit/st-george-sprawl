@@ -1,0 +1,20 @@
+{
+  "facades": [
+    {
+      "building": "Central Steam Plant",
+      "label": "Ursula Franklin boiler hall brick and tall glazing",
+      "a": [
+        611.54,
+        1251.045
+      ],
+      "b": [
+        640.96,
+        1251.1007
+      ],
+      "minY": 3.54,
+      "maxY": 14.85,
+      "view": 0,
+      "note": "Ten tall window divisions, inset paired lights, projecting sills and continuous green hood. Trunks screen parts of the plinth."
+    }
+  ]
+}

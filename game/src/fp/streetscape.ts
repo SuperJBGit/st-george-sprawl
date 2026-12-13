@@ -1,9 +1,24 @@
+import { crescentPoles } from './streetcarOverhead';
+import {portalEdges} from './spadinaPortal';
+import { fieldFences } from './backCampusFences';
+import { bank } from './walkTerrain';
+import { walkEntrances } from './walkEntrances';
+import {phase} from './signalClock';
+import { buildAlumniGates } from './alumniGates';
+import { parkGroundBarriers } from './queensParkGrounds';
+import { collegeRoadLampSite, collegeRoadLantern, flemingSeats, flemingRacks, flemingForecourtFixtures } from './collegeRoadFixtures';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import type { SegmentGrid } from '../world/SegmentGrid';
+import { studyTree, canopyScale, crownTemplate } from './campusCanopy';
+import { buildCampusLawn } from './campusLawn';
 import { leafTexture } from './graphics';
 import { bridgeHeight } from './wellesleyGrade';
-import { headClearance, lensX, mastHeight, painted, pedestrianLamp, roadwayLamp, signalHead, signalOptics } from './light-fixtures';
+import { queensFences } from './queensParkFences';
+import { buildTransitFixtures } from './transitFixtures';
+import type {BikeRental} from './bikeRental';
+import { buildBikeShareStations } from './bikeShare';
+import { headClearance, lensX, mastHeight, pedestrianLamp, roadwayLamp, signalHead, signalOptics } from './light-fixtures';
 
 /** public/street.json from map-pipeline/bake_street.py. Angles are game headings (radians). */
 export interface Street {
@@ -40,7 +55,7 @@ function blob(r: number, x: number, y: number, z: number, seed: number) {
 }
 
 /** Builds every street object as InstancedMeshes and returns the group. Adds solid ones to `walls`. */
-export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
+export function buildStreetscape(st: Street, walls: SegmentGrid, terrain: THREE.Group, onBikes?:(bikes:BikeRental)=>void): THREE.Group {
   const group = new THREE.Group();
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), v = new THREE.Vector3(), sc = new THREE.Vector3();
   const Y = new THREE.Vector3(0, 1, 0);
@@ -54,7 +69,7 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
       const p = place(it, i);
       q.setFromAxisAngle(Y, -p[3]);
       if (p.length === 8) sc.set(p[5], p[6], p[7]); else sc.setScalar(p[4]);
-      m4.compose(v.set(p[0], p[1] + bridgeHeight(p[0], p[2], 0, 0), p[2]), q, sc);
+      m4.compose(v.set(p[0], p[1] + bank(p[0],p[2]) + bridgeHeight(p[0], p[2], 0, 0), p[2]), q, sc);
       mesh.setMatrixAt(i, m4);
       if (opts.colors) mesh.setColorAt(i, new THREE.Color(opts.colors(it, i)));
     });
@@ -70,8 +85,22 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
     walls.addPolyline(pts, true);
   };
 
+  parkGroundBarriers(walls);
+  crescentPoles(walls);
+  portalEdges(walls);
+  group.add(fieldFences(walls,()=>0));
+  group.add(walkEntrances(walls));
+
   // ---- trees ----
-  const decid = st.trees.filter((t) => !t[3]), conif = st.trees.filter((t) => t[3]);
+  // The former tree centre falls on the raised Law stair landing.
+  // Move both trunk and collider to the adjacent bank, away from the handrail.
+  const treesOnWalk=st.trees.map((t):Street['trees'][number] =>
+    // Two surveyed centres land in the Clark terrace and guard. Use the west lawn
+    // visible in the Laidlaw court photo. These positions are approximate.
+    t[0]===897.02&&t[1]===986.46?[882.1,989.45,t[2],t[3],t[4]]:
+    t[0]===897.15&&t[1]===996.31?[882.65,995.95,t[2],t[3],t[4]]:
+    t[0]===1049.25&&t[1]===706.06?[1044.7,697.1,t[2],t[3],t[4]]:t);
+  const decid = treesOnWalk.filter(t => !t[3] && !studyTree(t)), conif = treesOnWalk.filter((t) => t[3]);
   const trunkGeo = at(new THREE.CylinderGeometry(0.16, 0.27, 3.4, 7), 0, 1.7, 0);
   const crownGeo = leafCrown();
   void blob;
@@ -87,7 +116,39 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
   const crownMesh = inst(crownGeo, leaves, decid, (t) => [t[0], 0, t[1], t[0] * 3.3 + t[1], t[2]], { shadow: true, colors: (t) => GREENS[t[4] % 4] });
   if (crownMesh) crownMesh.customDepthMaterial = leafDepth;
   inst(coneGeo, lam(0xffffff), conif, (t) => [t[0], 0, t[1], t[0], t[2]], { shadow: true, colors: (t) => [0x4e6550, 0x526953, 0x526b60, 0x5a6e57][t[4] % 4] });
-  for (const t of allTrees) post(t[0], t[1], 0.3 * t[2]);
+  const scoped = treesOnWalk.filter(studyTree);
+  // Robarts St George entrance, fall.jpg (v16, v24). The small deciduous
+  // tree stands between the doors and the blue sign, inside the sidewalk
+  // row. The photo sets its relative size. Keep the summer foliage palette.
+  const robartsSapling: Street['trees'][number] = [678.85,748.30,.63,0,3];
+  if (!treesOnWalk.some(t => Math.hypot(t[0]-678.85,t[1]-748.30)<1.3)) {
+    scoped.push(robartsSapling);
+    treesOnWalk.push(robartsSapling); // the same trunk position for collision and lawn
+  }
+  // Low foliage above the existing narrow planted border. Reuse the limb
+  // and leaf batches without additional draw calls or shrub colliders.
+  const robartsBorder = new Set<Street['trees'][number]>();
+  for(let j=0;j<13;j++){
+    const plant: Street['trees'][number]=[678.22+.13*Math.sin(5*j),748.20-.29*j,.057+.011*Math.cos(2*j),0,j%3];
+    robartsBorder.add(plant);
+    scoped.push(plant);
+  }
+  for (let form = 0; form < 3; form++) {
+    const trees = scoped.filter(([x,z]) => Math.abs(Math.round(x*13 + z*37)) % 3 === form);
+    const parts = crownTemplate(form);
+    const pose = (t: Street['trees'][number]): [number,number,number,number,number,number,number,number] => {
+      if (t===robartsSapling) return [t[0],0,t[1],.72,1,.36,t[2],.36];
+      if (robartsBorder.has(t)) return [t[0],.02,t[1],t[1]*5,1,.106,t[2],.102];
+      const { height, width } = canopyScale(t);
+      return [t[0], 0, t[1], t[0]*3.3+t[1], 1, width,height,width];
+    };
+    const wood = inst(parts.wood, bark, trees, pose, { shadow: true });
+    const crown = inst(parts.leaves, leaves, trees, pose, { shadow: true, colors: t => GREENS[t[4] % 4] });
+    if (wood) wood.name = 'Campus limbs ' + form;
+    if (crown) { crown.name = 'Campus leaf sprays ' + form; crown.customDepthMaterial = leafDepth; }
+  }
+  group.add(buildCampusLawn(terrain, treesOnWalk));
+  for (const t of treesOnWalk) post(t[0], t[1], 0.3 * t[2]);
 
   // ---- street lighting, day scene ----
   const metal = lam(0x4c5257);
@@ -95,9 +156,15 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
   type Pose = [number, number, number, number, number];
   const polePose = ([x, z, heading]: readonly [number, number, number, ...unknown[]]): Pose => [x, 0, z, heading, 1];
   // Untyped legacy records retain the roadway template.
-  inst(roadwayLamp(), fixture, st.lamps.filter(l => l[3] !== 'pedestrian'), polePose, { shadow: true });
-  inst(pedestrianLamp(), fixture, st.lamps.filter(l => l[3] === 'pedestrian'), polePose, { shadow: true });
-  for (const l of st.lamps) post(l[0], l[1], 0.15);
+  const clearLamps = st.lamps.filter(l => l[0] !== 1225.23 || l[1] !== 546.26 || l[3] !== "pedestrian");
+  inst(roadwayLamp(), fixture, clearLamps.filter(l => l[3] !== 'pedestrian'), polePose, { shadow: true });
+  inst(pedestrianLamp(), fixture, clearLamps.filter(l => l[3] === 'pedestrian' && !collegeRoadLampSite(l)), polePose, { shadow: true });
+  inst(collegeRoadLantern(), fixture, clearLamps.filter(collegeRoadLampSite), polePose, { shadow: true });
+  group.add(buildAlumniGates(walls),flemingForecourtFixtures());
+  group.add(queensFences(walls,()=>0));
+  for(const [x,a,b] of flemingSeats)walls.addPolyline([x-.29,a,x+.29,a,x+.29,b,x-.29,b],true);
+  for(const [x,z] of flemingRacks)walls.add(x,z-.285,x,z+.285);
+  for (const l of clearLamps) post(l[0], l[1], 0.15);
 
   // ---- traffic signals ----
   const poleTop = mastHeight + 0.17;
@@ -111,21 +178,21 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
     face ?? arm + Math.PI / 2, 1, // old four-corner bake: look across the junction from the far pole
   ]);
   inst(signalHead(), fixture, heads, p => p, { shadow: true });
-  type Lens = { pose: Pose; color: number };
-  const lit: Lens[] = [], unlit: Lens[] = [];
-  for (const [x, y, z, face] of heads) {
-    const dx = Math.cos(face), dz = Math.sin(face);
-    const active = Math.abs(dx) >= Math.abs(dz) ? 2 : 0; // static daylight phase, opposing directions agree
-    signalOptics.forEach((optic, i) => {
-      const pose: Pose = [x + dx * lensX, y + optic.y, z + dz * lensX, face, optic.radius];
-      if (i === active) lit.push({ pose, color: optic.on });
-      else unlit.push({ pose, color: optic.off });
-    });
-  }
-  const disc = new THREE.CircleGeometry(1, 16).rotateY(Math.PI / 2);
-  const lensColor = (lens: Lens) => lens.color;
-  inst(disc, lam(0xffffff), unlit, lens => lens.pose, { colors: lensColor });
-  inst(disc, new THREE.MeshBasicMaterial(), lit, lens => lens.pose, { colors: lensColor });
+  const lenses=heads.flatMap(([x,y,z,face])=>signalOptics.map((optic,i)=>({
+    pose:[x+Math.cos(face)*lensX,y+optic.y,z+Math.sin(face)*lensX,face,optic.radius] as Pose,
+    ew:Math.abs(Math.cos(face))>=Math.abs(Math.sin(face)),optic,i
+  })));
+  const lights=inst(new THREE.CircleGeometry(1,16).rotateY(Math.PI/2),new THREE.MeshBasicMaterial(),
+    lenses,l=>l.pose,{colors:l=>l.optic.off});
+  let last=-1;
+  group.userData.syncSignals=(time:number)=>{
+    const key=phase(time,true)*3+phase(time,false);
+    if(!lights||key===last)return;
+    last=key;
+    lenses.forEach(({ew,i,optic},j)=>lights.setColorAt(j,new THREE.Color(i===phase(time,ew)?optic.on:optic.off)));
+    lights.instanceColor!.needsUpdate=true;
+  };
+  group.userData.syncSignals(0);
   for (const s of st.signals) post(s[0], s[1], 0.2);
 
   // ---- small furniture ----
@@ -134,36 +201,24 @@ export function buildStreetscape(st: Street, walls: SegmentGrid): THREE.Group {
   const benchLegs = merge([at(new THREE.BoxGeometry(0.06, 0.45, 0.45), -0.75, 0.22, 0), at(new THREE.BoxGeometry(0.06, 0.45, 0.45), 0.75, 0.22, 0)]);
   // Both seats and shelters open on local +Z. The baked heading denotes the desired front.
   const frontPose = ([x, z, heading]: [number, number, number]): Pose => [x, 0, z, heading - Math.PI / 2, 1];
-  inst(benchGeo, wood, st.benches, frontPose);
-  inst(benchLegs, metal, st.benches, frontPose);
+  // The eastern Croft bench crosses the double doors after the terrace setback.
+  const clearBenches=st.benches.filter(([x,z])=>!(x===824.83 && z===1027.66));
+  inst(benchGeo, wood, clearBenches, frontPose);
+  inst(benchLegs, metal, clearBenches, frontPose);
   const hydrantGeo = merge([at(new THREE.CylinderGeometry(0.13, 0.16, 0.62, 10), 0, 0.31, 0), at(new THREE.SphereGeometry(0.15, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), 0, 0.62, 0), at(new THREE.BoxGeometry(0.46, 0.1, 0.1), 0, 0.42, 0)]);
   inst(hydrantGeo, red, st.hydrants, (h) => [h[0], 0, h[1], h[0], 1], { shadow: true });
   for (const h of st.hydrants) post(h[0], h[1], 0.2);
-  inst(at(new THREE.CylinderGeometry(0.28, 0.25, 0.9, 10), 0, 0.45, 0), dark, st.bins, (b) => [b[0], 0, b[1], 0, 1]);
-  for (const b of st.bins) post(b[0], b[1], 0.3);
+  // The baked College bin at the NE corner of Spadina sits in the
+  // westbound cycle track. Omit its mesh and post until a base is verified.
+  const clearBins = st.bins.filter(([x,z]) => x !== 417.18 || z !== 1426.1);
+  inst(at(new THREE.CylinderGeometry(0.28, 0.25, 0.9, 10), 0, 0.45, 0), dark, clearBins, (b) => [b[0], 0, b[1], 0, 1]);
+  for (const b of clearBins) post(b[0], b[1], 0.3);
   inst(at(new THREE.BoxGeometry(0.5, 1.15, 0.5), 0, 0.58, 0), red, st.postboxes, (p) => [p[0], 0, p[1], p[2], 1], { shadow: true });
   for (const p of st.postboxes) post(p[0], p[1], 0.35);
   const rackGeo = merge([at(new THREE.CylinderGeometry(0.035, 0.035, 0.95, 6), 0, 0.47, 0), at(new THREE.TorusGeometry(0.24, 0.025, 6, 16), 0, 0.85, 0)]);
   inst(rackGeo, metal, st.racks, frontPose); // local XY ring plane runs along the curb
-  // TTC stop: pole with a red-and-white sign
-  inst(at(new THREE.CylinderGeometry(0.04, 0.04, 2.8, 6), 0, 1.4, 0), metal, st.stops, (s) => [s[0], 0, s[1], s[2], 1]);
-  const flag = painted([
-    [at(new THREE.BoxGeometry(0.04, 0.20, 0.34), 0, 2.69, 0), 0xc3342c],
-    [at(new THREE.BoxGeometry(0.04, 0.34, 0.34), 0, 2.42, 0), 0xe5e4dc],
-  ]);
-  inst(flag, fixture, st.stops, frontPose); // broad faces visible up and down the street
-  // bus shelters: glass box with a dark roof, open toward the road
-  const glass = new THREE.MeshLambertMaterial({ color: 0xa9c4d4, transparent: true, opacity: 0.32, side: THREE.DoubleSide, depthWrite: false });
-  const shelterGlass = merge([at(new THREE.BoxGeometry(3.6, 2.2, 0.04), 0, 1.25, -0.7), at(new THREE.BoxGeometry(0.04, 2.2, 1.4), -1.8, 1.25, 0), at(new THREE.BoxGeometry(0.04, 2.2, 1.4), 1.8, 1.25, 0)]);
-  const shelterFrame = merge([at(new THREE.BoxGeometry(3.8, 0.1, 1.6), 0, 2.4, 0), ...[-1.8, 1.8].flatMap((x) => [-0.7, 0.7].map((z) => at(new THREE.BoxGeometry(0.07, 2.4, 0.07), x, 1.2, z)))]);
-  inst(shelterGlass, glass, st.shelters, frontPose);
-  inst(shelterFrame, metal, st.shelters, frontPose, { shadow: true });
-  for (const s of st.shelters) {
-    const a = frontPose(s)[3], cx = Math.cos(a), cy = Math.sin(a);
-    const pts: number[] = [];
-    for (const [lx, lz] of [[-1.85, 0.75], [-1.85, -0.75], [1.85, -0.75], [1.85, 0.75]]) pts.push(s[0] + cx * lx - cy * lz, s[1] + cy * lx + cx * lz);
-    walls.addPolyline(pts, false);
-  }
+  group.add(buildBikeShareStations(walls,onBikes));
+  group.add(buildTransitFixtures(walls));
   return group;
 }
 

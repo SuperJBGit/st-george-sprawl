@@ -43,15 +43,53 @@ function pavilionSide(k:Kit,i:number) {
   // The 2026 winter exposure resolves broad blank pedestal panels below the
   // fine aggregate. Keep vertical joints subordinate to the lid and the ribs.
   const bays=Math.max(2,Math.round(base.len/3.1)), tiers=5, pedestalTop=foot-.24;
-  panel(k,base,0,.09,base.len,pedestalTop-.09,0,seam);
+  const opening=i===1 || i===3;
+  const sillY=i===1?1.02:.42, headY=4.38;
+  const x0=i===1?1.1:1.28, x1=base.len-(i===1?1.95:1.33);
+  function course(x:number,y:number,w:number,h:number,d:number,mat:string) {
+    const tile=(a:number,b:number,c:number,e:number)=>{
+      if(c>a && e>b)panel(k,base,a,b,c-a,e-b,d,mat);
+    };
+    if(!opening || y+h<=sillY || y>=headY)return tile(x,y,x+w,y+h);
+    tile(x,y,Math.min(x+w,x0),y+h);
+    tile(Math.max(x1,x),y,x+w,y+h);
+    tile(Math.max(x,x0),y,Math.min(x+w,x1),sillY);
+    tile(Math.max(x,x0),headY,Math.min(x+w,x1),y+h);
+  }
+  if(i===0){
+    nameBoard(k,base);
+    for(const x of [8.4])k.boxF(base,x,4.18,.79,.73,-.08,.036,cast);
+  }
+  if(i===2){
+    // TVO lower east shoulder below the scored panel field.
+    for(let j=0;j<3;j++)k.boxF(base,base.len-6.55+j*1.05,.09,1.036,.84,.14,.94,j===1?'paint:#425533':'paint:#556738');
+  }
+  if(opening){
+    // Outer arris to inner glass. The City shell remains behind the recess.
+    const w=x1-x0,h=headY-sillY,n=i===1?4:5;
+    panel(k,base,x0,sillY,w,h,-.258,glass);
+    for(const x of [x0,x1-.11])k.boxF(base,x,sillY,.11,h,-.28,.027,bevel);
+    for(const y of [sillY,headY-.105])k.boxF(base,x0+.11,y,w-.22,.105,-.27,.03,bevel);
+    for(let j=0;j<=n;j++)k.boxF(base,x0+.11+j*(w-.30)/n,sillY+.105,.08,h-.21,-.265,-.12,bronze);
+    k.boxF(base,x0+.11,headY-.77,w-.22,.074,-.25,-.09,bronze);
+    for(let j=0;j<4;j++)k.boxF(base,x0-.41+j*(w+.28)/4,headY+.045,(w+.28)/4-.03,.64,-.03,.234,cast);
+    if(i===3){
+      // Clipped shrubs against the wall only. Rack and street tree zone stays free.
+      for(const [x,width,height] of [[.26,1.38,.83],[5.9,1.32,.78],[7.31,1.18,.93]]){
+        k.boxF(base,x,.12,width,height*.76,.19,.93,'paint:#425533');
+        k.boxF(base,x+.065,.12+height*.76,width-.13,height*.24,.25,.87,'paint:#556738');
+      }
+    }
+  }
+  course(0,-.025,base.len,pedestalTop+.025,0,seam);
   for(let col=0;col<bays;col++) {
     const pitch=base.len/bays;
     for(let row=0;row<tiers;row++) {
       const rise=(pedestalTop-.09)/tiers, x=col*pitch+.014, y=.09+row*rise+.014;
       // Paired horizontal joints on the smooth panels are legible in the
       // St George winter oblique. The narrow strip shares the panel plane.
-      panel(k,base,x,y,pitch-.028,.12,.026,cast);
-      panel(k,base,x,y+.146,pitch-.028,rise-.174,.026,cast);
+      course(x,y,pitch-.028,.12,.026,cast);
+      course(x,y+.146,pitch-.028,rise-.174,.026,cast);
     }
   }
   // The short recessed course immediately under the cant is particularly
@@ -82,6 +120,8 @@ function pavilionSide(k:Kit,i:number) {
   // Close both terminal cuts back into the original City wall. Adjacent
   // authored facets already meet at the exact same base and crown miters.
   if(i===0 || i===rim.length-2){
+    // Stop the shadow joint just shy of the terminal mitre.
+    k.boxF(base,i===0?0:base.len-.19,17.87,.19,.26,-.122,-.012,ribSide);
     const end=i!==0, atEnd=(f:Frame,y:number)=>k.at(f,end?f.len:0,y);
     k.face([atEnd(shell,.09),atEnd(base,.09),atEnd(base,foot),atEnd(face,spring),
       atEnd(face,parapet),atEnd(shell,parapet-.055)],bevel,
@@ -242,6 +282,138 @@ function glazedLink(k:Kit) {
     k.at(f,0,hi,back),bevel,f.n.clone().negate());
 }
 
+function nameBoard(k:Kit,f:Frame) {
+  const alphabet:Record<string,string>={
+    F:'74744',I:'72227',S:'74717',H:'55755',E:'74747',R:'65655',A:'25755',
+    B:'65656',O:'75557',K:'55655',L:'44447',Y:'55222',
+  };
+  const title='FISHER RARE BOOK LIBRARY', unit=.076;
+  for(let i=0;i<title.length;i++){
+    const glyph=alphabet[title[i]];
+    if(!glyph)continue;
+    for(let j=0;j<5;j++)for(let c=0;c<3;c++){
+      if(+glyph[j]&(4>>c))panel(k,f,1.63+(i*4+c)*unit,6.63-j*.087,unit,.087,.061,'paint:#211f1c');
+    }
+  }
+}
+// Around the two end folds. Return the hood all the way to the inner shaft.
+function endWall(k:Kit,east:boolean) {
+  const i=east?4:0, inner:V2=east?[666.92,790.74]:[641.14,805.48];
+  const f=edge(k,...(east?[offsetCorner(i,.4),inner]:[inner,offsetCorner(i,.4)]) as [V2,V2]);
+  const at=(x:number,y:number,d:number)=>k.at(f,x,y,d);
+  const high=offsetCorner(i,1.8), outer=new Vector3(high[0],20.79,high[1]);
+  const end=east?f.len:0, corner=east?0:f.len;
+  const other=at(end,20.79,1.35);
+  k.quad(at(corner,18.12,0),at(end,18.12,0),other,outer,bevel,new Vector3(0,-1,0));
+  k.quad(outer,other,other.clone().setY(27.26),outer.clone().setY(27.26),cast,f.n);
+  k.quad(outer.clone().setY(27.26),other.clone().setY(27.26),at(end,27.26,-.65),at(corner,27.26,-.65),bevel,new Vector3(0,1,0));
+  k.face([at(end,0,0),at(end,18.12,0),other,other.clone().setY(27.26),at(end,27.26,-.65),at(end,0,-.65)],bevel,f.u.clone().multiplyScalar(east?1:-1));
+  panel(k,f,0,-.04,f.len,18.16,0,cast);
+  for(let y=.68;y<4.88;y+=.72)panel(k,f,0,y,f.len,.024,.016,seam);
+  for(let y=5.12;y<18;y+=3.2){
+    panel(k,f,0,y,f.len,.04,.022,seam);
+    panel(k,f,0,y+.14,f.len,.022,.022,seam);
+  }
+  if(!east)return;
+  // Manchester close view shows paired lights and narrow flutes on the fold.
+  const upper=edge(k,high,[other.x,other.z]), pitch=upper.len/62;
+  panel(k,upper,0,21.78,upper.len,4,.043,ribSide);
+  for(let j=0;j<62;j++){
+    const slot=[6,7,9,10,20,21,35,36,38,39,52,53].includes(j);
+    if(slot)panel(k,upper,j*pitch,21.78,pitch,4,.063,glass);
+    else k.boxF(upper,j*pitch,21.78,pitch*.79,4,.026,.128,aggregate);
+  }
+  for(const x of [f.len/3,2*f.len/3])panel(k,f,x,5.3,.026,12.6,.018,seam);
+  k.boxF(f,.02,4.93,f.len-.04,.17,-.04,.135,bevel);
+  for(const x of [1.15,3.56,5.97,8.38])k.boxF(f,x,4.11,.81,.77,-.08,.58,cast);
+  nameBoard(k,f);
+}
+function junction(k:Kit) {
+  // Stock Robarts entrance ends at 11.60. Keep the walking strip to 10.75 clear.
+  const w=edge(k,bridgeStart,bridgeEnd);
+  const concrete='concrete:#beb7a8', dark='paint:#292b2e';
+  k.boxF(w,11.63,-.02,w.len-11.63,14.12,-.56,.69,concrete);
+  k.boxF(w,11.54,.02,.23,14,-.05,.93,bevel);
+  for(let y=.65;y<14;y+=.63)panel(k,w,11.78,y,w.len-11.79,.028,.712,seam);
+  // Fisher shoulder edges registered to parts 1026 and 1036.
+  function scored(a:V2,b:V2,top:number,depth:number) {
+    const f=edge(k,a,b);
+    k.boxF(f,-.062,-.03,f.len+.124,top,-.36,depth,concrete);
+    for(let y=.64;y<top-.1;y+=.63)panel(k,f,0,y,f.len,.029,depth+.019,seam);
+    return f;
+  }
+  scored([646.74,794.2],[647.16,796.54],23,.39);
+  scored([647.18,796.66],[645.11,797.7],23.08,.42);
+  scored([645.11,797.7],[645.12,801.8],23.18,.47);
+  scored([645.12,801.8],[641.53,803.84],23.26,.39);
+  scored([641.53,803.84],[641.44,805.76],23.32,.42);
+  // East lobby and reading room. Aperture field stops short of the Robarts fin.
+  const e=edge(k,[652.55,792.08],[654.42,776.92]);
+  const box=(x:number,y:number,width:number,height:number,d0:number,d1:number,m:string)=>
+    k.boxF(e,x,y,width,height,d0,d1,m);
+  box(0,-.04,e.len,5.18,-3.1,.18,bevel);
+  box(0,5.12,e.len,18.19,-3.19,.12,'glass:#425463');
+  for(const [y,h] of [[13.66,3.22],[20.96,2.49]]){
+    box(-.06,y,e.len+.12,h,-3.22,1.26,concrete);
+    for(const t of [.37,h-.54])panel(k,e,0,y+t,e.len,.044,1.284,seam);
+  }
+  for(const x of [0,e.len-.38])box(x,5.1,.38,18.37,-.12,1.32,cast);
+  for(const [y,h] of [[5.13,8.55],[16.86,4.12]]){
+    for(let j=1;j<12;j++)box(e.len*j/12-.053,y,.106,h,.09,.35,dark);
+    for(const t of [h-.94,h*.34])box(.38,y+t,e.len-.76,.085,.13,.30,dark);
+  }
+  for(let j=0;j<11;j++){
+    const x=.55+j*1.29;
+    k.face([k.at(e,x,13.635,.47),k.at(e,x+1.21,13.635,.47),k.at(e,x+.605,13.635,1.16)],ribSide,new Vector3(0,-1,0));
+  }
+  const entry=e.len*.47;
+  box(entry-2,7.83,4,.22,.18,1.49,dark);
+  for(const x of [entry-1.95,entry-.91,entry+.91,entry+1.88])box(x,5.125,.074,2.71,.19,.72,dark);
+  for(let j=0;j<8;j++){
+    const a=j*Math.PI/8,b=a+Math.PI/8;
+    const point=(t:number,y:number)=>k.at(e,entry+.91*Math.cos(t),y,.48+.91*Math.sin(t));
+    k.quad(point(a,5.14),point(b,5.14),point(b,7.83),point(a,7.83),j===3||j===4?glass:'glass:#516270',e.n);
+    for(const y of [5.15,7.69])k.quad(point(a,y).addScaledVector(e.n,.02),point(b,y).addScaledVector(e.n,.02),point(b,y+.13).addScaledVector(e.n,.02),point(a,y+.13).addScaledVector(e.n,.02),dark,e.n);
+  }
+  scored([666.73,791.68],[663.98,792.79],25.68,1.02);
+  scored([663.98,792.79],[662.99,791.72],25.56,.84);
+  const door=scored([662.99,791.72],[659.09,794.05],25.42,.47);
+  k.boxF(door,1.72,5.12,1.27,2.45,.41,.59,'paint:#24262a');
+  scored([659.09,794.05],[655.58,791.87],25.32,.48);
+  scored([655.58,791.87],[652.37,791.66],23.65,.62);
+}
+// Optional integration component. Do not invoke in build until paths 709/711
+// have matching walk heights and perimeter collision.
+export function fisherEastWalk(k:Kit) {
+  const f=k.edge(672.6,791.8,662.5,785.8,[-.51,.86]);
+  const rail='paint:#292b2e', wall='concrete:#b7ae9f';
+  const half=2.02, count=30, tread=(f.len-1.32)/count;
+  const high=(i:number)=>.075+5.05*i/count;
+  const run=(i:number)=>i*tread+(i>=15?1.32:0);
+  for(let i=0;i<count;i++){
+    const a=run(i),b=run(i+1);
+    k.boxF(f,a,.026,b-a,high(i+1)-.026,-half,half,wall);
+  }
+  for(const d of [-1.94,0,1.94]){
+    for(const [a,b,y,z] of [[0,15*tread,high(1),high(15)],[15*tread,run(15),high(15),high(15)],[run(15),f.len,high(16),high(30)]]){
+      for(const t of [-.034,.034]){
+        k.quad(k.at(f,a,y+.9,d+t),k.at(f,b,z+.9,d+t),k.at(f,b,z+.97,d+t),k.at(f,a,y+.97,d+t),rail,f.n.clone().multiplyScalar(t));
+        k.quad(k.at(f,a,y+.935+t,d-.034),k.at(f,b,z+.935+t,d-.034),k.at(f,b,z+.935+t,d+.034),k.at(f,a,y+.935+t,d+.034),rail,new Vector3(0,t,0));
+      }
+      for(const h of [.035,.5,.965])k.boxF(f,a+h*(b-a),y+h*(z-y)-.14,.05,1.09,d-.025,d+.025,rail);
+    }
+  }
+  const p=(d:number):V2=>{const v=k.at(f,f.len,0,d);return [v.x,v.z];};
+  const land:V2[]=[p(-half),p(half),[653.9,787.1],[654.25,781.65]];
+  k.prismOut(land,4.65,5.125,wall,wall);
+  k.face(land.map(([x,z])=>new Vector3(x,4.65,z)),bevel,new Vector3(0,-1,0));
+  for(const [i,j] of [[1,2],[0,3]]){
+    const g=edge(k,land[i],land[j]);
+    k.boxF(g,0,5.125,g.len,1.03,-.15,.15,wall);
+  }
+}
+
+
 const model:BuildingModel={
   name:'Thomas Fisher Rare Book Library',overlay:true,
   views:[
@@ -251,6 +423,28 @@ const model:BuildingModel={
     {label:'Pedestrian check beneath the stair tower hood',cam:[668.4,1.65,828.2],look:[664.4,37.5,819.5],fov:78,imageSize:[960,720]},
     {label:'Pedestrian check beneath the east pavilion overhang',cam:[676.2,1.65,802.3],look:[675.9,19.4,803.0],fov:78,imageSize:[960,720]},
     {label:'Pedestrian check of the enclosed link from the upper Harbord landing',cam:[637.63,6.775,793.8],look:[638.53,14.1,790.86],fov:78,imageSize:[960,720]},
+    {"label":"St George May","cam":[702.77,1.85,805.39],"look":[690.35,4.1,789.7],"fov":83,"imageSize":[760,507],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref2.jpg"},
+    {"label":"TVO southeast","cam":[695.2,1.65,841.2],"look":[669,22.1,798],"fov":68,"imageSize":[760,506],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref3.jpg"},
+    {"label":"East sign","cam":[670.4,6.78,781.3],"look":[665,8.56,796],"fov":100,"imageSize":[760,507],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref4.jpg"},
+    {"label":"Upper entrance","cam":[668.3,6.78,782.5],"look":[654.2,8,791.4],"fov":102,"imageSize":[760,507],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref5.jpg"},
+    {"label":"Archives stair","cam":[705,2.25,802],"look":[675,11.7,798],"fov":82,"imageSize":[760,542],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref6.jpg"},
+    {"label":"East bridge","cam":[678,1.6,777.5],"look":[666,13.95,790.5],"fov":81,"imageSize":[600,400],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref7.jpg"},
+    {"label":"Stair blocks","cam":[673.6,3.24,789.7],"look":[668.7,5.79,793.1],"fov":75,"imageSize":[570,570],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref8.jpg"},
+    {"label":"West stair","cam":[635.2,1.7,824.6],"look":[642.3,4,805.9],"fov":90,"imageSize":[760,507],"ref":"../map-pipeline/reference/photos/thomas-fisher-rare-book-library/builder-review/ref10.jpg"},
+    {"label":"Low 0","cam":[689,1.18,786],"look":[673,4.05,800],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 1","cam":[685,1.18,820],"look":[671,4.05,804],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 2","cam":[673,6.79,784],"look":[666,8.75,792],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 3","cam":[659,6.79,783],"look":[654,13.2,793],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 4","cam":[636,3.5,814],"look":[640,3.4,813],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 5","cam":[642,1.18,829],"look":[639,3,814],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 6","cam":[632,6.79,798],"look":[641,8.75,790],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 7","cam":[641,6.78,797],"look":[646,13.2,794],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 8","cam":[655,1.18,831],"look":[659,4.05,814],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 9","cam":[681,1.18,806],"look":[675,4.05,801],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 10","cam":[662,6.79,785],"look":[663,13.2,791],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 11","cam":[637,6.79,794],"look":[645,13.2,793],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 12","cam":[633,1.18,830],"look":[639,4.05,808],"fov":84,"imageSize":[760,490]},
+    {"label":"Low 13","cam":[674,6.79,780],"look":[658,8.75,788],"fov":84,"imageSize":[760,490]},
   ],
   facades:[
     {label:'Harbord pavilion bevel',a:rim[1],b:rim[2],photos:2},
@@ -259,11 +453,15 @@ const model:BuildingModel={
     {label:'St George pavilion bevel',a:rim[3],b:rim[4],photos:2},
     {label:'Stair tower, southeast cap and recess',a:[662.99,818.77],b:[664.81,817.64],photos:3},
     {label:'Southwest glazed link face',a:bridgeStart,b:bridgeEnd,photos:2},
+    {label:'West stair inset',a:rim[1],b:rim[2],photos:2},
+    {label:'East stair name wall',a:rim[4],b:[666.73,791.68],photos:3},
+    {label:'East entrance and reading room',a:[652.55,792.08],b:[654.42,776.92],photos:3},
   ],
   build(k){
     for(let i=0;i<rim.length-1;i++)pavilionSide(k,i);
     stairTower(k);
     glazedLink(k);
+    endWall(k,true);endWall(k,false);junction(k);
   },
 };
 export default model;

@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Ursula Franklin tall sash bank",
+      "a": [
+        658.3,
+        1220.985
+      ],
+      "b": [
+        672.63,
+        1221.025
+      ],
+      "view": 3,
+      "note": "Exposed first nine tall apertures Y3.58\u201311.17. Estimated common sill/head and 0.135 m glass setback. The east portion and hedge-covered ground are withheld."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B brick wall and service landing",
+      "a": [
+        635.4498,
+        1190.96
+      ],
+      "b": [
+        635.4471,
+        1194.47
+      ],
+      "view": 4,
+      "note": "Door, deck and bracing Y2.83\u20136.32. Deck Y4.10 in a belt-based common datum, corroborated by the parking view. A level survey and square-on pedestrian view would resolve absolute height and support spacing."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B brick wall and service landing",
+      "a": [
+        635.446,
+        1195.74
+      ],
+      "b": [
+        635.431,
+        1215.64
+      ],
+      "view": 5,
+      "note": "Broad west brick, stone belt and recessed lower panels only, Y1.18\u20137.0. Near and far quoin establish this wall; ramp grade and infill spacing approximate."
+    },
+    {
+      "building": "Department of Astronomy and Astrophysics",
+      "label": "Lot B south corner sash",
+      "a": [
+        639.47,
+        1216.49
+      ],
+      "b": [
+        643.25,
+        1216.499
+      ],
+      "view": 5,
+      "note": "One complete and one clipped sash, Y3.53\u20137.79, opaque lower panels and high insert. End limit is the last observed glass; sign hides part of the opening."
+    }
+  ]
+}

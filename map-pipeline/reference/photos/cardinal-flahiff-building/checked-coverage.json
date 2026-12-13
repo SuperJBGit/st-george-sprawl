@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "label": "St Joseph colonnade",
+      "a": [
+        1481.91,
+        909.492
+      ],
+      "b": [
+        1496.49,
+        909.108
+      ],
+      "view": 2,
+      "note": "Door and paired flight composition under overhang, Fig 43. Rise count and relief depth provisional.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "East street wing",
+      "a": [
+        1527.95,
+        914.93
+      ],
+      "b": [
+        1528.47,
+        931.75
+      ],
+      "view": 0,
+      "note": "Fig 38. Eight upright lights on brick, upper triple group.",
+      "building": "Cardinal Flahiff Building"
+    }
+  ]
+}

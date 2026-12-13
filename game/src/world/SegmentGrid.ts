@@ -8,6 +8,7 @@ export class SegmentGrid {
   private cells = new Map<number, number[]>();
   private stamp = new Uint32Array(0);
   private stampId = 0;
+  private inactive?: Set<number>;
 
   constructor(private cell: number) {}
 
@@ -35,6 +36,21 @@ export class SegmentGrid {
     }
   }
 
+  /** Retain stable cell indices when a docked bicycle is checked out or returned. */
+  switchableLoop(flat: number[], active: boolean) {
+    const first = this.tags.length;
+    this.addPolyline(flat,true);
+    const end = this.tags.length;
+    const setActive = (enabled:boolean) => {
+      this.inactive ??= new Set();
+      for (let i=first;i<end;i++) {
+        if (enabled) this.inactive.delete(i); else this.inactive.add(i);
+      }
+    };
+    if (!active) setActive(false);
+    return setActive;
+  }
+
   finalize() { this.stamp = new Uint32Array(this.tags.length); }
 
   private visit(x0: number, y0: number, x1: number, y1: number, fn: (i: number) => void) {
@@ -48,9 +64,15 @@ export class SegmentGrid {
         for (const i of a) {
           if (this.stamp[i] === this.stampId) continue;
           this.stamp[i] = this.stampId;
-          fn(i);
+          if (!this.inactive?.has(i)) fn(i);
         }
       }
+  }
+
+  /** Visit nearby wall endpoints, retaining dock switches and grid deduplication. */
+  nearbySegments(x:number,y:number,r:number,visit:(ax:number,ay:number,bx:number,by:number)=>void) {
+    const s=this.segs;
+    this.visit(x-r,y-r,x+r,y+r,i=>visit(s[4*i],s[4*i+1],s[4*i+2],s[4*i+3]));
   }
 
   /** Push a circle out of all segments. Writes the displacement into `out`; returns true if it moved. */

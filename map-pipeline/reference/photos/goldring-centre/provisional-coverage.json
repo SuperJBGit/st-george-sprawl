@@ -1,0 +1,102 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Goldring Centre",
+      "label": "Legacy lobby",
+      "a": [
+        808.46,
+        470.8
+      ],
+      "b": [
+        808.58,
+        485.58
+      ],
+      "view": 2,
+      "note": "Historic Gil oblique. Upper shoulder and original glass only. Recheck lobby at the tower joint after construction."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "South screen",
+      "a": [
+        808.89,
+        552.5
+      ],
+      "b": [
+        775.36,
+        552.56
+      ],
+      "view": 3,
+      "note": "Dusk southeast oblique. Dark upper end and east return only. Need a square-on south photograph for louvre divisions."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "Lane fins",
+      "a": [
+        775.27,
+        491
+      ],
+      "b": [
+        775.29,
+        532.38
+      ],
+      "view": 4,
+      "note": "Student Laneway oblique. Screen and high strip. Recheck lower openings, curb and rail ends from mid-lane."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "Kruger return",
+      "a": [
+        775.29,
+        532.38
+      ],
+      "b": [
+        775.36,
+        552.56
+      ],
+      "view": 4,
+      "note": "Lane perspective. Upper termination only. Need a reverse from Kruger for fin pitch and base."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "North upper core",
+      "a": [
+        775.27,
+        484.79
+      ],
+      "b": [
+        808.25,
+        485.14
+      ],
+      "view": 5,
+      "note": "Historic aerial. Upper dark core only. Verify exposed extent once tower work finishes."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "Devonshire fitness glass",
+      "a": [
+        808.65,
+        500.58
+      ],
+      "b": [
+        808.75,
+        519.58
+      ],
+      "view": 0,
+      "note": "Dusk elevation. Sloped clerestory and guard visible. Check well depth and end positions from the sidewalk."
+    },
+    {
+      "building": "Goldring Centre",
+      "label": "Sports doors",
+      "a": [
+        808.83,
+        536.75
+      ],
+      "b": [
+        808.89,
+        552.5
+      ],
+      "view": 1,
+      "note": "Doors Open 2015. Check soffit depth and current hardware from directly under the southeast corner."
+    }
+  ]
+}

@@ -3,6 +3,8 @@
 How to turn a photographed building into a hand-built 3D model that matches its photos.
 Pilot: `src/fp/buildings/university-college.model.ts` (read it first; copy its structure).
 
+For repeated window bays, use the [builder tools guide](builder-tools.md) to measure spacing from a photo and preview changed cameras. Before integration, run the release packet check to find missing assets and map intervals.
+
 ## Delivery plan for the whole campus
 
 Use the [building production queue](building-queue.md) to see the current research and build owners, the next handoff and the evidence required for publication. Researchers finish their packet through the [Sol research queue](sol-research-queue.md), which assigns their next building and replenishes the backlog. After present commitments, route completed first-model packets to builders ahead of optional revisions.
@@ -94,6 +96,7 @@ The [exterior reviews](coordinator-review-2026-11-25.md) show where an early ren
 
 - **Fit the building around the entrance.** Check a doorway, a distant bay and a roof or grade break against the footprint. Use another angle to judge the setback. At Sandford Fleming the doorway lined up while the curved pavilion crowded it.
 - **Build one complete ground-floor bay before repeating it.** Place the door or window behind the wall face. Give the jambs, sill, canopy underside and steps the depth visible in the oblique. Walk past at eye level and look back under the canopy. At Rosebrugh and Medical Sciences the outline was recognizable while the opening still looked flat.
+- **Read window depth from the best available oblique.** For each distinct street-level window type, compare the near and far jambs, the underside of the head, the projected sill and the position of the glass relative to the wall. Use brick courses or a frame of known size in the same plane to estimate scale. A dark pane alone does not establish a deep recess. Cut a real opening where the photo shows a reveal, place the frame and glazing at their own depths, and close the sides so the City shell cannot show through. Flush curtain walls and projecting bays should keep the profiles visible in the reference. Check one representative bay before repeating it. In the existing per-view findings cite the photo and camera, the depth cue, the modeled estimate and any uncertainty. Reuse existing frontal and oblique captures if they already show it.
 - **Look around the new geometry in the full City scene.** From a corner and a low angle, check where the new work meets the old wall, roof and adjacent building. Look for a backing wall above a gable, stock windows through a new recess, open undersides and flicker. Correct the affected shell segment and keep hidden elevations on the existing massing.
 - **Check the pattern at both ends.** Count bays separately between corners, stairs, setbacks and changes of use. Confirm the last bay against a second visible feature before repeating the pattern. Record the supported length and floors when trees or a neighbouring wing hide the rest.
 - **Use materials to convey construction.** Match brick course size, stone joints, frame thickness and visible relief under game lighting. Glass varies with sky and viewing angle. Revisit its brightness when reflections obscure the frames or make the opening read as a solid panel. Upper floors can reuse simpler detail while retaining floor spacing and silhouette.
@@ -158,6 +161,8 @@ For a new window grid, give the draft tool one JSON file with the exact baked bu
 
 Run `node game/tools/draft-facades.mjs build measured-building.json`. The editable TypeScript model lands under `game/.renders/facade-drafts/` for inspection. Move a reviewed new model into `src/fp/buildings/`, or integrate the runs into its existing model. Keep the drafting measurements with the sources. Window grids call `drawWindowFacades`. A modeller can instead call `drawFacadeBays` with a custom bay profile for fins, masonry piers or recessed windows. Bahen's north block shows a two-wall example with different counts and storey heights. Model entrances, open passages and undersides individually. Only enter checked coverage after comparing each visible run against its source.
 
+From staging, validate each proposed map packet with `node game/tools/check-candidate.mjs "Building name" path/to/proposal.json`. This checks its wall planes and cameras without changing coverage. Run the full `check-coverage.mjs --sync` in the saved project at release. All captures through `withCapturePage` share a two-browser limit across checkouts. For a separate browser launcher, wrap its whole lifetime in `withRendererSlot` from the same helper.
+
 Batch the inspection cameras once the first pass is ready. With the local game running, use `node game/tools/capture-building-views.mjs "Thomas Fisher Rare Book Library" 0 1` from the project root. Both views render at their registered image sizes from a single scene load in one renderer slot. The PNGs are saved under `game/.renders/`. A source comparison and a wall-specific coverage entry are still required for each credited interval.
 
 Reuse the local source packet across assignments. Sol completes one building-wide inventory before handing that revision to Astra. Each side has a checked source or an explicit gap. Record Packet ready and Build started separately. While Astra models the supported intervals, Sol researches the next queued building. Each model has one geometry owner at a time.
@@ -192,6 +197,15 @@ The coordinator compares the actual photographs and matched game views, decides 
 
 Give each researcher a building and a first-priority elevation. Inventory the exterior by wing and wall, including the courtyard, against previous checks. Attach the first usable view to the packet, then finish the surrounding elevations and record which ones remain hidden before handing off. For every additional source, record its date, camera direction and visible interval on each wall. One oblique can establish two elevations. Build contiguous bays and returns together. Reuse a measured module where the photographs show the same construction. Record separate wings and courtyards when their elevations differ.
 
+### Recovering obscured and missing elevations
+
+For each unresolved wall, make a second pass after cataloguing the obvious views. Search by a specific sightline, feature or obstruction. A different query returning the same photograph adds no coverage.
+
+1. Trace the opposite sidewalk, corner, adjoining building and facing courtyard. Search their names and addresses, historic names, and the destination visible behind the camera. Check reverse views and backgrounds in street, cycling and campus tour footage. Record the actual viewpoint and timestamp.
+2. Follow a different source type. Try winter or early spring, dated event albums, restoration portfolios, contractor progress sets, planning and heritage reports, archived campus maps and library collections. Open full sets and PDF figures. Check side and rear elevations against the built condition. Identify renderings, mirrored shots, obsolete work and temporary obstructions.
+3. For a stubborn gap, try a different era or height and another independent source family. Follow promising leads while they reveal new bays or resolve contradictions. Before requesting a field shot, log the distinct searches, failed viewpoints and blocker against that wall. If the view is still hidden, specify a public camera position, direction, season and target feature.
+4. Transfer every usable angle with its bounds, image credit, uncertainty and wall ID. Partial details can be provisional. A first result or a few duplicate thumbnails do not exhaust a search. Avoid downloading restricted imagery or stitching guessed features into a checked span.
+
 Sol owns initial photo discovery. Search the building’s current and historical names, then search the specific missing side by its adjoining street, neighbouring building, courtyard or entrance. Open the full gallery and inspect uncropped images. When foliage hides a wall, search the same approach in winter, late autumn and early spring. Record which bays, windows or entrances become visible and which are still obscured by trunks or branches. An architect’s project set, heritage survey, campus event album or a neighbour’s reverse view can reveal a wall missing from the main entrance photos. Register the ends of the visible run and its height against identifiable corners. Cross-check historic views against recent ones before using windows, entrances or additions that may have changed.
 
 Continue while new sources expose additional frontage or resolve an obstruction. When the independent leads for a missing side keep returning the same view, record the gap and a specific field-photo position. Record the links, dates, camera directions and visible endpoints in the packet. Sol sends completion to the coordinator. Deliver one consolidated assignment after the builder finishes and checkpoints the previous revision. Hold routine additions for review. Interrupt only for a correction that invalidates current work. Astra handles disputed wing identification, conflicting evidence, difficult geometry and final visual judgement. Record newly supported intervals separately from existing checks so the gain from a search can be measured.
@@ -219,3 +233,49 @@ Use `provisional` for credible built approximations. For genuinely ambiguous sou
 
 Volta checks the actual photograph, attribution, registered wall label, view and extent independently. Include one line per wall beginning with `[wall-id] checked`, `provisional`, `returned` or `gap` after the bracket. Give the interval, levels and reason on that line. For a mixed verdict split the physical interval in the next handoff or publish the supported subset and describe its limits. The coordinator checks the ordinary city view and draws each accepted interval using its exact endpoints and matched view on the checked or provisional map layer. Recording a Published decision for a new-format checkpoint verifies the corresponding label, building and camera against that layer. Record returned sections and field-shot requests in the dated review so later work can recover them.
 
+
+## Blender inspection workflow
+
+Run `node game/tools/inspect-in-blender.mjs "University of Toronto Schools"` from the saved project. The output is an OBJ and a companion JSON file under game/.renders/blender. A geometry hash identifies each export. In Blender import the OBJ with forward −Z, up Y, scale 1 and metre units. Save hand edits in a separate .blend file.
+
+The export contains authored geometry with named surface groups. The JSON records their game material keys and the model origin in game metres. For an overlay, the City shell and neighbouring geometry still need to be checked in the ordinary City scene. Texture scale, shaders, surrounding collisions and lighting remain game checks.
+
+Use this inspection for undercuts, roofs, arches, complicated tower corners and undersides. Compare section cuts and oblique views against the source photos. Keep repetitive bays parametric. For a small correction, update the original model and re-export. For a new sculpted part, agree on local placement, dimensions, material mapping and a triangle budget before adding a game importer. The OBJ is a reference mesh. It is not a watertight print file.
+
+Before release, check coincident faces, silhouette, camera matches, lower-floor detail, collision clearance and map intervals. A valid import alone does not establish architectural accuracy.
+
+### Street-level release check
+
+Inspect a car-height approach from both directions and a low corner view for every newly built elevation. Look for ground gaps, daylight behind doors, missing undersides, disconnected returns and stock walls through glass. Retain intentional voids and verify passage clearance separately. Record the affected wall and camera for any unresolved issue. Include only evidence useful to the exterior. An interior belongs in a packet only when it proves a named exterior dimension, opening or connection.
+
+For roads, target a continuous block. Trace sidewalk grade, curb, gutter, lane markings, crossing ends and surface transitions against dated views and the municipal aerial. Reuse one boundary for ground cuts, visible geometry and contact heights. Test the joins from both directions in City with unchanged graphics.
+
+## Existing-building gap review
+
+Use the [gap closure plan](building-gap-plan.md) in the saved checkout. Inspect each assigned building at car height from both approaches and below the overhangs. Use the assembled City view to distinguish actual holes from overlay backing and real openings. Include a close-up of any distinctive sculpture, crest or portal, and compare its silhouette and material with the source. Document each unknown. Return the exact camera and evidence with the checkpoint.
+
+## Street-level release review
+
+Open each matched source photograph beside the final render at a comparable zoom. Under `## Photo comparisons` in builder-review/findings.md, record each vN and its actual filename or URL, visible differences, corrections, and limits. Compare silhouette and ground contact first, then the entrance, proportions, windows and ornaments. For sculpture inspect both the profile and the head-on view. Recapture changed frames. A file check establishes traceability only. The builder still needs to look.
+
+Both low approaches and an upward look under protrusions must show continuous returns and soffits in the assembled scene. Distinguish genuine open passages from missing geometry. A generic wall showing through a finished façade needs repair. Leave unphotographed areas on the original backing and document them separately. Never call a partially built building complete. Use revision-street-gap-YYYYMMDD.md for verified repairs so the dispatcher takes them first.
+
+## The building and its immediate setting
+
+Add important photo-supported adjacent details on your own site, including vegetation, planters, fences, short retaining walls, siding or cladding and side returns. Include them in the assigned building module, with low-cost geometry. Verify existing trees, racks, lamps and grade first. Keep paths, sightlines, approaches and neighboring claims clear. No duplicate trees, blanket greenery or covering up holes. Show both approaches with and without seasonal cover in the evidence when feasible, and cite the photo, position and uncertainties in findings. Flag changes to shared ground, assets or collision for a separate integration. Prioritize real lower walls and entrance geometry.
+
+Run `node game/tools/inspect-site.mjs X Z 8` at the door and each site edge. It lists nearby mapped trees, posts, furniture, walls and road or path centrelines in metres. Also open the assembled City from both directions to catch procedural objects and exact heights. Paths have a width. Keep the entire walk clear. Confirm the wall without vegetation before the final paired views. Record the site details and which parts are approximate. Planting alone earns no new checked wall interval.
+
+For buildings without baked names, the research record supplies a footprint index with bounds. Verify the full ring and inspect the mapped address in `game/public/place-index.json`. Use the assigned name in the model and the inventory. Use the measured facade endpoints, and preserve generic massing on unseen walls. Coordinate any replacement or collision edits separately. Model-local geometry ships through the normal checkpoint.
+
+### Refreshing the address index
+
+The progress map loads game/public/place-index.json separately from the geometry. Run `python map-pipeline/build_place_index.py` after rebaking the world. The script matches the entire rounded vertex set of each unnamed exterior to a unique closed OSM way. It skips ambiguous or clipped matches. The map also checks the ring fingerprint. Raw address labels provide search and street numbers at close zoom. These labels do not imply named institutions or completed geometry.
+
+Record sourced names in [place-names.json](../../map-pipeline/reference/place-names.json), one row per OSM way with the way ID, public label, address, verification URL and optionally a differing model name. Check the actual building, especially at campuses with several sites, and preserve the evidence. Cross-check signage when an address, source or occupant is ambiguous. A working description from the [College queue](../../map-pipeline/reference/college-street-facades/dec12-queue.md) stays private until verified. The map credits OpenStreetMap contributors and links back to each way.
+
+### Match planting seen in front of the building
+
+When a reference shows vegetation obscuring a wall, reproduce the planting visible from that camera. Record which bays it overlaps, the trunk or bed position, crown shape, approximate width, leaf height, spacing, season and confidence. Use other angles and winter views to separate the planting from the architecture. Base height and location on the street survey and photo landmarks. Keep the game's season consistent. If the plant is only a foreground occluder across the road, place it at its actual site or flag it for the street owner.
+
+Check nearby planting and collision with `node game/tools/inspect-site.mjs X Z 8`. Reuse existing instances. Fix misplaced or wrongly scaled ones before adding a duplicate. Preserve door approaches, street signs, cycle lanes and lamp clearances. Use the owning site model for small planted borders and share any street instance changes explicitly with integration. In your findings, pair the matched leafy camera with the identical view with vegetation hidden. Inspect the backing wall, reveals, soffits and ground joins in that bare view. Leave genuinely unknown architecture provisional. Inspect that vegetation is actually visible again in the normal City build.

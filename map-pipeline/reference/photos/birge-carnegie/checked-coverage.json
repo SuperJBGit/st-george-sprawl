@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Birge Carnegie",
+      "label": "Charles portal and tracery",
+      "a": [
+        1217.94,
+        605.21
+      ],
+      "b": [
+        1225.44,
+        605.31
+      ],
+      "view": 0,
+      "note": "Heritage arch, gable and parapet only. Current threshold provisional."
+    },
+    {
+      "building": "Birge Carnegie",
+      "label": "Reading room south bank",
+      "a": [
+        1198.97,
+        620.71
+      ],
+      "b": [
+        1213.81,
+        620.81
+      ],
+      "view": 4,
+      "note": "Three traceried bays and paired basement openings."
+    }
+  ]
+}

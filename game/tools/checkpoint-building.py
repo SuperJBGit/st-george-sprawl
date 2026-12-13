@@ -38,6 +38,10 @@ def review_evidence(source, photos, slug):
     if not (folder / "index.html").is_file():
         raise ValueError("The review gallery is missing.")
     findings = (folder / "findings.md").read_text(encoding="utf-8-sig")
+    section = re.search(r"(?ims)^#{1,4}\s+Photo comparisons?\b[^\n]*\n(.*?)(?=^#{1,2}\s|\Z)", findings)
+    if not section:
+        raise ValueError("Add ## Photo comparisons in findings.md with each matched vN, reference, differences, fixes and remaining uncertainty.")
+    comparisons = section.group(1)
     extras = []
     for frame in frames:
         name = frame["file"]
@@ -50,12 +54,37 @@ def review_evidence(source, photos, slug):
         ref = frame.get("source")
         if not ref:
             raise ValueError("Missing reference for " + frame["id"])
+        identifier = frame["id"]
+        source_name = Path(unquote(urlparse(ref).path)).name
+        if not re.search(r"\b"+re.escape(identifier)+r"\b", comparisons) or not any(s and s in comparisons for s in (ref, unquote(ref),source_name)):
+            raise ValueError("Under ## Photo comparisons, include " + identifier + " and its photo filename or URL: " + ref)
         if urlparse(ref).scheme not in ("http", "https"):
             local = (folder / unquote(ref)).resolve()
             if not local.is_relative_to(source / "map-pipeline/reference") or not local.is_file():
                 raise ValueError("Missing project evidence: " + ref)
             extras.append(local.relative_to(source))
     return extras
+
+
+def declared_runtime(source, photos):
+    declaration = source / photos / "builder-review/release-files.json"
+    if not declaration.exists():
+        return []
+    names = json.loads(declaration.read_bytes())["runtime"]
+    if not isinstance(names, list):
+        raise ValueError("release-files.json needs a runtime array")
+    files = []
+    for name in names:
+        if not isinstance(name, str) or not name.startswith(("game/src/", "game/public/")):
+            raise ValueError("Expected a project-relative runtime file")
+        rel = Path(name)
+        if ".." in rel.parts or rel.as_posix() != name or ":" in name:
+            raise ValueError("Invalid runtime path: " + name)
+        target = (source / rel).resolve()
+        if not target.is_relative_to(source.resolve()) or not target.is_file():
+            raise ValueError("Missing runtime file: " + name)
+        files.append(rel)
+    return files
 
 
 def main():
@@ -81,6 +110,7 @@ def main():
     gallery_sources = []
     if reviewed:
         try:
+            selections.extend(declared_runtime(source, photos))
             gallery_sources = review_evidence(source, photos, args.slug)
             check = subprocess.run(
                 ["node", "game/tools/facade-inventory.mjs", "checkpoint", ".", args.saved_project, args.slug],

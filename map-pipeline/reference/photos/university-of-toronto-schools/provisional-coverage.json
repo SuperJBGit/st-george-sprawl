@@ -1,0 +1,186 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "University of Toronto Schools",
+      "label": "Exposed brick end at the connector",
+      "a": [
+        531.53,
+        485.18
+      ],
+      "b": [
+        532.93,
+        485.18
+      ],
+      "view": 1,
+      "note": "Short masonry stop only"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Spadina low head",
+      "a": [
+        404.04,
+        444.8
+      ],
+      "b": [
+        404.03,
+        454.67
+      ],
+      "view": 2,
+      "note": "Blank west turn. Verify grade and north face"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Spadina classroom ribbons",
+      "a": [
+        405.09,
+        457.22
+      ],
+      "b": [
+        405.07,
+        505.1
+      ],
+      "view": 2,
+      "note": "Upper light pitch supported. Lower openings provisional"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "West Bloor pavilion",
+      "a": [
+        429,
+        437.63
+      ],
+      "b": [
+        454.27,
+        437.69
+      ],
+      "view": 2,
+      "note": "West bay grouping inferred from east. Verify leaf-off"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "East Bloor pavilion",
+      "a": [
+        508.94,
+        437.83
+      ],
+      "b": [
+        532.95,
+        437.89
+      ],
+      "view": 3,
+      "note": "2011 bay groups. Verify current grade"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Huron north classrooms",
+      "a": [
+        532.95,
+        437.89
+      ],
+      "b": [
+        532.92,
+        450.32
+      ],
+      "view": 3,
+      "note": "Historic classroom lights and pier station, screened grade"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Huron restored portal",
+      "a": [
+        532.92,
+        450.32
+      ],
+      "b": [
+        532.92,
+        456.08
+      ],
+      "view": 4,
+      "note": "Portal between City cants. Stair run and upper lights provisional"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Huron southern piers",
+      "a": [
+        532.92,
+        456.08
+      ],
+      "b": [
+        532.93,
+        483.61
+      ],
+      "view": 1,
+      "note": "Pier locations only. Unresolved openings"
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Spadina driveway end",
+      "a": [
+        405.07,
+        505.1
+      ],
+      "b": [
+        425.27,
+        505.69
+      ],
+      "view": 18,
+      "note": "Packet descriptions only. Verify door, pier and infills from lane."
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "West panel wall",
+      "a": [
+        493.32,
+        487.84
+      ],
+      "b": [
+        493.31,
+        514.7
+      ],
+      "view": 20,
+      "note": "Verify joint spacing and plinth behind vehicles."
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Court brick return",
+      "a": [
+        467.88,
+        480.19
+      ],
+      "b": [
+        493.32,
+        480.24
+      ],
+      "view": 22,
+      "note": "Upper bays estimated. Lower openings hidden."
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Atrium exposed screen",
+      "a": [
+        498.36,
+        468.32
+      ],
+      "b": [
+        498.35,
+        482.08
+      ],
+      "view": 24,
+      "note": "Section establishes closure. Screen height follows City."
+    },
+    {
+      "building": "University of Toronto Schools",
+      "label": "Living Lane entrance",
+      "a": [
+        501.66,
+        510.66
+      ],
+      "b": [
+        514.55,
+        510.66
+      ],
+      "view": 25,
+      "note": "Door alignment and lights approximate. Retain glass setback."
+    }
+  ]
+}

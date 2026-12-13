@@ -14,7 +14,7 @@ import type { Frame, Kit } from '../kit/kit';
  * | east block | SE octagonal turret with spire. 3 storeys over a low plinth; round-arched windows with
  * buff sandstone voussoirs; string courses at each sill; polychrome banded slate roofs; tall chimneys.
  */
-const WALL = 'rubble:#80796e,#b9b09e', TRIM = 'ashlar:#c9bea2', ROOF = 'slateBand:#6e6a74,#82908a', ROOF_D = 'slate:#5d5f63';
+const WALL = 'rubble:#786e61,#a5957e', TRIM = 'ashlar:#c9bea2', ROOF = 'slateBand:#896f6a,#a39a84', ROOF_D = 'slate:#5d5f63';
 const FRAME = 'paint:#ddd6c4', DOOR = 'paint:#5a3420', IRON = 'iron', SPIRE = 'slate:#4f5458';
 // Heights scaled off the user's photo using the tower's 9.9 m width (143 px -> 14.4 px/m):
 // eave ~12.5, ridge ~17, tower parapet ~28.5, spire ~35.5, pavilion mansard to ~20 (+cresting).
@@ -95,6 +95,12 @@ function entrance(k: Kit) {
   });
   k.face([...outerDoor.slice(1, -1), ...doorHead.slice(1, -1).reverse()], 'ashlar:#ab9b7e', F.n);
   k.face([outerDoor[0], ...doorHead, outerDoor[outerDoor.length - 1]], DOOR, F.n);
+  // South door panels and recessed bronze hardware in the lawn crop.
+  for(const sign of [-1,1])for(const y of [.2,1.38]){
+    const a=mid+(sign<0?-.84:.14);
+    for(const t of [a,a+.65])k.boxF(F,t,y,.048,1.01,door.depth+.02,door.depth+.068,'paint:#79543a');
+    for(const h of [y,y+.965])k.boxF(F,a,h,.698,.045,door.depth+.025,door.depth+.069,'paint:#79543a');
+  }
   // A dark meeting stile and inset wooden panels give the two leaves a readable centre.
   k.boxF(F, mid - 0.025, 0.015, 0.05, spring + 0.18, door.depth, door.depth + 0.035, 'paint:#39271e');
   for (const offset of [-0.8, 0.18]) for (const bottom of [0.22, 1.40]) {
@@ -102,6 +108,14 @@ function entrance(k: Kit) {
   }
   k.gable({ ...porch, rot: Math.PI / 2, w: porch.d, d: porch.w }, 4.9, 7.8, ROOF_D, TRIM, 0.15);
   // Staggered rows of small blind arches cover the sandstone field between portal and gable.
+  // South lawn detail. Impost blocks and colonnettes terminate at the springing.
+  for(const sign of [-1,1])for(const {depth,radius} of orders.slice(0,4)){
+    const t=mid+sign*(radius-.135), q=k.at(F,t,0,depth+.02);
+    k.ngon(q.x,q.z,.105,.19,spring-.22,'ashlar:#ad9574',8);
+    for(const [y,h,w] of [[.01,.18,.28],[spring-.22,.13,.26],[spring-.09,.09,.30]])
+      k.boxF(F,t-w/2,y,w,h,depth-.04,depth+.152,TRIM);
+  }
+  for(const dx of [-.16,.16])k.boxF(F,mid+dx-.025,.96,.05,.3,door.depth+.01,door.depth+.095,'metal:#987348');
   const pitch = 0.28, half = pitch / 2;
   for (let row = 0; row < 30; row++) {
     const y = spring + row * 0.185;
@@ -273,6 +287,7 @@ function circleWing(k:Kit) {
     light(k,g,along(g,z),12.72,h,.59);
   for(const y of [1.70,6.55,12.51])eastCourse(k,g,.03,g.len-.03,y);
   for(const z of [1013.57,1008.24,1003.35]){
+    light(k,link,along(link,z),.32,1.22,1.08,true,'glass:#252729');
     lights(k,link,along(link,z),2.31,3.31,.76,2,1.03,true);
     lights(k,link,along(link,z),7.47,3.38,.93,2,1.29);
   }
@@ -328,7 +343,7 @@ function westApproach(k: Kit) {
   const jamb = 'ashlar:#c8b99c';
   const darkerJamb = 'ashlar:#a39780';
   const paved = 'ashlar:#79756a';
-  const portalBack = 'paint:#473e31';
+  const portalBack = 'paint:#685644';
 
   const face = (points: [number, number][], depth: number, material: string,
     openings: [number, number][][] = []) => {
@@ -430,7 +445,15 @@ function westApproach(k: Kit) {
     }
   }
   const back = arch(c, threshold, orders[orders.length - 1].radius, spring);
-  face(back, .037, portalBack);
+  face(back, -1.89, portalBack);
+  // Barrel and jambs run continuously to a shadow stop before the shared collision volume.
+  for(let i=0;i<back.length-1;i++){
+    const a=back[i],b=back[i+1];
+    const hint=k.at(f,c,1,0).sub(k.at(f,...a,0));
+    k.quad(k.at(f,...a,.039),k.at(f,...a,-1.9),k.at(f,...b,-1.9),k.at(f,...b,.039),passageStone,hint);
+  }
+  for(const t of [c-1.355,c+1.23])k.boxF(f,t,.048,.125,2.15,-1.59,-1.39,darkerJamb);
+  k.boxF(f,c-1.36,.017,2.72,.031,-1.91,.04,paved);
   for (let j = 0; j < back.length - 1; j++) {
     k.quad(k.at(f, ...back[j], .17), k.at(f, ...back[j + 1], .17),
       k.at(f, ...back[j + 1], .038), k.at(f, ...back[j], .038), paved);
@@ -480,12 +503,13 @@ const croftFaces: UCWall[] = [[1,3],[3,5],[5,7],[7,9]].map(([a,b], i) => ({
   a: croftPoint(a * Math.PI / 12), b: croftPoint(b * Math.PI / 12),
   out: [Math.cos((a + b) * Math.PI / 24), Math.sin((a + b) * Math.PI / 24)], photos: 2,
 }));
-const wholeFaces = [laidNorth, laidEast, laidCourt, kitchenEast, kitchenNorth, westBeyond, westCloister, cloisterEnd,
+const croftNorth: UCWall={label:'Croft · north terrace arches',a:[816.1,1029.8],b:[832.3,1029.7],out:[0,-1],photos:2};
+const wholeFaces = [croftNorth, laidNorth, laidEast, laidCourt, kitchenEast, kitchenNorth, westBeyond, westCloister, cloisterEnd,
   courtSouthW, courtCentre, courtSouthE, courtEastN, courtEastM, courtEastS, croftLink, bissell, ...croftFaces];
 const ucPacket = '../map-pipeline/reference/photos/university-college/whole-building/';
 const heritage = 'https://www.toronto.ca/legdocs/mmis/2026/ph/bgrd/backgroundfile-264800.pdf';
 const wholeViews: View[] = [
-  { label: 'Laidlaw north and east · ERA figure 3, 2025', cam: [917.983,1.274,950.759], look: [900.498,6.477,958.957],
+  { label: 'Laidlaw north and east · ERA figure 3, 2025', cam: [915.34,1.46,952.61], look: [897.86,6.39,960.81],
     fov: 61.737, imageSize: [969,596], ref: heritage + '#page=68' },
   { label: 'Former kitchen, northwest wing from the northeast · ERA figure 4, 2025', cam: [832.117,1.618,943.407], look: [816.083,5.939,955.362],
     fov: 51.296, imageSize: [939,580], ref: heritage + '#page=68' },
@@ -499,8 +523,8 @@ const wholeViews: View[] = [
     look: [900,5.5,993.2], fov: 79, imageSize: [960,636], ref: ucPacket + 'hitchcock-2015.jpg' },
   { label: 'Clark Quadrangle rear stair · Rémi Carreiro, 2009', cam: [873.1,1.7,983.0],
     look: [878.7,12.4,1023.1], fov: 70, imageSize: [960,960], ref: ucPacket + 'carreiro-2009.jpg' },
-  { label: 'Bissell garden approach · ERA figure 5, 2025', cam: [798.0,1.65,994.2],
-    look: [816.8,5.3,972.8], fov: 72, imageSize: [969,596], ref: heritage + '#page=69' },
+  { label: 'Bissell garden approach · ERA figure 5, 2025', cam: [795.5,1.65,989.2],
+    look: [811.9,5.25,971], fov: 72, imageSize: [969,596], ref: heritage + '#page=69' },
   { label: 'Croft from the west · B Sutherland, 2011', cam: [782.989,1.702,1068.751], look: [801.837,5.097,1062.060],
     fov: 40.479, imageSize: [1024,765], ref: ucPacket + 'sutherland-2011.jpg' },
   { label: 'Copper lift and central stair from Clark Quadrangle · ERA gallery, 2025', cam: [857.650,1.670,1005.299],
@@ -508,9 +532,9 @@ const wholeViews: View[] = [
     ref: 'https://media.eraarch.ca/wp-content/uploads/2025/07/15170757/UofTQuad_MG0479_MinaM-scaled.jpg' },
 ];
 
-const COURT_WALL = 'rubble:#a09279,#a18f76';
+const COURT_WALL = 'rubble:#8d7963,#ad987e';
 const COURT_TRIM = 'ashlar:#b6a786';
-const LAID_STONE = 'rubble:#948f7e,#a59e8d';
+const LAID_STONE = 'rubble:#bab39e,#c2bcae';
 const LAID_BRICK = 'brick:#c4af83,#bbb091';
 const REVEAL = 'paint:#514736';
 const FRAME_GLASS = 'glass:#5f635b';
@@ -568,8 +592,14 @@ function laidlaw(k:Kit) {
   ucFace(k,north, ucRect(0,.035,north.len,roof), .014, LAID_STONE);
   ucCornice(k,north,roof,pale);
   const body = {...laidNorth,a:[898.52,958.84] as [number,number]};
-  ucBayRows(k,body,14,[.42,3.74,7.84],(f,c,y,row)=>{
-    ucOutline(k,f,c,y,[.92,.89,1.28][row],[1.18,2.05,3.72][row],row===1?'rect':'round',dark);
+  ucBayRows(k,body,21,[.42,3.74,7.84],(f,c,y,row)=>{
+    if(row===0)k.window(f,c-.77,y,1.54,1.16,{shape:'segmental',glass:'glass:#2a3337',frame:FRAME,panes:[2,1],surround:pale,sw:.092,proj:.23});
+    if(row===1)k.window(f,c-.49,y,.98,1.83,{glass:FRAME_GLASS,surround:pale,sw:.13,proj:.24,sill:pale});
+    if(row===2)ucOutline(k,f,c,y,1.36,3.46,'round',pale);
+    if(row===0){
+      k.boxF(f,c-.88,.25,1.76,.13,.01,.32,pale);
+      k.boxF(f,c-.032,.44,.064,.99,.051,.12,IRON);
+    }
   });
   for(const y of [1.87,7.46,11.93])k.boxF(north,0,y,north.len,.10,-.04,.065,dark);
   for(const c of [1.91,4.17]) for(const [y,w,h] of [[1.56,1.15,3.16],[6.23,1.05,3.13],[10.57,.84,2.51]]) {
@@ -577,6 +607,9 @@ function laidlaw(k:Kit) {
   }
   for(const t of [.18,6.17])k.boxF(north,t,.07,.47,roof-.11,-.02,.18,pale);
 
+  k.boxF(north,8.2,0,49.6,.16,.95,1.19,dark);
+  for(let i=0;i<=28;i++) k.boxF(north,8.25+1.765*i,.16,.05,.74,1.04,1.10,IRON);
+  for(const y of [.4,.88]) k.boxF(north,8.21,y,49.56,.045,1.04,1.10,IRON);
   const c=east.len/2-.09, y=.07, spring=3.22;
   const mouth=ucArch(c,1.42,y,spring);
   ucFace(k,east,[[0,y],...mouth,[east.len,y],[east.len,roof],[0,roof]],.30,LAID_STONE);
@@ -602,17 +635,32 @@ function laidlaw(k:Kit) {
   // Arcade: stone arch soffits connect to the brick wall behind the original terrace line.
   const arcadeDepth=1.19, foot=1.04, head=3.51, count=13;
   const pitch=south.len/count;
-  let right=0;
+  // The first span beside the ramp is blind brick with a recessed fire connection.
+  k.boxF(south,0,.06,pitch,4.99,arcadeDepth-.025,arcadeDepth+.035,LAID_BRICK);
+  k.boxF(south,.03,.07,pitch-.05,.66,arcadeDepth+.035,arcadeDepth+.07,pale);
+  k.boxF(south,1.94,1.22,.57,.41,1.23,1.28,'paint:#37322f');
+  for(const t of [2.04,2.2,2.36]) k.boxF(south,t,1.375,.10,.11,1.28,1.39,'metal:#81775c');
+  let right=pitch;
   const slab=(a:number,b:number)=>k.boxF(south,a,.04,b-a,.991,-.02,arcadeDepth+.19,pale);
-  for(let i=0;i<count;i++){
+  for(let i=1;i<count;i++){
     const t=(i+.5)*pitch, r=pitch*.335, left=t-r;
     ucFace(k,south,ucRect(right,.04,left,5.10),arcadeDepth,LAID_BRICK);
     ucFace(k,south,[[left,5.10],...ucArch(t,r,foot,head).slice(1,-1),
       [t+r,5.10]],arcadeDepth,LAID_BRICK);
     roundReveal(k,south,t,r,foot,head,arcadeDepth,.15,pale,.20);
     ucFace(k,south,ucArch(t,r,foot,head),.13,'brick:#8d7754,#736344');
+    // Vertical guards sit within the arches behind the ramp, clear of the through path.
+    if(i<4){
+      const span=2*r-.1;
+      for(let j=0;j<=18;j++) k.boxF(south,t-r+.035+j*span/18,foot,.027,1.05,.96,1.0,IRON);
+      k.boxF(south,t-r+.02,foot+1.05,2*r-.04,.047,.94,1.02,IRON);
+    }
     if(i%4===1)k.boxF(south,t-.56,foot,1.12,2.32,.14,.175,'paint:#665037');
-    else k.boxF(south,t-.53,foot+.71,1.06,1.28,.14,.169,'glass:#48483c');
+    else {
+      k.boxF(south,t-.53,foot+.71,1.06,1.28,.14,.169,'paint:#383635');
+      for(const off of [-.56,0,.53]) k.boxF(south,t+off,foot+.71,.04,1.28,.17,.235,FRAME);
+      k.boxF(south,t-.6,foot+.62,1.2,.09,.16,.31,pale);
+    }
     right=t+r;
   }
   ucFace(k,south,ucRect(right,.04,south.len,5.1),arcadeDepth,LAID_BRICK);
@@ -663,6 +711,19 @@ function laidlaw(k:Kit) {
     k.quad(ramp(0,rampY(0)+.86,d),ramp(run,rampY(run)+.86,d),
       ramp(run,rampY(run)+.91,d),ramp(0,rampY(0)+.91,d),IRON);
   }
+  for(const t of [0,run]){
+    const height=rampY(t);
+    k.boxF(south,t,.012,.025,height-.014,nose,nose+rampWidth,pale);
+  }
+  for(const d of [nose,nose+rampWidth]){
+    const normal=south.n.clone().multiplyScalar(d===nose?-1:1);
+    k.quad(ramp(0,.012,d),ramp(run,.012,d),ramp(run,rampY(run),d),ramp(0,rampY(0),d),pale,normal);
+  }
+  for(const t of [0,south.len]) {
+    const p=(y:number,d:number)=>k.at(south,t,y,d);
+    k.quad(p(5.09,-.15),p(roof,-.15),p(roof,arcadeDepth),p(5.09,arcadeDepth),LAID_BRICK,t===0?south.u.clone().negate():south.u);
+  }
+  k.quad(k.at(south,south.len,.04,.01),k.at(south,south.len,.04,arcadeDepth),k.at(south,south.len,5.1,arcadeDepth),k.at(south,south.len,5.1,.01),LAID_BRICK,south.u);
   k.quad(k.at(south,0,.05,arcadeDepth),k.at(south,0,5.1,arcadeDepth),
     k.at(south,0,5.1,.01),k.at(south,0,.05,.01),LAID_BRICK);
   ucFace(k,south,ucRect(0,5.10,south.len,roof),arcadeDepth,LAID_BRICK);
@@ -673,49 +734,156 @@ function laidlaw(k:Kit) {
   ucCornice(k,{...south,o:k.at(south,0,0,arcadeDepth)},roof,pale);
 }
 
+// Pixel stations are measured left to right in the two full-resolution winter
+// hall crops. The camera looks south, so increasing image X decreases game X.
+function northHall(k: Kit, wall: UCWall, east: boolean) {
+  const face = ucFrame(k, wall, .29);
+  const span = east ? 551 : 598;
+  const station = (px: number) => face.len * (1 - px / span);
+  const level = (py: number) => .25 + (385 - py) * (EAVE - .25) / 367;
+  const holes: [number, number][][] = [];
+  const trim = 'ashlar:#bfa988', dark = 'rubble:#746a60,#8a7a68';
+  const windowAt = (px: number, top: number, foot: number, width: number, arched = true) => {
+    const c = station(px), r = width / 2, y = level(foot), head = level(top), spring = head - r;
+    const opening = arched ? ucArch(c,r,y,spring) : ucRect(c-r,y,c+r,head);
+    const glassDepth = arched ? -.16 : -.14;
+    holes.push(opening);
+    if (arched) {
+      roundReveal(k,face,c,r,y,spring,-.03,glassDepth,trim,.115);
+      const outer = ucArch(c,r+.28,y,spring);
+      const inner = ucArch(c,r+.12,y,spring);
+      for (let i=1; i<inner.length-2; i++) {
+        k.quad(k.at(face,...outer[i],.049),k.at(face,...outer[i+1],.049),
+          k.at(face,...inner[i+1],.049),k.at(face,...inner[i],.049),trim,face.n);
+      }
+    } else {
+      for (const offset of [-r-.105,r]) k.boxF(face,c+offset,y,.105,head-y,glassDepth,.055,trim);
+      k.boxF(face,c-r-.105,head,width+.21,.16,glassDepth,.07,trim);
+    }
+    ucFace(k,face,opening,glassDepth,'glass:#575343');
+    k.boxF(face,c-r-.12,y-.115,width+.24,.115,glassDepth,.135,trim);
+    k.boxF(face,c-r,y+(head-y)*.53,width,.055,glassDepth+.003,glassDepth+.056,FRAME);
+    for(const side of [-1,1]) {
+      const edge = side<0 ? c-r : c+r-.055;
+      k.boxF(face,edge,y,.055,(arched?spring:head)-y,glassDepth+.001,glassDepth+.047,FRAME);
+    }
+  };
+  // Each raised masonry panel has the same openings as the wall beneath it.
+  const panel = (left: number, right: number, bottom: number, top: number,
+    finish: string, depth: number) => {
+    const lo = station(right), hi = station(left);
+    const inside = holes.filter(ring => ring.every(([x,y]) => x>lo && x<hi && y>bottom && y<top));
+    ucFace(k,face,ucRect(lo,bottom,hi,top),depth,finish,inside);
+  };
+  if (east) {
+    for (const px of [62,154,244,336,428,516]) {
+      windowAt(px,79,144,1.04);
+      windowAt(px,193,227,.51);
+    }
+    for (const px of [65,98,226,254,331,408,435]) windowAt(px,290,340,.56);
+    for (const [l,r] of [[10,114],[193,282],[378,457]]) {
+      panel(l,r,level(357),level(265),dark,.006);
+      k.boxF(face,station(r),level(264),station(l)-station(r),.105,.009,.10,trim);
+    }
+    for (const py of [149,231]) k.boxF(face,0,level(py)-.14,face.len,.14,.012,.155,dark);
+  } else {
+    for (const px of [52,103,154,262,313,416,471,529]) windowAt(px,77,143,1.07);
+    for (const px of [108,471]) windowAt(px,288,335,.69);
+    for (const px of [247,287,327]) windowAt(px,287,338,.83,false);
+    // The broad masonry fields have shallow moulded heads and no middle lights.
+    for (const [left,right] of [[46,162],[230,354],[415,530]]) {
+      const t = station(right), length = station(left)-t;
+      panel(left,right,level(257),level(202),'rubble:#a79a83,#ae9986',.008);
+      k.boxF(face,t,level(199),length,.16,.012,.18,trim);
+      for (const edge of [t,t+length-.16]) k.boxF(face,edge,level(217),.16,.62,.012,.11,trim);
+    }
+    k.boxF(face,0,level(150)-.14,face.len,.14,.012,.155,dark);
+  }
+  // Dark foundation blocks stop below the lowest sills. Stone imposts and
+  // a corbelled eave separate the upper lights from the roof in the snow view.
+  panel(0,span,level(380),level(352),dark,.013);
+  k.boxF(face,0,EAVE-.28,face.len,.18,.005,.18,trim);
+  for (let t=.23; t<face.len-.22; t+=.59) k.boxF(face,t,EAVE-.46,.17,.18,.012,.13,trim);
+  ucFace(k,face,ucRect(0,.04,face.len,EAVE),0,COURT_WALL,holes);
+  k.boxF(face,0,.40,face.len,.25,.006,.11,dark);
+}
+
 function courtyard(k:Kit) {
-  const f=ucFrame(k,westCloister), timber='paint:#ab9c79', timberDark='paint:#554d3c';
-  const canopy=2.08, posts=17, pitch=f.len/posts;
+  const f=ucFrame(k,westCloister), timber='paint:#d2bd95', timberDark='paint:#554d3c';
+  const canopy=2.08, posts=22, pitch=f.len/posts;
   ucFace(k,f,ucRect(0,.04,f.len,EAVE), .012,COURT_WALL);
+  ucFace(k,f,ucRect(.01,.29,f.len-.01,4.38),.026,'brick:#59463c,#493c32');
   ucBayRows(k,westCloister,10,[4.76,9.38],(f,t,y,row)=>ucOutline(k,f,t,y,1.08,row?1.84:2.35,'segmental'));
   k.quad(k.at(f,0,3.65,canopy+.23),k.at(f,f.len,3.65,canopy+.23),
     k.at(f,f.len,4.44,.02),k.at(f,0,4.44,.02),ROOF_D);
   k.quad(k.at(f,0,3.61,canopy+.24),k.at(f,f.len,3.61,canopy+.24),
     k.at(f,f.len,4.40,.03),k.at(f,0,4.40,.03),timberDark);
   k.boxF(f,0,3.48,f.len,.19,canopy-.15,canopy+.27,timberDark);
+  // ERA MG0483. Raised planted strip, stopped either side of the gate and short of the north cross-walk.
+  k.boxF(f,0,3.51,f.len,.095,canopy+.27,canopy+.31,timber);
+  for(const [a,b] of [[8.7,35.72],[40.57,43.06]]){
+    k.boxF(f,a,.005,b-a,.25,2.31,3.42,COURT_TRIM);
+    k.boxF(f,a-.03,.255,b-a+.06,.07,3.22,3.47,'ashlar:#c9bea2');
+    k.boxF(f,a,.255,b-a,.034,2.36,3.205,'paint:#483b2c');
+    for(let i=0,t=a+.045;t<b-.14;i++,t+=.89){
+      const w=Math.min(.89,b-t);
+      k.boxF(f,t,.284,w,.42+.042*(i%3),2.42,3.17,i%2?'paint:#556738':'paint:#657844');
+      k.boxF(f,t+.03,.683+.042*(i%3),w-.06,.14,2.48,3.12,'paint:#657844');
+    }
+  }
+  // Two short returns beneath the roof. Keep the walk through the cloister open.
+  for(const t of [0,f.len-.055]){
+    k.boxF(f,t,3.39,.055,.15,.022,2.34,timber);
+    k.quad(k.at(f,t,3.54,.03),k.at(f,t,4.43,.03),k.at(f,t,3.65,2.32),k.at(f,t,3.54,2.32),timber,t===0?f.u.clone().negate():f.u);
+  }
   k.boxF(f,.02,.04,f.len-.04,.23,.02,canopy+.25,COURT_TRIM);
   for(let i=0;i<=posts;i++){
     const t=Math.max(.15,Math.min(f.len-.15,i*pitch)), pos=k.at(f,t,0,canopy);
-    k.ngon(pos.x,pos.z,.108,.82,2.84,timber,8);
+    k.ngon(pos.x,pos.z,.119,.79,2.84,timber,8);
+    k.boxF(f,t-.215,2.78,.43,.06,canopy-.2,canopy+.21,COURT_TRIM);
+    k.boxF(f,t-.10,3.17,.2,.32,.06,canopy+.14,timber);
+    k.boxF(f,t-.14,.27,.28,.28,canopy-.14,canopy+.14,COURT_WALL);
+    for(const [rad,y,h] of [[.148,.82,.075],[.136,2.60,.055],[.167,2.655,.065],[.202,2.72,.064]])
+      k.ngon(pos.x,pos.z,rad,y,y+h,'paint:#d8c79f',8);
+    k.boxF(f,t-.235,2.97,.47,.075,canopy-.19,canopy+.19,timber);
     k.boxF(f,t-.16,.55,.32,.25,canopy-.18,canopy+.17,COURT_TRIM);
     k.boxF(f,t-.15,2.79,.30,.19,canopy-.15,canopy+.16,timber);
     for(const sign of [-1,1]){
       if((i===0&&sign<0)||(i===posts&&sign>0))continue;
-      ucFace(k,f,[[t,2.94],[t+sign*.52,3.49],[t+sign*.71,3.49],[t+sign*.13,2.94]],canopy+.06,timber);
+      const brace:[number,number][]=[[t,3.05],[t+sign*.52,3.49],[t+sign*.71,3.49],[t+sign*.13,3.05]];
+      for(const d of [canopy-.09,canopy+.09])ucFace(k,f,brace,d,timber);
+      for(const i of [0,2]){
+        const a=brace[i], b=brace[i+1];
+        k.quad(k.at(f,...a,canopy-.09),k.at(f,...b,canopy-.09),k.at(f,...b,canopy+.09),k.at(f,...a,canopy+.09),timber);
+      }
     }
-    if(i<posts && Math.abs(k.at(f,t+pitch/2,0,0).z-1012.25)>2.9)
+    if(i<posts && Math.abs(k.at(f,t+pitch/2,0,0).z-1012.25)>2.9){
       k.boxF(f,t+.13,.28,pitch-.26,.55,canopy-.13,canopy+.14,COURT_WALL);
+      k.boxF(f,t+.165,.83,pitch-.33,.092,canopy-.18,canopy+.19,COURT_TRIM);
+    }
   }
+  // MG0483 shows a few arched lights in shadow behind the paired collars.
+  const deep={...f,o:k.at(f,0,0,.04)};
+  for(const station of [12.2,16.1,20.1,24.08])ucOutline(k,deep,station,1.19,.85,1.85,'round',COURT_TRIM);
   const end=ucFrame(k,cloisterEnd);
   for(const [t,y,w,h] of [[2.1,1.74,1.25,2.6],[4.8,5.82,1.36,2.75],[4.8,9.33,1.03,2.14],[7.55,1.77,1.16,2.6]])
     ucOutline(k,end,t,y,w,h,'segmental');
   k.crossGable(end,2.1,5.30,EAVE,15.13,COURT_WALL,ROOF_D,COURT_TRIM,4.2);
 
-  for(const wall of [courtSouthW,courtSouthE]){
-    const back=ucFrame(k,wall);
-    ucFace(k,back,ucRect(0,.04,back.len,EAVE),.009,COURT_WALL);
-    ucBayRows(k,wall,4,[1.45,5.15,8.56],(f,t,y,row)=>{
-      if(row===0) ucOutline(k,f,t,y,.88,1.52,'segmental');
-      else if(row===1)lights(k,f,t,y,2.72,.69,2,.95);
-      else ucOutline(k,f,t,y,1.37,3.17,'round');
-    });
-    for(const y of [1.25,4.95,8.25])k.boxF(back,0,y,back.len,.14,-.04,.17,COURT_TRIM);
-  }
+  northHall(k,courtSouthE,true);
+  northHall(k,courtSouthW,false);
   const rear=ucFrame(k,courtCentre), mid=rear.len/2;
   ucFace(k,rear,ucRect(mid-4.22,.04,mid+4.22,EAVE),.10,COURT_WALL);
   const rearFace={...rear,o:k.at(rear,0,0,.10)};
   lights(k,rearFace,mid,1.95,2.68,.78,2,1.06);
   for(const d of [-2.54,0,2.54])ucOutline(k,rearFace,mid+d,5.78,.92,2.58);
+  // Historic stair bands and two-light lower hood in MG0479.
+  for(const y of [.58,5.32,8.55])k.boxF(rear,mid-4.23,y,8.46,.145,.1,.32,COURT_TRIM);
+  for(const t of [mid-4.24,mid+3.97])k.boxF(rear,t,0,.27,12.55,.1,.34,COURT_WALL);
+  for(const t of [mid-1.31,mid,mid+1.31]){
+    k.boxF(rear,t-.085,1.85,.17,1.98,.18,.37,COURT_TRIM);
+    k.boxF(rear,t-.15,3.83,.30,.18,.18,.44,COURT_TRIM);
+  }
   const entry=mid+4.91;
   roundReveal(k,rear,entry,.66,.10,2.40,.33,.06,COURT_TRIM,.21);
   ucFace(k,rear,ucArch(entry,.65,.10,2.40),.058,'paint:#3d3027');
@@ -746,8 +914,22 @@ function westernReturns(k:Kit){
   ucBayRows(k,westBeyond,4,[1.92,4.96,9.11],(f,t,y,row)=>ucOutline(k,f,t,y,row===2?1.0:.91,row===0?1.75:2.32,row?'round':'segmental'));
   for(const y of [1.76,4.52,8.63,12.19])k.boxF(f,0,y,f.len,.13,-.03,.15,COURT_TRIM);
   const b=ucFrame(k,bissell);
+  // Garden gable. Exposed short range under the lower roof in ERA fig 5.
+  k.gable({cx:802.81,cz:965.72,w:7.26,d:6.99},3.51,7.24,ROOF_D,COURT_WALL,.14);
+  k.chimney(804.64,966.45,.79,.85,5.15,9.54,COURT_WALL,COURT_TRIM);
+  k.boxF(b,7.04,8.23,6.69,.13,-.06,.24,COURT_TRIM);
   for(const [t,y,w,h] of [[3.7,1.24,1.00,2.35],[6.1,1.24,.99,2.38],[8.3,4.27,.85,2.1],[10.0,4.32,1.18,2.4],[11.66,4.30,.73,2.3],[15.64,1.28,1.08,2.4]])
     ucOutline(k,b,t,y,w,h,'round');
+  // Hedge conceals the porch foot in figure 5.
+  const oak='paint:#bfa586';
+  k.boxF(b,0,3.43,3.02,.17,-.13,2.04,oak);
+  k.quad(k.at(b,0,3.62,2.12),k.at(b,3.1,3.62,2.12),k.at(b,3.1,5.44,-.14),k.at(b,0,5.44,-.14),ROOF_D);
+  for(const t of [.17,2.75]){
+    k.boxF(b,t,0,.16,3.44,1.72,1.90,oak);
+    const r=k.edge(799.2+t,969.15+t*.02,799.2+t,971.25+t*.02,[1,0]);
+    for(const offset of [0,.15])ucFace(k,r,[[.2,3.43],[.48,3.43],[1.78,2.29],[1.78,2.07]],offset,oak);
+    for(const [a,y,h] of [[.20,3.43,2.07],[.48,3.43,2.29]])k.quad(k.at(r,a,y),k.at(r,1.78,h),k.at(r,1.78,h,.15),k.at(r,a,y,.15),oak);
+  }
   k.crossGable(b,7.05,6.70,8.55,13.29,COURT_WALL,ROOF_D,COURT_TRIM,4.2);
 }
 
@@ -801,6 +983,57 @@ function croft(k:Kit) {
     [.87,12.94,13.24],[.70,13.24,14.02],[.80,14.02,14.17],[.63,14.17,15.16]]) {
     k.ngon(stackX,stackZ,rad,base,top,WALL,8,ROOF_D);
   }
+  // Terrace reverse, 2017. Heights and drop remain provisional.
+  k.prism([[816.1,1029.8],[825.74,1029.71],[825.74,1039.48],[815.94,1039.47]],0,4.33,COURT_WALL,ROOF_D);
+  const n=ucFrame(k,croftNorth,.17), cuts:[number,number][][]=[];
+  const trim='ashlar:#b7a789';
+  for(const [t,r,y,spring] of [[1.13,.62,1.04,3.21],[3.18,.62,1.04,3.21],[5.23,.62,1.04,3.21],[7.28,.62,1.04,3.21],
+    [9.32,.77,.67,2.65],[11.39,.77,.15,2.65],[13.46,.77,.15,2.65],[15.42,.57,.25,2.42]]){
+    const door=t===13.46||t===11.39||t===15.42;
+    const cut=roundReveal(k,n,t,r,y,spring,.51,.04,trim,.14);
+    cuts.push(cut);
+    ucFace(k,n,cut,.035,door?'paint:#452e23':'glass:#263131');
+    k.boxF(n,t-r-.05,y-.12,2*r+.1,.12,.041,.62,trim);
+    if(!door)k.boxF(n,t-r,spring-.08,2*r,.08,.05,.135,FRAME);
+    k.boxF(n,t-.032,y,.064,spring-y,.05,.12,door?DOOR:FRAME);
+    if(door){
+      for(const dx of [-r,r-.085])k.boxF(n,t+dx,y,.085,spring-y,.05,.16,DOOR);
+      k.boxF(n,t-r,y,2*r,.57,.05,.14,DOOR);
+      k.boxF(n,t+.12,y+.84,.042,.42,.13,.24,IRON);
+    }else k.boxF(n,t-r,(spring+y)/2,2*r,.058,.05,.12,FRAME);
+  }
+  ucFace(k,n,ucRect(0,0,n.len,4.35),.51,COURT_WALL,cuts);
+  for(const t of [0,n.len-.045])k.boxF(n,t,0,.045,4.35,-.22,.5,COURT_WALL);
+  k.boxF(n,0,4.34,n.len,.19,-.19,.82,trim);
+  k.quad(k.at(n,0,4.55,.85),k.at(n,14.6,4.55,.85),k.at(n,14.6,6.56,-2.3),k.at(n,0,6.56,-2.3),ROOF_D);
+  k.quad(k.at(n,0,6.56,-2.3),k.at(n,9.66,6.56,-2.3),k.at(n,9.66,4.34,-9.87),k.at(n,0,4.34,-9.87),ROOF_D);
+  // Return the soffit to the terrace beam and the end of the north window run to the low prism.
+  k.quad(k.at(n,0,4.525,.86),k.at(n,0,4.525,-.2),k.at(n,14.56,4.525,-.2),k.at(n,14.56,4.525,.86),trim,n.n.clone().set(0,-1,0));
+  k.boxF(n,0,0,.085,4.35,-.47,.51,COURT_WALL);
+  const cheek=k.edge(816.1,1028.78,816,1039.47,[-1,0]);
+  ucFace(k,cheek,[[0,4.33],[0,4.55],[3.15,6.56],[10.69,4.33]],0,COURT_WALL);
+  k.boxF(n,.01,0,14.51,.034,.54,2.04,COURT_TRIM);
+  for(let i=0;i<=6;i++)k.boxF(n,.15+i*1.26,.034,.057,.9,.95,1.01,IRON);
+  k.boxF(n,.12,.93,7.7,.065,.94,1.02,IRON);
+  // The narrow return continues above the low roof in the 140 degree reverse.
+  k.boxF(n,14.65,0,1.46,.13,.63,1.01,trim);
+  // March 2017 terrace. Taller eave and raised head at the four west lights.
+  k.boxF(n,0,4.51,8.37,1.34,-2.13,.48,COURT_WALL);
+  k.boxF(n,-.03,5.85,8.48,.18,-2.12,.65,trim);
+  for(const t of [1.13,3.18,5.23,7.28])k.boxF(n,t-.76,.78,1.52,.135,.49,.68,COURT_TRIM);
+  // Facing the terrace, the narrow side door is immediately beside a return with two tall arched sashes.
+  const west=k.edge(832.33,1027.92,832.49,1018.12,[-1,0]);
+  k.boxF(west,0,.02,west.len,10.96,-.24,.24,COURT_WALL);
+  const wall={...west,o:k.at(west,0,0,.25)};
+  for(const t of [1.45,3.86]){
+    ucOutline(k,wall,t,1.13,1.34,3.07);
+    k.boxF(west,t-.82,.91,1.64,.185,.23,.54,trim);
+  }
+  for(const y of [.72,4.79])k.boxF(west,0,y,5.24,.13,.23,.42,COURT_TRIM);
+  ucOutline(k,wall,1.45,5.32,1.04,2.2,'segmental');
+  k.boxF(n,14.53,4.47,1.68,5.88,-1.32,.54,COURT_WALL);
+  ucOutline(k,{...n,o:k.at(n,0,0,.55)},15.37,5.66,.82,2.46);
+  k.boxF(n,14.48,10.35,1.78,.17,-1.39,.67,trim);
   const lower=ucFrame(k,croftLink), H=5.44, depth=.60;
   for(let i=0;i<5;i++){
     const t=lower.len/5*(i+.5);
@@ -856,7 +1089,7 @@ function courtyardLift(k: Kit) {
   // The exposed north and west sides meet above a three-light stone base.
   const front=k.edge(871.17,1021.09,873.65,1021.09,[0,-1]);
   const flank=k.edge(871.17,1021.09,871.17,1023.12,[-1,0]);
-  const copper='paint:#4d3841', panels=['paint:#614757','paint:#6b4b58','paint:#59404c'], glass='glass:#37444b', foot=4.15, top=17.28;
+  const copper='paint:#654653', panels=['paint:#93677d','paint:#865b74','paint:#75465b'], glass='glass:#37444b', foot=4.15, top=17.28;
   for(const wall of [front,flank]){
     ucFace(k,wall,ucRect(0,.04,wall.len,foot),.011,COURT_WALL);
     ucFace(k,wall,ucRect(0,foot,wall.len,top),.005,copper);
@@ -877,6 +1110,24 @@ function courtyardLift(k: Kit) {
     k.at(pent,2.59,foot-.24,.42),k.at(pent,-.11,foot-.24,.42),ROOF_D);
   for(const t of [.47,1.23,1.99]) ucOutline(k,front,t,1.68,.55,1.70,'round',COURT_TRIM);
   const link=k.edge(871.19,1023.14,869.66,1024.84,[-1,-1]);
+  // MG0479. The low stone cheek runs under the glazing. Fold the upper skin back into the stair.
+  const east=k.edge(873.65,1021.09,873.65,1023.2,[1,0]);
+  const south=k.edge(873.65,1023.2,871.17,1023.12,[0,1]);
+  for(const f of [east,south]){
+    ucFace(k,f,ucRect(0,.01,f.len,foot),0,COURT_WALL);
+    ucFace(k,f,ucRect(0,foot,f.len,top),0,copper);
+  }
+  k.box({cx:872.41,cz:1022.14,w:2.52,d:2.14},top-.03,top+.07,copper,ROOF_D);
+  for(const f of [link,flank,front]){
+    k.boxF(f,0,.01,f.len,.55,.005,.074,'rubble:#524c43,#64584c');
+    k.boxF(f,0,.56,f.len,.105,.004,.13,COURT_TRIM);
+  }
+  k.boxF(link,-.06,.014,link.len+.11,3.47,-.16,.004,COURT_WALL);
+  k.boxF(link,-.06,3.46,link.len+.12,.11,-.08,.134,ROOF_D);
+  k.boxF(link,-.02,13.19,link.len+.04,.12,-.12,.16,ROOF_D);
+  k.boxF(k.edge(873.62,1021.64,874.46,1021.64,[0,-1]),0,.01,.84,12.43,-.09,.015,COURT_WALL);
+  k.quad(k.at(pent,-.11,foot-.275,.42),k.at(pent,2.59,foot-.275,.42),k.at(pent,2.59,foot-.035,-.1),k.at(pent,-.11,foot-.035,-.1),ROOF_D);
+  k.boxF(pent,-.11,foot-.29,2.7,.061,.41,.448,IRON);
   ucFace(k,link,ucRect(0,3.48,link.len,13.21),.013,glass);
   for (const y of [4.38,7.55,10.58,13.18]) k.boxF(link,0,y,link.len,.09,-.01,.07,IRON);
   k.boxF(link,link.len*.53,3.48,.066,9.68,-.02,.06,IRON);
@@ -897,7 +1148,7 @@ const model: BuildingModel = {
   views: [...southFrontViews, {
     label: 'South front from the southwest lawn, May 2026 (estimated camera)',
     cam: [825.95, 1.6, 1170.22], look: [881.09, 19.99, 1042.86], fov: 29.93,
-    imageSize: [1024,683], ref: '../map-pipeline/reference/photos/university-college/web/south-front-2026.jpg',
+    imageSize: [1024,683], ref: '../map-pipeline/reference/photos/university-college/web/south-front-2026-original.jpg',
   }, {
     label: 'East stair turret and gabled pavilion · Tiffany.anne.t, 2011',
     cam: [946.022, 1.831, 1035.450], look: [927.705, 9.026, 1031.883], fov: 66.815,
@@ -906,9 +1157,61 @@ const model: BuildingModel = {
     label: 'East wing and Senate entrance from the Circle · Fitri Penyalai, 2018',
     cam: [949.537, 0.652, 959.457], look: [935.131, 4.180, 972.874], fov: 62.949,
     imageSize: [960, 720], ref: '../map-pipeline/reference/photos/university-college/web/senate-2018.jpg',
-  }, ...westViews, ...wholeViews],
+  }, ...westViews, ...wholeViews, {
+    label: 'Doublespace for Studio KSA, Clark Quadrangle winter hall elevations',
+    cam: [875.62503,1.7,982.38384], look: [876.00448,9.05727,1000.97757], fov: 84.99154,
+    imageSize: [1024,768], ref: 'https://images.squarespace-cdn.com/content/v1/5ed69beb350a914ac27a60f5/1665605198264-OWUFN8F9XVJ5YMJR6WUP/231-KSARC%2BUniversity%2BCollege.jpg',
+  }, {
+    label: 'ERA figure 1, Front Campus south elevation, 2025',
+    cam: [877.91925,1.65,1170.00162], look: [878.32808,3.68892,1150.11002], fov: 44.44855,
+    imageSize: [1024,632], ref: heritage + '#page=67',
+  },
+    {"label":"Croft terrace","cam":[826.6,1.55,1022.1],"look":[828.24,2.79,1030],"fov":98,"imageSize":[900,600],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6626183,-79.3962035&heading=176&pitch=4&fov=85"},
+    {"label":"Croft gable","cam":[826.6,1.55,1022.1],"look":[831.86,2.61,1028.42],"fov":98,"imageSize":[900,600],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6626183,-79.3962035&heading=140&pitch=4&fov=85"},
+    {"label":"Laidlaw low lights","cam":[887.76,2.42,952.52],"look":[886.05,3.01,959],"fov":85,"imageSize":[900,600],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6633703,-79.3957118&heading=179&pitch=4&fov=85"},
+    {"label":"Back Campus reverse","cam":[865.84,1.55,939.17],"look":[865.77,3.04,959],"fov":85,"imageSize":[900,600],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6634378,-79.396022&heading=164&pitch=4&fov=85"},
+    {"label":"Circle lower bays","cam":[934.53,1.55,1013.62],"look":[922,3.12,1013.4],"fov":97,"imageSize":[900,600],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=43.6628555,-79.3949025&heading=253&pitch=4&fov=85"},
+    {"label":"Arcade ramp","cam":[846.95,2.13,985.03],"look":[854.4,1.7,981.3],"fov":68,"imageSize":[990,720],"ref":"https://media.eraarch.ca/wp-content/uploads/2025/07/15170748/UofTQuad_MG0457_MinaM-scaled.jpg"},
+    {"label":"Cloister braces","cam":[846.9,1.37,1005.9],"look":[843.23,1.72,990],"fov":58,"imageSize":[990,720],"ref":"https://media.eraarch.ca/wp-content/uploads/2025/07/15170804/UofTQuad_MG0483_MinaM-scaled.jpg"},
+    {"label":"North terrace reverse","cam":[817,1.55,1024],"look":[828,2.65,1029],"fov":82,"imageSize":[900,600]},
+    {"label":"Laidlaw curb","cam":[854,1.55,954],"look":[865.77,3.04,959],"fov":85,"imageSize":[900,600]},
+    {"label":"Circle reverse","cam":[931,1.55,1001],"look":[922,2.65,1015],"fov":82,"imageSize":[900,600]},
+    {"label":"Arcade reverse","cam":[890,1.55,987],"look":[864,2.65,982],"fov":82,"imageSize":[900,600]},
+    {"label":"Cloister underside","cam":[842.35,1.55,985],"look":[842,2.65,1004],"fov":82,"imageSize":[900,600]},
+    {"label":"Porch","cam":[801,1.55,976],"look":[802,2.65,969],"fov":82,"imageSize":[900,600]},
+    {"label":"Porch reverse","cam":[808,1.55,974],"look":[801,2.65,970],"fov":82,"imageSize":[900,600]},
+    {"label":"Portal west","cam":[873,1.27,1053],"look":[879.4,2.4,1049],"fov":79,"imageSize":[810,540]},
+    {"label":"Portal east","cam":[884,1.27,1053],"look":[879.4,2.6,1049],"fov":79,"imageSize":[810,540]},
+    {"label":"Orders","cam":[879.6,1.27,1051],"look":[879.4,3.8,1049],"fov":79,"imageSize":[810,540]},
+    {"label":"Front west","cam":[839,1.27,1052],"look":[874,6,1044],"fov":79,"imageSize":[810,540]},
+    {"label":"Front east","cam":[917,1.27,1053],"look":[884,6,1044],"fov":79,"imageSize":[810,540]},
+    {"label":"Senate steps","cam":[930,1.27,990],"look":[921,3,998],"fov":79,"imageSize":[810,540]},
+    {"label":"Turret return","cam":[931,1.27,1047],"look":[921,4,1034],"fov":79,"imageSize":[810,540]},
+    {"label":"Laidlaw door","cam":[912,1.27,966],"look":[906,3,962],"fov":79,"imageSize":[810,540]},
+    {"label":"Kitchen return","cam":[824,1.27,949],"look":[817,3,956],"fov":79,"imageSize":[810,540]},
+    {"label":"West gate","cam":[825,1.27,1011],"look":[830,3,1012],"fov":79,"imageSize":[810,540]},
+    {"label":"West gate reverse","cam":[827,1.27,1016],"look":[830,2,1012],"fov":79,"imageSize":[810,540]},
+    {"label":"Croft link","cam":[829,1.27,1056],"look":[823,4,1049],"fov":79,"imageSize":[810,540]},
+    {"label":"Croft underside","cam":[823,1.27,1027],"look":[828,4,1029],"fov":79,"imageSize":[810,540]},
+    {"label":"Copper foot","cam":[870,1.27,1018],"look":[873,3,1022],"fov":79,"imageSize":[810,540]},
+    {"label":"Lift west","cam":[868,1.27,1021],"look":[871,5,1024],"fov":79,"imageSize":[810,540]},
+    {"label":"Arcade soffit","cam":[856,1.27,982.78],"look":[853,4,982],"fov":79,"imageSize":[810,540]},
+    {"label":"Cloister north","cam":[845.85,1.27,983],"look":[843,2.2,997],"fov":79,"imageSize":[810,540]},
+    {"label":"East court","cam":[898,1.27,1009],"look":[905,3,997],"fov":79,"imageSize":[810,540]},
+    {"label":"West range recess","cam":[854,1.27,1046],"look":[848,3,1041],"fov":79,"imageSize":[810,540]},
+    {"label":"East range recess","cam":[896,1.27,1047],"look":[908,4,1040],"fov":79,"imageSize":[810,540]},
+    {"label":"Terrace return","cam":[898,1.27,998],"look":[896,2,992],"fov":79,"imageSize":[810,540]},
+    {"label":"South stair","cam":[884,1.27,1018],"look":[878,4,1022],"fov":79,"imageSize":[810,540]},
+    {"label":"Croft tangent","cam":[804,1.27,1049],"look":[812,4,1043],"fov":79,"imageSize":[810,540]},
+    {"label":"Senate reverse","cam":[930,1.27,1006],"look":[920,2,996],"fov":79,"imageSize":[810,540]},
+  ],
   facades: [
     ...wholeFaces,
+    // Review bounds for existing details in views 9, 16 and 17. Croft uses the chord through the outer lights.
+    { label: 'Joining wing, two upper lights', a: [821.53,959.20], b: [824.26,959.20], photos: 1 },
+    { label: 'Croft southwest drum group', a: [809.927,1052.475], b: [808.534,1050.062], photos: 1 },
+    { label: 'Lift, north base and copper', a: [871.17,1021.09], b: [873.65,1021.09], photos: 1 },
+    { label: 'Lift, west return upper cladding', a: [871.17,1021.09], b: [871.17,1023.12], photos: 1 },
     westApproachFace,
     ...eastFaces.map(({label,a,b,photos})=>({label,a:[a[0],a[1]] as [number,number],b:[b[0],b[1]] as [number,number],photos})),
     ...[porch, tower].map(({ cx, cz, w, d }) => ({
@@ -926,6 +1229,11 @@ const model: BuildingModel = {
       // ground level. Their independent walls and roofs supply these volumes.
       if (i / 2 >= 12 && i / 2 <= 25) continue;
       // The low former kitchen occupies only the northeast corner of the northwest wing.
+      if(x===816.1 && z===1029.8){
+        // Stop the high west range at its existing hip. The terrace has a low independent roof.
+        poly.push([825.70,1039.36],[825.70,1029.71]);
+        continue;
+      }
       if (x===819.7 && z===952.5) {
         poly.push([809.70,952.447],[809.70,959.20]);
         continue;
@@ -943,6 +1251,19 @@ const model: BuildingModel = {
         if(z===1033.6) poly.push([922.22,1033.6],[924.60,1034.45]);
       } else poly.push([x,z]);
     }
+    // Split off the garden range under the two distinct roof heights visible in figure 5.
+    const garden=poly.findIndex(([x,z])=>x===818.7&&z===969.4);
+    const endGarden=poly.findIndex(([x,z])=>x===799.3&&z===964.7);
+    const lower=poly.slice(garden,endGarden+1);
+    lower.push([799.36,962.35],[818.7,962.35]);
+    poly.splice(garden+1,endGarden-garden,[818.7,962.35],[799.36,962.35]);
+    k.prism(lower,0,3.51,WALL,ROOF_D);
+    k.prism([[806.43,962.36],[818.69,962.36],[818.69,969.39],[806.43,969.13]],3.51,8.55,WALL,ROOF_D);
+    k.gable({cx:812.56,cz:965.86,w:12.28,d:7.02},8.55,12.11,ROOF_D,COURT_WALL,.12);
+    k.chimney(815.18,965.45,1.25,.86,10.2,13.9,COURT_WALL,TRIM);
+    // Recess only the photographed west threshold. Leave the unsurveyed inner passage closed.
+    const gate=poly.findIndex(([x,z])=>x===830&&z===1012.3);
+    poly.splice(gate,2,[829.99,1013.8],[832.09,1013.8],[832.09,1010.77],[829.99,1010.77]);
     k.prism(poly, 0, EAVE, WALL, ROOF_D);
 
     // ---- roofs (gables along each range, hips on the end blocks)
@@ -979,14 +1300,16 @@ const model: BuildingModel = {
     for (const s of southWalls) {
       const F = k.edge(s.a, s.z, s.b, s.z, [0, 1]);
       for (const y of COURSES) k.band(F, 0, F.len, y, 0.28, 0.1, TRIM);
-      k.boxF(F, 0, 0, F.len, 1.0, 0, 0.12, TRIM);                    // plinth
+      k.boxF(F, 0, 0, F.len, .44, 0, 0.12, TRIM);                    // plinth
+      k.corbelTable(F,.1,F.len-.1,11.78,TRIM,.6);
+      k.boxF(F,0,6.89,F.len,.16,-.01,.185,COURT_WALL);
       const slot = F.len / s.bays;
       for (let b = 0; b < s.bays; b++) {
         for (let f = 0; f < 3; f++) {
           const { y, h } = FLOORS[f];
           if (f === 0) {                                     // low basement lights
             const w = s.kind === 'pair' ? 1.6 : 0.9;
-            k.window(F, b * slot + (slot - w) / 2, y, w, h, { shape: 'segmental', frame: FRAME, panes: [2, 1], surround: TRIM, sw: 0.14, proj: 0.12 });
+            k.window(F, b * slot + (slot - w) / 2, y, w, h, { shape: 'segmental', frame: FRAME, panes: [2, 1], surround: TRIM, sw: 0.14, proj: 0.21, recess:.16 });
           } else if (s.kind === 'pair') {
             const w = Math.min(2.3, slot - 0.9);
             k.arcadedWindow(F, b * slot + (slot - w) / 2, y, w, h, 2, { frame: FRAME, panes: [1, 3], surround: TRIM, sw: 0.22, proj: 0.14 });
@@ -1001,6 +1324,12 @@ const model: BuildingModel = {
     k.crossGable(k.edge(869.2, 1044.0, 874.5, 1044.0, [0, 1]), 0, 5.3, EAVE, EAVE + 3.4, WALL, ROOF, TRIM, 4);
     k.crossGable(k.edge(884.4, 1043.8, 888.6, 1043.8, [0, 1]), 0, 4.2, EAVE, EAVE + 3.0, WALL, ROOF, TRIM, 4);
 
+    // Front Campus reveals on the short setbacks between the arches.
+    for(const [x,z,end,n] of [[847,1041.07,1045,1],[869.2,1041,1044,-1],[888.6,1040.6,1043.8,1],[913.3,1040.6,1044.4,-1]]){
+      const f=k.edge(x,z,x,end,[n,0]);
+      for(const y of COURSES) k.boxF(f,0,y,f.len,.28,-.045,.104,TRIM);
+      k.boxF(f,0,0,f.len,.44,-.04,.121,TRIM);
+    }
     // ---- the tower
     const T = tower;
     const TOP = 27.4;   // parapet top ~28.5
@@ -1014,7 +1343,7 @@ const model: BuildingModel = {
       if (s === '+z') {
         const width = 1.48, height = 3.15;
         for (const center of [3.24, 4.95, 6.66]) {
-          k.window(F, center - width / 2, 20.3, width, height, { shape: 'round', glass: 'paint:#292621', surround: TRIM, sw: 0.11, proj: 0.22 });
+          k.window(F, center - width / 2, 20.3, width, height, { shape: 'round', glass: 'paint:#322d26', surround: TRIM, sw: 0.11, proj: 0.22 });
           for (let y = 0.2; y < height - 0.05; y += 0.22) {
             const archY = Math.max(0, y + 0.07 - (height - width / 2));
             const half = Math.sqrt((width / 2) ** 2 - archY ** 2) - 0.045;
@@ -1023,6 +1352,16 @@ const model: BuildingModel = {
         }
       } else {
         k.arcadedWindow(F, 2.15, 20.3, 5.6, 3.0, 3, { glass: 'paint:#3b3a37', surround: TRIM, sw: 0.32, proj: 0.2, tympanum: TRIM });
+      }
+      if(s==='+z'){
+        for(const t of [2.36,4.095,5.805,7.54]){
+          k.boxF(F,t-.11,20.14,.22,2.49,.09,.31,COURT_TRIM);
+          k.boxF(F,t-.165,22.63,.33,.18,.085,.35,TRIM);
+        }
+        for(const t of [.06,F.len-1.34]){
+          k.boxF(F,t,26.34,1.28,2.51,-.4,.57,WALL);
+          k.boxF(F,t-.045,28.85,1.37,.18,-.47,.63,TRIM);
+        }
       }
       // blind arcade frieze
       for (let i = 0; i < 7; i++) k.window(F, 1.25 + i * 1.07, 18.05, 0.72, 0.95, { shape: 'round', glass: 'paint:#57534d', surround: TRIM, sw: 0.08, proj: 0.1 });

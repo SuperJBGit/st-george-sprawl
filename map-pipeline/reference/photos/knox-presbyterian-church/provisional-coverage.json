@@ -1,0 +1,158 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Fellowship Centre east wall",
+      "a": [
+        345.71,
+        914.03
+      ],
+      "b": [
+        345.75,
+        920.87
+      ],
+      "view": 8,
+      "note": "Broad masonry backdrop to the glazed chapel link. The crop and tree limit the visible upper wall. Check the north end in a level street oblique."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Spadina belfry east",
+      "a": [
+        356.28,
+        877.06
+      ],
+      "b": [
+        356.12,
+        884.47
+      ],
+      "view": 1,
+      "note": "Paired louvres and corner buttresses. Crown height estimated from the City maximum."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "North tower return",
+      "a": [
+        348.57,
+        877.1
+      ],
+      "b": [
+        356.28,
+        877.06
+      ],
+      "view": 1,
+      "note": "Paired belfry openings continue around the corner. Lower courses partly screened by trees."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "North nave bays",
+      "a": [
+        335.68,
+        880.74
+      ],
+      "b": [
+        348.6,
+        880.84
+      ],
+      "view": 2,
+      "note": "Repeated lancets and buttresses. Verify basement apertures behind vehicles."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "South nave bays",
+      "a": [
+        336.19,
+        903.62
+      ],
+      "b": [
+        348.71,
+        903.77
+      ],
+      "view": 5,
+      "note": "Nave window grouping and buttress faces. Fence obscures grade."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "South transept gable",
+      "a": [
+        326.41,
+        906.27
+      ],
+      "b": [
+        336.16,
+        906.39
+      ],
+      "view": 5,
+      "note": "Three lancets and gable profile; lower west end is screened by shed."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Sunday School north",
+      "a": [
+        306.33,
+        875.55
+      ],
+      "b": [
+        317.37,
+        875.69
+      ],
+      "view": 3,
+      "note": "Brick and upper pale sash seen obliquely beyond transept. Verify western bays."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Sunday School west rear",
+      "a": [
+        306.33,
+        875.55
+      ],
+      "b": [
+        306,
+        907.24
+      ],
+      "view": 7,
+      "note": "Upper two rows, chimneys and flatter eave resolve. Bin enclosure masks grade."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Sunday School south projection",
+      "a": [
+        314.9,
+        908.59
+      ],
+      "b": [
+        326.39,
+        908.73
+      ],
+      "view": 6,
+      "note": "Projecting south bay and masonry returns; confirm openings near church joint."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Chapel north wall",
+      "a": [
+        351.2,
+        919.32
+      ],
+      "b": [
+        358.96,
+        919.26
+      ],
+      "view": 9,
+      "note": "Dark brick plane, projecting pale coping and corner piers. Glazed link depth uncertain."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Chapel Spadina return",
+      "a": [
+        359.62,
+        919.88
+      ],
+      "b": [
+        359.7,
+        927.4
+      ],
+      "view": 8,
+      "note": "Plain brick with low metal eave, inward curving roof and steel finial. Confirm eave height."
+    }
+  ]
+}

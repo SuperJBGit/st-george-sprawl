@@ -1,0 +1,20 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "George Ignatieff Theatre",
+      "label": "Auditorium northwest chamfer above the connected lobby",
+      "a": [
+        845.24,
+        656.0
+      ],
+      "b": [
+        850.78,
+        650.23
+      ],
+      "view": 2,
+      "minY": 3.88,
+      "maxY": 4.38,
+      "note": "The Level 1 plan supports the continuous wrap against City 751. The theatre module closes the registered roof gap and finishes the low upstand. Its modeled levels are Y 3.88–4.38 m. Exact flashing, historic door survival and weathering are unresolved."
+    }
+  ]
+}

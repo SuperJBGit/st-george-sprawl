@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Palm Room",
+      "a": [
+        1113.37,
+        652.04
+      ],
+      "b": [
+        1127.13,
+        651.49
+      ],
+      "building": "Falconer Hall",
+      "view": 3,
+      "note": "Fig 19 and winter panorama. Verify curves and window groups from garden."
+    },
+    {
+      "label": "Solarium",
+      "a": [
+        1127.89,
+        655.94
+      ],
+      "b": [
+        1138.24,
+        655.9
+      ],
+      "building": "Falconer Hall",
+      "view": 5,
+      "note": "Plan p44 and winter view. Verify low roof perimeter and end mullions."
+    },
+    {
+      "label": "Billiard bay",
+      "a": [
+        1113.44,
+        640.02
+      ],
+      "b": [
+        1113.37,
+        652.04
+      ],
+      "building": "Falconer Hall",
+      "view": 6,
+      "note": "Fig 21. Confirm projecting sash depths from west."
+    },
+    {
+      "label": "Kitchen wing",
+      "a": [
+        1111.28,
+        629.55
+      ],
+      "b": [
+        1111.22,
+        639.87
+      ],
+      "building": "Falconer Hall",
+      "view": 7,
+      "note": "Fig 22. Historical gable and service porch only. Check 2026 retention."
+    },
+    {
+      "label": "North chimney",
+      "a": [
+        1130,
+        625.61
+      ],
+      "b": [
+        1140.92,
+        625.47
+      ],
+      "building": "Falconer Hall",
+      "view": 1,
+      "note": "Fig 17. Confirm visible chimney profile from north after work."
+    },
+    {
+      "label": "Columned porch",
+      "a": [
+        1141.79,
+        632.27
+      ],
+      "b": [
+        1141.78,
+        635.39
+      ],
+      "building": "Falconer Hall",
+      "view": 2,
+      "note": "Fig 18. Check rise, door recess and column offset on site."
+    }
+  ]
+}

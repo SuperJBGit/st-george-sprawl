@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Health Sciences Building",
+      "label": "McCaul · shallow teaching relief",
+      "a": [
+        942.3319,
+        1466.1099
+      ],
+      "b": [
+        942.3437,
+        1467.3998
+      ],
+      "view": 2,
+      "note": "Shallow figure-and-bird relief between the granite base and first window. Only the overall silhouette and location are proposed; the linework and depth are approximate."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "Stewart drive · east limestone return",
+      "a": [
+        1024.4402,
+        1463.12
+      ],
+      "b": [
+        1024.5823,
+        1478.7493
+      ],
+      "view": 4,
+      "note": "Near east flank and visible punched lights above the grey base. Stewart and planting obstruct the farther openings and lane grade."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "South · service bands beside McCaul",
+      "a": [
+        943.77,
+        1490.0811
+      ],
+      "b": [
+        974.9991,
+        1489.8529
+      ],
+      "view": 6,
+      "note": "Upper lane rows and first bridge junction. The shallow landing aligns to world 736. The photograph does not independently locate both glazed attachments or the east end."
+    },
+    {
+      "building": "Health Sciences Building",
+      "label": "South rear upper bays",
+      "a": [
+        975.74,
+        1489.85
+      ],
+      "b": [
+        1023.63,
+        1489.498
+      ],
+      "view": 7,
+      "note": "Provisional RAIC period upper bays only, y8.42-24.90. Exclude bridge attachment, current grade and final 1.05m. Prior seven intervals retained. Compare with an up-to-date reverse lane view before confirming depths."
+    }
+  ]
+}

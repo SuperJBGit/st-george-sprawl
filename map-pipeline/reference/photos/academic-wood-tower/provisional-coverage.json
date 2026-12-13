@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Academic Wood Tower",
+      "label": "South stacked bands",
+      "a": [
+        807.75,
+        495.2
+      ],
+      "b": [
+        775.95,
+        495.2
+      ],
+      "view": 4,
+      "note": "December horizontal fins, recesses and bare timber above the black Goldring podium. TSA reports 6.4 m projection. Finished soffit remains provisional."
+    },
+    {
+      "building": "Academic Wood Tower",
+      "label": "West split panels",
+      "a": [
+        775.95,
+        495.2
+      ],
+      "b": [
+        775.95,
+        470.9
+      ],
+      "view": 5,
+      "note": "Consultant rear construction photo shows opaque panel blocks with a narrow inset strip. Neighbours screen the base."
+    }
+  ]
+}

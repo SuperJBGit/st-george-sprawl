@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Teefy Hall",
+      "label": "South grouped lights",
+      "a": [
+        1334.24,
+        860.218
+      ],
+      "b": [
+        1317.24,
+        860.5
+      ],
+      "view": 0,
+      "note": "SimonP 2009. Grouped banks, slate forms and dormers. Shrubs mask wells. Confirm at Carr gap."
+    },
+    {
+      "building": "Teefy Hall",
+      "label": "Court lightwell",
+      "a": [
+        1311.04,
+        850.26
+      ],
+      "b": [
+        1331.04,
+        849.93
+      ],
+      "view": 1,
+      "note": "Hitchcock west court 2015. Long banks and guard. Tree hides upper divisions."
+    },
+    {
+      "building": "Teefy Hall",
+      "label": "Court back",
+      "a": [
+        1331.04,
+        849.93
+      ],
+      "b": [
+        1330.85,
+        839.7
+      ],
+      "view": 1,
+      "note": "Hitchcock west court 2015. Paired lights to inside corner, inferred grouping behind tree."
+    },
+    {
+      "building": "Teefy Hall",
+      "label": "Fisher frontage",
+      "a": [
+        1340.95,
+        839.5
+      ],
+      "b": [
+        1341.34,
+        860.1
+      ],
+      "view": 2,
+      "note": "Hitchcock Quad 2015. Fisher door and mullions. Need unobstructed leaf-off count."
+    }
+  ]
+}

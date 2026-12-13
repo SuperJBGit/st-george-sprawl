@@ -1,0 +1,84 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "South Borden Building",
+      "label": "Ursula Franklin factory glazing",
+      "a": [
+        476.47,
+        1226.9
+      ],
+      "b": [
+        487.64,
+        1227.01
+      ],
+      "view": 0,
+      "minY": 5.57,
+      "maxY": 11.42,
+      "note": "Broad industrial window groups. Camera is oblique. Far-end divisions and the current entrance below need a frontal photograph."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "South bridge pier and upper return",
+      "a": [
+        463.14,
+        1200.94
+      ],
+      "b": [
+        466.4,
+        1200.2
+      ],
+      "view": 2,
+      "minY": 0.03,
+      "maxY": 13.62,
+      "note": "Square service opening and upper return at the south pier. Jamb ownership across the bridge junction is approximate."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Spadina bridge above the drive",
+      "a": [
+        455.94,
+        1189.06
+      ],
+      "b": [
+        460.86,
+        1196.63
+      ],
+      "view": 3,
+      "minY": 4.65,
+      "maxY": 8.98,
+      "note": "North diagonal span with three visible opening groups across the full bridge. Angular underside and approximate clearance checked against Teif."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Spadina bridge south return",
+      "a": [
+        460.86,
+        1196.63
+      ],
+      "b": [
+        462.27,
+        1201.84
+      ],
+      "view": 2,
+      "minY": 4.65,
+      "maxY": 8.98,
+      "note": "Short bent span meeting the South Borden corner. Connection thickness and steel section are estimates."
+    },
+    {
+      "building": "South Borden Building",
+      "label": "Loading platform and stair behind the bridge",
+      "a": [
+        466.56,
+        1201.75
+      ],
+      "b": [
+        474.02,
+        1201.61
+      ],
+      "view": 2,
+      "minY": 0.04,
+      "maxY": 6.33,
+      "note": "Visible raised slab, two doors, service window and stair. Exact landing and door dimensions need an unobstructed reverse."
+    }
+  ]
+}

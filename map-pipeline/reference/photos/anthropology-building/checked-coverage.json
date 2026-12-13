@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Anthropology Building",
+      "label": "Ursula Franklin · four rows of upper glazing",
+      "view": 1,
+      "a": [
+        551.08,
+        1247.8714
+      ],
+      "b": [
+        582.0799,
+        1247.9385
+      ],
+      "note": "Four upper rows of nine narrow windows on the brick north face. The 32.32 m frontage anchors the grid. Exact end-pier widths use an approximate symmetry assumption."
+    },
+    {
+      "building": "Anthropology Building",
+      "label": "Ursula Franklin · recessed entrance and forecourt",
+      "view": 0,
+      "a": [
+        556.45,
+        1247.8826
+      ],
+      "b": [
+        578.1499,
+        1247.9297
+      ],
+      "note": "Two recessed glazed openings, dark intermediate ground glazing, pale canopy and piers, steps, landings, rail and east approach ramp. The bronze group is approximate."
+    }
+  ]
+}

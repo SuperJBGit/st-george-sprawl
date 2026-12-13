@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "R. Gilmour House",
+      "label": "College gable and numbered porch",
+      "a": [
+        437.9,
+        1415.2
+      ],
+      "b": [
+        448,
+        1415.3
+      ],
+      "view": 0,
+      "note": "Provisional only. Porch and forecourt limited by the unnamed City 146. Need grade and shell review."
+    },
+    {
+      "building": "R. Gilmour House",
+      "label": "East gable and porch return",
+      "a": [
+        448,
+        1415.3
+      ],
+      "b": [
+        447.95,
+        1409
+      ],
+      "view": 3,
+      "note": "Provisional only. Gable above eastern wall. Historical wrap depth and present external stair uncertain."
+    },
+    {
+      "building": "R. Gilmour House",
+      "label": "West gable edge at shop gap",
+      "a": [
+        437.9,
+        1415.2
+      ],
+      "b": [
+        437.88,
+        1413.9
+      ],
+      "view": 1,
+      "note": "Short gable return visible at the shop corner. The neighbouring storefront conceals the rest. No west openings inferred."
+    }
+  ]
+}

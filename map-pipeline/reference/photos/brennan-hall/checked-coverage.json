@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "label": "South oriel and stair",
+      "a": [
+        1430.76,
+        791.51
+      ],
+      "b": [
+        1422.08,
+        791.44
+      ],
+      "view": 0,
+      "note": "City 2021 plate 20. Pointed portal under oriel. Stair rise and landing inferred.",
+      "building": "Brennan Hall"
+    }
+  ]
+}

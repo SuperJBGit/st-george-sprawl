@@ -1,0 +1,64 @@
+{
+  "streets": [
+    {
+      "name": "Spadina Avenue",
+      "a": [
+        395.1,
+        1405.5
+      ],
+      "b": [
+        409.7,
+        1296.4
+      ],
+      "stage": "checked",
+      "work": "Northbound track and median approach",
+      "note": "Northbound City drive, OSM 28823580. Track slab z 1405.5–1296.4. Two surveyed shelter roofs retained. Planted island and pole spans cover shorter portions. Inside rail faces use the 1495 mm City gauge. Pit and curb profiles, young tree heights and overhead attachments are estimated. Far rail check from College and near median camera. See map-pipeline/reference/spadina-approach/gallery.html.",
+      "date": "2026-12-03",
+      "camera": {
+        "cam": [
+          386.3,
+          1.65,
+          1434
+        ],
+        "look": [
+          386.4,
+          1.09,
+          1345
+        ],
+        "fov": 52
+      },
+      "from": "North of College switchwork",
+      "to": "Spadina Crescent east fork"
+    },
+    {
+      "name": "Spadina Avenue",
+      "a": [
+        377.6943,
+        1365.2
+      ],
+      "b": [
+        377.9163,
+        1327.0
+      ],
+      "stage": "checked",
+      "work": "West median planting strip seen from the tracks",
+      "note": "West side of the two-track approach, OSM 4215365. 2025 ortho controls and a north-facing street photograph register the visibly planted and empty pits. Camera at x 388.3 z 1366.2 looking north. West carriageway finish, separate parking and the outer sidewalk are outside this interval.",
+      "date": "2026-12-03",
+      "camera": {
+        "cam": [
+          388.3,
+          1.65,
+          1366.2
+        ],
+        "look": [
+          386.6,
+          1.28,
+          1320.5
+        ],
+        "fov": 52
+      },
+      "from": "North of College boarding island",
+      "to": "Foot of Spadina Crescent"
+    }
+  ]
+}

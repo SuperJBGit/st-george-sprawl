@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "St George pavilion bevel",
+      "a": [
+        674.915,
+        804
+      ],
+      "b": [
+        674.895,
+        798
+      ],
+      "view": 10,
+      "note": "Low opening only, below 4.4 m. Tree obscures exact jamb."
+    }
+  ]
+}

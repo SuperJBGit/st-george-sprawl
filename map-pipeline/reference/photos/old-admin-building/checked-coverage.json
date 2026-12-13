@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Old Admin Building",
+      "label": "North · ceremonial colonnade",
+      "view": 3,
+      "a": [
+        985.3883,
+        1499.1696
+      ],
+      "b": [
+        1004.1317,
+        1499.0005
+      ],
+      "note": "Four columns, recessed 3 × 2 central sash, banded plinth and flanking sash with projecting sills. Height approximately 3.7–18.7 m."
+    },
+    {
+      "building": "Old Admin Building",
+      "label": "North · raised portal",
+      "view": 1,
+      "a": [
+        992.927,
+        1499.0991
+      ],
+      "b": [
+        996.593,
+        1499.0709
+      ],
+      "note": "Raised ceremonial portal with sill guard, deep glazing, two plaques and triangular pediment. Current north approach has no stair in these sources."
+    },
+    {
+      "building": "Old Admin Building",
+      "label": "North · copper attic and dormers",
+      "view": 3,
+      "a": [
+        988.7794,
+        1499.1378
+      ],
+      "b": [
+        1000.7506,
+        1499.0322
+      ],
+      "note": "Three front dormers and the copper slope above the upper brick band. Only the public north silhouette and glazing are checked."
+    }
+  ]
+}

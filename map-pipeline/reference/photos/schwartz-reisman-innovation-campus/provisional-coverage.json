@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "West lobby return",
+      "a": [
+        1265,
+        1424.8
+      ],
+      "b": [
+        1265,
+        1413.6
+      ],
+      "view": 1,
+      "note": "Ground plan and tree-screened approach. Check door hardware and grade from west."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "North upper return",
+      "a": [
+        1259.05,
+        1395.76
+      ],
+      "b": [
+        1317.28,
+        1388.1
+      ],
+      "view": 3,
+      "note": "Northwest wrap above podium only reliable at west end. Verify eastern rhythm from Frost side."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "East lower panels",
+      "a": [
+        1317.28,
+        1388.1
+      ],
+      "b": [
+        1317.67,
+        1425.94
+      ],
+      "view": 12,
+      "note": "Cleared parcel identifies opening and plinth. Verify driveway edge from College. Compare v12 with v4. The older neighbouring City volume still blocks much of this view. Confirm the east grade against the current parcel before extending."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "East upper screen",
+      "a": [
+        1317.28,
+        1388.1
+      ],
+      "b": [
+        1317.67,
+        1425.94
+      ],
+      "view": 5,
+      "note": "High windows and terrace edge. Verify northernmost stations from public east approach."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "North corner plinth and slots",
+      "a": [
+        1259.05,
+        1395.76
+      ],
+      "b": [
+        1270.32,
+        1394.277
+      ],
+      "view": 11,
+      "note": "Six visible near modules only. Lower sill height and stopping bay behind branches are approximate. Keep service access unresolved. Recheck from the public west and north walks at grade with the leaves down."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "West lower precast",
+      "a": [
+        1259.05,
+        1395.76
+      ],
+      "b": [
+        1259.23,
+        1413.6
+      ],
+      "view": 10,
+      "note": "Winter photos show punched lower lights and pale plinth. Splay depth and final bays behind vegetation provisional. Recheck from the public west and north walks at grade with the leaves down."
+    }
+  ]
+}

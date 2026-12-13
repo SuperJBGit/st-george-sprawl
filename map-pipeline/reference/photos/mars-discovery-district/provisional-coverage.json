@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "MaRS Discovery District",
+      "label": "High west arcade",
+      "a": [
+        1257.64,
+        1490.59
+      ],
+      "b": [
+        1257.64,
+        1473.32
+      ],
+      "view": 1,
+      "note": "High triple springing and blind panel. Phase 2 now blocks the old reverse. No low opening claimed."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "East Tower entrance",
+      "a": [
+        1400.72,
+        1472.44
+      ],
+      "b": [
+        1432.78,
+        1471.79
+      ],
+      "view": 2,
+      "note": "Podium frame and canopy. Revolving door arrangement from research notes, stations estimated."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "Atrium court",
+      "a": [
+        1395.45,
+        1498.14
+      ],
+      "b": [
+        1344.94,
+        1498.49
+      ],
+      "view": 5,
+      "note": "East court glass and adjacent roof grid, provisional bounds. Max Bell wall excluded."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "South Tower north cap",
+      "a": [
+        1290.14,
+        1502.06
+      ],
+      "b": [
+        1337.23,
+        1498.42
+      ],
+      "view": 0,
+      "note": "Upper setback only, above 26.15 m. Mechanical cap length uncertain."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "East Tower west service wall",
+      "a": [
+        1395.99,
+        1509.65
+      ],
+      "b": [
+        1395.55,
+        1488.26
+      ],
+      "view": 3,
+      "note": "Facing the College roof above 25.8 m. Strip width approximate."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "Elizabeth podium return",
+      "a": [
+        1432.78,
+        1471.79
+      ],
+      "b": [
+        1433.09,
+        1488.81
+      ],
+      "view": 4,
+      "note": "Pale east frame and glazed return, base behind planting."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "Tower southeast notch",
+      "a": [
+        1432.5,
+        1552.68
+      ],
+      "b": [
+        1422.72,
+        1552.86
+      ],
+      "view": 4,
+      "note": "South ribbon return above 6.6 m, lower floor blocked."
+    },
+    {
+      "building": "MaRS Discovery District",
+      "label": "College glass joint",
+      "a": [
+        1395.43,
+        1476.56
+      ],
+      "b": [
+        1400.84,
+        1476.51
+      ],
+      "view": 2,
+      "note": "Glazed joint. Door station screened by trees."
+    }
+  ]
+}

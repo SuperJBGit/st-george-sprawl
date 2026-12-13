@@ -13,6 +13,10 @@ export const commonFacades: NonNullable<BuildingModel['facades']> = [
   { label: 'Robarts Common, south corner fold', a: SOUTH_WEST, b: SOUTH_FOLD, photos: 2 },
   { label: 'Robarts Common, south entrance and stacked study rooms', a: SOUTH_FOLD, b: SOUTH_EAST, photos: 2 },
   { label: 'Robarts Common, south metal-clad return', a: SOUTH_EAST, b: SERVICE, photos: 2 },
+  { label: 'Robarts Common, north Huron curtain and diagonal', a: [568.03,734.66], b: HURON_END, photos: 2 },
+  { label: 'Robarts Common, northwest folded glass', a: [571.05,720.87], b: [568.56,728.27], photos: 2 },
+  { label: 'Robarts Common, Huron glazing between the folds', a: [568.56,728.27], b: [568.03,734.66], photos: 2 },
+  { label: 'Robarts Common, Huron undercroft', a: [568.03,734.66], b: [568.10,771.02], photos: 2 },
   { label: 'Robarts Common, Huron glazing south of the link', a: SOUTH_WEST, b: HURON_END, photos: 1 },
 ];
 
@@ -48,6 +52,23 @@ function curtain(k: Kit, bottomA: V2, bottomB: V2, topA: V2, topB: V2,
     k.quad(at(0,lo+.29,.42),at(1,lo+.29,.42),at(1,lo+.29,.02),at(0,lo+.29,.02),SKY);
     patch(0,1,hi-1.26,hi-.34,.025,SOFFIT);
     k.quad(at(0,hi-.34,.60),at(1,hi-.34,.60),at(1,hi-.34,.025),at(0,hi-.34,.025),SOFFIT);
+    if(!south){
+      // The frontal and winter oblique separate the interior balustrades, timber
+      // columns and slab soffits from the dark, full-height outside mullions.
+      const groups=Math.max(1,Math.round(f.len/6.3));
+      for(let j=0;j<groups;j++){
+        const l=j/groups,r=(j+1)/groups,w=r-l;
+        const z=lerp(bottomA[1],bottomB[1],(l+r)/2);
+        const amber=(row===0 && z<744)||(row===2 && z>757);
+        const wall=amber?'litSurface:#9e8b68':row%2?'litSurface:#84979c':'litSurface:#74878c';
+        patch(l,r,lo+.30,hi-.35,.054,wall);
+        patch(l+.045*w,r-.12*w,lo+.61,lo+1.38,.19,amber?'litSurface:#b7a47c':'litSurface:#9da8a2');
+        patch(l+.045*w,r-.12*w,lo+1.40,lo+1.465,.26,'paint:#555f60');
+        patch(l+.21*w,l+.25*w,lo+.31,hi-.35,.125,'litSurface:#bbafa0');
+        patch(l+.27*w,r-.16*w,hi-.80,hi-.69,.20,'litSurface:#d2c7ac');
+        patch(l,r,hi-.60,hi-.35,.24,'litSurface:#a3aba6');
+      }
+    }
     if (southRoom) {
       patch(.29,.87,lo+.30,lo+1.67,.28,WOOD);
       k.quad(at(.29,lo+.30,.28),at(.29,lo+1.67,.28),at(.24,lo+1.78,.04),at(.24,lo+.30,.04),CAP);
@@ -93,6 +114,69 @@ function curtain(k: Kit, bottomA: V2, bottomB: V2, topA: V2, topB: V2,
   k.quad(at(0,ROOF,.91),at(1,ROOF,.91),at(1,ROOF,-.25),at(0,ROOF,-.25),CAP);
 }
 
+// Backing stations along the outer City rim. The glazing and its structural
+// rails sit forward of this line. Huron runs towards increasing z to the south.
+const huronStations: V2[] = [
+  [570.50,720.87],[568.01,728.27],[567.48,734.66],[567.51,751.98],[567.56,777.60],[568.04,787.48]
+];
+function huronX(z:number) {
+  const i=huronStations.findIndex((p,index)=>index>0 && z<=p[1]);
+  const j=i<0?huronStations.length-1:i,a=huronStations[j-1],b=huronStations[j];
+  return lerp(a[0],b[0],(z-a[1])/(b[1]-a[1]));
+}
+function huronStructure(k:Kit) {
+  const edge=(z0:number,z1:number,offset=0)=>k.edge(huronX(z0)-offset,z0,huronX(z1)-offset,z1,[-1,0]);
+  // Each photo-visible diagonal passes behind the outside glazing bars.
+  // Split at the folded rim so its return follows the curtain around the turn.
+  const diagonal=(za:number,ya:number,zb:number,yb:number)=>{
+    const zs=[za,...huronStations.map(p=>p[1]).filter(z=>z>za && z<zb),zb];
+    for(let i=1;i<zs.length;i++){
+      const a=zs[i-1],b=zs[i],f=edge(a,b);
+      const y0=lerp(ya,yb,(a-za)/(zb-za)),y1=lerp(ya,yb,(b-za)/(zb-za));
+      const width=.108*Math.hypot(f.len,y1-y0)/f.len;
+      const c=[k.at(f,0,y0-width,.635),k.at(f,f.len,y1-width,.635),
+        k.at(f,f.len,y1+width,.635),k.at(f,0,y0+width,.635)];
+      k.face(c,'paint:#555854',f.n);
+      k.quad(c[0],c[1],k.at(f,f.len,y1-width,.39),k.at(f,0,y0-width,.39),'paint:#363e40');
+      k.quad(c[3],c[2],k.at(f,f.len,y1+width,.39),k.at(f,0,y0+width,.39),'paint:#909692');
+    }
+  };
+  diagonal(720.98,SILL+.22,728.27,ROOF-.18);
+  diagonal(728.27,ROOF-.18,747.0,SILL+.22);
+  diagonal(747.0,SILL+.22,787.30,ROOF-.18);
+  // The north and south plinths flank a dark setback under the stack of floors.
+  const ends=[720.96,728.27,734.66,751.98,771.02,777.60,787.40];
+  for(let i=1;i<ends.length;i++){
+    const a=ends[i-1],b=ends[i],f=edge(a,b),recess=a>=734.66 && b<=771.02;
+    const depth=recess?-.27:.17,back=k.at(f,0,0,depth);
+    const wall={...f,o:back};
+    k.face(k.outline(0,.025,f.len,SILL-.04).map(pt=>k.at(wall,...pt,0)),recess?'paint:#3c4243':'litSurface:#625d58',f.n);
+    k.quad(k.at(f,0,SILL-.013,depth),k.at(f,f.len,SILL-.013,depth),
+      k.at(f,f.len,SILL-.013,.908),k.at(f,0,SILL-.013,.908),'paint:#5a5b58');
+    if(!recess){
+      const n=Math.ceil(f.len/1.22);
+      for(let j=1;j<n;j++)k.boxF(wall,j*f.len/n,.09,.027,SILL-.21,.013,.030,FRAME);
+    } else {
+      for(let z=Math.ceil((a-734.66)/8)*8+734.66;z<b;z+=8)
+        k.boxF(wall,z-a+.10,.05,.20,SILL-.10,.013,.26,'paint:#62655e');
+    }
+  }
+  for(const z of [734.66,771.02]){
+    const f=edge(z,z+.25);
+    k.quad(k.at(f,0,.03,-.27),k.at(f,0,.03,.17),k.at(f,0,SILL-.014,.17),k.at(f,0,SILL-.014,-.27),CLADDING);
+  }
+  // Public-side retaining wall rises and steps down around the opening.
+  const curb=(z0:number,z1:number,y0:number,y1:number,d:number)=>{
+    const f=edge(z0,z1,d),w=.28;
+    const p=(t:number,y:number,off:number)=>k.at(f,t,y,off);
+    const finish='concrete:#a89e8f';
+    for(const off of [0,w])k.quad(p(0,.045,off),p(f.len,.045,off),p(f.len,y1,off),p(0,y0,off),finish);
+    k.quad(p(0,y0,0),p(f.len,y1,0),p(f.len,y1,w),p(0,y0,w),'concrete:#c4bbae');
+    for(const [t,y] of [[0,y0],[f.len,y1]])k.quad(p(t,.045,0),p(t,.045,w),p(t,y,w),p(t,y,0),finish);
+  };
+  curb(734.8,746.20,1.39,1.50,2.65);curb(746.25,759.10,1.80,1.80,2.59);
+  curb(759.16,770.85,1.38,1.05,2.46);
+}
 function entrance(k: Kit) {
   const f=k.edge(569.40,790.39,580.18,792.44,[0,1]);
   const pane=(x: number,y: number,w: number,h: number,d: number,mat: string) =>
@@ -146,6 +230,11 @@ export function buildRobartsCommon(k: Kit) {
   const shoulder: V2=[567.56,777.60], end: V2=[567.51,751.98];
   curtain(k,corner,shoulder,corner,shoulder,[-1,.04],streetCorner,[-1,.02],6,false);
   curtain(k,shoulder,end,shoulder,end,[-1,0],[-1,.02],[-1,0],16,false);
+  for(let i=0;i<3;i++){
+    const a=huronStations[i],b=huronStations[i+1];
+    curtain(k,a,b,a,b,[-1,0],[-1,0],[-1,0],Math.max(2,Math.round(Math.hypot(b[0]-a[0],b[1]-a[1])/1.58)),false);
+  }
+  huronStructure(k);
   entrance(k);
   // The opaque panelled service end turns back toward the concrete tower.
   const f=k.edge(...right,586.31,789.38,[.53,.85]);

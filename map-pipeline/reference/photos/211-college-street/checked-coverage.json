@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "211 College Street",
+      "label": "211 College stack and plaque",
+      "a": [
+        709.88,
+        1461.02
+      ],
+      "b": [
+        720.68,
+        1461.17
+      ],
+      "view": 10,
+      "note": "City 31, April close v7 confirms plaque. Facing College."
+    }
+  ]
+}

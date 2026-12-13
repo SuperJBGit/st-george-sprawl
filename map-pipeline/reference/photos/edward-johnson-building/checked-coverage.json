@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Edward Johnson Building",
+      "label": "East colonnade and stair",
+      "a": [
+        1095.6,
+        637.36
+      ],
+      "b": [
+        1095.93,
+        657.34
+      ],
+      "view": 0,
+      "note": "Main door bank and raised walk. Verify ramp grade on site."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "Fly tower east plane",
+      "a": [
+        1094.44,
+        596.49
+      ],
+      "b": [
+        1094.72,
+        613.35
+      ],
+      "view": 1,
+      "note": "Brick and concrete plinth. Service grade estimated."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "West bridge and windows",
+      "a": [
+        1053.12,
+        637.74
+      ],
+      "b": [
+        1053.45,
+        657.83
+      ],
+      "view": 2,
+      "note": "Lower door with bridge and upper gallery. Check bridge grade."
+    },
+    {
+      "building": "Edward Johnson Building",
+      "label": "Edwards court entrance",
+      "a": [
+        1067.21,
+        678.45
+      ],
+      "b": [
+        1082.36,
+        678.23
+      ],
+      "view": 4,
+      "note": "Pale entrance projection, steps and railing."
+    }
+  ]
+}

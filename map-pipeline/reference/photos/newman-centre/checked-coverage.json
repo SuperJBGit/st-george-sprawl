@@ -12,7 +12,49 @@
         796.01
       ],
       "view": 1,
-      "note": "Y10.12–11.12. Three visible attic lights in the amended Hoskin plane. Muntins and verge depth remain provisional."
+      "note": "abdallahh, March 2011. Three attic lights, Y 10.12–11.12 m. Verify sash detail from a perpendicular daylight view."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "St. George arched porch and canted bay",
+      "a": [
+        717.74,
+        780.12
+      ],
+      "b": [
+        717.77,
+        789.35
+      ],
+      "view": 0,
+      "note": "Thomas1313, September 2020, with OHT v2. Grade through the two office-window tiers, Y 0–8.55 m. Arch and bay positions and stepped street approach. The line spans the west frontage, including its projecting bay. Reverse along the bay for reveal dimensions."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin gabled bay",
+      "a": [
+        725.73,
+        795.97
+      ],
+      "b": [
+        730.79,
+        796.02
+      ],
+      "view": 1,
+      "note": "abdallahh, March 2011. Two-storey projecting Hoskin window group, Y 1.74–8.48 m. Stone divisions and window stations are visible. A square front would refine projection."
+    },
+    {
+      "building": "Newman Centre",
+      "label": "Hoskin ballroom basement opening",
+      "a": [
+        733.78,
+        802.01
+      ],
+      "b": [
+        735.2,
+        802.01
+      ],
+      "view": 10,
+      "note": "GoginkLobabi, April 2017, v5 source. One rectangular opening below the bow on the recessed window plane, model sill/head Y 0.22–1.06 m. Check sill against grade after clearing the hedge."
     }
   ]
 }

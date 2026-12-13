@@ -4,9 +4,9 @@ import { facadeInscription } from '../kit/facadeInscription';
 
 const brick = 'brick:#c69e70,#bca885';
 const stone = 'paint:#c8af8c', soffit = 'paint:#9e9687';
-const head = 'paint:#cfcec6', aluminium = 'metal:#b8bdba', sill = 'metal:#75a291';
-const reveal = 'paint:#555653', darkGlass = 'glass:#293631', clear = 'glass:#374239';
-const paleGlass = 'glass:#56615b', silver = 'paint:#d5d5c9', ink = 'paint:#353a3e';
+const head = 'litSurface:#d4d1c9', aluminium = 'litSurface:#a6a8a2', sill = 'litSurface:#85ac98';
+const reveal = 'paint:#555653', darkGlass = 'litSurface:#454b48', clear = 'glass:#374239';
+const paleGlass = 'litSurface:#828684', silver = 'paint:#d5d5c9', ink = 'paint:#353a3e';
 
 function frame(k: Kit, a: V2, b: V2, n: V2, out = .10) {
   const f = k.edge(...a,...b,n);
@@ -22,13 +22,16 @@ function glazing(k:Kit,f:Frame,t:number,y:number,w:number,h:number,panes:number,
 }
 function bank(k:Kit,f:Frame,t:number,end:number,y:number,top:number,piers:number,panes:number,mat:string) {
   const pitch=(end-t)/piers;
-  k.boxF(f,t,top,end-t,.56,.024,.19,head);
+  k.boxF(f,t-.18,top,end-t+.18,.56,.024,.361,head);
+  k.boxF(f,t-.18,y-.085,.18,top-y+.085,.023,.36,head);
   for(let i=0;i<piers;i++) {
     const a=t+i*pitch,w=pitch-.36;
+    for(let j=1;j<panes;j++)k.boxF(f,a+.07+j*(w-.17)/panes,y+.06,.04,top-y-.12,.067,.135,aluminium);
+    k.boxF(f,a,top-.068,w,.062,.066,.341,soffit);
     face(k,f,a,y,w,top-y,reveal,.022);
     glazing(k,f,a+.085,y+.08,w-.17,top-y-.15,panes,mat,.043);
-    k.boxF(f,a,y-.085,w,.10,.03,.21,sill);
-    k.boxF(f,a+w,y-.085,.36,top-y+.085,.036,.19,head);
+    k.boxF(f,a,y-.085,w,.10,.03,.392,sill);
+    k.boxF(f,a+w,y-.085,.36,top-y+.085,.036,.36,head);
   }
 }
 function coping(k:Kit,f:Frame,start:number,end:number,y:number){
@@ -37,8 +40,18 @@ function coping(k:Kit,f:Frame,start:number,end:number,y:number){
 function harbord(k:Kit){
   const f=frame(k,[499.77,853.56],[546.27,853.45],[0,-1]);
   const step=531.17-499.77;
-  face(k,f,0,.025,step,13.895,brick);
+  face(k,f,0,.025,step,13.895,'brick:#e0bd8f,#d9b992');
   face(k,f,step,.025,f.len-step,11.395,brick);
+  // Harbord west wall. Limit the facing to the photographed cheek.
+  const west=frame(k,[499.77,853.56],[499.70,858],[-1,0]);
+  k.boxF(west,-.11,.027,west.len+.11,13.89,-.166,.004,brick);
+  coping(k,west,-.10,west.len,13.965);
+  k.boxF(f,-.086,.022,.086,13.89,-.112,.008,brick);
+  // The photograph shows low foliage only at the foot of the cheek.
+  for(let i=0;i<8;i++){
+    const h=.24+.09*(i%3);
+    k.ngon(499.30+.042*(i%2),854.23+i*.421,.236,.022,h,i%2?'paint:#52643b':'paint:#45582a',6);
+  }
   const start=500.98-499.77, end=531.06-499.77;
   bank(k,f,start,end,2.53,5.13,5,5,darkGlass);
   // Brick rather than pale piers between the five openings in the high gym.
@@ -53,6 +66,15 @@ function harbord(k:Kit){
   coping(k,f,0,step,13.97);
   coping(k,f,step,f.len,11.48);
 }
+const gymRoofEdges: { label: string; a: V2; b: V2; outward: V2 }[] = [
+  {label: 'Raised gym roof and stepped returns', a: [531.17, 853.48], b: [531.15, 859.77], outward: [1,0]},
+  {label: 'Raised gym north jog face', a: [531.15, 859.77], b: [534.93, 859.88], outward: [0,-1]},
+  {label: 'Raised gym projecting east face', a: [534.93, 859.88], b: [535.05, 872.52], outward: [1,0]},
+  {label: 'Raised gym short reverse coping', a: [535.05, 872.52], b: [531.22, 872.36], outward: [0,1]},
+  {label: 'Raised gym roof and stepped returns', a: [531.22, 872.36], b: [531.27, 912.44], outward: [1,0]},
+  {label: 'Raised gym south reverse coping', a: [531.27, 912.44], b: [506.59, 912.47], outward: [0,1]},
+];
+
 function roof(k:Kit) {
   const lower:V2[]=[[500.8,932],[500.8,927.2],[501.4,927.2],[501.43,914.19],[506.5,914.47],[506.59,912.47],[531.27,912.44],[531.22,872.36],[535.05,872.52],[534.93,859.88],[531.15,859.77],[531.17,853.48],[546.27,853.45],[546.48,900.36],[546.58,900.36],[546.5,912.4],[546.6,934.01],[499.96,934.38],[499.94,932]];
   const upper:V2[]=[[506.66,910.97],[500.83,910.6],[501.43,910.64],[501.5,878.01],[500.9,877.99],[500.9,853.56],[531.17,853.48],[531.15,859.77],[534.93,859.88],[535.05,872.52],[531.22,872.36],[531.27,912.44],[506.59,912.47]];
@@ -61,17 +83,10 @@ function roof(k:Kit) {
     const points=ring.map(([x,z])=>k.at(plane,x,y,z));
     k.face(points,'concrete:#77776a',k.at(plane,0,1));
   }
-  for(const [a,b,n] of [
-    [[531.17,853.48],[531.15,859.77],[1,0]],
-    [[531.15,859.77],[534.93,859.88],[0,-1]],
-    [[534.93,859.88],[535.05,872.52],[1,0]],
-    [[535.05,872.52],[531.22,872.36],[0,1]],
-    [[531.22,872.36],[531.27,912.44],[1,0]],
-    [[531.27,912.44],[506.59,912.47],[0,1]]
-  ] as [V2,V2,V2][]) {
-    const f=frame(k,a,b,n,.213);
+  for(const {a,b,outward} of gymRoofEdges) {
+    const f=frame(k,a,b,outward,.213);
     coping(k,f,0,f.len,13.97);
-    if(n[1] <= 0) {
+    if(outward[1] <= 0) {
       face(k,f,0,11.50,f.len,2.43,brick);
       k.boxF(f,0,11.52,f.len,.16,.015,.09,'metal:#66817b');
     }
@@ -129,11 +144,19 @@ function lobby(k:Kit){
   for(const t of [2.31,4.26])k.boxF(f,t,2.25,.26,.22,.218,.354,ink);
   // 2023 close view verifies the building name and municipal address on the sidelight.
   const lettering='paint:#edede1', centre=897.43-894.56;
-  facadeInscription(k,f,'CLARA BENSON BUILDING',centre,1.785,.054,.095,lettering,.037);
-  address(k,f,centre-.25,1.70,.048,.091,lettering);
-  facadeInscription(k,f,'HURON STREET',centre+.075,1.70,.048,.091,lettering,.037);
+  facadeInscription(k,f,'CLARA BENSON BUILDING',centre,1.765,.054,.095,lettering,.029);
+  address(k,f,centre-.246,1.68,.048,.091,lettering);
+  facadeInscription(k,f,'HURON STREET',centre+.102,1.68,.048,.091,lettering,.037);
+  for(const t of [b+.23,b+1.215]){
+    face(k,f,t,1.59,.248,.055,'litSurface:#386381',.131);
+    face(k,f,t-.125,1.40,.094,.093,'litSurface:#d4b960',.13);
+  }
+
+  for(const t of [b+.055,b+1.00])k.boxF(f,t,.05,.054,2.085,.102,.178,aluminium);
   const sign=frame(k,[546.43,890.11],[546.426,889.08],[1,0],.145);
   k.boxF(sign,0,.41,1.03,1.34,.015,.092,'paint:#c1c2bc');
+  k.boxF(sign,-.203,.84,.112,.34,.02,.135,ink);
+  face(k,sign,-.17,1.05,.05,.055,aluminium,.14);
   face(k,sign,.013,.61,1.004,.014,ink,.104);
   face(k,sign,.013,1.49,1.004,.014,ink,.104);
   facadeInscription(k,sign,'CLARA BENSON BUILDING',.515,1.105,.049,.11,ink,.042);
@@ -167,6 +190,36 @@ function huron(k:Kit){
   k.boxF(f,first,6.33,last-first,.31,.031,.134,head);
   for(const z of [873.0,877.5,883.4,888.6])glazing(k,f,t(z),3.69,.65,1.94,1,darkGlass,.043);
   for(const z of [898.30,899.02,899.74])glazing(k,f,t(z),1.57,.66,.48,1,darkGlass,.039);
+  // KartaView 31252927. Only the end of the lower Huron band is in frame.
+  const south=t(916.3), span=17.71;
+  face(k,f,t(930.32),.025,3.69,11.395,brick);
+  coping(k,f,t(930.32)+.012,f.len,11.48);
+  k.boxF(f,t(930.32),7.64,3.69,3.72,.023,.104,brick);
+  k.boxF(f,south,.02,span,.14,.012,.116,reveal);
+  k.boxF(f,south,1.49,span,.71,.015,.124,'litSurface:#91998f');
+  k.boxF(f,south,1.42,span,.065,.018,.175,sill);
+  const pitch=span/6;
+  for(let i=0;i<6;i++){
+    const a=south+i*pitch;
+    for(let j=0;j<2;j++){
+      const left=a+.05+j*pitch/2;
+      face(k,f,left,1.54,1.34,.61,reveal,.131);
+      face(k,f,left+.033,1.56,1.274,.57,'litSurface:#858984',.144);
+      face(k,f,left+.115,1.589,.56,.516,'litSurface:#323934',.156);
+      face(k,f,left+.72,1.589,.512,.516,'litSurface:#737d76',.156);
+      k.boxF(f,left+.675,1.56,.045,.57,.156,.192,'litSurface:#90928a');
+      k.boxF(f,left+.021,1.54,.045,.61,.14,.195,head);
+    }
+    face(k,f,a,2.91,pitch,4.06,reveal,.024);
+    glazing(k,f,a+.10,3.08,pitch-.20,3.65,3,darkGlass,.043);
+    k.boxF(f,a,2.915,.196,4.02,.078,.358,head);
+    for(let j=0;j<6;j++)k.boxF(f,a+.04+j*pitch/6,2.997,.033,1.045,.36,.401,ink);
+  }
+  k.boxF(f,south+span-.218,2.915,.21,4.02,.079,.356,head);
+  k.boxF(f,south,6.95,span,.62,.034,.40,head);
+  k.boxF(f,south,6.79,span,.153,.099,.396,soffit);
+  k.boxF(f,south,2.81,span,.184,.02,.432,ink);
+  for(const y of [3.07,4.06]) k.boxF(f,south,y,span,.045,.355,.443,ink);
   // Portal backing occupies the opening in the brick finish; never draw a full
   // coplanar wall across the glazing.
   lobby(k);
@@ -210,7 +263,7 @@ function forecourt(k:Kit) {
 
 function classic(k:Kit){
   const f=frame(k,[500.80,934.373],[546.60,934.01],[0,1]);
-  face(k,f,0,.025,33.25,11.395,brick);
+  face(k,f,0,.025,33.25,11.395,'brick:#b2855d,#ad8869');
   const step=6.06;
   for(let i=0;i<5;i++){
     const t=.19+i*step,w=step-.66;
@@ -220,12 +273,40 @@ function classic(k:Kit){
   }
   k.boxF(f,.19,10.40,30.13,.965,.034,.193,head);
   coping(k,f,0,33.25,11.47);
+  k.boxF(f,0,.03,33.25,.125,.011,.093,reveal);
+  for(let i=0;i<5;i++){
+    const t=.19+i*step;
+    for(let j=0;j<=5;j++)k.boxF(f,t+.055+j*1.08,7.96,.047,2.4,.057,.131,aluminium);
+    k.boxF(f,t,10.322,5.51,.066,.055,.188,soffit);
+  }
   // Right edge of the winter frame cuts through this vent, hood and service leaf.
-  face(k,f,32.04,3.02,1.21,1.0,'metal:#504e49',.036);
-  for(let i=0;i<7;i++)face(k,f,32.04,3.08+i*.125,1.21,.035,'metal:#6a6960',.064);
+  face(k,f,32.04,3.02,1.21,1.0,'litSurface:#383633',.036);
+  for(let i=0;i<7;i++)face(k,f,32.04,3.08+i*.125,1.21,.035,'litSurface:#565149',.064);
   k.boxF(f,32.01,2.84,1.24,.12,.023,.32,head);
   k.boxF(f,32.62,2.06,.63,.20,.026,.20,stone);
   face(k,f,32.68,.051,.57,1.985,'paint:#c7c6c0',.041);
+}
+// Small street trees seen from Harbord and on winter Classic. No changes to campus planting.
+function streetTrees(k:Kit){
+  const bark='paint:#685548';
+  for(const [x,z,scale] of [[509,849.5,1],[524,849.5,.88],[518,936,.66],[526,936,.74]]){
+    k.ngon(x,z,.32,.014,.048,bark,8);
+    k.ngon(x,z,.102*scale,.029,2.84*scale,bark,7);
+    for(let i=0;i<5;i++){
+      const a=i*2.4,dx=Math.cos(a),dz=Math.sin(a);
+      const f=k.edge(x,z,x+dx,z+dz);
+      const height=(4.22+i*.24)*scale;
+      const w=(.94+i%2*.28)*scale;
+      const branch=(d:number)=>[k.at(f,0,2.38*scale,d),k.at(f,w,height,d),k.at(f,w,height+.105,d),k.at(f,0,2.67*scale,d)];
+      // Narrow branches remain legible in the unleafed review.
+      const lo=branch(-.035),hi=branch(.035);
+      k.face(lo,bark);k.face(hi,bark);
+      for(let j=0;j<4;j++) k.quad(lo[j],lo[(j+1)%4],hi[(j+1)%4],hi[j],bark);
+      const m=i%2?'paint:#52643b':'paint:#45582a';
+      k.ngon(x+dx*w,z+dz*w,1.16*scale,height-.62*scale,height+1.01*scale,m,7);
+      k.cone(x+dx*w,z+dz*w,1.16*scale,height+1.008*scale,height+2.24*scale,m,7);
+    }
+  }
 }
 const model:BuildingModel={
   name:'Clara Benson Building',overlay:true,
@@ -234,9 +315,145 @@ const model:BuildingModel={
     {label:'Huron curtain, separate lights and fascia',a:[546.27,853.45],b:[546.59,929.70],photos:1},
     {label:'320 Huron lobby and nameplate',a:[546.43,889.08],b:[546.48,900.4],photos:2},
     {label:'Classic Avenue gym and service fragment',a:[500.8,934.373],b:[534.05,934.11],photos:1},
-    {label:'Raised gym roof and stepped returns',a:[531.17,853.48],b:[531.27,912.44],photos:1}
+    {label:'Huron low sash and recessed bays',a:[546.528,916.30],b:[546.60,934.01],photos:1},
+    {label:'Harbord west brick cheek',a:[499.77,853.56],b:[499.70,858],photos:2},
+    ...gymRoofEdges.map(({label,a,b}) => ({label,a,b,photos:1}))
   ],
-  views:[{"cam": [586.8575, 34.6468, 813.6931], "look": [573.4292, 28.0586, 826.97], "fov": 51.7692, "imageSize": [1050, 626], "label": "Northeast above Harbord and Huron, SimonP 2009", "ref": "map-pipeline/reference/photos/clara-benson-building/simonp-2009.jpg"}, {"cam": [558.2731, 2.3126, 888.0436], "look": [540.0197, -0.7121, 895.6371], "fov": 46.8905, "imageSize": [660, 433], "label": "Huron sidewalk looking southwest at 320, February 2026 publication", "ref": "https://p0.51img.ca/i/6994d71897af5.png"}, {"cam": [546.1736, 1.5116, 953.0741], "look": [529.3016, 2.8112, 942.4136], "fov": 50.4531, "imageSize": [1004, 850], "label": "Classic Avenue looking northwest, swim guide winter frame", "ref": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"}, {"cam": [549.2469, 1.2637, 894.8277], "look": [529.2493, 0.9549, 894.8936], "fov": 30.7355, "imageSize": [547, 820], "label": "Huron sidelight detail, Taylor Wilcox 2023", "ref": "https://kpe.utoronto.ca/sites/default/files/2025-06/20231103_taylorwilcox_studentambassadors_1010.jpg"}],
-  build(k){harbord(k);huron(k);classic(k);roof(k);forecourt(k);}
+  views:[
+  {
+    "cam": [
+      586.8575,
+      34.6468,
+      813.6931
+    ],
+    "look": [
+      573.4292,
+      28.0586,
+      826.97
+    ],
+    "fov": 51.7692,
+    "imageSize": [
+      1050,
+      626
+    ],
+    "label": "Northeast above Harbord and Huron, SimonP 2009",
+    "ref": "map-pipeline/reference/photos/clara-benson-building/simonp-2009.jpg"
+  },
+  {
+    "cam": [
+      558.2731,
+      2.3126,
+      888.0436
+    ],
+    "look": [
+      540.0197,
+      -0.7121,
+      895.6371
+    ],
+    "fov": 46.8905,
+    "imageSize": [
+      660,
+      433
+    ],
+    "label": "Huron sidewalk looking southwest at 320, February 2026 publication",
+    "ref": "https://p0.51img.ca/i/6994d71897af5.png"
+  },
+  {
+    "cam": [
+      546.1736,
+      1.5116,
+      953.0741
+    ],
+    "look": [
+      529.3016,
+      2.8112,
+      942.4136
+    ],
+    "fov": 50.4531,
+    "imageSize": [
+      1004,
+      850
+    ],
+    "label": "Classic Avenue looking northwest, swim guide winter frame",
+    "ref": "https://www.gomotionapp.com/canatsc/UserFiles/Image/QuickUpload/utac-info2_023827.pdf#page=3"
+  },
+  {
+    "cam": [
+      549.2469,
+      1.2637,
+      894.8277
+    ],
+    "look": [
+      529.2493,
+      0.9549,
+      894.8936
+    ],
+    "fov": 30.7355,
+    "imageSize": [
+      547,
+      820
+    ],
+    "label": "Huron sidelight detail, Taylor Wilcox 2023",
+    "ref": "https://kpe.utoronto.ca/sites/default/files/2025-06/20231103_taylorwilcox_studentambassadors_1010.jpg"
+  },
+  {
+    "label": "Huron south to Classic",
+    "cam": [
+      558.3,
+      1.61,
+      898.3
+    ],
+    "look": [
+      557.98,
+      2.44,
+      918.3
+    ],
+    "fov": 50,
+    "imageSize": [
+      1280,
+      2276
+    ],
+    "ref": "map-pipeline/reference/photos/clara-benson-building/kartaview-31252927.jpg"
+  },
+  {
+    "label": "Harbord northwest jamb",
+    "cam": [
+      492,
+      1.58,
+      847.6
+    ],
+    "look": [
+      512,
+      1.52,
+      851.4
+    ],
+    "fov": 74,
+    "imageSize": [
+      1280,
+      960
+    ],
+    "ref": "https://api.kartaview.org/2.0/photo/100643829"
+  },
+  {
+    "label": "Harbord junction",
+    "cam": [
+      473,
+      1.65,
+      846.4
+    ],
+    "look": [
+      493,
+      1.85,
+      849.35
+    ],
+    "fov": 81,
+    "imageSize": [
+      1280,
+      960
+    ],
+    "ref": "map-pipeline/reference/photos/clara-benson-building/kartaview-100643827.jpg"
+  }
+],
+  build(k){harbord(k);huron(k);classic(k);roof(k);forecourt(k);streetTrees(k);}
 };
 export default model;

@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "label": "Court 59",
+      "a": [
+        1321.6,
+        817.96
+      ],
+      "b": [
+        1325.4,
+        817.88
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 1,
+      "note": "College and institute views. Checked No. 59 pointed opening and doors."
+    },
+    {
+      "label": "Court arm",
+      "a": [
+        1315.4,
+        818.1
+      ],
+      "b": [
+        1328.3,
+        817.81
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 0,
+      "note": "College oblique. Checked grouped basement and upper sash. Dormer placement approximate."
+    },
+    {
+      "label": "More House",
+      "a": [
+        1340.76,
+        829.25
+      ],
+      "b": [
+        1340.81,
+        831.55
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 4,
+      "note": "Residence guide. Checked signed outer casing and shallow threshold. Adjacent groups provisional."
+    }
+  ]
+}

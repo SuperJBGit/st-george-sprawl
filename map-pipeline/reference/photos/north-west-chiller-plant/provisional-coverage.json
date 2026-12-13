@@ -1,0 +1,84 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "North West Chiller Plant",
+      "label": "Spadina west screen and ribs",
+      "a": [
+        420.01,
+        606.49
+      ],
+      "b": [
+        419.89,
+        644.8
+      ],
+      "minY": 0.2,
+      "maxY": 16.63,
+      "view": 2,
+      "note": "Both end bays, intermediate returns and the full pale band. W1 and summer obliques support the mass. Lower planting and vehicles interrupt the base. Panel seams and depths estimated. Check the service-lane openings without parked cars and the Sussex door from the front. The north closure still needs a leaf-off view."
+    },
+    {
+      "building": "North West Chiller Plant",
+      "label": "Sussex sign and east door",
+      "a": [
+        431.22,
+        644.855
+      ],
+      "b": [
+        442.7,
+        644.91
+      ],
+      "minY": 0.06,
+      "maxY": 9.31,
+      "view": 6,
+      "note": "S1, S2 and the southeast view locate the signed walk, low foot and door by the west jamb. The projecting head and turns are observed. The sign text and level differences remain approximate. Check the service-lane openings without parked cars and the Sussex door from the front. The north closure still needs a leaf-off view."
+    },
+    {
+      "building": "North West Chiller Plant",
+      "label": "East service bay",
+      "a": [
+        442.82,
+        606.6
+      ],
+      "b": [
+        442.783,
+        618.39
+      ],
+      "minY": 0.08,
+      "maxY": 9.31,
+      "view": 9,
+      "note": "The lane ends at the narrower north opening. E1 and E2 show the blue door at its south end. Guard, pavement and projection estimated. Check the service-lane openings without parked cars and the Sussex door from the front. The north closure still needs a leaf-off view."
+    },
+    {
+      "building": "North West Chiller Plant",
+      "label": "East panel band and slatted screen",
+      "a": [
+        442.708,
+        642.39
+      ],
+      "b": [
+        442.795,
+        615.46
+      ],
+      "minY": 4.56,
+      "maxY": 15.63,
+      "view": 8,
+      "note": "Short dark upper openings in the southern panel and irregular streaking. Backed ribbing below is provisional behind the parking and garden. Check the service-lane openings without parked cars and the Sussex door from the front. The north closure still needs a leaf-off view."
+    },
+    {
+      "building": "North West Chiller Plant",
+      "label": "Sussex west rib return",
+      "a": [
+        419.89,
+        644.8
+      ],
+      "b": [
+        431.21,
+        644.855
+      ],
+      "minY": 0.22,
+      "maxY": 9.31,
+      "view": 5,
+      "note": "Trunk interrupts the stepped section on the west. Continue the observed ribs into the visible corner. No unobserved doors. Check the service-lane openings without parked cars and the Sussex door from the front. The north closure still needs a leaf-off view."
+    }
+  ]
+}

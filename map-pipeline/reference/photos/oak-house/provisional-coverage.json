@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Oak House",
+      "label": "Retained Sussex brick",
+      "a": [
+        349.8,
+        652.7
+      ],
+      "b": [
+        364.5,
+        652.7
+      ],
+      "view": 3,
+      "note": "West end and historical bay divisions approximate"
+    },
+    {
+      "building": "Oak House",
+      "label": "Sussex modern bays",
+      "a": [
+        331,
+        654.2
+      ],
+      "b": [
+        348.6,
+        654.4
+      ],
+      "view": 9,
+      "note": "Verify west-most pier V9 checks the mews end. V3 preserves the Sussex approach. Confirm the lower jambs and western pier from the sidewalk."
+    },
+    {
+      "building": "Oak House",
+      "label": "Tower east split",
+      "a": [
+        360,
+        622.5
+      ],
+      "b": [
+        360,
+        647.5
+      ],
+      "view": 0,
+      "note": "Two shoulders separated by recessed seam, heights inferred"
+    },
+    {
+      "building": "Oak House",
+      "label": "Tower south setback",
+      "a": [
+        332,
+        647.5
+      ],
+      "b": [
+        360,
+        647.5
+      ],
+      "view": 4,
+      "note": "Confirm tower setback and number of repeats"
+    },
+    {
+      "building": "Oak House",
+      "label": "North tower",
+      "a": [
+        332,
+        622.5
+      ],
+      "b": [
+        360,
+        622.5
+      ],
+      "view": 5,
+      "note": "Upper only. Adjacent mass hides service levels"
+    },
+    {
+      "building": "Oak House",
+      "label": "West split tower",
+      "a": [
+        332,
+        622.5
+      ],
+      "b": [
+        332,
+        647.5
+      ],
+      "view": 6,
+      "note": "Split mass, west glazing, shoulder levels and inset. Bay stations and slot depth approximate. Confirm the split and base against a clear west oblique."
+    },
+    {
+      "building": "Oak House",
+      "label": "Mews southwest return",
+      "a": [
+        331,
+        651.61
+      ],
+      "b": [
+        331,
+        654.25
+      ],
+      "view": 9,
+      "note": "Near corner brick only. Hoarding obscures service wall. No loading doors assigned. Check the lower return from the mews. Excludes 54 Sussex."
+    },
+    {
+      "building": "Oak House",
+      "label": "North podium return",
+      "a": [
+        357.8,
+        610.6
+      ],
+      "b": [
+        364,
+        610.6
+      ],
+      "view": 11,
+      "note": "Near brick and band. Midwall and end behind 710 unconfirmed. Check the entrance jamb and grade on the north approach."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "North Borden Building",
+      "label": "Spadina north columned pavilion",
+      "a": [
+        436.34,
+        1170.02
+      ],
+      "b": [
+        430.81,
+        1164.38
+      ],
+      "view": 0,
+      "note": "Two upper window axes sit between three engaged columns; two lower arches occupy the rusticated base. Verify the terminal sill behind the shrubs."
+    },
+    {
+      "building": "North Borden Building",
+      "label": "Spadina recessed upper sash wall",
+      "a": [
+        452.27,
+        1181.56
+      ],
+      "b": [
+        439.09,
+        1167.63
+      ],
+      "view": 0,
+      "note": "Four visible upper window axes are measured on City 567 edge 11. See the archive plane calibration. Inspect the first axis beside the north projecting column where perspective compresses the reveal."
+    },
+    {
+      "building": "North Borden Building",
+      "label": "Spadina south columned pavilion",
+      "a": [
+        455.82,
+        1189.21
+      ],
+      "b": [
+        450.2,
+        1183.5
+      ],
+      "view": 0,
+      "note": "Two upper sash axes and the projecting corner columns rise to the red roof band. Confirm the southern base behind the traffic in the leaf-off street view."
+    }
+  ]
+}

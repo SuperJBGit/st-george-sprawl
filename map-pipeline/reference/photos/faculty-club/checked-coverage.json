@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Faculty Club",
+      "label": "Willcocks seven-bay upper wall",
+      "a": [
+        438.16,
+        1063.78
+      ],
+      "b": [
+        457.81,
+        1064
+      ],
+      "view": 0,
+      "note": "Seven upper axes, alternating rectangular and round-headed bays above the stone belt. The hedge obscures portions of the basement."
+    },
+    {
+      "building": "Faculty Club",
+      "label": "Willcocks central portico",
+      "a": [
+        446.31,
+        1063.87
+      ],
+      "b": [
+        449.58,
+        1063.91
+      ],
+      "view": 1,
+      "note": "Two round columns carry the balcony beyond a recessed, transomed door. Measure tread rise and projection from Willcocks."
+    }
+  ]
+}

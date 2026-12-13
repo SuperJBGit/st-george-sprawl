@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Huron balconies",
+      "a": [
+        546.013,
+        682.2
+      ],
+      "b": [
+        546.07,
+        685.23
+      ],
+      "view": 9,
+      "note": "Wynne Huron oblique places arch under balconies. Gate at extreme south is outside this claim. Widths and depths provisional. Retain earlier v2 as a cross-check. Check the arch and gate from Huron at grade.",
+      "building": "Sussex Court"
+    },
+    {
+      "label": "Mel Watkins Lane",
+      "a": [
+        508.17,
+        686.82
+      ],
+      "b": [
+        508.15,
+        671.55
+      ],
+      "view": 6,
+      "note": "Wynne shows three folded bays beneath one balcony. Ground return and opening centre estimated from obliques. Retain earlier v4 as a cross-check. Check the ground return from the west.",
+      "building": "Sussex Court"
+    },
+    {
+      "label": "Mel Watkins Lane",
+      "a": [
+        508.17,
+        686.82
+      ],
+      "b": [
+        508.16,
+        679.25
+      ],
+      "view": 5,
+      "note": "Fig 26 rear upper rail and projecting soffit only. Lower southern half unverified.",
+      "building": "Sussex Court"
+    },
+    {
+      "building": "Sussex Court",
+      "label": "South stair and sash",
+      "a": [
+        511.56,
+        685.62
+      ],
+      "b": [
+        525.48,
+        685.53
+      ],
+      "note": "Upper sash, arch groups and exterior iron stair. Ground and west landing extent unresolved. Confirm the west landing and the first riser from the lane.",
+      "view": 8
+    },
+    {
+      "building": "Sussex Court",
+      "label": "South shaft and arch",
+      "a": [
+        525.48,
+        685.53
+      ],
+      "b": [
+        530.02,
+        685.53
+      ],
+      "note": "High brick stair volume, arched feature and stacked glass visible above neighbouring roofs. Glass type unknown. Recheck the glass from a high south oblique.",
+      "view": 8
+    },
+    {
+      "building": "Sussex Court",
+      "label": "South upper east fragment",
+      "a": [
+        530.02,
+        685.53
+      ],
+      "b": [
+        537.81,
+        685.375
+      ],
+      "note": "Upper two rows and wider arch only. End occluded by tree, no low openings inferred. Check the tree-covered end from the south in winter.",
+      "view": 8
+    }
+  ]
+}

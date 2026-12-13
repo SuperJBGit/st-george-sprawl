@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Gerald Larkin Building",
+      "label": "Devonshire masonry end and landing",
+      "a": [
+        841.77,
+        695.66
+      ],
+      "b": [
+        841.68,
+        670.03
+      ],
+      "view": 2,
+      "note": "Broad upper brick, inset slit, seam piers, low glazing and southwest steps. Crest position and current grading are approximate."
+    },
+    {
+      "building": "Gerald Larkin Building",
+      "label": "Trinity Lane upper masonry end",
+      "a": [
+        886.82,
+        670.12
+      ],
+      "b": [
+        886.91,
+        695.58
+      ],
+      "view": 5,
+      "note": "Upper masonry and parapet only, above 3.08 m. New wing conceals the base."
+    },
+    {
+      "building": "Gerald Larkin Building",
+      "label": "Academic Courtyard two lower bays",
+      "a": [
+        874.59,
+        670.136
+      ],
+      "b": [
+        886.82,
+        670.12
+      ],
+      "view": 4,
+      "note": "One solid door bay and one glazed bay at grade east of theatre. Left/right follow study-window frame; registration along court estimated."
+    }
+  ]
+}

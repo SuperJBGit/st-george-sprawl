@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "label": "Sussex bows",
+      "a": [
+        508.15,
+        671.55
+      ],
+      "b": [
+        545.81,
+        671.42
+      ],
+      "view": 9,
+      "note": "City 2024 fig 32 and SimonP 2009. Three folded stacks and paired recessed balconies. Projection and lower grilles estimated. v0 is the head-on control. Use v9 to check the northeast return and folded profile.",
+      "building": "Sussex Court"
+    },
+    {
+      "label": "No. 21 steps",
+      "a": [
+        525.63,
+        671.43
+      ],
+      "b": [
+        529.7,
+        671.43
+      ],
+      "view": 0,
+      "note": "City fig 32. Main recess, landing and secondary glazing to viewer left. Stair count and leaf depths estimated.",
+      "building": "Sussex Court"
+    },
+    {
+      "label": "Huron balconies",
+      "a": [
+        545.81,
+        671.42
+      ],
+      "b": [
+        546.013,
+        682.2
+      ],
+      "view": 2,
+      "note": "City 2016 fig 30. Individual stone heads and balcony stack. Southern ground arch partly hidden.",
+      "building": "Sussex Court"
+    }
+  ]
+}

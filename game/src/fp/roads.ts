@@ -1,9 +1,26 @@
+import {portalCuts,buildPortal,portalY} from './spadinaPortal';
+import {gateRoad,gateRoadCut,inGateRoad} from './gateRoad';
+import { buildUrsulaEastLanding } from './ursulaEastLanding';
+import { buildUrsulaSouthLanding } from './ursulaSouthLanding';
+import { southTiles, southEnd, southWalk } from './glenMorrisSouth';
+import { cornerTiles, cornerEnd, eastWalk } from './spadinaEastWalk';
+import { sussexEastLanding } from './sussexEastLanding';
+import { buildSussexWestLandings } from './sussexWestLandings';
+import { buildUrsulaCorner } from './ursulaStGeorgeCorner';
+import { gateCycleCut, buildGateCycleway } from './collegeGateCycleway';
+import { buildParkGrounds } from './queensParkGrounds';
+import { pavingProfile } from './collegePavingProfile';
+import { buildCollegeRoadApproaches, approachCuts } from './collegeRoadApproaches';
+import { buildCollegeRoadPaving, collegeRoadCuts } from './kingsCollegeRoad';
 import * as THREE from 'three';
 import { motorLaneMesh } from './motorLaneMesh';
 import { wellesleyOverpass } from './wellesleyOverpass';
 import { bridgeHeight } from './wellesleyGrade';
 import { campusParkingRamps } from './parkingLocations';
+import { walkContact } from './walkTerrain';
 import { buildParkingRamps, parkingFootprints, parkingHeightAt } from './parkingRamps';
+import {buildSpadinaHarbord,harbordCut,inHarbord} from './spadinaHarbord';
+import {buildCollegeSpadinaJunction,insideJunction,junctionCut} from './collegeSpadinaJunction';
 import { cutParkingGround } from './cutParkingGround';
 
 /** road-mesh.json v2. Coordinates are absolute game metres, including in partial edge tiles. */
@@ -135,13 +152,40 @@ function curbMaterial() {
   return new THREE.MeshStandardMaterial({ map, roughness: 0.97, flatShading: true });
 }
 
+// The road bake closes four Spadina median ends across both running tracks.
+// Split only those chords, before joining the remaining sides. This gives the
+// original side curbs their usual open-end tapers in both mesh and heightAt.
+function openRailCrossings(run: number[]): number[][] {
+  if (run.length < 4) return [];
+  const parts: number[][] = [];
+  let start = 0;
+  for (let i = 2; i < run.length; i += 2) {
+    const x = run[i - 2], z = run[i - 1], u = run[i], v = run[i + 1];
+    if (Math.abs(z - v) > .15 || Math.abs(x - u) < 8) continue;
+    const mid = (z + v) / 2;
+    const sussex = Math.min(x,u) > 380 && Math.min(x,u) < 381 &&
+      Math.max(x,u) > 389 && Math.max(x,u) < 390 &&
+      (Math.abs(mid - 656.72) < .05 || Math.abs(mid - 664.32) < .05);
+    const south = Math.min(x,u) > 382 && Math.min(x,u) < 384 &&
+      Math.max(x,u) > 392 && Math.max(x,u) < 395 &&
+      (Math.abs(mid - 1669.05) < .05 || Math.abs(mid - 1676.63) < .05);
+    if (!sussex && !south) continue;
+    if (i - start >= 4) parts.push(run.slice(start, i));
+    start = i;
+  }
+  if (!start) return [run];
+  if (run.length - start >= 4) parts.push(run.slice(start));
+  return parts;
+}
+
+
 function curbGeometry(tiles: RoadMeshData['tiles']) {
   const xyz: number[] = [], indices: number[] = [], uv: number[] = [];
   const quad = (a: number, b: number, c: number, d: number) => indices.push(a, b, c, a, c, d);
   const upArea = (a: number, b: number, c: number) =>
     (xyz[3 * b + 2] - xyz[3 * a + 2]) * (xyz[3 * c] - xyz[3 * a]) -
     (xyz[3 * b] - xyz[3 * a]) * (xyz[3 * c + 2] - xyz[3 * a + 2]);
-  for (const line of curbChains(tiles.flatMap(t => t.curbs).filter(run => run.length >= 4))) {
+  for (const line of curbChains(tiles.flatMap(t => t.curbs).flatMap(openRailCrossings))) {
     const { pts, total, closed } = curbStations(line);
     const count = pts.length, first = xyz.length / 3;
     if (count < 2) continue;
@@ -163,7 +207,7 @@ function curbGeometry(tiles: RoadMeshData['tiles']) {
       // Limit a sharp miter to twice the curb width and keep its ends ordered on very short segments.
       const along = lb ? Math.abs((ox * bx + oz * bz) / lb) : 0;
       const width = la && lb && along ? Math.min(miter, 0.45 * Math.min(la, lb) / along) : miter;
-      const reveal = closed ? 0.15 : 0.004 + 0.146 * Math.min(1, s / 1.5, (total-s) / 1.5);
+      const reveal = closed || cornerEnd(x,z) || southEnd(x,z) ? 0.15 : 0.004 + 0.146 * Math.min(1, s / 1.5, (total-s) / 1.5);
       const top = 0.025 + reveal;
       // Toe, battered face, eased upper arris, back of the cap, then the ground tie-in.
       const side = (fraction: number, y: number, v: number) => {
@@ -267,15 +311,40 @@ export function buildRoads(data: RoadMeshData, groundGroup: THREE.Group) {
     geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
     add(geo, asphalt(map, grain), `Road deck ${tile.x0}, ${tile.z0}`);
   }
-  const curbs = curbGeometry(data.tiles);
+  const curbs = curbGeometry(southTiles(cornerTiles(data.tiles)));
+  add(southWalk(), new THREE.MeshStandardMaterial({vertexColors:true, roughness:.94}), 'Glen Morris south return');
+  add(eastWalk(), new THREE.MeshStandardMaterial({vertexColors:true, roughness:.94}), 'Glen Morris north return');
   if (curbs) add(curbs, curbMaterial(), 'Curbs');
   const paint = motorLaneMesh(data, groundGroup.userData.motorLanes ?? [], grain);
   if (paint) group.add(paint);
+  geometries.push(...buildUrsulaCorner(group, groundGroup, data));
+  geometries.push(...buildUrsulaEastLanding(group, data));
+  geometries.push(...buildUrsulaSouthLanding(group, data));
+  add(sussexEastLanding(), new THREE.MeshStandardMaterial({vertexColors:true, roughness:.94}), 'Sussex southeast landing');
+  geometries.push(...buildSussexWestLandings(group, groundGroup, data));
+  geometries.push(...buildParkGrounds(group));
   const groundAt = heightQuery(geometries);
-  const openings = parkingFootprints(campusParkingRamps);
+  const junctionRails: number[][] | undefined = groundGroup.userData.collegeSpadinaRails;
+  const junction = junctionRails && buildCollegeSpadinaJunction(groundGroup,junctionRails,groundAt);
+  const junctionHeight = junction && heightQuery([junction.geometry]);
+  const harbordRails:number[][]|undefined=groundGroup.userData.harbordRails;
+  const harbord=harbordRails && buildSpadinaHarbord(groundGroup,harbordRails,groundAt);
+  const harbordHeight=harbord && heightQuery([harbord.geometry]);
+  const profile=pavingProfile([...collegeRoadCuts,...approachCuts,gateCycleCut],groundAt);
+  const fleming=buildCollegeRoadPaving(profile), approaches=buildCollegeRoadApproaches(profile);
+  const gateCycle=buildGateCycleway(profile);
+  for(const mesh of [fleming,approaches,gateCycle])mesh.geometry.computeBoundingBox();
+  const pavingHeight=heightQuery([fleming.geometry,approaches.geometry,gateCycle.geometry]);
+  const apron=junctionRails && gateRoad(groundGroup,junctionRails,groundAt);
+  const apronHeight=apron && heightQuery([apron.geometry]);
+  const openings = [...portalCuts,...(apron?[gateRoadCut]:[]),gateCycleCut, ...approachCuts, ...collegeRoadCuts, ...parkingFootprints(campusParkingRamps), ...(junction ? [junctionCut] : []), ...(harbord ? [harbordCut] : [])];
   cutParkingGround(groundGroup, openings);
   cutParkingGround(group, openings);
+  group.add(buildPortal(),fleming,approaches,gateCycle);
+  if(apron)group.add(apron);
+  if(harbord) group.add(harbord);
+  if(junction) group.add(junction);
   group.add(wellesleyOverpass(groundGroup.userData.motorLanes ?? [], grain), buildParkingRamps(campusParkingRamps));
   return { group, heightAt: (x: number, z: number, near = 0) =>
-    parkingHeightAt(campusParkingRamps, x, z, bridgeHeight(x, z, near, groundAt(x,z))) };
+    portalY(x,z,near) ?? walkContact(x,z) ?? (profile.contains(x,z) ? pavingHeight(x,z) : apronHeight && inGateRoad(x,z) ? apronHeight(x,z) : parkingHeightAt(campusParkingRamps, x, z, bridgeHeight(x, z, near, harbordHeight && inHarbord(x,z) ? harbordHeight(x,z) : junctionHeight && insideJunction(x,z) ? junctionHeight(x,z) : groundAt(x,z)))) };
 }

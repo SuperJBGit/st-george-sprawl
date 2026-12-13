@@ -13,6 +13,146 @@
       ],
       "view": 5,
       "note": "The Henderson winter photograph verifies the courtyard arch. The grille is folded open for driving in the game. The level passage, soffit and east opening use estimated dimensions between mapped endpoints. A view through both mouths would refine the profile."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Whitaker east residence wall",
+      "a": [
+        978.645,
+        707.38
+      ],
+      "b": [
+        978.745,
+        719.25
+      ],
+      "view": 11,
+      "note": "Two-to-three levels of grouped rectangular sashes under the eaves. Registration of successive pairs is approximate through bare branches. The ground line needs a leaf-off frontal traverse."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Welch east residence wall",
+      "a": [
+        981.18,
+        730.05
+      ],
+      "b": [
+        981.28,
+        742.0
+      ],
+      "view": 11,
+      "note": "Nearest southern bays and dormers. Glass sits 0.24 m behind the stone. The 2006 photo cuts off the far end and the canopy covers some upper groups."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave northeast gabled end",
+      "a": [
+        983.835,
+        693.45
+      ],
+      "b": [
+        983.927,
+        704.0
+      ],
+      "view": 11,
+      "note": "East gable, roofline and separated upper sash group; lower openings, cheek depth and terminal stations are approximate."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave–Seager north roof and upper bays",
+      "a": [
+        926.7,
+        693.212
+      ],
+      "b": [
+        945.53,
+        693.093
+      ],
+      "view": 12,
+      "note": "Central dormer group on the slate north slope and its upper window course. The modern view shows three dormers clearly; the aerial fixes the larger group. Doorways and planting are excluded."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard west entrance",
+      "a": [
+        926.57,
+        703.338
+      ],
+      "b": [
+        927.42,
+        703.343
+      ],
+      "view": 19,
+      "note": "Open-tailed metal rooster in front of the divided lower sash. The western mounting follows the historical guide and close-up; precise station, finish and scale need a wider frontal pair."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Seager north recessed base and stair bay",
+      "a": [
+        903.56,
+        693.36
+      ],
+      "b": [
+        925.11,
+        693.22
+      ],
+      "view": 20,
+      "note": "Provisional. West ground and middle light groups photographed January 2019. Fence hides threshold. Alignment estimated from the stair break and v28. Check sill and stair depths from a low oblique on the same side."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave buttressed north lights",
+      "a": [
+        927.26,
+        693.21
+      ],
+      "b": [
+        946.21,
+        693.09
+      ],
+      "view": 20,
+      "note": "Provisional. Stepped central group against v13 and Brown. Lower divisions remain estimates. No east continuation. Check sill and stair depths from a low oblique on the same side."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Hoskin east paired foundation grilles",
+      "a": [
+        996.48,
+        765.27
+      ],
+      "b": [
+        996.54,
+        772.69
+      ],
+      "view": 21,
+      "note": "Provisional. Provisional Taddle Creek sign background, compare the two low grilles. No claim above 7.98 m or farther north. Check sill and stair depths from a low oblique on the same side."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Chapel lawn transept and pointed lights",
+      "a": [
+        918.77,
+        789.95
+      ],
+      "b": [
+        918.83,
+        773.8
+      ],
+      "view": 22,
+      "note": "Provisional. Lawn side only. Short projecting opening and pointed rhythm. Scaffold and perspective limit the far end. No west reach. Check sill and stair depths from a low oblique on the same side."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Cosgrave House courtyard east entrance",
+      "a": [
+        951.41,
+        703.5
+      ],
+      "b": [
+        954.8,
+        703.53
+      ],
+      "view": 23,
+      "note": "Provisional. East Cosgrave entrance, estimated depth of returned cheeks and two stage approach. No change to Ashley or Henderson coverage. Check sill and stair depths from a low oblique on the same side."
     }
   ]
 }

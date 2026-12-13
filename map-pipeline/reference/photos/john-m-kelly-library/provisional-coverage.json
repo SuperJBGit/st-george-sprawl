@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "St Joseph folded hoods",
+      "a": [
+        1387.64,
+        912.23
+      ],
+      "b": [
+        1437.3,
+        911.06
+      ],
+      "view": 1,
+      "note": "Three tiers, continuous coping. End counts and projection estimated from obliques."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "Sheltered library entrance",
+      "a": [
+        1387.64,
+        912.23
+      ],
+      "b": [
+        1420.1,
+        911.47
+      ],
+      "view": 2,
+      "note": "Raised apron, columns, door line and lit soffit. Threshold divisions and west ramp length estimated."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "Northeast screen",
+      "a": [
+        1420.1,
+        911.47
+      ],
+      "b": [
+        1437.3,
+        911.06
+      ],
+      "view": 0,
+      "note": "Angled base and high glass. West break approximate."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "East wing",
+      "a": [
+        1437.3,
+        911.06
+      ],
+      "b": [
+        1437.55,
+        925.01
+      ],
+      "view": 0,
+      "note": "Pahwa 2020. Three rows and screened base. See measured plan."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "East service spine",
+      "a": [
+        1437.55,
+        925.01
+      ],
+      "b": [
+        1437.93,
+        946.36
+      ],
+      "view": 0,
+      "note": "Pahwa 2020. Vertical flutes, plinth and approximate service recess. Need doorway close-up."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "East lane band",
+      "a": [
+        1437.93,
+        946.36
+      ],
+      "b": [
+        1438.17,
+        959.93
+      ],
+      "view": 0,
+      "note": "Pahwa 2020. One foreshortened row, uncertain last bay and base."
+    }
+  ]
+}

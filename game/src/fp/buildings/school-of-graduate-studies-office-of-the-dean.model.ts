@@ -70,7 +70,7 @@ function frontGable(k:Kit,f:Frame){
   for(const y of [9.83,12.12])band(k,f,half-(peak-y)*.70,2*(peak-y)*.70,y,.075,.17,sash);
 }
 function archedFace(k:Kit,f:Frame,openings:number,d:number){
-  const spring=2.54,rise=.55,top=3.76,bay=f.len/openings,pier=.35;
+  const spring=2.54,rise=.55,top=3.76,bay=f.len/openings,pier=openings===1?.35:.23;
   for(let i=0;i<openings;i++){
     const a=i*bay+pier,b=(i+1)*bay-pier,mid=(a+b)/2;
     for(const [x,w] of [[i*bay,pier-.006],[b,pier-.008]]){
@@ -80,6 +80,9 @@ function archedFace(k:Kit,f:Frame,openings:number,d:number){
     const profile=(j:number):V2=>[mid-(b-a)*.5*Math.cos(Math.PI*j/12),spring+rise*Math.sin(Math.PI*j/12)];
     for(let j=0;j<12;j++){
       const [x,y]=profile(j),[xx,yy]=profile(j+1);
+      // Project the arch ring slightly ahead of the masonry spandrel.
+      k.quad(k.at(f,x,y,d+.056),k.at(f,xx,yy,d+.056),
+        k.at(f,xx,yy+.145,d+.056),k.at(f,x,y+.145,d+.056),sandstone,f.n);
       k.quad(k.at(f,x,y,d),k.at(f,xx,yy,d),k.at(f,xx,top,d),k.at(f,x,top,d),sandstone,f.n);
       k.quad(k.at(f,x,y,d),k.at(f,xx,yy,d),k.at(f,xx,yy,d-.45),k.at(f,x,y,d-.45),base);
     }
@@ -87,12 +90,16 @@ function archedFace(k:Kit,f:Frame,openings:number,d:number){
   }
 }
 function porch(k:Kit){
-  const x=721.88,z=1075.30,w=3.72,depth=4.12;
+  const x=721.88,z=1075.30,w=3.72,depth=2.53;
   const front=k.edge(x,z-w,x,z,[-1,0]), outer=k.edge(x,z,x+depth,z,[0,1]);
   const back=k.edge(x+depth-.14,z-w+.05,x+depth-.14,z-.14,[-1,0]);
   k.boxF(back,0,.36,back.len,3.34,-.18,.01,brick);
-  band(k,back,.78,1.44,.48,2.68,.045,'paint:#77513e');
-  light(k,back,1.50,1.82,.85,1.04,1,1,.093);
+  k.boxF(back,.74,.425,1.55,2.77,-.02,.08,shadow);
+  band(k,back,.82,1.39,.45,2.66,.11,'paint:#614535');
+  for(const t of [.88,1.56])band(k,back,t,.55,.62,.85,.14,'paint:#503c30');
+  band(k,back,.91,1.20,1.73,1.14,.145,'glass:#56594e');
+  for(const t of [.90,1.49,2.07])band(k,back,t,.045,1.71,1.19,.17,'paint:#695344');
+  band(k,back,.90,1.22,2.52,.05,.175,'paint:#695344');
   for(let i=0;i<3;i++)k.boxF(front,.24,.035+i*.135,w-.48,.132,-depth+.20,1.18-i*.38,sandstone);
   // Two through-arches expose the soffit beside the street entrance.
   for(const [f,n] of [[front,1],[outer,2]] as const){
@@ -101,12 +108,14 @@ function porch(k:Kit){
     for(let t=.14;t<f.len-.09;t+=.25)k.boxF(f,t,3.64,.105,.12,-.03,.106,wood);
     k.boxF(f,0,3.98,f.len,2.80,-.2,.029,wood);
     const glassWidth=f.len-.46;
-    laboratoryPane(k,f,.23,4.97,glassWidth,1.33,.091,true);
+    k.quad(k.at(f,.23,4.97,.10),k.at(f,.23+glassWidth,4.97,.10),
+        k.at(f,.23+glassWidth,6.30,.10),k.at(f,.23,6.30,.10),'glass:#56605c',f.n);
+    k.boxF(f,-.065,6.59,f.len+.13,.13,-.27,.245,shadow);
     for(let i=0;i<=Math.ceil(glassWidth/.22);i++){
       const t=.22+glassWidth*i/Math.ceil(glassWidth/.22);
-      band(k,f,t,.021,4.97,1.33,.139,wood);
+      band(k,f,t,.019,4.97,1.33,.139,'paint:#9a9786');
     }
-    for(let i=0;i<=6;i++)band(k,f,.22,glassWidth+.04,4.97+1.33*i/6,.020,.146,wood);
+    for(let i=0;i<=6;i++)band(k,f,.22,glassWidth+.04,4.97+1.33*i/6,.020,.146,'paint:#9a9786');
     for(const y of [4.14,4.77,6.43,6.69])band(k,f,-.025,f.len+.05,y,.09,.16,sash);
     for(let t=.26;t<f.len-.19;t+=.44)band(k,f,t,.045,4.21,.51,.116,sash);
   }
@@ -124,20 +133,54 @@ function southBays(k:Kit){
   body(k,far);
   for(const x of [5.52,7.05,8.56])light(k,far,x,1.52,1.05,1.24,1,2);
   for(const x of [5.65,7.52])light(k,far,x,5.48,1.18,2.14);
-  const outlines:V2[][]=[
-   [[728.16,1072.45],[728.72,1073.03],[730.30,1073.03],[730.93,1072.44]],
-   [[735.01,1073.79],[735.66,1074.18],[738.61,1074.15],[739.42,1073.75]]];
-  for(const [i,points] of outlines.entries()){
-    for(let j=1;j<points.length;j++){
-      const f=k.edge(...points[j-1],...points[j],[0,1]),w=f.len;
-      if(i===1){body(k,f);light(k,f,w/2,1.23,w*.65,2.35);}
-      k.boxF(f,0,4.81,w,3.26,-.22,.055,wood);
-      if(w>.62)light(k,f,w/2,5.21,w*.75,2.39,w>2?2:1);
-      k.boxF(f,-.03,4.70,w+.06,.17,-.15,.15,wood);
-      k.boxF(f,-.05,8.09,w+.10,.22,-.17,.185,sash);
-    }
+  const near:V2[]=[[728.16,1072.45],[728.72,1073.03],[730.30,1073.03],[730.93,1072.44]];
+  for(let j=1;j<near.length;j++){
+    const f=k.edge(...near[j-1],...near[j],[0,1]);
+    k.boxF(f,0,4.81,f.len,3.26,-.22,.055,wood);
+    light(k,f,f.len/2,5.21,f.len*.75,2.39);
+    k.boxF(f,-.03,4.70,f.len+.06,.17,-.15,.15,wood);
+    k.boxF(f,-.05,8.09,f.len+.10,.22,-.17,.185,sash);
   }
-  const lower=k.edge(734.12,1073.81,740.2,1073.76,[0,1]);body(k,lower);
+
+  const lower=k.edge(734.12,1073.81,740.20,1073.76,[0,1]);body(k,lower);
+  const step=k.edge(734.09,1072.24,734.11,1073.80,[-1,0]);
+  body(k,step);
+  for(const f of [far,step,lower]){
+    k.boxF(f,-.035,9.27,f.len+.07,.18,-.14,.24,shadow);
+    k.boxF(f,-.055,9.46,f.len+.11,.12,-.17,.30,wood);
+    k.quad(k.at(f,-.065,9.59,.32),k.at(f,f.len+.065,9.59,.32),
+      k.at(f,f.len+.065,10.24,-1.23),k.at(f,-.065,10.24,-1.23),slate);
+  }
+  // ACO shows a low basement light cut into the masonry below the timber bay.
+  const bay:V2[]=[[735.01,1073.84],[735.66,1074.33],[738.61,1074.30],[739.42,1073.81]];
+  for(let j=1;j<bay.length;j++){
+    const f=k.edge(...bay[j-1],...bay[j],[0,1]),w=f.len;
+    if(j===2){
+      const opening=.97, jamb=(w-opening)/2;
+      k.boxF(f,0,.025,jamb,1.64,-.13,.035,base);
+      k.boxF(f,w-jamb,.025,jamb,1.64,-.13,.035,base);
+      k.boxF(f,jamb,.89,opening,.775,-.13,.035,base);
+      k.boxF(f,jamb,.045,opening,.82,-.16,-.117,shadow);
+      for(let i=1;i<=5;i++)band(k,f,jamb+opening*i/6,.033,.065,.79,-.068,wood);
+      k.boxF(f,jamb-.09,.912,opening+.18,.14,-.06,.14,sandstone);
+    }else{
+      k.boxF(f,0,.025,w,1.64,-.13,.035,base);
+    }
+    k.boxF(f,0,1.68,w,7.45,-.09,.06,wood);
+    k.boxF(f,-.03,1.62,w+.06,.19,-.07,.16,sandstone);
+    light(k,f,w/2,1.99,w*.72,2.87,j===2?2:1,2,.115,true);
+    k.boxF(f,-.025,4.98,w+.05,.21,-.105,.20,sash);
+    band(k,f,.07,w-.14,5.30,.65,.135,wood);
+    light(k,f,w/2,6.13,w*.78,2.66,j===2?2:1,1,.105);
+    k.boxF(f,-.055,9.10,w+.11,.24,-.13,.24,wood);
+    k.boxF(f,-.083,9.36,w+.166,.18,-.22,.29,shadow);
+  }
+  const bayCap:V2[]=[[734.85,1073.58],[735.52,1074.57],[738.73,1074.54],[739.62,1073.58]];
+  const ridge=k.at(lower,3.13,10.30,-.92);
+  for(let j=1;j<bayCap.length;j++){
+    const f=k.edge(...bayCap[j-1],...bayCap[j],[0,1]);
+    k.face([k.at(f,0,9.56),k.at(f,f.len,9.56),ridge],slate);
+  }
 }
 const model:BuildingModel={
  name:'School of Graduate Studies - Office of the Dean',overlay:true,
@@ -162,22 +205,30 @@ const model:BuildingModel={
   k.hip({cx:737.13,cz:1067.30,w:10.21,d:10.90,rot:0},eave+.017,12.68,slate,.14);
   const sideDormer=k.edge(725.97,1072.26,730.39,1072.25,[0,1]);
   k.crossGable(sideDormer,.10,4.1,9.63,12.12,brick,slate,wood,3.05);
-  const shoulderFace=k.edge(720.53,1057.68,720.33,1063.90,[-1,0]); 
+  const shoulderFace=k.edge(720.53,1057.68,720.33,1063.90,[-1,0]);
   k.boxF(shoulderFace,0,.025,shoulderFace.len,1.02,-.10,.03,base);
   k.boxF(shoulderFace,shoulderFace.len-1.25,1.05,1.25,3.67,-.10,.035,base);
   k.boxF(shoulderFace,shoulderFace.len-1.25,4.725,1.25,4.75,-.10,.035,brick);
   const returnFace=k.edge(718.28,1063.7,720.54,1063.69,[0,-1]);body(k,returnFace);
-  for(const [x,z,h] of [[722.10,1059.07,15.42],[726.70,1068.95,16.32],[739.10,1071.32,13.19]]){
+  for(const [x,z,h] of [[721.27,1058.44,18.45],[725.07,1068.00,17.30],[734.58,1071.90,14.40]]){
     k.chimney(x,z,.84,1.04,9.52,h,brick,brick);
     k.box({cx:x,cz:z,w:1.01,d:1.21,rot:0},h-.76,h-.47,brick);
     k.box({cx:x,cz:z,w:1.10,d:1.28,rot:0},h-.46,h-.20,brick);
   }
+  for(const z of [1058.17,1058.71])
+    k.box({cx:721.27,cz:z,w:.22,d:.22,rot:0},18.45,18.79,'brick:#846057,#a07669');
+  const northEave=k.edge(720.75,1057.83,731.91,1057.75,[0,-1]);
+  k.boxF(northEave,0,9.44,northEave.len,.15,-.16,.18,shadow);
   porch(k);southBays(k);
  }
 };
 export default model;
 function registeredViews():View[]{return [
-  {"label": "ACO · whole house and shared approach", "cam": [698.4, 1.74, 1082.4], "look": [726.4, 7.42, 1068.8], "fov": 55, "imageSize": [900, 695], "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"},
+  {"label": "ACO · whole house and shared approach", "cam": [697.80, 1.74, 1091.09], "look": [718.60, 7.51, 1072.33], "fov": 44.9, "imageSize": [900, 695], "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"},
   {"label": "SimonP · southwest porch and timber bay", "cam": [710.3, 1.66, 1082.9], "look": [722.2, 6.73, 1070.2], "fov": 57, "imageSize": [600, 800], "ref": "https://commons.wikimedia.org/wiki/File:School_of_Graduate_Studies.JPG"},
-  {"label": "ACO · south porch and rear bay detail", "cam": [709.4, 1.7, 1083.4], "look": [732.2, 4.98, 1072.2], "fov": 42, "imageSize": [650, 480], "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"},
+  {"label": "ACO · south porch and rear bay detail", "cam": [697.80, 1.74, 1091.09], "look": [723.0, 4.91, 1075.3], "fov": 25, "imageSize": [650, 480], "ref": "https://www.acotoronto.ca/images/buildings/Large/c7q13bie5P.jpg"},
+  {label:'Landing eye · outer arch and soffit',cam:[720.12,2.13,1075.52],look:[724.55,2.21,1073.35],fov:78,imageSize:[960,720]},
+  {label:'Wilson shoulder · public walk',cam:[710,1.70,1051.7],look:[723,9.3,1061.2],fov:67,imageSize:[960,720]},
+  {label:'South walk · far bay sill',cam:[732.4,1.70,1078.9],look:[737.0,3.89,1073.85],fov:72,imageSize:[960,720]},
+  {label:'Alumni House gap · east wall',cam:[752,1.70,1067],look:[745,3.2,1068],fov:68,imageSize:[960,720]},
 ];}

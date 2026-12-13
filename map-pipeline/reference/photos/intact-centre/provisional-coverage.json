@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Intact Centre",
+      "label": "Recessed College forecourt lobby",
+      "a": [
+        1093.05,
+        1463.75
+      ],
+      "b": [
+        1113.05,
+        1466.45
+      ],
+      "view": 1,
+      "note": "Dark lobby behind the freestanding columns, bounded by the middle forecourt stair. The low TTC barrel is a separate structure in front. Confirm entrance leaves, true below-grade section and stair toe from the University sidewalk."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "West ribbed pier and glass slot",
+      "a": [
+        1083.75,
+        1475.17
+      ],
+      "b": [
+        1084.47,
+        1463
+      ],
+      "view": 2,
+      "note": "Raised opaque ribs and a narrow darker glazed slot. Sokolov shows their relative depth and material but crops the ends. Confirm pier widths and ends from College opposite Stewart."
+    }
+  ]
+}

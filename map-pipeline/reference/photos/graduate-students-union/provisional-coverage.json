@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Graduate Students Union",
+      "label": "Upper brick cheek beside Bancroft Hall",
+      "a": [
+        460.89,
+        1137.52
+      ],
+      "b": [
+        460.88,
+        1135.55
+      ],
+      "view": 9,
+      "note": "First 1.97 m only; shaded upper light and brick corner. Lower return inaccessible in photos. Use v9 for the upper joint, with v3 as a second control. Check the hidden lower return from the lane."
+    },
+    {
+      "building": "Graduate Students Union",
+      "label": "Raised gable at the gym roof",
+      "a": [
+        451.93,
+        1137.38
+      ],
+      "b": [
+        456.96,
+        1137.46
+      ],
+      "view": 0,
+      "note": "Crest between twin projecting posts above the cornice. Remaining roof uses the City plan and nominal height behind the front."
+    },
+    {
+      "building": "Graduate Students Union",
+      "label": "West gym and steel stairs",
+      "a": [
+        447.8,
+        1137.31
+      ],
+      "b": [
+        448.18,
+        1109.57
+      ],
+      "view": 6,
+      "note": "Four measured upper bays and visible stair runs. Estimated sill height, tread count and grade. V6 shows the gym wall. Keep measured v11 for bay spacing. Check stair landings and lower reveals from the lane."
+    },
+    {
+      "building": "Graduate Students Union",
+      "label": "West barred light",
+      "a": [
+        448.18,
+        1109.57
+      ],
+      "b": [
+        448.28,
+        1104.79
+      ],
+      "view": 8,
+      "note": "West opening and pipe only. North access unknown. Confirm the sill, pipe and west end from the service drive."
+    }
+  ]
+}

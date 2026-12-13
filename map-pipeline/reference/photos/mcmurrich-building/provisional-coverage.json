@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "McMurrich Building",
+      "label": "Northeast lantern and stone pier",
+      "a": [
+        1046.54,
+        1210.6
+      ],
+      "b": [
+        1046.555,
+        1212.4
+      ],
+      "view": 3,
+      "note": "Provisional only on City 912 east corner. U of T Archives A1965-0004-22-53 shows the pier and twin louvres above a returning cornice. Width, cap, rotation and current base uncertain. Verify at path 513 and the Queen’s Park walk before extending coverage."
+    }
+  ]
+}

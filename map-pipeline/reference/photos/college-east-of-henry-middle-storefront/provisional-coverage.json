@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College east of Henry middle storefront",
+      "label": "Dental bay return",
+      "a": [
+        854.08,
+        1459.6
+      ],
+      "b": [
+        854.12,
+        1461.64
+      ],
+      "view": 3,
+      "note": "Exposed west return at planter only. Deep alley unverified."
+    },
+    {
+      "building": "College east of Henry middle storefront",
+      "label": "East bay to gate",
+      "a": [
+        865.34,
+        1459.55
+      ],
+      "b": [
+        865.4,
+        1462.82
+      ],
+      "view": 0,
+      "note": "Darker brick behind bay. Gate jamb only. Stair attachment unresolved."
+    }
+  ]
+}

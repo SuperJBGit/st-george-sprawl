@@ -1,0 +1,84 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "West lawn sash wall",
+      "a": [
+        1091.52,
+        689.39
+      ],
+      "b": [
+        1091.52,
+        682.15
+      ],
+      "building": "Flavelle House",
+      "view": 11,
+      "minY": 5.73,
+      "maxY": 9.35,
+      "note": "Garden pediment and four columns above the west landing. West sash groups and dormers are visible in the leaf-off source. Current grade is unresolved. Proposed height band 5.73–9.35 m."
+    },
+    {
+      "label": "Drive oriel and low projecting return",
+      "a": [
+        1127.61,
+        706.77
+      ],
+      "b": [
+        1126.29,
+        709.17
+      ],
+      "building": "Flavelle House",
+      "view": 2,
+      "minY": 5.19,
+      "maxY": 8.17,
+      "note": "The shallow three-sided upper oriel and low brick projection are visible. Projection depth and concealed side opening are estimates. Proposed height band 5.19–8.17 m."
+    },
+    {
+      "label": "North wing upper lawn gable",
+      "a": [
+        1092.34,
+        679.35
+      ],
+      "b": [
+        1099.13,
+        679.36
+      ],
+      "building": "Flavelle House",
+      "view": 5,
+      "minY": 9.35,
+      "maxY": 11.95,
+      "note": "North terminal gable and wing roof only. The vegetation, oblique view and foreground building limit the lower face. Proposed height band 9.35–11.95 m."
+    },
+    {
+      "label": "House roof above the Forum",
+      "a": [
+        1118.79,
+        717.04
+      ],
+      "b": [
+        1103.63,
+        708.51
+      ],
+      "building": "Flavelle House",
+      "view": 7,
+      "minY": 9.35,
+      "maxY": 13.22,
+      "note": "Roof ridge turns, chimney group and roof above the Forum. The ortho sets the plan. Slopes and stack tops are estimates bounded by the 17.4 m City envelope. Proposed height band 9.35–13.22 m."
+    },
+    {
+      "label": "Rowell Room end gable above the seam",
+      "a": [
+        1126.29,
+        709.17
+      ],
+      "b": [
+        1121.44,
+        718.04
+      ],
+      "building": "Flavelle House",
+      "view": 10,
+      "minY": 5.45,
+      "maxY": 13.22,
+      "note": "Exposed Rowell end gable and windows above the modern entry. The actual common wall and indoor masonry do not receive exterior credit. Proposed height band 5.45–13.22 m."
+    }
+  ]
+}

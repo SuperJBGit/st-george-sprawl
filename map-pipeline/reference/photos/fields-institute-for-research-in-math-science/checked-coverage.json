@@ -1,0 +1,100 @@
+{
+  "facades": [
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "College brick and limestone",
+      "a": [
+        596.61,
+        1412.11
+      ],
+      "b": [
+        618.05,
+        1411.93
+      ],
+      "minY": 4.6,
+      "maxY": 16.71,
+      "view": 1,
+      "note": "Three sash tiers above the rusticated base return into corner glazing. The foliage interrupts ground sills. The upper office bays are checked across the main brick span."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "College entrance and canopy",
+      "a": [
+        597.63,
+        1412.1
+      ],
+      "b": [
+        602.68,
+        1412.06
+      ],
+      "minY": 0,
+      "maxY": 5.56,
+      "view": 1,
+      "note": "The two dark glazed door banks sit behind the stone jambs under the projecting canopy. The doorway centre is X 600.15. Door glass is about 1.55 m behind the south wall and the canopy projects about 3.8 m. Both depths are estimates from the obliques."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Koffler path brick office bays",
+      "a": [
+        621.39,
+        1387.23
+      ],
+      "b": [
+        621.21,
+        1409.09
+      ],
+      "minY": 4.6,
+      "maxY": 16.71,
+      "view": 0,
+      "note": "The City edge is 21.86 m. Seven bays on the rectified Amos photograph give 2.951 m pitch and 1.544 m by 2.454 m office openings. Reveals are 0.235 m. The limestone-head datum and contemporary ground panels remain approximate."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Northeast tower facing Bahen",
+      "a": [
+        613.57,
+        1383.29
+      ],
+      "b": [
+        618.92,
+        1383.34
+      ],
+      "minY": 0.8,
+      "maxY": 18.63,
+      "view": 0,
+      "note": "The northeast tower face, joints and top edge agree in both Amos angles. Its 18.63 m height is a photo fit. The neighbouring campus buildings retain their own outlines."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "North recessed glazing and louvres",
+      "a": [
+        602.98,
+        1386.22
+      ],
+      "b": [
+        611.68,
+        1386.3
+      ],
+      "minY": 1.39,
+      "maxY": 14.85,
+      "view": 5,
+      "note": "The glass and louvres occupy the back plane between the returns, above the raised landing. The louvre and rail are distinct. Lower door leaves and the underside behind the rail need a field shot."
+    },
+    {
+      "building": "Fields Institute for Research in Math Science",
+      "label": "Southwest glazed corner",
+      "a": [
+        593.53,
+        1411.86
+      ],
+      "b": [
+        596.61,
+        1412.11
+      ],
+      "minY": 4.6,
+      "maxY": 16.43,
+      "view": 3,
+      "note": "The southwest corner has two glazed faces rising from a stone base between the punched office walls. The model holds the glass 0.092 m behind the exposed framing. Ends of the stone face are screened."
+    }
+  ]
+}

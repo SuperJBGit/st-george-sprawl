@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "215 College Street",
+      "label": "North garden stack",
+      "a": [
+        678.57,
+        1460.57
+      ],
+      "b": [
+        689.32,
+        1460.73
+      ],
+      "view": 0,
+      "note": "Arch profile, vertical lights and base. Confirm lower frame behind shelter."
+    },
+    {
+      "building": "215 College Street",
+      "label": "East court",
+      "a": [
+        689.32,
+        1460.73
+      ],
+      "b": [
+        688.64,
+        1511.89
+      ],
+      "view": 2,
+      "note": "Check court entry and obscured bay spacing under planting."
+    },
+    {
+      "building": "215 College Street",
+      "label": "West court corner",
+      "a": [
+        678.57,
+        1460.57
+      ],
+      "b": [
+        678.498,
+        1465.98
+      ],
+      "view": 3,
+      "note": "Corner and plinth only. Verify all upper lights and deep court manually."
+    }
+  ]
+}

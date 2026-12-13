@@ -1,0 +1,74 @@
+{
+  "facades": [
+    {
+      "building": "Jackman Law Building",
+      "label": "Queens Park arc at north tip",
+      "a": [
+        1133.51,
+        729.01
+      ],
+      "b": [
+        1119.39,
+        737.04
+      ],
+      "view": 7,
+      "note": "The arc rises above a dark plinth by the projecting northeast tip. The glass-to-blade depth is estimated from obliques. Check the terminal from the building-side walk. Additional evidence from v7. Retain the checked sweep and existing lower limits. Earlier comparison retained at v2."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Queens Park central stone and fins",
+      "a": [
+        1119.39,
+        737.04
+      ],
+      "b": [
+        1107.65,
+        744.7
+      ],
+      "view": 2,
+      "note": "The northeast sweep keeps its changing tangent and regular fins above the rough-stone wall. Confirm the lower window widths when foliage is sparse."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Queens Park turning bays",
+      "a": [
+        1107.65,
+        744.7
+      ],
+      "b": [
+        1095.49,
+        755.38
+      ],
+      "view": 7,
+      "note": "The middle sweep shows full-height blades, alternating panel widths and lowered dark ground-floor openings. Confirm the irregular spacing near the turn."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Queens Park south sweep",
+      "a": [
+        1095.49,
+        755.38
+      ],
+      "b": [
+        1076.92,
+        776.47
+      ],
+      "view": 7,
+      "note": "The final sweep carries the same two-level panel system to the Hoskin cantilever. Check the transition of the sill at the terminal."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Hoskin cantilever and ribbon glazing",
+      "a": [
+        1076.92,
+        776.47
+      ],
+      "b": [
+        1064.99,
+        767.18
+      ],
+      "view": 0,
+      "note": "Ten fin fronts on the mapped 15.12 m end, paired glazing and panel courses, a ribbon behind the stone rim and a second ground-level undercut. Check the lowest glass from the public south path."
+    }
+  ]
+}

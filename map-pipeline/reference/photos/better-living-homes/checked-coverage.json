@@ -12,7 +12,35 @@
         45.9
       ],
       "view": 1,
-      "note": "Central upper curtain-wall field only, Y10\u201333.7. The flanking brick piers, slab corners and lower junction are outside this checked interval."
+      "note": "Central upper ribbon field and horizontal spandrels Y10–33.7. Owner front view and southeast listing."
+    },
+    {
+      "building": "Better Living Homes",
+      "label": "East curtain wall and buff piers",
+      "a": [
+        672.81,
+        31.6
+      ],
+      "b": [
+        672.81,
+        35.17
+      ],
+      "view": 1,
+      "note": "Solid buff pier above Y10 to 33.7. Both sources show masonry without punched strips. Excludes adjoining balcony end."
+    },
+    {
+      "building": "Better Living Homes",
+      "label": "East curtain wall and buff piers",
+      "a": [
+        672.81,
+        45.96
+      ],
+      "b": [
+        672.81,
+        49.53
+      ],
+      "view": 1,
+      "note": "Solid buff pier above Y10 to 33.7. Both sources show masonry without punched strips. Excludes adjoining balcony end."
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "Outer south wall, first two bedroom stacks",
+      "a": [
+        720.08,
+        1048.993
+      ],
+      "b": [
+        724.3,
+        1048.954
+      ],
+      "view": 11,
+      "note": "First two stacks east of the hip. Photo supports upper sash and dormers. The nearest lower axis is crossed by a lamp and the other partly screened by a van. Widths and the 0.15 m setback are estimated."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "East-facing north rooms inside the quadrangle",
+      "a": [
+        729.307,
+        972.92
+      ],
+      "b": [
+        729.524,
+        992.43
+      ],
+      "view": 12,
+      "note": "Upper bedroom sashes above the north court lower bank, y4.79–6.60. Positions align to lower axes; foliage and foreshortening limit the farthest sill and jamb measurements. Depth approximately 0.14 m."
+    },
+    {
+      "building": "Sir Daniel Wilson Residence",
+      "label": "North wing south-facing courtyard return",
+      "a": [
+        733.46,
+        969.527
+      ],
+      "b": [
+        735.33,
+        969.512
+      ],
+      "view": 12,
+      "note": "Three upper lights behind the lower bow. The banner shows the pale upper group; individual widths and 0.14 m recess remain estimates."
+    }
+  ]
+}

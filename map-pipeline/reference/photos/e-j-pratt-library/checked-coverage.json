@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "E. J. Pratt Library",
+      "label": "North recessed entry",
+      "a": [
+        1304.65,
+        721.52
+      ],
+      "b": [
+        1337.15,
+        721
+      ],
+      "view": 0,
+      "note": "Six glazed divisions and deep reveal. Current leaves need verification."
+    },
+    {
+      "building": "E. J. Pratt Library",
+      "label": "Northrop Frye return",
+      "a": [
+        1304.65,
+        721.52
+      ],
+      "b": [
+        1305.14,
+        757.83
+      ],
+      "view": 1,
+      "note": "Opaque upper plane and clerestory. Base levels estimated."
+    }
+  ]
+}

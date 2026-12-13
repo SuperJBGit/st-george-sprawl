@@ -39,8 +39,8 @@
         647,
         602.7
       ],
-      "view": 6,
-      "note": "College lane photograph, 22 Oct 2026 and September aerial. End plane, glass edge and roof enclosure are diagram-registered to about two metres. Survey the corners and inspect final base cladding."
+      "view": 9,
+      "note": "College lane photograph, 22 Oct 2026 and September aerial. End plane, glass edge and roof enclosure are diagram-registered to about two metres. Survey the corners and inspect final base cladding. Use v9 for the near return and v6 for the full wing. Recheck the lower finish when construction clears."
     },
     {
       "building": "Innis College",
@@ -83,6 +83,76 @@
       ],
       "view": 4,
       "note": "College heritage photograph establishes the arch, stair, projecting upper bay and gable. Timber cornice relief and tree-screened lights need a clear street view."
+    },
+    {
+      "building": "Innis College",
+      "label": "Innis Green west wing",
+      "a": [
+        647.0,
+        605.47
+      ],
+      "b": [
+        647.0,
+        618.95
+      ],
+      "view": 7,
+      "note": "Provisional (647,605.47) to (647,618.95), Y 10.93–16.015. The blue-backed upper frames occur above two glazed strips in v7 and clear the foreground roof in v2. The corner and tip behind the tree cannot be counted. Photograph the whole wing from the reopened Green."
+    },
+    {
+      "building": "Innis College",
+      "label": "bpNichol Lane extension",
+      "a": [
+        631.008,
+        601.12
+      ],
+      "b": [
+        631.013,
+        601.71
+      ],
+      "view": 6,
+      "note": "Provisional (631.008,601.12) to (631.013,601.71), Y 2.47–13.15. v6 distinguishes a near-corner slit from three wider lights. Its precise width, unfinished base and final cladding remain uncertain. Check square-on from the lane."
+    },
+    {
+      "building": "Innis College",
+      "label": "North face of courtyard link",
+      "a": [
+        647.1,
+        619.24
+      ],
+      "b": [
+        663.0,
+        619.063
+      ],
+      "view": 7,
+      "note": "Provisional (647.1,619.24) to (663,619.063), Y 9.59–11.545. v7 supports the connector glazing with a deep blue head. Its east end, ground storey behind the silo, and reverse remain gaps. Look southwest from the north approach after reopening."
+    },
+    {
+      "building": "Innis College",
+      "label": "bpNichol Lane south shoulder and lights",
+      "a": [
+        630.73,
+        624.38
+      ],
+      "b": [
+        630.18,
+        640.17
+      ],
+      "view": 8,
+      "note": "Four deeply set upper lights with blank shoulder and glazing break. Registration roughly two metres uncertain. Base incomplete. Confirm the southern jamb and base from both ends of the lane."
+    },
+    {
+      "building": "Innis College",
+      "label": "Victorian lane return beside joint",
+      "a": [
+        630.04,
+        641.48
+      ],
+      "b": [
+        630.07,
+        643.59
+      ],
+      "view": 8,
+      "note": "First rectangular sash and projecting bands only. Crop excludes the full elevation. Confirm the southern jamb and base from both ends of the lane."
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "St. Basil's Church",
+      "label": "St. Joseph · principal gable and recessed entry",
+      "a": [
+        1477.2675,
+        806.0933
+      ],
+      "b": [
+        1488.5274,
+        809.0437
+      ],
+      "view": 8,
+      "note": "v8 confirms the gable, pointed rose and blind arcade only. ACO v0/v1 redirects prevent fresh checks of door and steps."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "St. Joseph · bell tower and copper spire",
+      "a": [
+        1488.3521,
+        809.3183
+      ],
+      "b": [
+        1493.9723,
+        810.791
+      ],
+      "view": 2,
+      "note": "Street and high eastern reverses establish the two belfry openings per face, masonry stages, green spire, dormers and cross. The finial profile is simplified."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "West nave · northern lancets",
+      "a": [
+        1483.4853,
+        782.3644
+      ],
+      "b": [
+        1489.8804,
+        757.9584
+      ],
+      "view": 5,
+      "note": "Archive and present west reverse establish repeated paired lancets, a blank terminal upper bay, buttresses and low segmental sash. The measured pitch uses the City eave and an estimated control span."
+    },
+    {
+      "building": "St. Basil's Church",
+      "label": "East drive · south nave lancets",
+      "a": [
+        1497.5233,
+        793.1758
+      ],
+      "b": [
+        1494.1283,
+        804.712
+      ],
+      "view": 2,
+      "note": "Drive view and elevated reverse show the two exposed paired-window stations south of the college junction, with low openings, projecting buttresses and roof dormer."
+    }
+  ]
+}

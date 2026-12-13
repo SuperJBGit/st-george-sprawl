@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Canadiana Gallery",
+      "label": "Anatomy Lane hipped return",
+      "a": [
+        1064.78,
+        1188.86
+      ],
+      "b": [
+        1045,
+        1188.885
+      ],
+      "view": 3,
+      "note": "The archive confirms the near three tall window axes and pale plinth. Westward extent follows the winter inventory. Further apertures and lower openings are unresolved. Anchor follows outer ring of matching City sliver 942."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "North end triple sash group",
+      "a": [
+        1054.6,
+        1145.7
+      ],
+      "b": [
+        1066.81,
+        1145.8
+      ],
+      "view": 4,
+      "note": "New archival I0005726 clearly shows a three-column group stacked with recessed panels under the hip. Exact centre and contemporary lower panes need a new north view."
+    }
+  ]
+}

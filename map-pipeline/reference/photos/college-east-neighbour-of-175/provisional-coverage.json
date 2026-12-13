@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College east neighbour of 175",
+      "label": "College entry",
+      "a": [
+        894.29,
+        1457.19
+      ],
+      "b": [
+        902.15,
+        1457.19
+      ],
+      "view": 0,
+      "note": "Faded sign and door positions approximate"
+    },
+    {
+      "building": "College east neighbour of 175",
+      "label": "East parking strip",
+      "a": [
+        902.15,
+        1457.19
+      ],
+      "b": [
+        902.39,
+        1489.55
+      ],
+      "view": 0,
+      "note": "Sill spacings and hidden lower wall uncertain"
+    },
+    {
+      "building": "College east neighbour of 175",
+      "label": "Clinic return",
+      "a": [
+        894.29,
+        1457.19
+      ],
+      "b": [
+        894.34,
+        1462.77
+      ],
+      "view": 1,
+      "note": "Near return only. Check the clinic seam."
+    },
+    {
+      "building": "College east neighbour of 175",
+      "label": "Service lane",
+      "a": [
+        894.54,
+        1489.55
+      ],
+      "b": [
+        902.39,
+        1489.55
+      ],
+      "view": 2,
+      "note": "2019 rear. Recheck mechanical equipment and parapet."
+    }
+  ]
+}

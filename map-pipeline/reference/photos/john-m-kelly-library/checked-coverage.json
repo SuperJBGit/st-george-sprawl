@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "Sheltered library entrance",
+      "a": [
+        1394.39,
+        912.071
+      ],
+      "b": [
+        1414.64,
+        911.594
+      ],
+      "view": 2,
+      "note": "v2 isolated posts, downlights, yellow platform lip and glazed entry behind supports only."
+    },
+    {
+      "building": "John M. Kelly Library - St. Michael’s College",
+      "label": "East wing",
+      "a": [
+        1437.3,
+        911.06
+      ],
+      "b": [
+        1437.49,
+        921.66
+      ],
+      "view": 0,
+      "note": "v0 three hood rows, clerestory and battered concrete base at NE corner. End count excluded."
+    }
+  ]
+}

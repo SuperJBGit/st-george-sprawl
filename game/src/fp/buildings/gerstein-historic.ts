@@ -251,23 +251,40 @@ function chimney(k:Kit) {
   }
 }
 
+// Cut the actual masonry polygon and line the opening back to the sash.
+function pocketWall(k:Kit,f:Frame,outline:V2[],d:number,holes:V2[][]) {
+  const ring=(p:V2[])=>p.map(([u,y])=>k.at(f,u,y,d));
+  k.face(ring(outline),wall,f.n,holes.map(ring));
+}
+function archPocket(k:Kit,f:Frame,t:number,y:number,s:number,r:number,lip:number,depth:number,glass:string,holes:V2[][],sillBack=lip) {
+  const ring=k.outline(t-r,y,2*r,s+r-y,'round');
+  holes.push(ring);
+  plate(k,f,ring,depth,glass);
+  for(let i=0;i<ring.length;i++){
+    const [u,v]=ring[i],[b,c]=ring[(i+1)%ring.length];
+    const inside=f.u.clone().multiplyScalar(v-c); inside.y=b-u;
+    const edgeLip=v===y && c===y ? sillBack : lip; // The projecting sill supplies the rest of this face.
+    k.quad(k.at(f,u,v,edgeLip),k.at(f,b,c,edgeLip),k.at(f,b,c,depth),k.at(f,u,v,depth),greyCut,inside);
+  }
+}
 function readingRoom(k:Kit) {
   const z0=1153.87, f=k.edge(977.12,z0,977.12,1166.39,[-1,0]);
   const c=1160.45-z0, e=8.79, ridge=12.40, run=3.42;
-  panel(k,f,0,.035,f.len,e-.035,0,wall);
+  const holes:V2[][]=[];
   // All three upper apertures and the single low light are legible in SimonP.
   for(const z of [1155.48,1157.06,1158.56]){
     const t=z-z0,r=.49,y=5.39,s=7.55;
-    archedField(k,f,t,y,s,r,.046,'glass:#46504d');
+    archPocket(k,f,t,y,s,r,.12,-.17,'glass:#46504d',holes,.015);
     archivolt(k,f,t,s,[[r+.20,.035],[r+.15,.18],[r+.07,.24],[r,.12]],[faceStone,cut,greyCut]);
     for(const side of [-1,1]) shaft(k,f,t+side*(r+.10),y,s,.081,.14);
-    panel(k,f,t-r+.025,6.54,2*r-.05,.096,.098,sash);
+    panel(k,f,t-r+.025,6.54,2*r-.05,.096,-.124,sash);
     k.boxF(f,t-r-.075,y-.12,r*2+.15,.12,.015,.18,cut);
   }
   const t=1157.03-z0;
-  archedField(k,f,t,2.08,3.00,.44,.055,'glass:#404944');
+  archPocket(k,f,t,2.08,3.00,.44,.07,-.14,'glass:#404944',holes);
+  pocketWall(k,f,[[0,.035],[f.len,.035],[f.len,e],[0,e]],0,holes);
   archivolt(k,f,t,3.00,[[.56,.02],[.51,.14],[.44,.07]],[greyCut,worn]);
-  panel(k,f,t-.42,2.40,.84,.064,.10,sash);
+  panel(k,f,t-.42,2.40,.84,.064,-.094,sash);
   const half=1.10;
   // Opening in the near roof for the dormer. Its slate cheeks meet the main
   // slope at a valley, so neither plane continues across the other.
@@ -302,21 +319,21 @@ function readingRoom(k:Kit) {
 function southwestRange(k:Kit) {
   const west=k.edge(982.49,1184.03,982.60,1194.96,[-1,0]);
   const south=k.edge(982.60,1194.96,1003.85,1194.86,[0,1]);
+  const westHoles:V2[][]=[],southHoles:V2[][]=[];
+  const holes=(f:Frame)=>f===west?westHoles:southHoles;
   const plainSash=(f:Frame,t:number,y:number,w:number,h:number)=>{
+    holes(f).push(k.outline(t-w/2,y,w,h));
     k.window(f,t-w/2,y,w,h,{glass:'glass:#4e514c',frame:sash,panes:[2,2],
-      surround:faceStone,sw:.15,proj:.19,sill:cut});
+      surround:faceStone,sw:.15,z:-.20,proj:.39,sill:cut});
   };
   const arch=(f:Frame,t:number,y:number,s:number,r:number)=>{
-    archedField(k,f,t,y,s,r,.042,'glass:#434b47');
+    archPocket(k,f,t,y,s,r,.14,-.17,'glass:#434b47',holes(f));
     archivolt(k,f,t,s,[[r+.21,.04],[r+.16,.17],[r+.06,.24],[r,.14]],[worn,cut,greyCut],14);
     for(const side of [-1,1]) shaft(k,f,t+side*(r+.10),y,s,.067,.13);
-    panel(k,f,t-r+.026,y+(s-y)*.50,r*2-.052,.064,.096,sash);
+    panel(k,f,t-r+.026,y+(s-y)*.50,r*2-.052,.064,-.124,sash);
     k.boxF(f,t-r-.10,y-.10,r*2+.20,.09,.015,.18,cut);
   };
   const westEave=11.98, southEave=11.86;
-  plate(k,west,[[0,.025],[west.len,.025],[west.len,westEave],[5.44,15.67],[0,westEave]],.01,wall);
-  plate(k,south,[[0,.025],[south.len,.025],[south.len,southEave],[14.31,southEave],
-    [10.48,14.73],[6.48,southEave],[0,southEave]],.015,wall);
   // The central south cross gable replaces the triangle it cuts out of the main slope.
   const p=(x:number,y:number,z:number)=>west.o.clone().set(x,y,z);
   const westX=982.55, eastX=1004.03, southZ=1194.94, northZ=1184.02, ridgeZ=1189.47;
@@ -340,6 +357,9 @@ function southwestRange(k:Kit) {
   for(const t of [2.69,5.00,15.65,18.27]) plainSash(south,t,8.60,1.04,2.10);
   for(const t of [7.73,10.22,12.75]) arch(south,t,8.34,10.53,.67);
   for(const t of [2.64,5.47,8.45,11.25,14.00]) plainSash(south,t,.17,.96,1.48);
+  pocketWall(k,west,[[0,.025],[west.len,.025],[west.len,westEave],[5.44,15.67],[0,westEave]],.01,westHoles);
+  pocketWall(k,south,[[0,.025],[south.len,.025],[south.len,southEave],[14.31,southEave],
+    [10.48,14.73],[6.48,southEave],[0,southEave]],.015,southHoles);
   for (const f of [west,south]) {
     k.boxF(f,.035,2.06,f.len-.07,.14,.022,.16,greyCut);
     const e=f===west?westEave:southEave;

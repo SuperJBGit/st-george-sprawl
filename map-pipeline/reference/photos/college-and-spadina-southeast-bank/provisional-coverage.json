@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College and Spadina southeast bank",
+      "label": "Spadina tenants",
+      "a": [
+        406,
+        1453.08
+      ],
+      "b": [
+        405.94,
+        1462
+      ],
+      "view": 6,
+      "note": "Corner and sign pier. Door hinge inferred."
+    },
+    {
+      "building": "College and Spadina southeast bank",
+      "label": "Spadina tenants",
+      "a": [
+        406,
+        1462.25
+      ],
+      "b": [
+        405.94,
+        1478
+      ],
+      "view": 3,
+      "note": "Side door rail, steps and orange lettering. Shared pole in foreground."
+    },
+    {
+      "building": "College and Spadina southeast bank",
+      "label": "Spadina tenants",
+      "a": [
+        406,
+        1478.23
+      ],
+      "b": [
+        405.94,
+        1487.68
+      ],
+      "view": 7,
+      "note": "Green illuminated band and raised sill up to alley. Parked cars mask step."
+    },
+    {
+      "building": "College and Spadina southeast bank",
+      "label": "College return",
+      "a": [
+        406.2,
+        1452.8
+      ],
+      "b": [
+        413.4,
+        1452.8
+      ],
+      "view": 5,
+      "note": "North fascia and corner glazing only. East tenant boundary obscured."
+    }
+  ]
+}

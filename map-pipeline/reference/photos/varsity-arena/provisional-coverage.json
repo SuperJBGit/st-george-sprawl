@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Varsity Arena",
+      "label": "South apron and inclined lights",
+      "a": [
+        947.55,
+        602.5
+      ],
+      "b": [
+        976.72,
+        601.49
+      ],
+      "view": 1,
+      "note": "Two October views support the roller doors, inclined strip and shed. Scale, brick colour, head heights and obscured service equipment are approximate."
+    },
+    {
+      "building": "Varsity Arena",
+      "label": "Bridge to neighbouring wall",
+      "a": [
+        947.1,
+        604.37
+      ],
+      "b": [
+        947.55,
+        599.15
+      ],
+      "view": 1,
+      "note": "Pale link and closed underside based on the visible span. Both bearing depths require a closer view. Pavilion stays separate."
+    },
+    {
+      "building": "Varsity Arena",
+      "label": "Walk south arches",
+      "a": [
+        992.4,
+        592.93
+      ],
+      "b": [
+        992.39,
+        560.23
+      ],
+      "view": 2,
+      "note": "Only the southern portion with arches and blue entrance has evidence. Upper groups, north cutoff and sloping threshold remain provisional."
+    },
+    {
+      "building": "Varsity Arena",
+      "label": "Apron east return",
+      "a": [
+        976.72,
+        601.49
+      ],
+      "b": [
+        976.72,
+        592.91
+      ],
+      "view": 2,
+      "note": "The low door group is visible through trees. Position on the recessed step and door count are uncertain. No photo establishes the full shoulder."
+    },
+    {
+      "building": "Varsity Arena",
+      "label": "South shoulder",
+      "a": [
+        976.72,
+        592.91
+      ],
+      "b": [
+        992.4,
+        592.93
+      ],
+      "view": 2,
+      "note": "The low door group is visible through trees. Position on the recessed step and door count are uncertain. No photo establishes the full shoulder."
+    },
+    {
+      "building": "Varsity Arena",
+      "label": "Rink ridge and hipped ends",
+      "a": [
+        947.52,
+        514
+      ],
+      "b": [
+        947.55,
+        592.86
+      ],
+      "view": 4,
+      "note": "The aerial and south gable support a raised ridge over a low pitched roof. Pitch and ridge height remain visual estimates."
+    }
+  ]
+}

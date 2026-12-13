@@ -1,3 +1,4 @@
+import { additionalWalls, drawSidneyAdditions } from './sidney-smith-extensions';
 import type { Frame, Kit, V2 } from '../kit/kit';
 import type { BuildingModel } from '../kit/models';
 import { eastLanding, eastLandingHeight as landing, eastRim, eastStairRun, eastTreads, westDeck, westRim } from '../sidneySmithStairs';
@@ -194,7 +195,10 @@ function forecourt(k: Kit) {
   // Only the exposed ends receive vertical faces. The stairs occupy the long street edge.
   for (const [i,j,out] of [[0,1,1],[2,3,-1]] as const) {
     const rim=k.edge(...eastLanding[i],...eastLanding[j],[0,out]);
-    panel(k,rim,0,base,rim.len,landing-base,0,fascia);
+    if (i===0) {
+      panel(k,rim,0,1.40,rim.len,landing-1.40,0,fascia);
+      shelf(k,rim,0,rim.len,1.40,-.33,0,soffit,false);
+    } else panel(k,rim,0,base,rim.len,landing-base,0,fascia);
   }
   let previous=landing;
   const profile: [number,number][]=[[0,landing]];
@@ -248,7 +252,7 @@ function forecourt(k: Kit) {
 }
 
 export default {
-  name:'Sidney Smith Hall', overlay:true, facades:walls,
+  name:'Sidney Smith Hall', overlay:true, facades:[...walls,...additionalWalls],
   views:[
     {label:'St George steps and entrance · Mutovkin, 2001',cam:[686.855,1.68,966.298],look:[651.875,3.627,967.480],
       fov:50.909,imageSize:[1280,960],ref:refs+'mutovkin.jpg'},
@@ -258,6 +262,21 @@ export default {
       look:[684.628,5.800,991.076],fov:49.836,imageSize:[1280,720],ref:refs+'nat.jpg'},
     {label:'Huron terrace · west classroom bays · SimonP, 2009',cam:[570.267,1.68,1034.982],
       look:[590.228,7.219,1006.231],fov:56.956,imageSize:[1280,960],ref:refs+'simonp.jpg'},
+    { label: "Huron stair, west doors and lobby strips (U of T Psychology)", imageSize: [1024, 768],
+      cam: [574.771, 1.972, 968.099], look: [599.646, -0.508, 968.416], fov: 66.99,
+      ref: "https://adultvolunteerpool.psych.utoronto.ca/wp-content/uploads/2019/09/IMG_6830-1024x768.jpg" },
+    { label: "Northeast undercroft and office fins (Scott Norsworthy / TSA)", imageSize: [1200, 1497],
+      cam: [707.0, 1.7, 920.0], look: [693.295, 10.712, 938.867], fov: 55.856,
+      ref: "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/21044-107.jpg" },
+    { label: "North office slab, parallel elevation comparison (Parkin / TSA)", imageSize: [1300, 360],
+      cam: [628.83, 14.45, 935.0], look: [629.017, 14.45, 960.0], fov: 164.55,
+      ref: "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/sidney-smith-hall-university-toronto-06-toronto-society-architects-archive.jpg" },
+    { label: "Willcocks cafeteria and St George terrace end (Toronto Language and Cognition Lab)", imageSize: [1414, 594],
+      cam: [669.0, 1.8, 1044.0], look: [659.076, -0.517, 1021.171], fov: 95.742,
+      ref: "https://static.wixstatic.com/media/b40787_c758cd4609a2401d938b3e39cf851fab~mv2.png" },
+    { label: "St George infill and classroom return (U of T Psychology)", imageSize: [1024, 768],
+      cam: [684.487, 2.605, 965.189], look: [659.508, 1.8, 965.839], fov: 59.577,
+      ref: "https://adultvolunteerpool.psych.utoronto.ca/wp-content/uploads/2019/09/IMG_6834-1024x768.jpg" },
   ],
   build(k) {
     const frame=(i:number,out:V2)=>k.edge(...walls[i].a,...walls[i].b,out);
@@ -294,5 +313,6 @@ export default {
     for(let i=1;i<7;i++) panel(k,mech,mech.len*i/7,officeRoof+.05,.06,32.45-officeRoof-.05,.512,dark);
     k.boxF(mech,0,32.43,mech.len,.10,.42,.55,metal);
     forecourt(k);
+    drawSidneyAdditions(k);
   },
 } satisfies BuildingModel;

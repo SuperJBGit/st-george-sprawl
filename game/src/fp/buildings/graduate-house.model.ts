@@ -29,8 +29,22 @@ function letters(k:Kit,f:Frame,str:string,t:number,y:number,w:number,h:number,ma
   const pitch=w/str.length;
   for(let i=0;i<str.length;i++)for(const path of (glyph[str[i]]??'').split(' ')){
     const point=(j:number)=>[t+(i+Number(path[j])*.17)*pitch+Number(path[j+1])*slant/4,y+Number(path[j+1])*h/4] as const;
-    for(let j=0;j+3<path.length;j+=2)stroke(k,f,...point(j),...point(j+2),Math.min(h*.079,pitch*.129),mat,d);
+    for(let j=0;j+3<path.length;j+=2)stroke(k,f,...point(j),...point(j+2),Math.min(h*.079,pitch*.129)*(str==="GRADUATE HOUSE"?1.61:1),mat,d);
   }
+}
+function roundRail(k:Kit,f:Frame,t:number,length:number,y:number,depth:number,radius:number) {
+  const ring=(station:number)=>Array.from({length:10},(_,i)=>{
+    const angle=2*Math.PI*i/10;
+    return k.at(f,station,y+radius*Math.sin(angle),depth+radius*Math.cos(angle));
+  });
+  const a=ring(t),b=ring(t+length);
+  for(let i=0;i<a.length;i++){
+    const j=(i+1)%a.length;
+    const outward=a[i].clone().add(a[j]).multiplyScalar(.5).sub(k.at(f,t,y,depth));
+    k.quad(a[i],b[i],b[j],a[j],steel,outward);
+  }
+  k.face(a,steel,f.u.clone().negate());
+  k.face(b,steel,f.u);
 }
 function grille(k:Kit,f:Frame,t:number,y:number,w:number,h:number,count:number,offset:number){
   panel(k,f,t,y,w,h,shadow,offset);
@@ -59,6 +73,8 @@ function ribBank(k:Kit,f:Frame,height:number,stores:boolean,cafeDoor=false) {
     grille(k,f,left,.085,right-left,2.56,1,-.126);
     panel(k,f,left+.042,1.11,right-left-.084,.064,steel,-.081);
     k.boxF(f,right-.15,1.0,.043,.37,-.071,.024,paleSteel);
+    for(const x of [left+.024,right-.065])k.boxF(f,x,.076,.041,2.586,-.109,.059,'paint:#bbbdb9');
+    for(const y of [.056,.546,1.12,2.0,2.58])k.boxF(f,left,y,right-left,.043,-.132,.084,'paint:#bbbdb9');
   } else if(stores)storefront(k,f,Math.max(2,Math.round(f.len/3.0)));
   else panel(k,f,0,.03,f.len,3.04,charcoal);
   const pitch=2.93;
@@ -99,12 +115,123 @@ function west(k:Kit){
   panel(k,end,0,.06,end.len,20.29,yellow);
   // Glazed seam at the head of the north Spadina bank in the elevated architectural photograph.
   const cafe=edge(k,[406.84,807.80],[406.85,825.85],[-1,0],.37);
+  // End at the planter, clear of the glass door axis.
   // Slatted enclosure at the edge of the café terrace, visible independently of the seasonal umbrellas.
-  for(let j=0;j<11;j++)k.boxF(cafe,4.10,.10+j*.092,5.20,.064,1.62,1.71,'paint:#97744a');
+  for(let j=0;j<11;j++)k.boxF(cafe,4.10,.10+j*.092,3.846,.064,1.62,1.71,'paint:#97744a');
   k.boxF(cafe,4.10,.10,.07,1.05,.47,1.62,'paint:#755934');
   const seam=edge(k,[405.76,764.46],[405.76,766.26],[-1,0],.46);
   for(let i=0;i<6;i++)grille(k,seam,0,.25+i*3.19,seam.len,3.06,2,.02);
 }
+
+// Glen Morris. City part 1054 remains solid at the back of this recess.
+// DSCN4187 fixes the lane end at the left of the street view.
+function glen(k:Kit){
+ const f=edge(k,[449.92,762],[409.40,763.36],[0,-1],.98);
+ const pale='paint:#d7d8d4',tile='ashlar:#aba89f',trim='paint:#b4b9b8';
+ const box=(x:number,y:number,w:number,h:number,a:number,b:number,m:string)=>k.boxF(f,x,y,w,h,a,b,m);
+ const face=(x:number,y:number,w:number,h:number,m:string,d:number)=>panel(k,f,x,y,w,h,m,d);
+ const end=36.3;
+ // Closed cheeks at both ends of the thin cladding build-up.
+ box(0,.026,end,11.672,-1.028,-.896,shadow);
+ for(const x of [0,end-.096])box(x,.028,.096,11.66,-.968,.021,pale);
+ const foot=9.88;
+ box(foot,.024,end-foot,3.392,-.94,-.071,pale);
+ box(foot,.053,end-foot,.204,-.119,.054,tile);
+ // Operable lights tilt out from a continuous darker face.
+ function ribbon(x:number,y:number,w:number,h:number,n:number,d:number){
+   const p=w/n;
+   grille(k,f,x,y,w,h,n,d);
+   for(let i=0;i<=n;i++)box(x+i*p-.027,y,.054,h,d-.018,d+.061,trim);
+   for(const a of [y-.05,y+h])box(x-.036,a,w+.072,.057,d-.022,.041,trim);
+   for(let i=2;i<n-1;i+=6){
+     const u=x+i*p+.05,v=u+p-.096;
+     const a=k.at(f,u,y+.06,d+.181),b=k.at(f,v,y+.06,d+.181);
+     const c=k.at(f,v,y+h-.061,d+.05),e=k.at(f,u,y+h-.061,d+.05);
+     k.quad(a,b,c,e,glasses[2],f.n);
+     box(u,y+.021,v-u,.061,d+.029,d+.231,paleSteel);
+     for(const t of [u,v])k.face([k.at(f,t,y+.06,d+.034),k.at(f,t,y+.06,d+.181),k.at(f,t,y+h-.061,d+.05)],steel);
+   }
+ }
+ ribbon(foot+.18,1.24,end-foot-.46,.696,14,-.037);
+ // Sealed reveal and equipment at the service aperture, no driveable cut.
+ box(.02,.04,4.46,3.335,-.942,-.84,'paint:#17181a');
+ for(const x of [.108,4.349])box(x,.025,.087,3.175,-.85,.013,charcoal);
+ box(.117,2.685,4.224,.111,-.86,-.32,steel);
+ box(.086,.018,4.36,.091,-.869,.088,shadow);
+ box(4.49,.033,5.391,3.37,-.93,-.81,tile);
+ box(4.44,.04,.209,3.36,-.88,-.27,tile);
+ box(9.738,.042,.161,3.354,-.87,.008,tile);
+ box(.054,3.214,9.81,.18,-.89,.06,shadow);
+ box(5.16,.114,1.047,2.358,-.811,-.729,'paint:#967967');
+ for(const x of [5.047,6.208])box(x,.136,.106,2.373,-.82,-.699,trim);
+ for(const x of [5.01,6.43])box(x,1.004,.085,.126,-.808,-.701,steel);
+ for(const x of [7.298,7.876,8.43])box(x,.905,.165,.045,-.221,-.181,steel);
+ box(5.26,1.105,.051,.273,-.723,-.642,paleSteel);
+ box(4.628,.044,5.19,.086,-.87,.201,tile);
+ for(const x of [7.52,8.318]){
+   box(x,2.16,.341,.42,-.831,-.761,shadow);
+   for(let i=0;i<5;i++)box(x,2.181+i*.081,.341,.023,-.776,-.728,trim);
+ }
+ box(7.004,.125,1.827,.85,-.839,-.238,'paint:#7c7975');
+ for(let i=0;i<3;i++)face(7.124+i*.56,.704,.43,.159,shadow,-.225);
+ // Deep recess and flush pale bands separated by paired horizontal joints.
+ for(const [y,top] of [[3.39,4.68],[5.563,7.236],[8.11,9.846]]){
+   box(.07,y,end-.16,top-y,-.9,.006,pale);
+   box(.069,y+.144,end-.138,.051,.004,.074,joint);
+   for(let x=1.57;x<end;x+=1.533)face(x,y,.012,top-y,trim,.012);
+ }
+ for(const y of [4.68,7.236,9.846]){
+   const d=y>9?-.389:-.108;
+   for(const [a,b,n] of [[.68,12.59,6],[13.12,25.9,7],[26.48,35.88,5]])ribbon(a,y,b-a,.88,n,d);
+   for(const [a,w] of [[.085,.59],[12.59,.53],[25.90,.58],[35.88,.36]])box(a,y,w,.88,-.903,.012,pale);
+ }
+ box(.055,10.72,end-.123,.959,-.97,-.367,charcoal);
+ for(const x of [12.668,26.024])box(x,3.36,.328,8.391,-.943,.189,silver);
+ box(-.145,11.184,27.883,.647,-1.121,.931,silver);
+ box(-.14,11.091,27.87,.09,-1.1,.903,shadow);
+ for(let x=.584;x<27.65;x+=1.17)box(x,11.19,.013,.633,.929,.946,joint);
+ // Extend the glazed and pale panels only to the documented western seam.
+ box(end-.052,.041,4.276,4.362,-.953,-.419,tile);
+ box(end-.052,4.36,4.276,5.622,-.919,-.737,charcoal);
+ // Low hedge bed at ribbon, outside service access and clear of path 173.
+ box(12.62,.02,8.86,.148,.067,.943,tile);
+ for(let i=0;i<12;i++)box(12.709+i*.727,.166,.739,.48+.057*(i%3),.156,.858,i%2?'paint:#425533':'paint:#556738');
+ k.ngon(441.72,759.417,.468,.027,.273,'concrete:#af9080',6,'concrete:#c09f8c');
+ k.cone(441.72,759.417,.468,.273,.459,'concrete:#b39c8b',6);
+}
+
+
+// Service details on the apron, short of path 173. One ring around its stem.
+function landingDetails(k:Kit){
+ const u=k.edge(443.48,760.38,444.48,760.38,[0,-1]);
+ k.boxF(u,.471,0,.055,1.06,-.026,.026,steel);
+ const point=(i:number,d:number,h:number)=>k.at(u,.5+h*Math.cos(i*Math.PI/8),.55+h*Math.sin(i*Math.PI/8),d);
+ for(let j=0;j<16;j++){
+   for(const d of [-.021,.021])k.quad(point(j,d,.335),point(j+1,d,.335),point(j+1,d,.298),point(j,d,.298),paleSteel);
+   k.quad(point(j,.021,.335),point(j+1,.021,.335),point(j+1,-.021,.335),point(j,-.021,.335),steel);
+ }
+ k.box({cx:445.33,cz:760.51,w:.162,d:1.55},.018,.29,ledge,light);
+ // Three small raised timber blocks at court ledges. Do not add another court tree.
+ for(const [x,z] of [[433.421,781.20],[433.421,786.61],[433.421,792.04]]){
+   k.box({cx:x,cz:z,w:.436,d:.456},courtFloor+.189,courtFloor+.49,'paint:#956b43','paint:#b38960');
+ }
+}
+
+function cafePlanters(k:Kit){
+ const f=edge(k,[406.84,807.8],[406.85,825.85],[-1,0],.37);
+ // Slatted planter and perpendicular end seen in DSCN4251. Retain clear doorway.
+ for(const [t,w,a,b] of [[4.16,3.79,.57,1.58],[9.98,1.381,.452,2.18]]){
+   k.boxF(f,t,.064,w,.936,a,b,'paint:#5d4232');
+   for(let i=0;i<10;i++){
+     const y=.078+i*.094;
+     k.boxF(f,t-.021,y,w+.042,.068,b,b+.04,'paint:#ad7148');
+     for(const s of [t-.045,t+w])k.boxF(f,s,y,.041,.07,a,b+.016,'paint:#9d613c');
+   }
+   for(let i=.16;i<w-.07;i+=.301)k.boxF(f,t+i-.118,.992,.289,.18+.061*Math.sin(i*17),a+.077,b-.08,i>.6?'paint:#556738':'paint:#425533');
+ }
+ for(const t of [7.24,8.068,9.75,10.64])k.boxF(f,t,2.976,.224,.044,.287,.524,'paint:#fff2d4');
+}
+
 function northConnector(k:Kit) {
   // The NW oblique exposes one stacked window and the outer part of the sloped metal eave.
   const f=edge(k,[421.96,762.93],[409.40,763.36],[0,-1],.28);
@@ -119,6 +246,7 @@ function northConnector(k:Kit) {
   const a=xyz(0,10.91,1.03),b=xyz(e.len,13.93,1.03),
     c=xyz(e.len,13.93,-4.48),d=xyz(0,10.91,-.32);
   k.quad(a,b,c,d,silver);
+  k.quad(xyz(0,10.35,1.03),xyz(0,10.35,-.32),xyz(e.len,13.37,-4.48),xyz(e.len,13.37,1.03),shadow);
   k.quad(a,b,xyz(e.len,13.37,1.03),xyz(0,10.35,1.03),joint,e.n);
   k.quad(a,d,xyz(0,10.35,-.32),xyz(0,10.35,1.03),light);
   k.quad(b,c,xyz(e.len,13.37,-4.48),xyz(e.len,13.37,1.03),light);
@@ -218,9 +346,12 @@ function south(k:Kit){
   k.boxF(f,-.48,15.91,.55,.32,-2.96,.047,light);
   // The opening is a slot through an independent screen. Floor beams and street light pass between it and the ribbed backing.
   for(const y of [5.56,10.69,15.91,21.04,27.35])
-    k.boxF(f,8.70,y,3.88,.34,-3.50,-.04,light);
+    k.boxF(f,8.70,y,3.88,.19,-.62,-.09,steel);
   for(const x of [.38,6.48,12.96])k.boxF(f,x,.03,.37,2.79,-1.12,-.14,'paint:#b5b3a8');
-  letters(k,f,'GRADUATE HOUSE',2.07,3.30,5.84,.52,shadow,.126);
+  for(const d of [.134,.198,.225])letters(k,f,'GRADUATE HOUSE',2.07,3.30,5.84,.573,shadow,d);
+  for(const x of [2.204,4.80,7.254])k.boxF(f,x,3.41,.077,.24,.03,.207,steel);
+  k.boxF(f,.08,4.718,4.39,.051,-.272,.188,steel);
+  k.boxF(f,.079,5.204,4.402,.055,-.262,.182,paleSteel);
   k.boxF(behind,3.27,.69,3.13,2.35,.04,.22,shadow);
   grille(k,behind,3.41,.77,2.85,2.15,3,.259);
   const h=harbordSteps;
@@ -230,7 +361,7 @@ function south(k:Kit){
   }
   k.box({cx:(h.east+435.35)/2,cz:(h.north+h.south)/2,w:435.35-h.east,d:h.south-h.north},.01,.644,charcoal,light);
   k.boxF(f,2.05,.016,13.36,.52,.88,1.17,'paint:#b8b7b1');
-  k.boxF(f,2.08,.82,13.34,.068,.967,1.046,steel);
+  roundRail(k,f,2.08,13.34,.875,1.006,.067);
   for(const x of [2.12,5.20,8.55,11.74,15.29])k.boxF(f,x,.48,.053,.342,.980,1.033,steel);
 }
 function lane(k:Kit){
@@ -254,16 +385,28 @@ function lane(k:Kit){
   }
   metalField(k,f,22.05,31.0,21.28,27.90,distant);
   for(let x=.10;x<22;x+=2.95)k.boxF(f,x,10.88,.037,16.96,.019,.104,silver);
-  // For the distant upper band, only the aluminium finish and horizontal breaks are supported
-  // by the architects' model. The as-built location of the far lane lights remains open.
-  panel(k,f,31.0,21.43,f.len-31.0,6.44,silver);
+  // Boake DSCN4176. Rectify the far end against the 63 m return.
+  // Keep the lower enclosure plain behind neighbouring roofs.
+  const groups:Cut[]=[];
+  for(const [y,row] of [
+   [21.78,[[31.87,36.8],[40.13,50.68]]],
+   [24.21,[[31.02,37.6],[38.47,48.55],[51.06,60.73]]],
+   [26.37,[[32.09,39.34],[40.8,43.39],[45.03,53.82],[55.02,59.27]]]
+  ] as [number,number[][]][]){
+    for(const [a,b] of row){
+      groups.push([a,b,y,y+.581]);
+      grille(k,f,a,y,b-a,.581,Math.round((b-a)/1.18),-.135);
+      for(const p of [a-.027,b])k.boxF(f,p,y,.027,.59,-.154,.021,joint);
+      for(const h of [y-.036,y+.579])k.boxF(f,a,h,b-a,.034,-.153,.034,paleSteel);
+    }
+  }
+  metalField(k,f,31,f.len,21.43,27.90,groups);
+  for(let t=31.19;t<f.len;t+=3.05)k.boxF(f,t,10.91,.042,16.88,.018,.113,silver);
   // Continuous screen finish below the skyline is documented in the project account and design model.
   // The lower service floor remains on the City shell. No hidden sash positions are reconstructed here.
   metalField(k,f,22.05,31.0,10.84,21.28,[]);
   metalField(k,f,31.0,f.len,10.84,21.43,[]);
   panel(k,f,0,.07,3.44,10.72,'paint:#b3b3ac');
-  for(const y of [22.1,24.6,26.8])
-    panel(k,f,31.0,y,f.len-31.0,.095,joint,.042);
   k.boxF(f,31.0,27.81,f.len-31.0,.115,.041,.145,silver);
   // The unglazed north termination of the tall slab is visible above the low roof in Arban 03.
   const n=edge(k,[448.27,766.97],[434.69,766.96],[0,-1]);
@@ -271,7 +414,13 @@ function lane(k:Kit){
   k.boxF(n,0,27.83,n.len,.13,.02,.14,light);
   // The solid terminal panel also closes the seam between the two outward-offset skins.
   const turn=k.edge(448.62,766.97,448.27,766.65);
-  panel(k,turn,0,21.44,turn.len,6.39,silver);
+  panel(k,turn,0,11.69,turn.len,16.19,silver);
+  // The pale low wing turns onto the lane before meeting the slab.
+  const cheek=k.edge(450.01,761.01,450.01,765.33,[1,0]);
+  panel(k,cheek,0,.036,cheek.len,11.663,charcoal);
+  for(const y of [3.32,6.12,8.75,11.32])k.boxF(cheek,0,y,cheek.len,.118,-.19,.089,silver);
+  const heel=k.edge(450.01,765.33,443.86,765.97,[0,1]);
+  panel(k,heel,0,.025,heel.len,11.67,charcoal,.035);
   // West-facing upper part of the east slab rises above Spadina and the east court wall.
   const w=edge(k,[434.69,766.96],[434.70,778.40],[-1,0]);
   courtBays(k,w,11.75,27.89,3);
@@ -288,8 +437,11 @@ function courtBays(k:Kit,f:Frame,y0:number,top:number,count:number){
       panel(k,f,left+w,sill,t+pitch-left-w,head-sill,light);
       for(const x of [left,left+w])k.quad(k.at(f,x,sill,0),k.at(f,x,head,0),k.at(f,x,head,-.22),k.at(f,x,sill,-.22),joint);
       k.quad(k.at(f,left,sill,0),k.at(f,left+w,sill,0),k.at(f,left+w,sill,-.22),k.at(f,left,sill,-.22),joint);
+      k.quad(k.at(f,left,head,0),k.at(f,left+w,head,0),k.at(f,left+w,head,-.22),k.at(f,left,head,-.22),shadow);
+      k.boxF(f,left,head-.263,w,.064,-.172,.387,steel);
+      k.boxF(f,left,sill+1.428,w,.066,-.166,.018,steel);
       grille(k,f,left,sill,w,head-sill,3,-.21);
-      panel(k,f,left,sill+.70,w,.67,'paint:#98aaa7',-.156);
+      panel(k,f,left,sill+.70,w,.67,'paint:#609186',-.156);
       panel(k,f,left,sill+1.40,w,.075,steel,-.12);
     }
   }
@@ -302,6 +454,9 @@ function courtyard(k:Kit){
   // Close the exposed soil faces where the sunken floor steps around the south block.
   // These follow the surveyed-in-game floor cut. No rear openings are evidenced.
   const southEdges: [V2,V2,V2][] = [
+    // Return behind the overlook: two short sides of the floor cut meet the saved south wall.
+    [[409.28,808.02],[416.07,808.02],[0,-1]],
+    [[416.07,808.02],[416.07,809.03],[1,0]],
     [[416.07,809.03],[429.35,809.03],[0,-1]],
     [[429.35,809.03],[429.35,817.42],[1,0]],
     [[429.35,817.42],[434.73,817.42],[0,-1]],
@@ -320,7 +475,8 @@ function courtyard(k:Kit){
   const north=edge(k,[416.03,778.93],[434.70,778.40],[0,1],.49);
   const west=edge(k,[415.95,800.47],[415.93,778.65],[1,0],.55);
   const base=(f:Frame,count:number)=>{
-    panel(k,f,0,floor+.025,f.len,3.61,'paint:#555454');
+    panel(k,f,0,floor+.025,f.len,1.13,shadow);
+    panel(k,f,0,floor+1.156,f.len,1.39-(floor+1.156),light);
     for(let j=0;j<count;j++)grille(k,f,j*f.len/count+.18,-1.16,f.len/count-.36,.66,3,.036);
     panel(k,f,0,.00,f.len,.74,light,.08);
     k.boxF(f,0,1.14,f.len,.20,.045,.23,light);
@@ -356,8 +512,15 @@ function courtyard(k:Kit){
   k.box({cx:(o.west+o.east)/2,cz:(o.north+o.south)/2,w:o.east-o.west,d:o.south-o.north},floor+.02,.043,charcoal,ledge);
   const rail=edge(k,[o.east,o.south],[o.east,o.north],[1,0],.031);
   k.boxF(rail,-.04,.055,rail.len+.08,.70,-.17,.0,light);
-  k.boxF(rail,0,1.035,rail.len,.088,-.15,.017,steel);
+  roundRail(k,rail,0,rail.len,1.067,-.060,.078);
   for(let i=0;i<=4;i++)k.boxF(rail,i*(rail.len-.05)/4,.75,.048,.29,-.086,-.033,steel);
+  // Thin raised trough beside the overlook, seen edge-on from the yellow passage.
+  k.boxF(rail,.14,.035,rail.len-.28,.69,.035,.31,charcoal);
+  k.boxF(rail,.14,.733,rail.len-.28,.05,.025,.33,ledge);
+  for(let i=0;i<16;i++){
+    const p=k.at(rail,.32+i*(rail.len-.64)/15,0,.18);
+    k.dome(p.x,p.z,.145,.785,.15+.04*(i%3),'paint:#6e724d',7,3);
+  }
   // Permanent square planting bed and the tree visible in both daylight court frames.
   k.box({cx:423.30,cz:782.34,w:1.61,d:1.64},floor+.026,floor+.171,joint,'paint:#6c624f');
   k.ngon(423.30,782.34,.128,floor+.175,1.27,'paint:#796851',8);
@@ -375,6 +538,12 @@ function courtyard(k:Kit){
   // Wide concrete seat on the photographed west planter.
   k.boxF(west,.15,floor+.22,west.len-.3,.47,.25,1.30,joint);
   k.boxF(west,.12,floor+.73,west.len-.24,.15,.23,1.35,bench);
+  // Soil, planting and the narrow seat follow the long edge in Arban 14 and 15.
+  k.boxF(west,.15,floor+.89,west.len-.30,.14,.23,1.02,'paint:#605c49');
+  for(let j=0;j<32;j++){
+    const p=k.at(west,.52+j*(west.len-1.04)/31,0,.63);
+    k.dome(p.x,p.z,.34,floor+1.035,.25+.07*(j%3),'paint:#6e724d',7,3);
+  }
   // The north court eave has a shallow gabled head over the low bank.
   // Short exposed seam at the far northeast inner corner joins two different white banks.
   const join=k.edge(434.12,778.43,434.70,778.89);
@@ -403,17 +572,811 @@ function roofHousing(k:Kit){
 const model:BuildingModel={
   name:'Graduate House', overlay:true,
   facades:[
-    {label:'Spadina precast banks and yellow cut',a:[405.76,764.43],b:[406.85,825.85],photos:4},
-    {label:'Signed cornice and open steel end',a:[404.3,777.92],b:[404.3,841.32],photos:4},
-    {label:'Harbord ribs, screen and raised entry',a:[406.85,825.85],b:[448.31,830.07],photos:5},
-    {label:'East lane upper screen',a:[448.31,830.07],b:[448.27,766.97],photos:3},
-    {label:'Glen Morris canopy and exposed window',a:[409.40,763.36],b:[421.96,762.93],photos:1},
-    {label:'North termination and low roof',a:[434.69,766.96],b:[448.27,766.97],photos:1},
-    {label:'Court north connector',a:[416.03,778.93],b:[434.70,778.40],photos:2},
-    {label:'Court east window wall',a:[434.70,778.40],b:[434.72,817.37],photos:2},
-    {label:'Court glazed west wall and overlook',a:[415.93,778.65],b:[416.26,808.50],photos:3}
+    {label:"Glen Morris ribbons",a:[409.4,763.36],b:[449.92,762],photos:3},
+    {label:"Service recess",a:[440.04,762.33],b:[449.92,762],photos:2},
+    {label:"Far lane slots",a:[448.27,766.97],b:[448.29,799.07],photos:2},
+    {label:"Spadina north precast bank",a:[405.76, 766.26],b:[405.77, 773.98],photos:1},
+    {label:"Spadina middle precast bank",a:[406.82, 773.98],b:[406.84, 800.46],photos:1},
+    {label:"Spadina café bank and glazed entry",a:[406.84, 807.8],b:[406.85, 825.85],photos:1},
+    {label:"South-facing yellow wall of the Spadina opening",a:[406.84, 800.46],b:[415.94, 800.47],photos:1},
+    {label:"Signed Spadina glass and steel end",a:[404.3, 777.92],b:[404.3, 841.32],photos:1},
+    {label:"Harbord west precast ground and room bank",a:[406.85, 825.85],b:[421.3, 827.38],photos:1},
+    {label:"Harbord corrugated screen, deep slot and landing",a:[421.57, 830.13],b:[436.19, 830.15],photos:1},
+    {label:"Harbord east screen above lower precast wing",a:[436.19, 830.15],b:[448.31, 830.17],photos:1},
+    {label:"East lane upper screen south portion",a:[448.31, 830.07],b:[448.3, 808.02],photos:1},
+    {label:"East lane upper screen beyond first tree gap",a:[448.3, 808.02],b:[448.29, 799.07],photos:1},
+    {label:"Glen Morris connector window beside west yellow return",a:[410.63, 763.32],b:[413.23, 763.23],photos:1},
+    {label:"Glen Morris sloping outer canopy",a:[405.84, 763.49],b:[422.04, 762.93],photos:1},
+    {label:"Tall slab north termination above low connector",a:[434.69, 766.96],b:[448.27, 766.97],photos:1},
+    {label:"Court north connector",a:[416.03, 778.93],b:[434.7, 778.4],photos:1},
+    {label:"Court east window wall near the connector",a:[434.7, 778.4],b:[434.71, 800.16],photos:1},
+    {label:"Court west glass and opaque base",a:[415.93, 778.65],b:[415.95, 800.47],photos:1},
+    {label:"Glass bridge and lookout at western cut",a:[415.95, 800.47],b:[416.26, 808.5],photos:1},
+    {label:"Court glazed west wall and overlook",a:[415.94, 778.65],b:[415.95, 800.47],photos:1},
+    {label:"East lane upper screen",a:[448.3, 799],b:[448.31, 818],photos:1}
   ],
-  views:[{"cam": [374.737, 1.635, 888.012], "look": [386.023, 4.044, 871.677], "fov": 67.128, "imageSize": [1050, 788], "label": "Spadina island looking northeast, OldYorkGuy 2014", "ref": "map-pipeline/reference/photos/graduate-house/oldyorkguy-2014.jpg"}, {"cam": [424.193, 2.139, 855.952], "look": [427.441, 9.532, 837.654], "fov": 69.011, "imageSize": [860, 624], "label": "Harbord screen from the south, Mary Ann Sullivan", "ref": "https://homepages.bluffton.edu/~sullivanm/canada/toronto/graduate/5790.jpg"}, {"cam": [503.345, 1.671, 850.613], "look": [485.268, 5.866, 843.154], "fov": 47.828, "imageSize": [750, 420], "label": "Harbord east of lane looking northwest, University 2005", "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT397_20051104_GraduateHouse_003-1.jpg"}, {"cam": [351.682, 19.955, 721.664], "look": [365.254, 18.874, 736.314], "fov": 46.749, "imageSize": [860, 682], "label": "Spadina and Glen Morris looking southeast, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-03-toronto-society-architects-tom-arban.jpg"}, {"cam": [432.713, 4.718, 808.481], "look": [424.255, 3.746, 790.383], "fov": 98.72, "imageSize": [860, 575], "label": "Court looking north to the low connector, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-14-toronto-society-architects-tom-arban.jpg"}, {"cam": [415.936, 2.258, 805.464], "look": [425.622, 2.034, 787.967], "fov": 96.822, "imageSize": [860, 427], "label": "Court from yellow cut looking northeast, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-15-toronto-society-architects-tom-arban-scaled.jpg"}, {"cam": [453.466, 1.481, 835.92], "look": [434.211, 6.721, 834.58], "fov": 34.891, "imageSize": [547, 690], "label": "Harbord sidewalk looking west at the cantilever and steps, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-09-toronto-society-architects-tom-arban.jpg"}, {"cam": [378.598, 1.925, 851.52], "look": [392.478, 8.072, 838.499], "fov": 63.179, "imageSize": [859, 690], "label": "Southwest crossing looking northeast along signed cornice, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-01-toronto-society-architects-tom-arban.jpg"}, {"cam": [411.635, 15.298, 839.787], "look": [424.87, 3.64, 830.356], "fov": 25.803, "imageSize": [860, 685], "label": "Raised view of Harbord landing, Tom Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-13-toronto-society-architects-tom-arban.jpg"}, {"cam": [488.032, 1.637, 850.196], "look": [472.477, 6.343, 838.538], "fov": 77.698, "imageSize": [860, 418], "label": "Harbord east after dark, Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-18-toronto-society-architects-tom-arban-scaled.jpg"}, {"cam": [398.69, 1.685, 826.146], "look": [407.536, 11.671, 811.245], "fov": 67.527, "imageSize": [430, 690], "label": "West sidewalk and glazed caf\u00e9, Arban", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-16-toronto-society-architects-tom-arban.jpg"}, {"cam": [463.991, 10.734, 874.579], "look": [453.422, 11.036, 857.603], "fov": 55.689, "imageSize": [820, 518], "label": "Design-model supplement, east bar from southeast, Teeple Architects", "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-22-toronto-society-architects-teeple-architects.jpg"}],
-  build(k){west(k);south(k);lane(k);northConnector(k);cantilever(k);courtyard(k);roofHousing(k);}
+  views:[
+  {
+    "cam": [
+      374.737,
+      1.635,
+      888.012
+    ],
+    "look": [
+      386.023,
+      4.044,
+      871.677
+    ],
+    "fov": 67.128,
+    "imageSize": [
+      1050,
+      788
+    ],
+    "label": "Spadina island looking northeast, OldYorkGuy 2014",
+    "ref": "map-pipeline/reference/photos/graduate-house/oldyorkguy-2014.jpg"
+  },
+  {
+    "cam": [
+      424.193,
+      2.139,
+      855.952
+    ],
+    "look": [
+      427.441,
+      9.532,
+      837.654
+    ],
+    "fov": 69.011,
+    "imageSize": [
+      860,
+      624
+    ],
+    "label": "Harbord screen from the south, Mary Ann Sullivan",
+    "ref": "https://homepages.bluffton.edu/~sullivanm/canada/toronto/graduate/5790.jpg"
+  },
+  {
+    "cam": [
+      503.345,
+      1.671,
+      850.613
+    ],
+    "look": [
+      485.268,
+      5.866,
+      843.154
+    ],
+    "fov": 47.828,
+    "imageSize": [
+      750,
+      420
+    ],
+    "label": "Harbord east of lane looking northwest, University 2005",
+    "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT397_20051104_GraduateHouse_003-1.jpg"
+  },
+  {
+    "cam": [
+      351.682,
+      19.955,
+      721.664
+    ],
+    "look": [
+      365.254,
+      18.874,
+      736.314
+    ],
+    "fov": 46.749,
+    "imageSize": [
+      860,
+      682
+    ],
+    "label": "Spadina and Glen Morris looking southeast, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-03-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      432.713,
+      4.718,
+      808.481
+    ],
+    "look": [
+      424.255,
+      3.746,
+      790.383
+    ],
+    "fov": 98.72,
+    "imageSize": [
+      860,
+      575
+    ],
+    "label": "Court looking north to the low connector, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-14-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      415.936,
+      2.258,
+      805.464
+    ],
+    "look": [
+      425.622,
+      2.034,
+      787.967
+    ],
+    "fov": 96.822,
+    "imageSize": [
+      860,
+      427
+    ],
+    "label": "Court from yellow cut looking northeast, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-15-toronto-society-architects-tom-arban-scaled.jpg"
+  },
+  {
+    "cam": [
+      452,
+      1.53,
+      836.88
+    ],
+    "look": [
+      433.8,
+      7.1,
+      834.6
+    ],
+    "fov": 38,
+    "imageSize": [
+      547,
+      690
+    ],
+    "label": "Harbord sidewalk looking west at the cantilever and steps, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-09-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      378.598,
+      1.925,
+      851.52
+    ],
+    "look": [
+      392.478,
+      8.072,
+      838.499
+    ],
+    "fov": 63.179,
+    "imageSize": [
+      859,
+      690
+    ],
+    "label": "Southwest crossing looking northeast along signed cornice, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-01-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      411.635,
+      15.298,
+      839.787
+    ],
+    "look": [
+      425.7,
+      3.28,
+      830.5
+    ],
+    "fov": 31,
+    "imageSize": [
+      860,
+      685
+    ],
+    "label": "Raised view of Harbord landing, Tom Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-13-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      483.1,
+      1.65,
+      848.28
+    ],
+    "look": [
+      466,
+      7,
+      836
+    ],
+    "fov": 76,
+    "imageSize": [
+      860,
+      418
+    ],
+    "label": "Harbord east after dark, Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-18-toronto-society-architects-tom-arban-scaled.jpg"
+  },
+  {
+    "cam": [
+      398.69,
+      1.685,
+      826.146
+    ],
+    "look": [
+      407.536,
+      11.671,
+      811.245
+    ],
+    "fov": 67.527,
+    "imageSize": [
+      430,
+      690
+    ],
+    "label": "West sidewalk and glazed caf\u00e9, Arban",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-16-toronto-society-architects-tom-arban.jpg"
+  },
+  {
+    "cam": [
+      462,
+      23,
+      848
+    ],
+    "look": [
+      431,
+      14,
+      817
+    ],
+    "fov": 83,
+    "imageSize": [
+      820,
+      518
+    ],
+    "label": "Design-model supplement, east bar from southeast, Teeple Architects",
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/08/graduate-house-university-toronto-22-toronto-society-architects-teeple-architects.jpg"
+  },
+  {
+    "label": "Glen Morris looking southwest",
+    "cam": [
+      461,
+      1.64,
+      741
+    ],
+    "look": [
+      431,
+      10.8,
+      763
+    ],
+    "fov": 69,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4187_resize.JPG"
+  },
+  {
+    "label": "Connector sash",
+    "cam": [
+      438.3,
+      1.66,
+      755
+    ],
+    "look": [
+      434,
+      7.31,
+      762
+    ],
+    "fov": 72,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4191_resize.JPG"
+  },
+  {
+    "label": "Connector west approach",
+    "cam": [
+      418,
+      1.59,
+      758.7
+    ],
+    "look": [
+      428,
+      2.86,
+      762.2
+    ],
+    "fov": 68,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4195_resize.JPG"
+  },
+  {
+    "label": "Service reveal",
+    "cam": [
+      442.9,
+      1.6,
+      754.8
+    ],
+    "look": [
+      442.9,
+      1.66,
+      762
+    ],
+    "fov": 62,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4190_resize.JPG"
+  },
+  {
+    "label": "Far lane from NE",
+    "cam": [
+      517,
+      1.67,
+      743
+    ],
+    "look": [
+      448,
+      12.25,
+      793
+    ],
+    "fov": 60,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4176_resize.JPG"
+  },
+  {
+    "label": "East bar reverse",
+    "cam": [
+      480,
+      1.65,
+      850
+    ],
+    "look": [
+      450,
+      10.6,
+      829
+    ],
+    "fov": 65,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4302_resize.JPG"
+  },
+  {
+    "label": "Landing",
+    "cam": [
+      425,
+      1.6,
+      848
+    ],
+    "look": [
+      426,
+      3.12,
+      830
+    ],
+    "fov": 47,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4248_resize.JPG"
+  },
+  {
+    "label": "Raised letters",
+    "cam": [
+      426.3,
+      1.61,
+      844
+    ],
+    "look": [
+      426.1,
+      4.16,
+      830
+    ],
+    "fov": 41,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4249_resize.JPG"
+  },
+  {
+    "label": "Spadina opening",
+    "cam": [
+      372,
+      1.61,
+      809
+    ],
+    "look": [
+      406,
+      9,
+      786
+    ],
+    "fov": 81,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4221_resize.JPG"
+  },
+  {
+    "label": "Cafe planters",
+    "cam": [
+      400.46,
+      1.56,
+      819.04
+    ],
+    "look": [
+      406,
+      1.64,
+      816.21
+    ],
+    "fov": 71,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4251_resize.JPG"
+  },
+  {
+    "label": "Court north",
+    "cam": [
+      418.6,
+      -0.79,
+      796.4
+    ],
+    "look": [
+      428.3,
+      4.37,
+      779
+    ],
+    "fov": 74,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4261_resize.JPG"
+  },
+  {
+    "label": "Hoods",
+    "cam": [
+      423.5,
+      -0.8,
+      797
+    ],
+    "look": [
+      434,
+      8,
+      791
+    ],
+    "fov": 44,
+    "imageSize": [
+      800,
+      600
+    ],
+    "ref": "https://www.tboake.com/gallery2/grad-house/DSCN4272_resize.JPG"
+  },
+  {
+    "label": "North low west",
+    "cam": [
+      407,
+      1.32,
+      746
+    ],
+    "look": [
+      432,
+      5,
+      762
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "North low east",
+    "cam": [
+      456,
+      1.32,
+      753
+    ],
+    "look": [
+      429,
+      4,
+      763
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Service west",
+    "cam": [
+      435,
+      1.32,
+      757
+    ],
+    "look": [
+      444,
+      1.9,
+      762
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Service soffit",
+    "cam": [
+      445.6,
+      1.32,
+      759.56
+    ],
+    "look": [
+      442,
+      2.02,
+      762
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "North ribbon",
+    "cam": [
+      431,
+      1.32,
+      759
+    ],
+    "look": [
+      429,
+      7,
+      763
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Lane north",
+    "cam": [
+      451.8,
+      1.32,
+      757
+    ],
+    "look": [
+      448,
+      12,
+      779
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Lane south",
+    "cam": [
+      453,
+      1.32,
+      832
+    ],
+    "look": [
+      448,
+      14,
+      800
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Screen west",
+    "cam": [
+      419,
+      1.32,
+      834
+    ],
+    "look": [
+      428,
+      3,
+      830
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Screen east",
+    "cam": [
+      439,
+      1.32,
+      837
+    ],
+    "look": [
+      425,
+      3,
+      830
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Signed underside",
+    "cam": [
+      401,
+      1.32,
+      837
+    ],
+    "look": [
+      404,
+      17,
+      835
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Cafe north",
+    "cam": [
+      403,
+      1.32,
+      811
+    ],
+    "look": [
+      406,
+      2,
+      816
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Cafe south",
+    "cam": [
+      403,
+      1.32,
+      825
+    ],
+    "look": [
+      406,
+      2,
+      816
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Notch north",
+    "cam": [
+      400,
+      1.32,
+      794
+    ],
+    "look": [
+      408,
+      6,
+      805
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Notch south",
+    "cam": [
+      402,
+      1.32,
+      811
+    ],
+    "look": [
+      409,
+      4,
+      803
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Closure",
+    "cam": [
+      424,
+      -1.06,
+      785
+    ],
+    "look": [
+      422,
+      1,
+      810
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Court east",
+    "cam": [
+      429,
+      -1.06,
+      799
+    ],
+    "look": [
+      434,
+      6,
+      791
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "Eave",
+    "cam": [
+      410.2,
+      1.32,
+      758.5
+    ],
+    "look": [
+      412,
+      10,
+      762
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  },
+  {
+    "label": "East return",
+    "cam": [
+      449,
+      1.32,
+      760
+    ],
+    "look": [
+      449,
+      6,
+      766
+    ],
+    "fov": 84,
+    "imageSize": [
+      800,
+      600
+    ]
+  }
+],
+  build(k){west(k);south(k);lane(k);northConnector(k);glen(k);cafePlanters(k);landingDetails(k);cantilever(k);courtyard(k);roofHousing(k);}
 };
 export default model;

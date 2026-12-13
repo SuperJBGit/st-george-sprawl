@@ -1,0 +1,214 @@
+{
+  "facades": [
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina southwest brick pier and short ribbon return",
+      "a": [
+        413.66,
+        1031.14
+      ],
+      "b": [
+        414.02,
+        1014.87
+      ],
+      "view": 0,
+      "note": "Projecting 14.48 m west box and adjoining tall brick pier. Winter oblique supplies punched lights and the short return. Opening sizes and their stations are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Spadina southwest brick pier and short ribbon return",
+      "a": [
+        420.05,
+        1033.08
+      ],
+      "b": [
+        420.16,
+        1019.9
+      ],
+      "view": 0,
+      "note": "Projecting 14.48 m west box and adjoining tall brick pier. Winter oblique supplies punched lights and the short return. Opening sizes and their stations are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Willcocks west range and nine-metre setback",
+      "a": [
+        421.24,
+        1035.24
+      ],
+      "b": [
+        468.5,
+        1035.39
+      ],
+      "view": 0,
+      "note": "Three narrow strips above the open-looking colonnade from X421.24 to the 8.89 m step. Ground glass, concrete piers and deep soffit are visible. Signed door position remains unresolved."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Willcocks west range and nine-metre setback",
+      "a": [
+        468.5,
+        1035.39
+      ],
+      "b": [
+        468.42,
+        1026.5
+      ],
+      "view": 0,
+      "note": "Three narrow strips above the open-looking colonnade from X421.24 to the 8.89 m step. Ground glass, concrete piers and deep soffit are visible. Signed door position remains unresolved."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Ivey Library wing, south and east return",
+      "a": [
+        468.42,
+        1026.5
+      ],
+      "b": [
+        502.59,
+        1026.53
+      ],
+      "view": 19,
+      "note": "South range only. v19 checks the entrance pier and soffit from the low plaza. See v1 for the wider range and v17-18 for the doors. The east return stays provisional."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "Willcocks plaza canopy and lettered pylons",
+      "a": [
+        473.5,
+        1035.4
+      ],
+      "b": [
+        510.7,
+        1035.4
+      ],
+      "view": 5,
+      "note": "Freestanding shelter only, X473.50 to 510.70. Current roof plan and seven support and bench stations. Height, lettering size and seating depth estimated from the campus photograph."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        433.66,
+        1014.16
+      ],
+      "b": [
+        444.58,
+        1020.61
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        444.58,
+        1020.61
+      ],
+      "b": [
+        449.35,
+        1021.35
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        449.35,
+        1021.35
+      ],
+      "b": [
+        453.27,
+        1019.72
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        453.27,
+        1019.72
+      ],
+      "b": [
+        455.94,
+        1016.48
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        455.94,
+        1016.48
+      ],
+      "b": [
+        459.24,
+        1012.92
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        459.24,
+        1012.92
+      ],
+      "b": [
+        463.21,
+        1011.04
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        463.21,
+        1011.04
+      ],
+      "b": [
+        467.16,
+        1009.87
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        467.16,
+        1009.87
+      ],
+      "b": [
+        478.34,
+        1006.93
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    },
+    {
+      "building": "Wilson Hall",
+      "label": "South courtyard arc above the berm",
+      "a": [
+        478.34,
+        1006.93
+      ],
+      "b": [
+        484.36,
+        1005.33
+      ],
+      "view": 2,
+      "note": "Four narrow strips above the main southern court. Rounded grade columns and sloping lawn are resolved along the sunlit section. Berm height and concealed column feet are estimates."
+    }
+  ]
+}

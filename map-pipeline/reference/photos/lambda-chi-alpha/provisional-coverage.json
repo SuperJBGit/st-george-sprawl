@@ -12,7 +12,7 @@
         547.94
       ],
       "view": 1,
-      "note": "2026-11-26 \u00b7 Leaf-off east frames show a single oval light. Check the sill height, surround profile and reveal in a straight street-level photograph."
+      "note": "2026-11-26 · Leaf-off east frames show a single oval light. Check the sill height, surround profile and reveal in a straight street-level photograph."
     },
     {
       "building": "Lambda Chi Alpha",
@@ -26,7 +26,7 @@
         542.39
       ],
       "view": 3,
-      "note": "2026-11-26 \u00b7 Only the exposed upper gable and group of lights. A north oblique should include the join with the main range and the hood at grade."
+      "note": "2026-11-26 · Only the exposed upper gable and group of lights. A north oblique should include the join with the main range and the hood at grade."
     },
     {
       "building": "Lambda Chi Alpha",
@@ -40,7 +40,147 @@
         548.2
       ],
       "view": 6,
-      "note": "2026-11-26 \u00b7 Glazed box only. Recheck its projection, opaque apron, canopy width and the sill from the public court entrance."
+      "note": "2026-11-26 · Glazed box only. Recheck its projection, opaque apron, canopy width and the sill from the public court entrance."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East porch and canted bay",
+      "a": [
+        678.97,
+        544.3
+      ],
+      "b": [
+        678.958,
+        547.18
+      ],
+      "view": 1,
+      "note": "East arcade, shared corner capital, landing and exterior steps Y0–4.78. Porch depth and stair run estimated."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East porch and canted bay",
+      "a": [
+        678.957,
+        547.36
+      ],
+      "b": [
+        678.955,
+        547.94
+      ],
+      "view": 1,
+      "note": "Accepted single oval beside the porch; surround profile and sill height estimated."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "North porch return",
+      "a": [
+        678.89,
+        544.197
+      ],
+      "b": [
+        675.993,
+        544.074
+      ],
+      "view": 2,
+      "note": "North opening and shared corner support Y1.28–4.78. Recess depth and carved capital detail need close oblique."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "North side entrance and gable",
+      "a": [
+        669.69,
+        542.448
+      ],
+      "b": [
+        667.67,
+        542.434
+      ],
+      "view": 2,
+      "note": "Separate north door and projecting pitched hood Y0.1–4.24. Door partly screened; canopy run estimated."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "North side entrance and gable",
+      "a": [
+        666.4,
+        542.425
+      ],
+      "b": [
+        661.7,
+        542.392
+      ],
+      "view": 3,
+      "note": "Upper gable and group of lights only. Roof intersection and bracket profiles estimated; exclude concealed ground."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "South turret and stair",
+      "a": [
+        677.32,
+        553.909
+      ],
+      "b": [
+        671.97,
+        553.872
+      ],
+      "view": 4,
+      "note": "Visible turret and straight flights above Y4.57. Lower foot, exact landing heights and threshold relationship screened."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "West glazed projection",
+      "a": [
+        654.807,
+        545.4
+      ],
+      "b": [
+        654.792,
+        548.2
+      ],
+      "view": 6,
+      "note": "Raised glazed room and pitched hood, Y4.20–7.78. Upper projection and side frames foreshortened in only rear source."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "West stacked sash",
+      "a": [
+        658.173,
+        550.08
+      ],
+      "b": [
+        658.168,
+        551.06
+      ],
+      "view": 6,
+      "note": "Narrow stacked sashes and separate basement opening only, Y0.22–7.61. Court level and lateral setback estimated."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East projecting bay north facet",
+      "a": [
+        679.382,
+        549.318
+      ],
+      "b": [
+        679.912,
+        549.71
+      ],
+      "view": 2,
+      "note": "Canted north facet, main sash levels only. Tree covers lower light in oblique."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East projecting bay south facet",
+      "a": [
+        679.886,
+        552.689
+      ],
+      "b": [
+        679.386,
+        553.12
+      ],
+      "view": 4,
+      "note": "Canted south facet, main sash levels only. Depth based on common front casing; lower edge partly screened."
     }
   ]
 }

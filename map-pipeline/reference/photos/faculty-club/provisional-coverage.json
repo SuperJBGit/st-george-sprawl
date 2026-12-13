@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Faculty Club",
+      "label": "West historic sash return",
+      "a": [
+        438.08,
+        1072.22
+      ],
+      "b": [
+        438.16,
+        1063.78
+      ],
+      "view": 0,
+      "note": "Two upper sashes and near lower openings on the west side. The spruce screens the lower far sash. Check from the west walk in winter."
+    },
+    {
+      "building": "Faculty Club",
+      "label": "East brick cheek",
+      "a": [
+        457.81,
+        1064
+      ],
+      "b": [
+        457.76,
+        1068.8
+      ],
+      "view": 5,
+      "note": "The near east wall has brick, a high fixture and a projecting eave. Confirm the last visible metre from the east lane."
+    },
+    {
+      "building": "Faculty Club",
+      "label": "West covered patio",
+      "a": [
+        439.11,
+        1098.2
+      ],
+      "b": [
+        439.22,
+        1080.8
+      ],
+      "view": 3,
+      "note": "The two owner views establish the sloping beams, raised planter and sash fragments. Verify end posts, opening stations and the western line from signed visitor paving."
+    },
+    {
+      "building": "Faculty Club",
+      "label": "Willcocks parapet and balusters",
+      "a": [
+        438.16,
+        1063.78
+      ],
+      "b": [
+        457.81,
+        1064
+      ],
+      "view": 0,
+      "note": "A raised central crest and open baluster groups interrupt the street parapet; the west chimney is visible. The rear roof garden is screened. Check heights from a permitted elevated view."
+    },
+    {
+      "building": "Faculty Club",
+      "label": "Willcocks east stair and door",
+      "a": [
+        455.11,
+        1063.96
+      ],
+      "b": [
+        456.77,
+        1063.99
+      ],
+      "view": 2,
+      "note": "The independent door has shallow stone trim and its own stair. Its width and landing depth remain estimates. The east-lane accessible arrival is a separate field gap."
+    }
+  ]
+}

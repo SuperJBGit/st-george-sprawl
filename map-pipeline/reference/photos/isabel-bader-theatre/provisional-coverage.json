@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Isabel Bader Theatre",
+      "label": "Charles fin and parapet",
+      "a": [
+        1252.19,
+        603
+      ],
+      "b": [
+        1279.61,
+        604.14
+      ],
+      "view": 4,
+      "note": "Visible parapets and fins. Obtain paired obliques for returns."
+    }
+  ]
+}

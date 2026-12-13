@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Burwash Hall",
+      "label": "Gate House quad portal",
+      "a": [
+        1351.62,
+        676.95
+      ],
+      "b": [
+        1351.62,
+        685.51
+      ],
+      "view": 2,
+      "note": "West tower and layered arch. Height, tracery and stone profile approximate. Use v2 for the portal return and v0 for the frontal tower."
+    }
+  ]
+}

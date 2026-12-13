@@ -1,0 +1,88 @@
+{
+  "facades": [
+    {
+      "building": "Canadiana Gallery",
+      "label": "Queen’s Park relief wall and dormers",
+      "a": [
+        1066.81,
+        1145.8
+      ],
+      "b": [
+        1066.66,
+        1169.07
+      ],
+      "view": 2,
+      "note": "Five paired sash stacks separated by four sculpted figures. Four dormers on the main roof. Ivy and trees conceal isolated low panels."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "Queen’s Park raised entrance and steps",
+      "a": [
+        1066.66,
+        1169.07
+      ],
+      "b": [
+        1066.63,
+        1175.0
+      ],
+      "view": 0,
+      "note": "Portal axis at Z1171.99, pale pilasters and pediment, circular green door panels and raised landing. The sloping south approach is an estimate."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "Recessed southeast wing and entrance jog",
+      "a": [
+        1064.29,
+        1176.01
+      ],
+      "b": [
+        1064.78,
+        1188.86
+      ],
+      "view": 1,
+      "note": "Two upper lights over a largely blind stone base, two small dormers and the jog. City fixes the short leg lengths."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "Recessed southeast wing and entrance jog",
+      "a": [
+        1066.63,
+        1175
+      ],
+      "b": [
+        1065.3,
+        1175
+      ],
+      "view": 1,
+      "note": "Short City leg of the photographed entry jog. Masonry and plinth only."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "Recessed southeast wing and entrance jog",
+      "a": [
+        1065.3,
+        1175
+      ],
+      "b": [
+        1065.3,
+        1175.97
+      ],
+      "view": 1,
+      "note": "Short City leg of the photographed entry jog. Masonry and plinth only."
+    },
+    {
+      "building": "Canadiana Gallery",
+      "label": "Recessed southeast wing and entrance jog",
+      "a": [
+        1065.3,
+        1175.97
+      ],
+      "b": [
+        1064.29,
+        1176.01
+      ],
+      "view": 1,
+      "note": "Short City leg of the photographed entry jog. Masonry and plinth only."
+    }
+  ]
+}

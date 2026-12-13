@@ -9,7 +9,7 @@ export default {
   build: {
     chunkSizeWarningLimit: 4000,
     rolldownOptions: {
-      input: ['index.html', 'fp.html', 'model.html', 'coverage.html'],
+      input: ['index.html', 'classic.html', 'fp.html', 'model.html', 'coverage.html'],
     },
   },
   plugins: [{

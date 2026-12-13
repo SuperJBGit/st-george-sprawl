@@ -1,0 +1,52 @@
+{
+  "facades": [
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "Tower Road canted Leonard Hall windows",
+      "a": [
+        935.18,
+        873.07
+      ],
+      "b": [
+        935.16,
+        876.77
+      ],
+      "minY": 2.68,
+      "maxY": 7.38,
+      "view": 0,
+      "note": "Central stone interval and shield between the two projecting oriels. Shield relief approximated at this distance."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "North oriel front sash",
+      "a": [
+        934.03,
+        869.68
+      ],
+      "b": [
+        933.94,
+        871.49
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Three tall front lights, two transom rows and shallow shaped heads."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "South oriel front sash",
+      "a": [
+        933.89,
+        877.82
+      ],
+      "b": [
+        933.77,
+        880.08
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Three tall front lights, two transom rows and shallow shaped heads."
+    }
+  ]
+}

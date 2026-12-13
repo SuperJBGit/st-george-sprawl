@@ -136,10 +136,21 @@ function column(k:Kit,x:number,z:number) {
   for(let i=0;i<n;i++) {
     const vertex=(j:number,y:number,r:number)=>{const a=j*Math.PI*2/n,rad=r*(.978+.022*Math.cos(a*flutes));
       return k.rp({cx:x,cz:z,w:1,d:1},rad*Math.cos(a),rad*Math.sin(a),y);};
-    k.quad(vertex(i,.48,.322),vertex(i,4.29,.293),vertex(i+1,4.29,.293),vertex(i+1,.48,.322),stone);
+    k.quad(vertex(i,.48,.322),vertex(i,4.49,.293),vertex(i+1,4.49,.293),vertex(i+1,.48,.322),stone);
   }
-  for(const [r,y,h] of [[.312,4.285,.095],[.353,4.388,.14],[.397,4.533,.115]])k.ngon(x,z,r,y,y+h,stone,36);
-  k.box({cx:x,cz:z,w:.84,d:.84},4.65,4.775,trim,trim);
+  // Boyd's profile widens smoothly above the neck and terminates in a shallow square abacus.
+  k.ngon(x,z,.302,4.494,4.533,stone,36);
+  const profile=[[.30,4.537],[.315,4.57],[.333,4.605],[.366,4.652],[.394,4.677]];
+  for(let i=1;i<profile.length;i++){
+    const [r0,y0]=profile[i-1],[r1,y1]=profile[i];
+    for(let j=0;j<36;j++){
+      const a=j*Math.PI/18,b=(j+1)*Math.PI/18;
+      const pt=(angle:number,r:number,y:number)=>k.rp({cx:x,cz:z,w:1,d:1},r*Math.cos(angle),r*Math.sin(angle),y);
+      k.quad(pt(a,r0,y0),pt(a,r1,y1),pt(b,r1,y1),pt(b,r0,y0),stone);
+    }
+  }
+  k.box({cx:x,cz:z,w:.80,d:.80},4.68,4.788,trim,trim);
+
 }
 function entrance(k:Kit) {
   // An east-facing frame reads south to north when seen from St. George.
@@ -156,7 +167,14 @@ function entrance(k:Kit) {
     panel(k,back,a,.23,(w-.18)/3-.055,2.14,'paint:#3e4945',.071);
     panel(k,back,a,1.17,(w-.18)/3-.055,.093,dark,.09);
   }
-  panel(k,back,t+.08,2.55,w-.16,1.38,'paint:#48534a',.075);
+  // Two recessed transom panes reflect the brighter exterior at different angles.
+  k.boxF(back,t+.065,2.43,w-.13,.115,.062,.155,dark);
+  const paneWidth=(w-.232)/2;
+  for(let i=0;i<2;i++){
+    const left=t+.082+i*(paneWidth+.065);
+    panel(k,back,left,2.555,paneWidth,1.35,i?'glass:#303e34':'glass:#38443c',.078);
+    strip(k,back,left+.02,3.86,left+paneWidth-.01,3.70,.018,'paint:#59655b',.084);
+  }
   panel(k,back,t+w*.50,2.56,.055,1.36,dark,.093);
   panel(k,back,t+.26,1.53,.17,.26,'paint:#e0dfd3',.118);
   panel(k,back,t+2.18,1.63,.16,.19,'paint:#cfcec6',.118);
@@ -301,7 +319,23 @@ function junctions(k:Kit) {
 }
 const model:BuildingModel={
  name:'Jackman Humanities Building',overlay:true,
- facades:[{label:'St. George entrance and wings',a:[682.37,366.24],b:[682.28,407.33],photos:4},
+ facades:[
+  {label:'St. George portico and door plane',a:[680.83,384.04],b:[680.94,389.58],photos:1},
+  {label:'St. George entablature and four column axes',a:[682.25,384.02],b:[682.22,389.59],photos:1},
+  {label:'Bloor east flank and corner mezzanine',a:[669.57,407.29],b:[682.28,407.33],photos:1},
+  {label:'Bloor west upper flank',a:[641.25,407.2],b:[653.55,407.24],photos:1},
+  {label:'Bloor recessed middle upper bank',a:[653.56,405.68],b:[669.56,405.73],photos:1},
+  {label:'Bloor west and middle shop openings',a:[642.03,407.2],b:[668.54,407.29],photos:1},
+  {label:'St. George southern wing upper bank',a:[682.13,395.27],b:[682.28,407.33],photos:1},
+  {label:'St. George middle upper bank',a:[680.76,378.72],b:[680.96,395.28],photos:1},
+  {label:'St. George northern wing upper bank',a:[682.37,366.24],b:[682.52,378.71],photos:1},
+  {label:'St. George northern wing three lower lights',a:[682.41,369.55],b:[682.48,375.1],photos:1},
+  {label:'Bloor west shoulder return',a:[653.55,405.68],b:[653.55,407.24],photos:1},
+  {label:'St. George north shoulder return',a:[680.76,378.72],b:[682.52,378.71],photos:1},
+  {label:'Bloor decorated upper centre',a:[653.6,404.53],b:[669.49,404.53],photos:1},
+  {label:'St. George decorated upper centre',a:[679.38,379.01],b:[679.38,394.71],photos:1},
+  // Existing published entries still refer to these street-level labels.
+  {label:'St. George entrance and wings',a:[682.37,366.24],b:[682.28,407.33],photos:4},
   {label:'Bloor shopfronts and upper banks',a:[641.25,407.20],b:[682.28,407.33],photos:3}],
  views:[
   {

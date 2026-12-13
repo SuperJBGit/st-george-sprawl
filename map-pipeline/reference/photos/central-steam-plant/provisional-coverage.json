@@ -1,0 +1,84 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Central Steam Plant",
+      "label": "Ursula Franklin boiler hall brick and tall glazing",
+      "a": [
+        598.35,
+        1251.02
+      ],
+      "b": [
+        611.54,
+        1251.045
+      ],
+      "minY": 0.55,
+      "maxY": 16.87,
+      "view": 1,
+      "note": "West brick shoulder and lower glazed arrival, partly screened. Lower subdivisions approximate."
+    },
+    {
+      "building": "Central Steam Plant",
+      "label": "Ursula Franklin boiler hall brick and tall glazing",
+      "a": [
+        640.96,
+        1251.1007
+      ],
+      "b": [
+        651.17,
+        1251.12
+      ],
+      "minY": 3.7,
+      "maxY": 16.87,
+      "view": 2,
+      "note": "Brick shoulder between bank and northeast arris. Ground detail behind summer foliage unresolved."
+    },
+    {
+      "building": "Central Steam Plant",
+      "label": "Low west street frontage",
+      "a": [
+        588.6,
+        1251.68
+      ],
+      "b": [
+        595.97,
+        1251.7
+      ],
+      "minY": 0.62,
+      "maxY": 9.44,
+      "view": 1,
+      "note": "North end and low frontage silhouette. Glazing at the joint and approach are visible, exact position relative to City 163 uncertain."
+    },
+    {
+      "building": "Central Steam Plant",
+      "label": "Upper east brick return",
+      "a": [
+        651.17,
+        1251.12
+      ],
+      "b": [
+        651.12,
+        1263.0
+      ],
+      "minY": 4.1,
+      "maxY": 16.87,
+      "view": 2,
+      "note": "Plain upper brick around the northeast corner. Foliage cuts off the lower surface and eastern depth."
+    },
+    {
+      "building": "Central Steam Plant",
+      "label": "Raised rear roof and stack silhouette",
+      "a": [
+        598.62,
+        1266.99
+      ],
+      "b": [
+        632.52,
+        1267.16
+      ],
+      "minY": 16.87,
+      "maxY": 21.02,
+      "view": 3,
+      "note": "Raised rear wall and top edge against the tapered pale stack. Dated silhouette only; no rear-grade interval."
+    }
+  ]
+}

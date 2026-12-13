@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, north Huron curtain and diagonal",
+      "a": [
+        568.03,
+        734.66
+      ],
+      "b": [
+        568.06,
+        751.98
+      ],
+      "view": 13,
+      "note": "Four upper glazed floors. Diagonal V shoe near z747 at the sill, separated from the regular outer mullions. The source identifies the shoe to about 2 m."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, Huron glazing south of the link",
+      "a": [
+        568.063,
+        752.15
+      ],
+      "b": [
+        568.414,
+        775.55
+      ],
+      "view": 13,
+      "note": "Existing four-floor glazed curtain continuing south from z751.98. The long diagonal now reads through it. Only the upper curtain is proposed."
+    }
+  ]
+}

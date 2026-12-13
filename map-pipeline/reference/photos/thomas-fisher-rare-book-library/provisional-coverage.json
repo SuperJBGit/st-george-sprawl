@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "East stair name wall",
+      "a": [
+        673.91,
+        795.66
+      ],
+      "b": [
+        667.81,
+        792.28
+      ],
+      "view": 8,
+      "note": "Inscription and corbels above stair. Landing elevation provisional."
+    },
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "West stair inset",
+      "a": [
+        640.2,
+        817.32
+      ],
+      "b": [
+        645.62,
+        820.65
+      ],
+      "view": 13,
+      "note": "Low lights on Harbord-facing bevel in Gong and Lunchcase, not the stair cheek. Limits approximate."
+    },
+    {
+      "building": "Thomas Fisher Rare Book Library",
+      "label": "Stair tower, southeast cap and recess",
+      "a": [
+        663.136,
+        818.68
+      ],
+      "b": [
+        664.664,
+        817.73
+      ],
+      "view": 7,
+      "note": "Lower end lights only. The St George angle v7 establishes the outline. Check the end lights and soffit separately from the checked shaft."
+    }
+  ]
+}

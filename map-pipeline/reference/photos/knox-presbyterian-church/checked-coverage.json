@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "Spadina triple portal and nave gable",
+      "a": [
+        353.43,
+        884.41
+      ],
+      "b": [
+        353.2,
+        900.33
+      ],
+      "view": 0,
+      "note": "Triple portal, steps and three traceried lights. Confirm the individual archivolt profiles."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "North transept gable",
+      "a": [
+        324.71,
+        877.92
+      ],
+      "b": [
+        335.71,
+        878.05
+      ],
+      "view": 3,
+      "note": "The three tall lights and raised middle opening resolve in the reverse oblique."
+    },
+    {
+      "building": "Knox Presbyterian Church",
+      "label": "South stair annex",
+      "a": [
+        348.67,
+        906.91
+      ],
+      "b": [
+        356.74,
+        907
+      ],
+      "view": 4,
+      "note": "Three lower lights, a single upper light and blind gable niche. Recheck the lowest course."
+    }
+  ]
+}

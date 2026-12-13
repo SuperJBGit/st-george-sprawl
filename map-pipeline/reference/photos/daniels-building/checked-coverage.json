@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Daniels Building",
+      "label": "South tower, ceremonial arch and louvres",
+      "a": [
+        381.435,
+        1269.8
+      ],
+      "b": [
+        387.375,
+        1269.8
+      ],
+      "view": 0,
+      "note": "The current south frame fixes the central door, louvre stage and spire axis. Recheck the divisions inside the arched heads from the centre walk."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East lecture gable and oculus",
+      "a": [
+        422.75,
+        1243.9
+      ],
+      "b": [
+        422.75,
+        1232.35
+      ],
+      "view": 4,
+      "note": "Oculus, paired openings and flanking pinnacles establish the east end. Compare pier profiles and sill heights in a straight-on daylight view."
+    }
+  ]
+}

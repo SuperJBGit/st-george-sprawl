@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Soldiers' Tower west arcade",
+      "label": "Garden back",
+      "a": [
+        916.41,
+        949.63
+      ],
+      "b": [
+        916.56,
+        961.66
+      ],
+      "view": 3,
+      "note": "Packet reverse. Foliage hides south foot and roof."
+    },
+    {
+      "building": "Soldiers' Tower west arcade",
+      "label": "Scace connector",
+      "a": [
+        920.9,
+        948.3
+      ],
+      "b": [
+        926.5,
+        948.3
+      ],
+      "view": 4,
+      "note": "Opposed packet rays. Check jambs and tower tie."
+    },
+    {
+      "building": "Soldiers' Tower west arcade",
+      "label": "UC gate",
+      "a": [
+        919.1,
+        961.3
+      ],
+      "b": [
+        919.1,
+        966.3
+      ],
+      "view": 6,
+      "note": "Landmark. Shoulder and UC interface estimated."
+    }
+  ]
+}

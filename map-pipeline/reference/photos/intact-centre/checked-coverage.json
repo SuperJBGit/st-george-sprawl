@@ -1,0 +1,102 @@
+{
+  "facades": [
+    {
+      "building": "Intact Centre",
+      "label": "College upper glass and colonnade",
+      "a": [
+        1084.8,
+        1457.5
+      ],
+      "b": [
+        1122.25,
+        1462.56
+      ],
+      "view": 1,
+      "note": "Twenty-five glass bays carry the measured College cadence between the two mapped corners. Thin horizontal joints separate paired courses. Lowest column centres and soffit depth are estimated. Check the undercut from below on College."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve at College",
+      "a": [
+        1122.25,
+        1462.56
+      ],
+      "b": [
+        1120.81,
+        1473.12
+      ],
+      "view": 0,
+      "note": "North end of the mirrored University screen. The slight reverse near College and thin crest follow City 3195. Check the corner joint at the top using a level north approach."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve north sweep",
+      "a": [
+        1120.81,
+        1473.12
+      ],
+      "b": [
+        1121.76,
+        1486.23
+      ],
+      "view": 1,
+      "note": "Northern bow of the University glass above the lobby. This short map chord follows the shallow arc. The photograph supports the curve and grid above the tree line. Check the lowest two courses leaf-off."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve middle sweep",
+      "a": [
+        1121.76,
+        1486.23
+      ],
+      "b": [
+        1126.13,
+        1501.38
+      ],
+      "view": 1,
+      "note": "Middle of the University mirror façade, above the canopy. Continuous joints wrap the bend. Exact replacement-pane colour varies with reflections. Check in diffuse light from across University."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve southeast sweep",
+      "a": [
+        1126.13,
+        1501.38
+      ],
+      "b": [
+        1133.81,
+        1515.17
+      ],
+      "view": 1,
+      "note": "Middle to southeast upper sweep. The change in tangent is visible in both east approaches. The City outline fixes the physical curve. Check the lower edge behind trees."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve south bend",
+      "a": [
+        1133.81,
+        1515.17
+      ],
+      "b": [
+        1144.4,
+        1526.89
+      ],
+      "view": 1,
+      "note": "Southeast bend with repeated glazed courses. Module count on the curve is estimated from the straight end. Check joints in a level oblique from University."
+    },
+    {
+      "building": "Intact Centre",
+      "label": "University curve south terminal",
+      "a": [
+        1144.4,
+        1526.89
+      ],
+      "b": [
+        1159.47,
+        1537.03
+      ],
+      "view": 1,
+      "note": "Terminal portion of the curved glass wall. Ends at the tangent change before the Orde-facing return. Check the far corner from Orde before extending coverage."
+    }
+  ]
+}

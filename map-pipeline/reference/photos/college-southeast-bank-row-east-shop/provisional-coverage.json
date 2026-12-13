@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College southeast bank row east shop",
+      "label": "259 College",
+      "a": [
+        430,
+        1452.8
+      ],
+      "b": [
+        438.84,
+        1452.918
+      ],
+      "view": 0,
+      "note": "Confirm west limit, blade bracket and upper height in field."
+    },
+    {
+      "building": "College southeast bank row east shop",
+      "label": "257 College",
+      "a": [
+        438.84,
+        1452.918
+      ],
+      "b": [
+        445,
+        1453
+      ],
+      "view": 0,
+      "note": "Verify inset depth and upper roof behind the buff pier."
+    }
+  ]
+}

@@ -11,8 +11,50 @@
         731.56,
         1084.09
       ],
-      "note": "1926 northwest image supports attic boards and cornice Y 9.66\u201312.94. Partial upper outline only; restored north openings and chimney heights require current evidence.",
+      "note": "1926 northwest image supports attic boards and cornice Y 9.66–12.94. Partial upper outline only; restored north openings and chimney heights require current evidence.",
       "view": 3
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "St George recessed setback cheek",
+      "a": [
+        724.61,
+        1091.21
+      ],
+      "b": [
+        723.69,
+        1091.23
+      ],
+      "note": "Short north-facing setback in street frontage, Y 5.66–12.94. Profile and masonry inferred from plan and roof break; width varies between photo and generalised footprint.",
+      "view": 3
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "South stair tread run",
+      "a": [
+        728.57,
+        1104.62
+      ],
+      "b": [
+        731.05,
+        1104.62
+      ],
+      "note": "Eight treads, Y 0.209–1.357, approaching the upper landing from the west. Model count and threshold height estimated from image and plan; current handrail details unverified.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Retained garden face east of landing",
+      "a": [
+        735.74,
+        1102.91
+      ],
+      "b": [
+        739.65,
+        1102.87
+      ],
+      "note": "First 3.91 m of retaining edge and rail beyond the landing; Y 0.06–2.23. The far end disappears behind a conifer.",
+      "view": 2
     }
   ]
 }

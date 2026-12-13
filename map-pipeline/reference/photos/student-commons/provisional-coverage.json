@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Student Commons",
+      "label": "East stair and accessible passage doors",
+      "a": [
+        586.12,
+        1406.46
+      ],
+      "b": [
+        586.12,
+        1392.42
+      ],
+      "view": 6,
+      "note": "The six-storey paneled stair is absent from the older City infill. The two short returns and facade are fitted between the historic wings. Its estimated outer plane and height require survey."
+    },
+    {
+      "building": "Student Commons",
+      "label": "Bahen courtyard rear upper window run",
+      "a": [
+        586.31,
+        1381.12
+      ],
+      "b": [
+        564.84,
+        1380.99
+      ],
+      "view": 8,
+      "note": "Tallest nearer brick section only, above 2.61 m. Rear rail hides the base; the farther stepped wing is uncertain."
+    }
+  ]
+}

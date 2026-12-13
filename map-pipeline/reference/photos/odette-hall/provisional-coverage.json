@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Central dormers",
+      "a": [
+        1523.23,
+        799.61
+      ],
+      "b": [
+        1513.48,
+        796.95
+      ],
+      "view": 0,
+      "note": "U of T close. Three dormers. Tree masks low openings.",
+      "building": "Odette Hall"
+    },
+    {
+      "label": "East court range",
+      "a": [
+        1539.09,
+        803.37
+      ],
+      "b": [
+        1530.41,
+        801.07
+      ],
+      "view": 1,
+      "note": "City oblique and close. Screened rhythm estimated.",
+      "building": "Odette Hall"
+    },
+    {
+      "label": "Eastern gable",
+      "a": [
+        1542.47,
+        791.83
+      ],
+      "b": [
+        1539.09,
+        803.37
+      ],
+      "view": 2,
+      "note": "City 2021 figure 7. Timber mullions and tall glazed opening. Base obscured.",
+      "building": "Odette Hall"
+    },
+    {
+      "label": "North lawn",
+      "a": [
+        1516.6,
+        784.26
+      ],
+      "b": [
+        1542.47,
+        791.83
+      ],
+      "building": "Odette Hall",
+      "view": 3,
+      "note": "Lawn windows, infilled recesses and dormers. Need leaf-off grade and west limit."
+    }
+  ]
+}

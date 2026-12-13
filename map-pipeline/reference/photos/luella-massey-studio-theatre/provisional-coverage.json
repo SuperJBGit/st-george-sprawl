@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Luella Massey Studio Theatre",
+      "label": "Raised twin entry",
+      "a": [
+        496.85,
+        739.26
+      ],
+      "b": [
+        500.09,
+        739.31
+      ],
+      "view": 0,
+      "note": "Raised door and inscribed surround. Stair alignment provisional given 3 m datum disagreement."
+    },
+    {
+      "building": "Luella Massey Studio Theatre",
+      "label": "Lane rear transition",
+      "a": [
+        503.16,
+        722.61
+      ],
+      "b": [
+        503.23,
+        717.81
+      ],
+      "view": 3,
+      "note": "Low wall and dark inset. Retained City mass behind overstates the annex height."
+    },
+    {
+      "building": "Luella Massey Studio Theatre",
+      "label": "West eave sliver",
+      "a": [
+        493.36,
+        739.2
+      ],
+      "b": [
+        493.39,
+        737.69
+      ],
+      "view": 5,
+      "note": "Cream finish and short dark eave only. Adjacent house masks ground."
+    }
+  ]
+}

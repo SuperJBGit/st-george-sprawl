@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Oak House",
+      "label": "Spadina recessed 700 entrance",
+      "a": [
+        360.2,
+        638.8
+      ],
+      "b": [
+        360.1,
+        645
+      ],
+      "view": 1,
+      "note": "Deep 700 recess and projecting soffit. Check door count"
+    },
+    {
+      "building": "Oak House",
+      "label": "Spadina podium",
+      "a": [
+        364,
+        610.6
+      ],
+      "b": [
+        364.3,
+        638.8
+      ],
+      "view": 13,
+      "note": "Three modulated screens. Tenant details unresolved V13 checks the north shoulder. The frontal v0 retains the full podium context."
+    },
+    {
+      "building": "Oak House",
+      "label": "Retained east storefront",
+      "a": [
+        364.6,
+        645
+      ],
+      "b": [
+        364.5,
+        652.7
+      ],
+      "view": 2,
+      "note": "Three openings above dark storefront"
+    }
+  ]
+}

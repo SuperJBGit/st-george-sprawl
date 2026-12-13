@@ -1,0 +1,196 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Low Devonshire glazed connector",
+      "a": [
+        838.7,
+        647.6
+      ],
+      "b": [
+        838.7,
+        668.85
+      ],
+      "minY": 0.51,
+      "maxY": 3.88,
+      "view": 0,
+      "note": "West glazing and posts continue beyond the upper corner to Z668.85. Ground plan positions the last post to about 1–2 m."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Scace south academic court",
+      "a": [
+        838.7,
+        647.6
+      ],
+      "b": [
+        891.4,
+        647.3
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 4,
+      "note": "South-facing Scace bar. Three upper tiers follow sheet 33. Maple and centre wing obscure individual bays; no lower connection claim."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Academic court west face of Nevil Thomas",
+      "a": [
+        891.4,
+        647.3
+      ],
+      "b": [
+        891.4,
+        681.6
+      ],
+      "minY": 0.78,
+      "maxY": 11.51,
+      "view": 4,
+      "note": "Maple screens the central low windows. Sills, base band and roof break visible beside the trunk; jambs behind foliage estimated."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "East garden dining base",
+      "a": [
+        919.5,
+        681.8
+      ],
+      "b": [
+        919.45,
+        655.0
+      ],
+      "minY": 0.62,
+      "maxY": 4.1,
+      "view": 3,
+      "note": "Limestone dining base in front of the brick stem. Grade at X919.45–919.5 from plan registration; approximately ±1–2 m. Planted beds screen sill bottoms."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Whiteside outer south garden",
+      "a": [
+        949.9,
+        652.5
+      ],
+      "b": [
+        983.836,
+        652.752
+      ],
+      "minY": 0.62,
+      "maxY": 14.44,
+      "view": 5,
+      "note": "Far garden run beyond jog. Doors and easternmost grade behind trees unresolved."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Whiteside east terminal",
+      "a": [
+        990.3,
+        652.8
+      ],
+      "b": [
+        990.1,
+        635.1
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 8,
+      "note": "Short terminal wall and height from aerial and elevation. End sash heights and widths approximated."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Whiteside stadium side",
+      "a": [
+        977.8,
+        638.3
+      ],
+      "b": [
+        909.3,
+        638.1
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 8,
+      "note": "Upper stadium-facing residence tiers. Sheet 32 locates window centres, foreground Varsity structures prevent a ground verdict."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Stadium central recess",
+      "a": [
+        909.3,
+        641.5
+      ],
+      "b": [
+        902.1,
+        641.5
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 8,
+      "note": "Short centre slot between the north residential bars. Its depth and alignment are registered; internal sash pattern is estimated."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Scace stadium side",
+      "a": [
+        901.9,
+        631.4
+      ],
+      "b": [
+        838.7,
+        631.2
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 8,
+      "note": "Scace upper north wall from stadium aerial with sheet 32 window stations. Grade screened by stands."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Setback pavilion east ribbon",
+      "a": [
+        910.85,
+        677.35
+      ],
+      "b": [
+        910.8,
+        650.7
+      ],
+      "minY": 11.52,
+      "maxY": 16.84,
+      "view": 3,
+      "note": "Setback ribbon, plant screen, Whiteside roof and broad farm-bed layout. Plant dimensions and raised-bed count estimated."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Nevil Thomas east brick upper tiers",
+      "a": [
+        910.9,
+        681.8
+      ],
+      "b": [
+        910.8,
+        654.9
+      ],
+      "minY": 4.1,
+      "maxY": 11.51,
+      "view": 3,
+      "note": "Two staggered brick tiers behind lower dining volume; panes and brick depth estimated from oblique."
+    },
+    {
+      "building": "Lawson Centre for Sustainability",
+      "label": "Whiteside north terminal",
+      "a": [
+        990.1,
+        635.1
+      ],
+      "b": [
+        977.9,
+        635.0
+      ],
+      "minY": 4.04,
+      "maxY": 14.44,
+      "view": 8,
+      "note": "Far upper end of the north residence roof steps out at X977.8; sash support from elevation, ground hidden."
+    }
+  ]
+}

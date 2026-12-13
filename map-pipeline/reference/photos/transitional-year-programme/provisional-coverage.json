@@ -12,7 +12,21 @@
         496.13
       ],
       "view": 1,
-      "note": "SimonP, 12 September 2009, and programme west view hosted August 2021. The projecting centre sash and two fixed lights are supported. Bow depth, sill profile and reveal remain estimates. Obtain a perpendicular view plus a close side view along the sill."
+      "note": "SimonP 2009. At Y 5.35–7.22 the bowed centre sash joins two flat sidelights. Porch lining, keystone and kickplate beneath share the same narrow interval. Projection, carving and reflectance remain estimates. Obtain a perpendicular detail and a raking sill-to-jamb view."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "South · near upper wall and transverse gables",
+      "a": [
+        716.39,
+        506.01
+      ],
+      "b": [
+        725.5,
+        507.55
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest oblique. Upper brick wall, near upper opening and near transverse gable from the upper storey to ridge. Offset folds, attic lights and eave depth approximate. Obtain a square-on view across the passage showing both gables."
     },
     {
       "building": "Transitional Year Programme",
@@ -26,7 +40,119 @@
         508.28
       ],
       "view": 2,
-      "note": "Krawczyk southwest oblique, date unreported. The farther gable and roof direction are visible above the gate and 121 St. George. Eave projection, far roof height and adjoining lower return need a reverse from the public courtyard."
+      "note": "Krawczyk southwest oblique. Far gable silhouette and projecting rake only, approximately Y 7.5–10.2 m. Eave depth and upper return remain uncertain. Reverse from public courtyard with 121 and the full rake in frame."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 1",
+      "a": [
+        716.4,
+        505.93
+      ],
+      "b": [
+        716.1,
+        507.28
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Oblique outer return and exact endpoint approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 2",
+      "a": [
+        716.1,
+        507.28
+      ],
+      "b": [
+        716.26,
+        508.52
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Oblique outer return and exact endpoint approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 3",
+      "a": [
+        716.26,
+        508.52
+      ],
+      "b": [
+        716.88,
+        509.56
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Pane divisions, facing width and rough plinth joints approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 4",
+      "a": [
+        716.88,
+        509.56
+      ],
+      "b": [
+        717.98,
+        510.29
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Pane divisions, facing width and rough plinth joints approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 5",
+      "a": [
+        717.98,
+        510.29
+      ],
+      "b": [
+        719.25,
+        510.46
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Pane divisions, facing width and rough plinth joints approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 6",
+      "a": [
+        719.25,
+        510.46
+      ],
+      "b": [
+        720.59,
+        509.95
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Pane divisions, facing width and rough plinth joints approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 7",
+      "a": [
+        720.59,
+        509.95
+      ],
+      "b": [
+        721.23,
+        509.34
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Oblique outer return and exact endpoint approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
+    },
+    {
+      "building": "Transitional Year Programme",
+      "label": "Southwest · glazed sunroom and stone base · facet 8",
+      "a": [
+        721.23,
+        509.34
+      ],
+      "b": [
+        721.74,
+        508.32
+      ],
+      "view": 2,
+      "note": "Krawczyk southwest photograph, corroborated by programme v0. One-storey splayed glazed enclosure, base and low cap, approximately Y 0–4.63 m. Oblique outer return and exact endpoint approximate. Take a sunroom-height sweep from St. George toward the public side passage showing posts, sill and footing."
     }
   ]
 }

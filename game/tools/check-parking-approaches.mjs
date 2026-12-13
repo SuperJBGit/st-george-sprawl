@@ -36,7 +36,8 @@ globalThis.document = {
     assert.equal(tag, 'canvas');
     const canvas = {};
     const methods = {
-      canvas, getImageData: (_x, _y, w, h) => imageData(w, h), createImageData: imageData,
+      canvas, createLinearGradient: () => ({addColorStop: noop}), createRadialGradient: () => ({addColorStop: noop}),
+      getImageData: (_x, _y, w, h) => imageData(w, h), createImageData: imageData,
       createPattern: () => ({ setTransform: noop }),
     };
     const ctx = new Proxy(methods, { get: (target, name) => target[name] ?? noop });
@@ -327,7 +328,7 @@ try {
 
   const walls = new SegmentGrid(8);
   for (const p of massing.parts) if (p.h > 2) walls.addPolyline(p.r[0], true);
-  buildStreetscape(street, walls);
+  buildStreetscape(street, walls, terrain);
   buildMcLennanCourtRail(walls);
   addParkingWalls(walls, campusParkingRamps);
   walls.finalize();

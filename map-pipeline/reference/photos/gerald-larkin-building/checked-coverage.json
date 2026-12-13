@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Gerald Larkin Building",
+      "label": "South concrete fins and colonnade",
+      "a": [
+        841.77,
+        695.66
+      ],
+      "b": [
+        886.91,
+        695.58
+      ],
+      "view": 0,
+      "note": "Seven major spans with six, six, six, eight, six, six and six narrow lights. Upper panes sit behind pale fins."
+    },
+    {
+      "building": "Gerald Larkin Building",
+      "label": "Southeast Buttery doors and rail",
+      "a": [
+        880.76,
+        695.591
+      ],
+      "b": [
+        886.91,
+        695.58
+      ],
+      "view": 1,
+      "note": "Ground-level double glazed entrance and rail at the southeast approach. Threshold slope and rail lengths estimated."
+    },
+    {
+      "building": "Gerald Larkin Building",
+      "label": "Academic Courtyard upper ribbon windows",
+      "a": [
+        841.68,
+        670.03
+      ],
+      "b": [
+        886.82,
+        670.12
+      ],
+      "view": 3,
+      "note": "Two upper ribbon windows above 3.05 m, separated by brick spandrels. Pier centres between visible fragments are approximate."
+    }
+  ]
+}

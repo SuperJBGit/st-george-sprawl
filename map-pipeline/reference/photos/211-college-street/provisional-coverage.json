@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "211 College Street",
+      "label": "211 Beverley stair and garden",
+      "a": [
+        720.68,
+        1461.17
+      ],
+      "b": [
+        720.06,
+        1513.03
+      ],
+      "view": 0,
+      "note": "Beverley facing block, waist and stair. Relative grade provisional. Check landing height from Beverley."
+    },
+    {
+      "building": "211 College Street",
+      "label": "211 court and pediment",
+      "a": [
+        709.88,
+        1461.02
+      ],
+      "b": [
+        709.26,
+        1512.98
+      ],
+      "view": 5,
+      "note": "April reframe v6 to v9. Entrance and backing, far bay dimensions provisional. Measure far bays from across the court."
+    },
+    {
+      "building": "211 College Street",
+      "label": "211 driveway end",
+      "a": [
+        709.26,
+        1512.98
+      ],
+      "b": [
+        720.06,
+        1513.03
+      ],
+      "view": 2,
+      "note": "Raised narrow stack and bin screen only, no below-grade garage claim. Check the screen width from the public drive."
+    }
+  ]
+}

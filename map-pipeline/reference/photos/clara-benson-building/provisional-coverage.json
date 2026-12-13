@@ -11,7 +11,7 @@
         546.59,
         929.7
       ],
-      "note": "Straight head and coping visible in sections. Narrow paired apertures at Y 7.94\u201310.04 are estimates through reflections. No lower window sequence credited behind trees.",
+      "note": "Straight head and coping visible in sections. Narrow paired apertures at Y 7.94–10.04 are estimates through reflections. No lower window sequence credited behind trees.",
       "view": 0
     },
     {
@@ -25,7 +25,7 @@
         531.11,
         934.132
       ],
-      "note": "Five upper pale-framed banks, Y 7.86\u201311.42. Continuous brick field below in gaps between trunks. Bay divisions and east limit are provisional in plan.",
+      "note": "Five upper pale-framed banks, Y 7.86–11.42. Continuous brick field below in gaps between trunks. Bay divisions and east limit are provisional in plan.",
       "view": 2
     },
     {
@@ -41,6 +41,76 @@
       ],
       "note": "Cropped grille, small hood and western strip of service leaf between Y 0.05 and 4.04. Full service opening width unknown.",
       "view": 2
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Raised gym short reverse coping",
+      "a": [
+        535.05,
+        872.52
+      ],
+      "b": [
+        531.22,
+        872.36
+      ],
+      "note": "Coping silhouette only at Y 13.97; reverse vertical face unseen.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Raised gym south reverse coping",
+      "a": [
+        531.27,
+        912.44
+      ],
+      "b": [
+        506.59,
+        912.47
+      ],
+      "note": "Back gym rim visible above the lower roof. Reverse masonry and mechanical housing not reviewed.",
+      "view": 0
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Huron low sash and recessed bays",
+      "a": [
+        546.528,
+        916.3
+      ],
+      "b": [
+        546.6,
+        934.01
+      ],
+      "view": 4,
+      "note": "Lower band and piers only, z916.3 to 934.01 estimated with about four metres of near-end uncertainty. No extension toward lobby. Check the first low sash and sill from the east Huron walk."
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Harbord west brick cheek",
+      "a": [
+        499.77,
+        853.56
+      ],
+      "b": [
+        499.7,
+        858
+      ],
+      "view": 5,
+      "note": "The first 4.44 m of facing visible. Grade obscured. Check the slit, base and brick return from north of Harbord."
+    },
+    {
+      "building": "Clara Benson Building",
+      "label": "Harbord two-tier gym and corner slit",
+      "a": [
+        500.98,
+        853.557
+      ],
+      "b": [
+        506.996,
+        853.541
+      ],
+      "view": 5,
+      "note": "Near bay in the Harbord northwest oblique only. Confirm the white jamb depth and green sill return from the north sidewalk. The earlier v0 spacing is retained."
     }
   ]
 }

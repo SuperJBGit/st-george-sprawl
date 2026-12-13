@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Toronto School of Theology",
+      "label": "Southern round heads",
+      "a": [
+        1310.48,
+        924.25
+      ],
+      "b": [
+        1310.66,
+        932.53
+      ],
+      "view": 0,
+      "note": "Two clear arches, third partly screened. Verify south end from sidewalk."
+    },
+    {
+      "building": "Toronto School of Theology",
+      "label": "St Joseph house",
+      "a": [
+        1308.06,
+        912.24
+      ],
+      "b": [
+        1323.15,
+        911.93
+      ],
+      "view": 4,
+      "note": "Upper masonry and chimney. Check openings through winter trees."
+    },
+    {
+      "building": "Toronto School of Theology",
+      "label": "St Joseph wing",
+      "a": [
+        1323.16,
+        912.65
+      ],
+      "b": [
+        1340.32,
+        912.22
+      ],
+      "view": 3,
+      "note": "Two tiers and hood. Confirm spacing from a frontal walk."
+    },
+    {
+      "building": "Toronto School of Theology",
+      "label": "Parking gable",
+      "a": [
+        1340.32,
+        912.22
+      ],
+      "b": [
+        1340.36,
+        925.32
+      ],
+      "view": 2,
+      "note": "Gable, high door and steel landing. Check flight and threshold at driveway."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Varsity Pavilion",
+      "label": "Devonshire angular terminal",
+      "a": [
+        851.09,
+        606.11
+      ],
+      "b": [
+        848.38,
+        615.36
+      ],
+      "view": 3,
+      "note": "Visible 9.64 m angular terminal return; material and roof checked, opening extent provisional."
+    },
+    {
+      "building": "Varsity Pavilion",
+      "label": "South edge of the open canopy",
+      "a": [
+        830.04,
+        621.51
+      ],
+      "b": [
+        893.74,
+        621.15
+      ],
+      "view": 4,
+      "note": "63.70 m open south canopy line. Devonshire photo shows only its west end; far supports and spacing approximate."
+    },
+    {
+      "building": "Varsity Pavilion",
+      "label": "South brick rear and roof break",
+      "a": [
+        947.23,
+        620.81
+      ],
+      "b": [
+        918.29,
+        621.04
+      ],
+      "view": 5,
+      "note": "28.94 m City south line: brick and roof only; precise dark fragment and all doors unresolved."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Founders House",
+      "label": "Elmsley gabled front",
+      "a": [
+        1443.86,
+        859.04
+      ],
+      "b": [
+        1444.13,
+        875.01
+      ],
+      "view": 0,
+      "note": "Arched flanks, upper sash and suspended oriel. Trim simplified."
+    },
+    {
+      "building": "Founders House",
+      "label": "Entrance canopy and steps",
+      "a": [
+        1443.97,
+        864.68
+      ],
+      "b": [
+        1444.03,
+        869.41
+      ],
+      "view": 4,
+      "note": "Column pairs, arch and raised step. Leaf details shaded."
+    },
+    {
+      "building": "Founders House",
+      "label": "Sunporch garden face",
+      "a": [
+        1444.31,
+        880.43
+      ],
+      "b": [
+        1454,
+        880.25
+      ],
+      "view": 5,
+      "note": "Grouped panes, dark base and fascia. Hedge masks footing."
+    }
+  ]
+}

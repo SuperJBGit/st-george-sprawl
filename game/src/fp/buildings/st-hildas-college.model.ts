@@ -14,17 +14,38 @@ function panel(k:Kit,f:Frame,t:number,y:number,w:number,h:number,d:number,mat:st
 
 // A mitred City corner can extend past either nominal endpoint. Return the skin
 // into the stock wall at both ends. The continuous stone course covers its top.
-function skin(k:Kit,f:Frame,y:number,h:number,mat:string) {
+type Opening = { c:number; y:number; w:number; h:number; round?:boolean };
+
+function skin(k:Kit,f:Frame,y:number,h:number,mat:string,openings:Opening[]) {
   const start=-.198,end=f.len+.198;
-  panel(k,f,start,y,end-start,h,.075,mat);
+  const at=(t:number,level:number)=>k.at(f,t,level,.075);
+  const enclosed=openings.filter(o=>o.y>=y && o.y+o.h<=y+h);
+  const segment=(left:number,right:number)=>{
+    const holes=enclosed.filter(o=>o.c>left && o.c<right).map(o=>
+      k.outline(o.c-o.w/2,o.y,o.w,o.h,o.round?'round':'rect').map(([x,z])=>at(x,z)));
+    k.face([at(left,y),at(right,y),at(right,y+h),at(left,y+h)],mat,f.n,holes);
+  };
+  const crossing=openings.find(o=>o.y<y+h && o.y+o.h>y && !enclosed.includes(o));
+  if(crossing){
+    const left=crossing.c-crossing.w/2, right=crossing.c+crossing.w/2;
+    segment(start,left);segment(right,end);
+    if(crossing.y>y)panel(k,f,left,y,crossing.w,crossing.y-y,.075,mat);
+    const head=crossing.y+crossing.h;
+    if(head<y+h)panel(k,f,left,head,crossing.w,y+h-head,.075,mat);
+  }else segment(start,end);
   for(const u of [start,end])
     k.quad(k.at(f,u,y,.075),k.at(f,u,y+h,.075),k.at(f,u,y+h,-.17),k.at(f,u,y,-.17),mat);
 }
 
-function wall(k:Kit,f:Frame,mat=brick) {
-  skin(k,f,.016,2.121,plinth);
-  skin(k,f,2.137,eave-2.137,mat);
-  k.boxF(f,0,2.09,f.len,.20,.084,.23,stone);
+function wall(k:Kit,f:Frame,mat=brick,openings:Opening[]=[]) {
+  skin(k,f,.016,2.121,plinth,openings);
+  skin(k,f,2.137,eave-2.137,mat,openings);
+  const door=openings.find(o=>o.y<2.09 && o.y+o.h>2.29);
+  if(door){
+    const left=door.c-door.w/2-.16,right=door.c+door.w/2+.16;
+    k.boxF(f,0,2.09,left,.20,.084,.23,stone);
+    k.boxF(f,right,2.09,f.len-right,.20,.084,.23,stone);
+  }else k.boxF(f,0,2.09,f.len,.20,.084,.23,stone);
   k.boxF(f,0,eave-.35,f.len,.19,.083,.29,stone);
   k.boxF(f,-.018,eave-.14,f.len+.036,.16,.10,.42,ivory);
   const n=Math.floor(f.len/.60);
@@ -38,9 +59,9 @@ function rustication(k:Kit,f:Frame,t:number,reverse=false) {
   }
 }
 
-function sash(k:Kit,f:Frame,c:number,y:number,w:number,h:number,round=false,depth=.105) {
+function sash(k:Kit,f:Frame,c:number,y:number,w:number,h:number,round=false,depth=-.103) {
   k.window(f,c-w/2,y,w,h,{z:depth,glass:sashGlass,frame:ivory,surround:ivory,sw:.075,
-    proj:.135,sill:stone,shape:round?'round':'rect',panes:[w>=1.05?3:2,h>2.0?4:3]});
+    proj:.216,sill:stone,shape:round?'round':'rect',panes:[w>=1.05?3:2,h>2.0?4:3]});
   const middle=y+(h-(round?w/2:0))*.50;
   k.boxF(f,c-w/2,middle-.035,w,.070,depth+.096,depth+.149,ivory);
   if(round) {
@@ -66,14 +87,23 @@ function dormer(k:Kit,f:Frame,c:number,sill:number,add=false) {
     k.face([k.at(f,u,sill-.15,d),k.at(f,u,sill+h+.15,d),k.at(f,u,sill+h+.15,-1.83)],
       slate,f.u);
   }
-  panel(k,f,t-.10,sill-.11,w+.20,h+.27,d,ivory);
-  sash(k,f,c,sill,w,h,false,d+.013);
+  const dp=(u:number,y:number)=>k.at(f,u,y,d);
+  k.face(k.outline(t-.10,sill-.11,w+.20,h+.27).map(([u,y])=>dp(u,y)),ivory,f.n,
+    [k.outline(t,sill,w,h).map(([u,y])=>dp(u,y))]);
+  sash(k,f,c,sill,w,h,false,d-.135);
   k.boxF(f,t-.17,sill+h+.12,w+.34,.14,-1.78,d+.20,ivory);
   k.boxF(f,t-.18,sill+h+.26,w+.36,.046,-1.82,d+.225,copper);
 }
 
 function bays(k:Kit,f:Frame,count:number,arched:boolean,addition=false) {
-  wall(k,f,addition?wingBrick:brick);
+  const openings:Opening[]=[];
+  for(let i=0;i<count;i++){
+    const c=(i+.5)*f.len/count;
+    openings.push({c,y:.39,w:1,h:1.23},
+      {c,y:arched?2.67:3.14,w:arched?1.31:1.13,h:arched?3.58:2.42,round:arched},
+      {c,y:7.73,w:1.13,h:2.41});
+  }
+  wall(k,f,addition?wingBrick:brick,openings);
   for(let i=0;i<count;i++) {
     const c=(i+.5)*f.len/count;
     sash(k,f,c,.39,1.00,1.23);
@@ -117,7 +147,8 @@ function lantern(k:Kit,f:Frame,t:number,base:number,d:number,h:number) {
 
 function entrance(k:Kit,f:Frame) {
   const m=f.len/2,wood='paint:#493427',doorPanel='paint:#594737';
-  wall(k,f);
+  wall(k,f,brick,[{c:m,y:5.86,w:1.16,h:3.23,round:true},
+    ...[-1,1].map(side=>({c:m+side*1.23,y:5.87,w:.81,h:2.49}))]);
   rustication(k,f,0);rustication(k,f,f.len,true);
   // Broad brick housing, two paneled side walls, recessed double leaf and jambs.
   k.boxF(f,.23,.03,f.len-.46,4.48,.09,1.37,brick);
@@ -229,9 +260,11 @@ function residence(k:Kit) {
     rustication(k,f,0);rustication(k,f,f.len,true);
   }
   for(const f of [north,south]) {
-    wall(k,f);
-    rustication(k,f,f.len,true);
     const reach=f===north?3.0:2.5;
+    const openings=[{c:f.len-reach,y:7.75,w:1.05,h:2.36}];
+    if(f===north)openings.push({c:4.20,y:.24,w:1.22,h:2.35});
+    wall(k,f,brick,openings);
+    rustication(k,f,f.len,true);
     sash(k,f,f.len-reach,7.75,1.05,2.36);
   }
   for(const [a,b,n] of [
@@ -247,7 +280,7 @@ function residence(k:Kit) {
   // The snow view and 1940 oblique both show the pediment on the north-facing
   // pavilion return. Its lateral position on that return is approximate.
   const sideDoor=4.20;
-  k.window(north,sideDoor-.61,.24,1.22,2.35,{z:.13,glass:'paint:#554640',surround:stone,sw:.17,proj:.23});
+  k.window(north,sideDoor-.61,.24,1.22,2.35,{z:-.105,glass:'paint:#554640',surround:stone,sw:.17,proj:.265});
   k.boxF(north,sideDoor-.90,2.60,1.8,.16,.12,.43,stone);
   const pediment=(u:number,y:number)=>k.at(north,sideDoor+u,y,.34);
   k.face([pediment(-1.02,2.76),pediment(0,3.53),pediment(1.02,2.76)],ivory,north.n);
@@ -261,7 +294,7 @@ function residence(k:Kit) {
   const kirkEnd=east(786.31,601.98,786.29,598.06);
   bays(k,kirkEnd,1,false,true);
   const bay=east(787.45,605.14,787.44,601.98);
-  wall(k,bay,wingBrick);sash(k,bay,bay.len/2,3.15,1.0,2.38);sash(k,bay,bay.len/2,7.76,1.02,2.34);
+  wall(k,bay,wingBrick,[{c:bay.len/2,y:3.15,w:1,h:2.38},{c:bay.len/2,y:7.76,w:1.02,h:2.34}]);sash(k,bay,bay.len/2,3.15,1.0,2.38);sash(k,bay,bay.len/2,7.76,1.02,2.34);
   for(const [a,b,n] of [
     [[786.31,601.98],[787.44,601.98],[0,-1]],
     [[787.45,605.14],[786.47,605.14],[0,1]]
@@ -274,11 +307,13 @@ function residence(k:Kit) {
   roof(k,[[789.17,686.42],[804.00,686.82],[804.09,711.52],[789.26,711.55]],
     11.045,13.61,2.20,'concrete:#8d8d86');
   const join=east(798.84,686.83,798.83,683.30);
-  wall(k,join,wingBrick);sash(k,join,join.len/2,7.71,.99,2.29);
+  wall(k,join,wingBrick,[{c:join.len/2,y:7.71,w:.99,h:2.29}]);sash(k,join,join.len/2,7.71,.99,2.29);
   const returnEdge=cityEdge(798.84,686.83,804.00,686.82,[0,-1]);
   wall(k,returnEdge,wingBrick);
   const back=cityEdge(770.15,670.27,788.67,670.24,[0,-1]);
-  panel(k,back,0,7.3,back.len,3.75,.086,brick);
+  const bp=(t:number,y:number)=>k.at(back,t,y,.086);
+  k.face([bp(0,7.3),bp(back.len,7.3),bp(back.len,11.05),bp(0,11.05)],brick,back.n,
+    [3.3,7.2,11.1,15.0].map(c=>k.outline(c-.515,7.79,1.03,2.19).map(([t,y])=>bp(t,y))));
   for(const c of [3.3,7.2,11.1,15.0]) {
     sash(k,back,c,7.79,1.03,2.19);
     dormer(k,back,c,11.42);
@@ -294,6 +329,7 @@ const model: BuildingModel = {
   overlay: true,
   facades: [
     {"label":"Devonshire original entrance range","a":[802.06,670.14],"b":[802.09,641.38],"photos":4},
+    {"label":"Original north arched pavilion","a":[803.96,627.66],"b":[804.01,641.37],"photos":4},
     {"label":"Original east pavilions and quoins","a":[803.96,627.66],"b":[804.01,641.37],"photos":4},
     {"label":"Kirkwood east meadow frontage","a":[786.56,627.69],"b":[786.29,598.06],"photos":3},
     {"label":"Rowlinson east frontage","a":[804.09,711.52],"b":[804.0,686.82],"photos":2},
@@ -315,6 +351,9 @@ const model: BuildingModel = {
     {"label": "SimonP portico, full threshold to gable", "cam": [825.3, 1.68, 660.4], "look": [802.9, 7.25, 655.65], "fov": 61, "imageSize": [960, 710], "ref": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Hilda%2C_UofT.jpg/960px-St_Hilda%2C_UofT.jpg"},
     {"label": "North pavilion oblique from entrance loop", "cam": [817.6, 1.7, 633.8], "look": [801.8, 6.3, 646.8], "fov": 88, "imageSize": [1023, 552], "ref": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"},
     {"label": "South half of the Devonshire court and colonnade", "cam": [819.7, 1.7, 675.7], "look": [802.5, 6.61, 655.2], "fov": 79, "imageSize": [1000, 656], "ref": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"},
+    {"label": "North pavilion return and pediment from meadow", "cam": [800.6, 1.72, 615.9], "look": [792.9, 3.65, 627.7], "fov": 65, "imageSize": [900, 620], "ref": "https://dalspace.library.dal.ca/server/api/core/bitstreams/d3d3e54b-71ba-49e8-8c3e-52e4603d1c03/content#page=11"},
+    {"label": "South pavilion projecting end and short return", "cam": [818.6, 1.72, 693.4], "look": [804.3, 5.35, 681.3], "fov": 58, "imageSize": [900, 620], "ref": "https://www.acotoronto.ca/images/buildings/Large/StHildasCollege2.jpg"},
+    {"label": "North pavilion arched lights from the street", "cam": [813.7, 1.75, 626.5], "look": [804, 4.18, 633.2], "fov": 60, "imageSize": [900, 620], "ref": "https://live.staticflickr.com/7487/16075265750_58acb20e11_b.jpg"},
   ],
   build: residence,
 };

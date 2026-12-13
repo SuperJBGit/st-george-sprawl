@@ -1,4 +1,5 @@
-import { builders, isRepair, openRepairs, repairFloor } from './campus-roster.mjs';
+import { northOfBloorBuildings } from './corridor-buildings.mjs';
+import { builders, isRepair, openRepairs, repairFloor, rankBuildPackets } from './campus-roster.mjs';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -42,14 +43,21 @@ function printAssignment(claim, research) {
     'Model log: '+join(staging,'map-pipeline/reference/models',slug+'.md'),
     'Worker progress: '+join(staging,'game/docs/worker-status',worker.toLowerCase()+'.md'),
     'Geometry and review guide: '+join(staging,'game/docs/modelling-playbook.md'),
+    'Builder tools: '+join(staging,'game/docs/builder-tools.md'),
+    'For repeated bays with a known span on one wall plane, mark the reference and run measure-facade.py. For a changed wall, use capture-building-views.mjs --preview with its camera indices. Link any plan or preview used in your normal findings.',
     'From staging, capture the final review gallery: node game/tools/capture-building-views.mjs --review '+slug+' '+quote(claim.name),
+    'Model street-level window depth from visible jambs, sill projection and frame-to-glass setback. In the existing findings cite the best oblique, your estimated profile and any uncertainty for each distinct bay type.',
+    'Inspect the lowest two storeys from car height on both approaches. Check base to grade, missing wall returns, open soffits, placeholder bleed and false barriers. Keep real arches and door recesses open. Fix visible gaps and include the views or document the exact obstruction in findings.',
     'Open builder-review/index.html in the evidence folder. Compare each source and final frame. Fix visible errors, recapture, and write builder-review/findings.md with the verdict for each vN and unresolved limits.',
+    'In findings.md include ## Photo comparisons. Open the actual source beside each final vN. For each cite vN and filename or URL, visible differences, fixes or evidence of a match, and remaining limits. Include both low approaches and underside checks in the gallery. Review street-level sculpture profiles against details. Never count a hidden wall as complete.',
+    'Include important photo-supported vegetation, planters, cladding, siding and short boundary returns within the assigned site. Run node game/tools/inspect-site.mjs X Z 8 before placing anything. Respect sightlines, adjacent owners and entrances. When planting hides a wall in photos, match the real trunk or bed, crown size, spacing and obscured bays in City. Reuse existing instances. Compare the same camera with planting visible and hidden to prove a continuous backing and open entrances. Include a site check and sources in findings.',
     'Geometry: node game/tools/check-building.mjs '+quote(claim.name),
     'Types: npm.cmd --prefix game run typecheck',
     'After photo comparisons and geometry checks: '+(config.python?'& '+quote(config.python):'python')+' game/tools/checkpoint-building.py '+slug+' --saved-project '+quote(root),
     recovered?'Existing checkpoint for this claim. Verify it covers your finished revision, then run: '+command('finish',worker,recovered):
       'Pass the verified ZIP filename to: '+command('finish',worker,'CHECKPOINT_FILENAME.zip'),
-    'Start the one assignment returned. If idle: '+command('next',worker,'--wait')
+    'Send the coordinator your verified checkpoint, matched gallery, proposed map intervals and concrete gaps for direct integration. Reuse valid captures across handoffs.',
+    'Send an interim handoff update and execute the returned assignment in the same turn. If idle: '+command('next',worker,'--wait')
   ].join('\n'));
 }
 
@@ -84,8 +92,7 @@ function advance() {
           const path=resolve(p,'game/src/fp/buildings'); return existsSync(path)?readdirSync(path):[];
         }));
         const first=r=>!models.has(r[6].split('/photos/')[1]?.split('/')[0]+'.model.ts');
-        const eligible=ready.filter(r=>!db.prepare('SELECT 1 FROM builds WHERE packet=? OR (name=? AND checkpoint IS NULL)').get(r[6],r[1]));
-        const focusPriority = row => Number(row[2].startsWith('Owner priority.'));
+        const eligible=ready.filter(r=>!db.prepare('SELECT 1 FROM builds WHERE (packet=? OR (name=? AND checkpoint IS NULL)) AND worker<>?').get(r[6],r[1],'Open transfer'));
         const requested=action==='assign'?value:nextName;
         // Inspect the last three claims inside the same transaction that reserves the next one.
         const recent = db.prepare('SELECT packet FROM builds ORDER BY rowid DESC LIMIT 3').all();
@@ -94,24 +101,29 @@ function advance() {
         if (existsSync(records)) {
           const board = new DatabaseSync(records,{readOnly:true});
           try {
-            for (const r of board.prepare('SELECT v.checkpoint FROM visual_reviews v JOIN decided_checkpoints c USING(checkpoint) WHERE v.finished IS NOT NULL').all()) reviewed.add(r.checkpoint);
+            // An initial refresh can leave an empty file until the first builder
+            // opens its ledger. Older boards store decisions only in reviews.
+            board.exec('PRAGMA busy_timeout=20000');
+            const has = board.prepare("SELECT 1 FROM sqlite_schema WHERE type='table' AND name=?");
+            const rows = has.get('decided_checkpoints') ? board.prepare('SELECT checkpoint FROM decided_checkpoints').all()
+              : has.get('reviews') ? board.prepare("SELECT checkpoint FROM reviews WHERE checkpoint <> ''").all() : [];
+            for (const r of rows) reviewed.add(r.checkpoint);
           } finally { board.close(); }
         }
         const backlog = openRepairs(rows, db.prepare('SELECT packet,checkpoint FROM builds').all(), reviewed);
         const correctionsOnly = backlog.length > repairFloor;
         const candidates = correctionsOnly ? eligible.filter(r => isRepair(r[6])) : eligible;
         const repairDue = recent.length === 3 && recent.every(claim => !isRepair(claim.packet));
-        const repairPriority = row => Number(repairDue && isRepair(row[6]));
         const preferred = requested && candidates.find(r => r[1] === requested);
-        const row = preferred || (requested && !correctionsOnly ? undefined : candidates.sort((a,b) =>
-          focusPriority(b) - focusPriority(a) || repairPriority(b) - repairPriority(a) ||
-          (repairPriority(a) ? 0 : Number(first(b)) - Number(first(a))) ||
-          a[5].localeCompare(b[5]))[0]);
+        const row = preferred || (requested && !correctionsOnly ? undefined : rankBuildPackets(candidates, first, repairDue, northOfBloorBuildings(JSON.parse(readFileSync(join(root,'game/public/world.json'),'utf8'))))[0]);
         // Knox was commissioned before the Sol ledger began.
         const knox='map-pipeline/reference/photos/knox-college/sources.md';
         const packet=row?.[6] ?? (!correctionsOnly && action==='assign' && value==='Knox College' && packetFile(knox)?knox:undefined);
         if(requested && !correctionsOnly && !packet) throw Error('No unclaimed ready packet for '+requested);
-        if(packet) db.prepare('INSERT INTO builds VALUES (?,?,?,?,NULL)').run(row?.[1]??value,worker,packet,new Date().toISOString());
+        if(packet) {
+          const transferred=db.prepare('UPDATE builds SET worker=? WHERE packet=? AND worker=? AND checkpoint IS NULL').run(worker,packet,'Open transfer');
+          if(!transferred.changes) db.prepare('INSERT INTO builds VALUES (?,?,?,?,NULL)').run(row?.[1]??value,worker,packet,new Date().toISOString());
+        }
         current=active();
       }
       research=rows.find(r=>r[6]===current?.packet);

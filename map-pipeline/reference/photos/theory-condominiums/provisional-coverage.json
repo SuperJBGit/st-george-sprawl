@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Theory Condominiums",
+      "label": "College retail and tower",
+      "a": [
+        742.22,
+        1458.59
+      ],
+      "b": [
+        778.87,
+        1458.59
+      ],
+      "view": 0,
+      "note": "Corner band and podium. Lobby address and transom uncertain. Keep upper calibration provisional."
+    },
+    {
+      "building": "Theory Condominiums",
+      "label": "Beverley storefront",
+      "a": [
+        742.22,
+        1458.59
+      ],
+      "b": [
+        742.22,
+        1490.53
+      ],
+      "view": 4,
+      "note": "Two-tone ledge, utility bank and glazing. Refine west opening positions from a longer normal view."
+    },
+    {
+      "building": "Theory Condominiums",
+      "label": "Lane garage",
+      "a": [
+        779.02,
+        1490.41
+      ],
+      "b": [
+        779.02,
+        1477.33
+      ],
+      "view": 5,
+      "note": "Two distinct openings. Compare rear annex survey to road 201 before any mesh or collision changes."
+    },
+    {
+      "building": "Theory Condominiums",
+      "label": "East podium return",
+      "a": [
+        779.02,
+        1477.33
+      ],
+      "b": [
+        779.02,
+        1458.59
+      ],
+      "view": 2,
+      "note": "Upper frame and lit underside. East middle glazing interrupted by adjacent foreground. Retain provisional."
+    },
+    {
+      "building": "Theory Condominiums",
+      "label": "Service roller",
+      "a": [
+        773.44,
+        1495.53
+      ],
+      "b": [
+        773.4,
+        1490.28
+      ],
+      "view": 5,
+      "note": "Lane roller and high grilles. City part 3188 extends outside the general footprint. Confirm shared lane and grade alignment."
+    }
+  ]
+}

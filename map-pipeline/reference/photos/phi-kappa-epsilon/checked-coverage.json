@@ -55,6 +55,160 @@
       ],
       "note": "North brick wall between west return and projecting oriel. Y 3.2\u20138.65 is clear in strips. Two long chimney breasts rise to caps at Y 15.30 and 14.55. Wiring, tree and car mask portions.",
       "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Street brick of lower triple sash",
+      "a": [
+        711.99,
+        86.82
+      ],
+      "b": [
+        711.92,
+        92.72
+      ],
+      "note": "West ground bank. Visible stone to Y 1.58 and three sash, tilted lower lights and stained transoms through Y 4.33. Plants interrupt the lowest course.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Cream upper west gable",
+      "a": [
+        711.78,
+        86.76
+      ],
+      "b": [
+        711.72,
+        92.7
+      ],
+      "note": "Upper west gabled bay. Y 4.62\u20138.73, with paired attic lights and half timber above to the 12.11 m apex. Use v0 for the 2017 cream finish.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South cheek of west gable",
+      "a": [
+        711.72,
+        92.7
+      ],
+      "b": [
+        713.4,
+        92.75
+      ],
+      "note": "South cheek of gabled bay, Y 4.62\u20138.73, one tall sash and bracketed base.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North cheek of west gable",
+      "a": [
+        711.78,
+        86.76
+      ],
+      "b": [
+        714.01,
+        86.76
+      ],
+      "note": "North shingled cheek, sill and single sash. Approximately Y 4.62\u20138.73. The wire and leaves interrupt the head.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Tower west facet",
+      "a": [
+        712.63,
+        95.19
+      ],
+      "b": [
+        712.57,
+        96.65
+      ],
+      "note": "West tower facet, two glazed registers, brackets and shingle bands, Y 4.63\u201311.30. The two measured eave corners also control the roof.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Tower southwest crest facet",
+      "a": [
+        712.57,
+        96.65
+      ],
+      "b": [
+        713.86,
+        97.99
+      ],
+      "note": "Southwest facet, two sash tiers and emblem panel, Y 4.63\u201311.30. Apex estimated at Y 16.31. Fine heraldry simplified.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Tower south facet",
+      "a": [
+        713.86,
+        97.99
+      ],
+      "b": [
+        715.54,
+        98
+      ],
+      "note": "South facet. Lower and upper sash and supporting cornice, Y 4.63\u201311.30, 2011 shape with 2017 colour.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South brick wall with stepped motif",
+      "a": [
+        713.43,
+        97.66
+      ],
+      "b": [
+        720.13,
+        97.63
+      ],
+      "note": "South brick footing and stone base, Y 1.58\u20134.62 strongest. In the upper exposed section, dark stepped brick panel at X 716.39\u2013717.86 and narrow sash at X 718.72\u2013719.35. Trees, tower and porch divide the visible interval.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "West cheek of south side gable",
+      "a": [
+        720.11,
+        97.45
+      ],
+      "b": [
+        720.13,
+        98.94
+      ],
+      "note": "West-facing return beyond tower. One vertical sash at Y 5.15\u20137.25 and projecting shingled band Y 7.67\u20138.73.",
+      "view": 2
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North driveway chimney range",
+      "a": [
+        714.14,
+        86.8
+      ],
+      "b": [
+        723.4,
+        86.87
+      ],
+      "note": "North brick wall between west return and projecting oriel. Y 3.2\u20138.65 is clear in strips. Two long chimney breasts rise to caps at Y 15.30 and 14.55. Wiring, tree and car mask portions.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North projecting oriel",
+      "a": [
+        723.7,
+        86.29
+      ],
+      "b": [
+        726.48,
+        86.31
+      ],
+      "note": "Projecting north oriel and console brackets, Y 4.06\u20138.62. Only one north-facing sash is traceable. Foliage masks the upper edge.",
+      "view": 1
     }
   ]
 }

@@ -84,28 +84,36 @@ function halfDrum(k: Kit, cx: number, cz: number, r: number, flatX: number, h: n
   const soffit=5.7;
   k.prism(dPoly(cx,cz,r-1.35,flatX-.45),0,soffit,VISION);
   const outline=dPoly(cx,cz,r,flatX);
-  k.prism(outline,soffit,h,WALL_BRICK,ROOF);
+  k.face(outline.map(([x,z])=>new Vector3(x,h,z)),ROOF,new Vector3(0,1,0));
   k.face(outline.map(([x,z])=>new Vector3(x,soffit,z)),SMOOTH,new Vector3(0,-1,0));
-  for(const angle of [105,145,185,225,265]) {
-    const a=angle*Math.PI/180;
-    k.ngon(cx+(r-.48)*Math.cos(a),cz+(r-.48)*Math.sin(a),.22,.03,soffit,FRAME,12);
-  }
   const curve=outline.slice(1,-1);
   for(let i=0;i<curve.length-1;i++){
     const [a,b]=[curve[i],curve[i+1]];
-    const face=k.edge(a[0],a[1],b[0],b[1],[(a[0]+b[0])/2-cx,(a[1]+b[1])/2-cz]);
+    const face=k.edge(...a,...b,[(a[0]+b[0])/2-cx,(a[1]+b[1])/2-cz]);
+    let bottom=soffit;
     for(let row=0;row<6;row++){
-      const sill=8.25+row*4.05;
-      surface(k,face,0,sill,face.len,1.58,.035,DRUMG);
-      if(i%2===0) k.boxF(face,.02,sill,.055,1.58,.04,.10,ALLOY);
+      const sill=8.25+row*4.05,head=sill+1.58;
+      surface(k,face,0,bottom,face.len,sill-bottom,0,WALL_BRICK);
+      const band=k.at(face,0,sill,-.19), inset={...face,o:k.at(face,0,0,-.19)};
+      surface(k,inset,-.014,sill,face.len+.028,1.58,0,DRUMG);
+      k.quad(k.at(face,0,sill,0),k.at(face,face.len,sill,0),k.at(inset,face.len,sill),band,SMOOTH,new Vector3(0,1,0));
+      k.quad(k.at(face,0,head,0),k.at(face,face.len,head,0),k.at(inset,face.len,head),k.at(inset,0,head),SMOOTH,new Vector3(0,-1,0));
+      if(i%2===0)k.boxF(inset,.018,sill,.052,1.58,.012,.087,ALLOY);
+      bottom=head;
     }
+    surface(k,face,0,bottom,face.len,h-bottom,0,WALL_BRICK);
   }
   const south=k.edge(cx,cz+r,flatX,cz+r,[0,1]);
-  for(let row=0;row<6;row++) {
-    const sill=8.25+row*4.05;
-    k.window(south,.20,sill,south.len-.40,row<2?1.58:2.50,{glass:DRUMG,frame:ALLOY,panes:[2,1]});
-  }
-
+  const stack:Aperture[]=Array.from({length:6},(_,row)=>[.21,8.25+row*4.05,south.len-.43,row<2?1.58:2.52]);
+  k.face(lightOutline(k,south,[0,soffit,south.len,h-soffit]),WALL_BRICK,south.n,stack.map(o=>lightOutline(k,south,o)));
+  for(const o of stack)setBackLight(k,south,o,.28,DRUMG,ALLOY,2,2);
+  // ACO College approach: continuous pale pier at the break in the arc.
+  k.boxF(south,-.68,.02,.87,h-.075,-1.51,.13,SMOOTH);
+  for(const z of [cz+r-1.6,cz+r-3.9])k.box({cx:flatX-.52,cz:z,w:.38,d:.42},.03,soffit,FRAME);
+  const north=k.edge(flatX,cz-r,cx,cz-r,[0,-1]);
+  surface(k,north,0,soffit,north.len,h-soffit,0,WALL_BRICK);
+  const back=k.edge(flatX,cz-r,flatX,cz+r,[1,0]);
+  surface(k,back,0,soffit,back.len,h-soffit,0,WALL_BRICK);
   k.box({ cx: flatX - 1.6, cz, w: 3.4, d: 5 }, h, h + 1.7, MECH, MECH);
 }
 /** louvred grid: mid-grey glass, mullions ~1.5 m, sunshade slats (3 per floor) */
@@ -256,6 +264,35 @@ function podiumFront(k: Kit) {
 
 // The retained house occupies anonymous City part 958. The stock massing keeps the
 // irregular part behind the street gable, including its unmapped rear openings.
+type Aperture=[number,number,number,number];
+function lightOutline(k:Kit,f:Frame,[x,y,w,h]:Aperture,d=0) {
+  return [[x,y],[x+w,y],[x+w,y+h],[x,y+h]].map(([t,v])=>k.at(f,t,v,d));
+}
+// Leave one wall to its authored apertures while preserving every other shell plane.
+function openSideBlock(k:Kit,ring:[number,number][],omit:number,h:number) {
+  const area=ring.reduce((sum,[x,z],i)=>{const [u,v]=ring[(i+1)%ring.length];return sum+x*v-u*z;},0);
+  for(let i=0;i<ring.length;i++){
+    if(i===omit)continue;
+    const a=ring[i],b=ring[(i+1)%ring.length],sign=Math.sign(area);
+    const f=k.edge(...a,...b,[sign*(b[1]-a[1]),sign*(a[0]-b[0])]);
+    surface(k,f,0,0,f.len,h,0,WALL_BRICK);
+  }
+  k.face(ring.map(([x,z])=>new Vector3(x,h,z)),ROOF,new Vector3(0,1,0));
+}
+function setBackLight(k:Kit,f:Frame,opening:Aperture,depth:number,glass:string,trim:string,cols:number,rows:number){
+  const [x,y,w,h]=opening;
+  const front=lightOutline(k,f,opening),back=lightOutline(k,f,opening,-depth);
+  const normals=[new Vector3(0,1,0),f.u.clone().negate(),new Vector3(0,-1,0),f.u];
+  for(let i=0;i<4;i++){
+    const j=(i+1)%4;
+    k.quad(front[i],front[j],back[j],back[i],trim,normals[i]);
+  }
+  k.face(back,glass,f.n);
+  const pane:Aperture=[x+.055,y+.055,w-.11,h-.11];
+  k.face(lightOutline(k,f,opening,-depth+.022),trim,f.n,[lightOutline(k,f,pane,-depth+.022)]);
+  for(let i=1;i<cols;i++)k.boxF(f,x+w*i/cols-.022,y+.054,.044,h-.108,-depth+.026,-depth+.068,trim);
+  for(let j=1;j<rows;j++)k.boxF(f,x+.054,y+h*j/rows-.027,w-.108,.054,-depth+.071,-depth+.096,trim);
+}
 function chadwickHouse(k: Kit) {
   const buff = 'longBrick:#d5bb8e,#af9779', red = 'longBrick:#985541,#926650';
   const slate = 'slate:#45474a', timber = 'paint:#e6e3db', sash = 'glass:#465563';
@@ -265,7 +302,22 @@ function chadwickHouse(k: Kit) {
   const point = (u:number,y:number,d:number) => k.at(f,u,y,d);
   const polygon = (coords:number[][], d:number, mat:string) =>
     k.face(coords.map(([u,y])=>point(u,y,d)),mat,f.n);
-  polygon([[0,.04],[f.len,.04],[f.len,eave],[mid,ridge],[0,eave]],0,buff);
+  const lights:Aperture[]=[[.81,.91,1.90,2.56],[4.10,.74,1.03,2.76]];
+  for(const u of [1.06,4.13])lights.push([u,5.18,1,2.33],[u+.12,8.96,.77,1.30]);
+  k.face([[0,.04],[f.len,.04],[f.len,eave],[mid,ridge],[0,eave]].map(([x,y])=>point(x,y,0)),
+    buff,f.n,lights.map(o=>lightOutline(k,f,o)));
+  function stripe(y:number,h:number){
+    const levels=[y,...lights.flatMap(o=>[o[1],o[1]+o[3]]).filter(v=>v>y && v<y+h),y+h].sort((a,b)=>a-b);
+    for(let i=1;i<levels.length;i++){
+      const low=levels[i-1],high=levels[i];if(high-low<.0001)continue;
+      let left=0;
+      for(const [u,,w] of lights.filter(o=>o[1]<high && o[1]+o[3]>low).sort((a,b)=>a[0]-b[0])){
+        if(u>left)surface(k,f,left,low,u-left,high-low,.020,red);
+        left=u+w;
+      }
+      if(left<f.len)surface(k,f,left,low,f.len-left,high-low,.020,red);
+    }
+  }
   for (const u of [0,f.len]) {
     k.quad(point(u,.03,0),point(u,.03,-returnDepth),point(u,eave,-returnDepth),point(u,eave,0),buff);
     k.quad(point(u,eave+.07,.17),point(mid,ridge+.10,.17),
@@ -275,7 +327,7 @@ function chadwickHouse(k: Kit) {
   const bands = [[.55,.11],[.80,.10],[2.36,.13],[2.59,.08],[3.84,.11],[4.12,.13],
     [4.45,.18],[4.88,.12],[5.05,.09],[7.29,.11],[7.49,.09],[8.63,.19],[8.93,.11]];
   for(const [y,h] of bands) {
-    surface(k,f,0,y,f.len,h,.020,red);
+    stripe(y,h);
     k.quad(point(-.018,y,0),point(-.018,y,-1.65),point(-.018,y+h,-1.65),point(-.018,y+h,0),red);
   }
   // The taper in the City outline continues behind the photographed cheek. Its
@@ -287,44 +339,97 @@ function chadwickHouse(k: Kit) {
     [666.48,1272.10],[666.37,1272.99],[663.73,1273.07],[663.43,1272.80]];
   for(let i=0;i<jogs.length-1;i++) {
     const [a,b]=[jogs[i],jogs[i+1]];
-    const cheek=k.edge(a[0],a[1],b[0],b[1],[.4,1]);
+    const cheek=k.edge(...a,...b,[.4,1]);
     const height=Math.max(a[0],b[0])<=671.20?14.08:9.29;
-    surface(k,cheek,0,.035,cheek.len,height,.085,i<4?buff:'concrete:#bcb39f');
-    if(i<3) for(const [y,h] of bands) surface(k,cheek,0,y,cheek.len,h,.108,red);
+    const openings:Aperture[]=i===6 ? [[.38,3.46,.55,1.83]]
+      : i===7 ? [[.22,.49,1.09,2.28]] : [];
+    // The offset keeps the inner joinery clear of the unsurveyed City backing.
+    const d=openings.length?.32:.085;
+    const p=k.at(cheek,0,0,d),q=k.at(cheek,cheek.len,0,d);
+    const wall=k.edge(p.x,p.z,q.x,q.z,[cheek.n.x,cheek.n.z]);
+    k.face(lightOutline(k,wall,[0,.035,wall.len,8.26]),buff,wall.n,
+      openings.map(o=>lightOutline(k,wall,o)));
+    surface(k,wall,0,8.295,wall.len,height-8.26,0,i<4?buff:'concrete:#bcb39f');
+    if(openings.length){
+      for(const u of [0,wall.len]) k.quad(k.at(wall,u,.035,0),k.at(wall,u,.035,-d),
+        k.at(wall,u,height+.035,-d),k.at(wall,u,height+.035,0),buff);
+      const o=openings[0], [u,y,w,h]=o,door=i===7;
+      setBackLight(k,wall,o,door?.21:.16,door?'paint:#49463e':sash,door?'paint:#75654d':timber,1,door?1:2);
+      if(door){
+        k.boxF(wall,u-.12,y+h+.04,w+.24,.16,-.015,.27,'stone:#bdaa88');
+        k.boxF(wall,u-.15,y+h+.20,w+.30,.06,-.016,.32,'paint:#605442');
+      } else k.boxF(wall,u-.07,y-.10,w+.14,.095,-.023,.135,timber);
+    }
+    for(const [y,h] of bands){
+      if(y+h>8.29 && i>=3)continue;
+      const cut=openings.find(o=>y<o[1]+o[3] && y+h>o[1]);
+      if(cut){
+        surface(k,wall,0,y,cut[0],h,.019,red);
+        surface(k,wall,cut[0]+cut[2],y,wall.len-cut[0]-cut[2],h,.019,red);
+      } else surface(k,wall,0,y,wall.len,h,.019,red);
+    }
+    if(i===12){
+      // Both sashes project together. The two oblique cheeks meet the original pier.
+      const near=k.at(wall,-.22,0,0),far=k.at(wall,wall.len+.18,0,0);
+      const left=k.at(wall,.09,0,.55),right=k.at(wall,wall.len-.09,0,.55);
+      const front=k.edge(left.x,left.z,right.x,right.z,[wall.n.x,wall.n.z]);
+      const pair:Aperture[]=[[.093,1.28,front.len-.186,1.83],[.093,4.38,front.len-.186,1.71]];
+      k.face(lightOutline(k,front,[0,.78,front.len,5.61]),buff,front.n,pair.map(o=>lightOutline(k,front,o)));
+      for(const o of pair){
+        setBackLight(k,front,o,.15,sash,timber,1,2);
+        k.boxF(front,o[0]-.064,o[1]-.10,o[2]+.128,.097,-.02,.12,timber);
+      }
+      for(const [from,to] of [[near,left],[right,far]]){
+        const side=k.edge(from.x,from.z,to.x,to.z,[wall.n.x,wall.n.z]);
+        surface(k,side,0,.78,side.len,5.61,0,buff);
+        for(const [y,h] of bands)if(y>.79 && y+h<6.38)surface(k,side,0,y,side.len,h,.018,red);
+      }
+      for(const y of [.78,6.39])k.face([near,left,right,far].map(c=>new Vector3(c.x,y,c.z)),buff,new Vector3(0,y>1?1:-1,0));
+      const crown=(u:number)=>6.12+.36*(1-Math.abs(2*u/front.len-1));
+      for(let n=0;n<8;n++){
+        const lo=n*front.len/8,hi=(n+1)*front.len/8;
+        k.face([[lo,crown(lo)],[hi,crown(hi)],[hi,crown(hi)+.15],[lo,crown(lo)+.15]]
+          .map(([u,y])=>k.at(front,u,y,.064)),n%2?red:buff,front.n);
+      }
+    }
   }
   const shoulder=k.edge(671.23,1270.00,671.23,1262.80,[1,0]);
   surface(k,shoulder,.01,9.32,shoulder.len-.02,4.76,.012,'concrete:#bcb39f');
   // Two tall sashes, two narrow attic lights, and a divided ground sash beside the entry.
-  const opening=(u:number,y:number,w:number,h:number,panes:[number,number],arched=true) => {
-    k.window(f,u,y,w,h,{glass:sash,frame:timber,surround:timber,sw:.085,proj:.17,
-      recess:.065,sill:timber,shape:arched?'segmental':'rect',panes,z:.038});
-  };
-  function brickHead(u:number,y:number,w:number,rise:number) {
-    const arch=(s:number)=>y+rise*(1-((s-.5)*2)**2);
-    for(let i=0;i<13;i++) {
-      const a=i/13,b=(i+.93)/13;
-      polygon([[u+w*a,arch(a)],[u+w*b,arch(b)],[u+w*b+.035*(2*b-1),arch(b)+.22],
-        [u+w*a+.035*(2*a-1),arch(a)+.22]],.245,i%3===1?buff:red);
+  for(const [i,o] of lights.entries()){
+    const door=i===1;
+    setBackLight(k,f,o,door?.165:.13,door?'glass:#303b40':sash,timber,i===0?3:1,door?1:2);
+    const [u,y,w,h]=o;
+    if(!door)k.boxF(f,u-.07,y-.105,w+.14,.10,-.04,.14,timber);
+    if(door){
+      surface(k,f,u+.13,y+.13,w-.26,.30,-.13,timber);
+      k.boxF(f,u+w-.12,1.50,.036,.27,-.12,-.056,ALLOY);
+    }
+    if(i>1){
+      const crown=[[u-.12,y+h-.04],[u+w*.5,y+h+.24],[u+w+.12,y+h-.04],
+        [u+w+.12,y+h+.10],[u+w*.5,y+h+.40],[u-.12,y+h+.10]];
+      polygon(crown,.115,red);
     }
   }
-  for(const u of [1.06,4.13]) {
-    opening(u,5.18,1.00,2.33,[1,2]);
-    brickHead(u-.15,7.29,1.30,.30);
-    opening(u+.12,8.96,.77,1.30,[1,2]);
-    brickHead(u-.02,10.08,1.04,.23);
-  }
-  opening(.81,.91,1.90,2.56,[3,2],false);
-  opening(3.88,.70,1.52,2.88,[1,1],false);
-  surface(k,f,4.03,.76,1.22,2.17,.256,timber);
-  surface(k,f,4.28,1.04,.72,1.65,.268,sash);
-  k.boxF(f,5.02,1.48,.054,.30,.27,.34,ALLOY);
-  for(const [u,w] of [[.67,2.19],[3.73,1.83]]) {
-    brickHead(u,3.60,w,.72);
-    for (let i=0;i<6;i++) {
-      const a=i*Math.PI/6,b=(i+1)*Math.PI/6;
-      polygon([[u+w/2,3.6],[u+w/2+.48*w*Math.cos(a),3.60+.63*Math.sin(a)],
-        [u+w/2+.48*w*Math.cos(b),3.60+.63*Math.sin(b)]],.06,i%2?buff:'longBrick:#c1a47f,#958470');
+  // Low arched masonry spandrels over rectangular joinery. Continuous buff rings
+  // return to the wall, with coloured brick headers inside the recessed field.
+  for(const [u,w] of [[.66,2.20],[3.74,1.79]]){
+    const spring=3.56,rise=.76;
+    const on=(i:number,outer:boolean):number[]=>{
+      const angle=i*Math.PI/24;
+      return [u+w/2+(w/2+(outer?.12:0))*Math.cos(angle),spring+(rise+(outer?.15:0))*Math.sin(angle)];
+    };
+    polygon(Array.from({length:25},(_,i)=>on(i,false)),.044,buff);
+    for(let i=0;i<24;i++){
+      const a=on(i,false),b=on(i+1,false);
+      polygon([a,b,on(i+1,true),on(i,true)],.135,buff);
+      k.quad(point(a[0],a[1],.046),point(b[0],b[1],.046),point(b[0],b[1],.135),point(a[0],a[1],.135),buff);
     }
+    for(const t of [.20,.42,.64,.79]){
+      const x=u+w*t,y=spring+rise*.64*Math.sin(Math.PI*t);
+      polygon([[x-.08,y-.065],[x+.09,y+.105],[x+.14,y+.06],[x-.03,y-.11]],.065,red);
+    }
+    k.boxF(f,u,spring-.12,w,.115,.023,.147,buff);
   }
   for(let u=.16;u<f.len-.12;u+=.32) {
     surface(k,f,u,4.56,.145,.23,.025,red);
@@ -341,6 +446,8 @@ function chadwickHouse(k: Kit) {
   k.boxF(f,.42,.02,f.len-.87,.64,.025,1.48,GRANITE);
   k.boxF(f,.39,.66,f.len-.81,.075,.017,1.51,STEP);
   for(let i=0;i<4;i++) k.boxF(f,-.88+i*.32,.032,.316,.15*(i+1),.10,1.42,STEP);
+  for(let i=0;i<4;i++)k.boxF(f,-.85+i*.32,.15*(i+1),.035,.78,1.345,1.382,ALLOY);
+  k.quad(point(-.88,.914,1.38),point(.46,1.54,1.38),point(.46,1.60,1.38),point(-.88,.974,1.38),ALLOY,f.n);
   for(const u of [.62,2.40,4.16,5.98]) k.boxF(f,u,.739,.045,.99,1.39,1.45,ALLOY);
   k.boxF(f,.60,1.73,5.46,.052,1.38,1.47,ALLOY);
   for(let i=0;i<3;i++) surface(k,f,.68+i*1.78,.87,1.67,.73,1.412,'clearGlass:#90b9a7');
@@ -350,17 +457,53 @@ function chadwickHouse(k: Kit) {
 function gardenJoin(k: Kit) {
   const back=k.edge(661.89,1279.33,661.90,1272.95,[1,0]);
   const south=k.edge(661.82,1279.34,671.44,1279.33,[0,-1]);
-  for(const [f,bays] of [[back,3],[south,4]] as const) {
+  const outer=k.edge(667.63,1279.334,671.44,1279.33,[0,-1]);
+  for(const [f,bays] of [[back,3],[outer,2]] as const) {
     const bay=f.len/bays;
     for(let i=0;i<bays;i++){
       const u=i*bay;
       for(const [y,h] of [[.16,3.03],[3.59,2.80],[6.58,2.83]]) {
-        surface(k,f,u+.04,y,bay-.08,h,.08,y<1?DARKG:VISION);
+        if(f===back && y>1)continue;
+        if(f===back && y<1) {
+          // Separate the full-height entrance leaves from their fixed transom.
+          surface(k,f,u+.04,2.64,bay-.08,.55,.08,DARKG);
+        } else surface(k,f,u+.04,y,bay-.08,h,.08,y<1?DARKG:VISION);
         k.boxF(f,u+.046,y,.073,h,.09,.24,ALLOY);
       }
-      k.boxF(f,u+.07,3.14,bay-.13,.37,.11,.27,FRAME);
+      if(f!==back)k.boxF(f,u+.07,3.14,bay-.13,.37,.11,.27,FRAME);
     }
-    for(const y of [6.41,9.43]) k.boxF(f,.025,y,f.len-.05,.13,.10,.29,ALLOY);
+    if(f!==back)for(const y of [6.41,9.43]) k.boxF(f,.025,y,f.len-.05,.13,.10,.29,ALLOY);
+  }
+  // Dusk photograph, inside the court: brick between low lights and narrow upper fins.
+  const base=k.edge(661.82,1279.02,667.63,1279.014,[0,-1]);
+  const low:Aperture[]=[[.12,.48,.66,1.65],[3.49,.33,2.14,1.92]];
+  k.face(lightOutline(k,base,[0,.04,base.len,4.19]),'longBrick:#cfbd99,#9b927c',base.n,low.map(o=>lightOutline(k,base,o)));
+  for(const o of low)setBackLight(k,base,o,.19,DARKG,ALLOY,o[2]>1?2:1,1);
+  for(const u of [0,base.len])k.quad(k.at(base,u,.04,0),k.at(base,u,.04,-.34),
+    k.at(base,u,4.23,-.34),k.at(base,u,4.23,0),WALL_BRICK);
+  k.boxF(south,0,4.24,base.len,.16,.06,.36,SMOOTH);
+  for(const [y,h] of [[4.42,4.78],[9.43,4.32],[14.0,2.03]]){
+    surface(k,south,.04,y,base.len-.08,h,.095,VISION);
+    for(const u of [.74,2.36,3.71,5.07])k.boxF(south,u,y,.105,h,.102,.64,SMOOTH);
+    k.boxF(south,.04,y+h,base.len-.08,.14,.11,.39,FRAME);
+  }
+  // Translucent panels alternate with narrow clear lights. The narrow lights
+  // shift between storeys in the dusk image. Use neutral colours in daylight.
+  const panel='opalGlass:#b6c1b8', belt='glass:#647974', joint='paint:#455353';
+  for(const [floor,[y,h]] of [[3.18,.94],[4.92,4.04],[9.84,4.28],[15.17,3.03]].entries()){
+    const cell=back.len/4;
+    for(let col=0;col<4;col++){
+      const u=col*cell,strip=(col+floor)%2===0?.39:0;
+      if(strip)surface(k,back,u+.024,y,strip,h,.077,VISION);
+      surface(k,back,u+strip+.024,y,cell-strip-.048,h,.081,panel);
+      k.boxF(back,u+.008,y,.046,h,.092,.145,joint);
+      if(strip)k.boxF(back,u+strip+.007,y,.037,h,.089,.136,joint);
+    }
+  }
+  for(const [y,h] of [[4.12,.8],[8.96,.88],[14.12,1.05]]){
+    surface(k,back,.016,y,back.len-.032,h,.082,belt);
+    for(const edge of [y+.013,y+h-.044])k.boxF(back,.018,edge,back.len-.036,.036,.09,.154,joint);
+    for(let col=0;col<4;col++)k.boxF(back,col*back.len/4+.008,y+.052,.046,h-.104,.092,.146,joint);
   }
   // Recessed lower curtain wall and the cantilever of the taller pale wing at left.
   const wing=k.edge(671.48,1279.32,677.12,1279.31,[0,-1]);
@@ -370,9 +513,12 @@ function gardenJoin(k: Kit) {
     k.boxF(wing,.02,y+h,wing.len-.04,.18,.13,.31,FRAME);
   }
   k.boxF(wing,.04,3.54,wing.len-.08,.26,.07,.38,SMOOTH);
+  surface(k,back,.04,.16,.97,2.45,.08,DARKG);
+  surface(k,back,5.18,.16,back.len-5.22,2.45,.08,DARKG);
+  k.boxF(back,1,.04,4.19,.075,.018,.32,STEP);
   for(const u of [1.02,2.08,3.16,4.22]) {
-    k.window(back,u,.13,.95,2.46,{glass:DARKG,frame:ALLOY,z:.19,panes:[1,1]});
-    k.boxF(back,u+.80,.99,.04,.47,.225,.31,ALLOY);
+    k.window(back,u,.13,.95,2.46,{glass:DARKG,frame:ALLOY,z:.042,panes:[1,1],sill:''});
+    k.boxF(back,u+.80,.99,.04,.47,.112,.24,ALLOY);
   }
   const plaque=k.edge(679.88,1261.18,679.86,1254.79,[1,0]);
   k.boxF(plaque,3.06,5.03,2.61,2.40,.03,.14,'paint:#314974');
@@ -417,11 +563,22 @@ function lotCPortal(k:Kit) {
 function courtThresholds(k:Kit, f:Frame) {
   for(let i=0;i<4;i++) {
     const u=16.20+i*2.10;
-    for(const off of [.84,1.15]) k.boxF(f,u+off,1.02,.045,.40,.14,.23,ALLOY);
+    for(const off of [.84,1.15]) k.boxF(f,u+off,1.02,.045,.40,-.085,.008,ALLOY);
     k.boxF(f,u+.08,2.67,1.84,.09,.10,.25,FRAME);
   }
   k.boxF(f,16.12,.025,8.32,.10,.12,.63,STEP);
   k.boxF(f,9.85,2.72,2.05,.16,.06,.29,FRAME);
+  // The College approach photo shows low terraces alongside a straight rill.
+  // Keep the public approach between the rill and west entrance open.
+  const rill=k.edge(624.02,1372.25,624.02,1363.42,[-1,0]);
+  k.boxF(rill,0,.028,rill.len,.127,-.27,.27,'concrete:#90918b');
+  k.boxF(rill,0,.156,rill.len,.02,-.22,.22,'glass:#647779');
+  for(const side of [-.37,.27])k.boxF(rill,-.02,.027,rill.len+.04,.32,side,side+.10,'concrete:#b2afa7');
+  for(let i=0;i<3;i++){
+    const z=1368.04-i*.35;
+    k.box({cx:626.47,cz:z,w:3.61,d:.346},.025,.17*(i+1),STEP,'concrete:#b5b2a9');
+  }
+  k.box({cx:626.47,cz:1365.28,w:3.61,d:3.44},.025,.513,STEP,'concrete:#b5b2a9');
   for(let i=2;i<12;i++) {
     const a=Math.PI/2+i*Math.PI/24,b=a+Math.PI/24;
     const r=7.05;
@@ -679,6 +836,12 @@ function russellFront(k: Kit) {
 const model: BuildingModel = {
   name: 'Bahen Centre for Information Technology',
   facades: [
+    {label:'Chadwick garden side sash',a:[671.20,1270.003],b:[668.81,1270.01],photos:1},
+    {label:'Chadwick garden door return',a:[668.81,1270.01],b:[668.82,1271.60],photos:1},
+    {label:'Chadwick garden polygonal bay',a:[666.48,1272.10],b:[666.37,1272.99],photos:1},
+    {label:'College court service leaf and glazed entrance bank',a:[591,1353.6],b:[616,1353.6],photos:2},
+    {label:'College drum straight stack beside the pier',a:[626,1362.9],b:[629.4,1362.9],photos:2},
+    {label:'College drum southwest tangent bay',a:[620.060303,1360.439697],b:[619.335832,1359.613596],photos:1},
     {label:'Chadwick street gable and landing', a:[680.20,1269.53],b:[680.35,1262.93],photos:4},
     {label:'Chadwick garden glazed return',a:[661.90,1272.95],b:[661.89,1279.33],photos:2},
     {label:'Garden south inner face',a:[661.82,1279.34],b:[671.44,1279.33],photos:2},
@@ -706,8 +869,8 @@ const model: BuildingModel = {
     { label: 'Earth from SE', earth: EARTH(43.65963554, -79.39719834, 136.35, 113.13, -55.86, 69.21), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_h-56_t69_se.jpg' },
     { label: 'Earth from S', earth: EARTH(43.659628, -79.397455, 121.0, 248.9, 345.75, 73.53), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-S_h344_t72.jpg' },   // URL params were the requested ones; camera re-fitted to B1's 4 roof corners (<4 px)
     { label: 'Earth from SW', earth: EARTH(43.65923319, -79.39739267, 145.31, 162.41, 42.11, 72), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-SW_h42_t72.jpg' },
-    { label: 'Earth from N', earth: EARTH(43.659628, -79.397455, 125.7, 212, 166, 72), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-N_h166_t72.jpg' },
-    { label: 'Earth from NE', earth: EARTH(43.659628, -79.397455, 125.7, 212, 225, 60), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-NE_h225_t60.jpg' },
+    { label: 'Earth from N', imageSize:[1536,775], earth: EARTH(43.659628, -79.397455, 125.7, 212, 166, 72), ref: 'map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-N_h166_t72.jpg' },
+    { label: 'Earth from NE', earth: EARTH(43.659628, -79.397455, 125.7, 212, 225, 60), ref: 'map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_from-NE_h225_t60.jpg' },
     { label: 'Earth top-down', earth: EARTH(43.659628, -79.397455, 110, 230, 343.8, 0.5), ref: '../map-pipeline/reference/photos/bahen-centre/earth/ge_2024-05_top_h344_t0.jpg' },
     { label: 'St George from the northeast, Sabrerider (2006)', cam: [726.53, 1.7, 1262.549], look: [703.002, 10.256, 1284.238], fov: 40.085, ref: 'https://commons.wikimedia.org/wiki/File:Bahen_Front_View.jpg' },
     { label: 'Russell street edge, looking south at the stepped north end', cam: [667,1.70,1233], look: [667,8.8,1252], fov: 75, imageSize: [900,650] },
@@ -732,8 +895,10 @@ const model: BuildingModel = {
     {"label": "College approach · drum and recessed door bank", "cam": [618, 1.7, 1395.7], "look": [623, 15.3, 1357], "fov": 57, "imageSize": [585, 850], "ref": "https://www.acotoronto.ca/images/buildings/Large/BahenCentre3.jpg"},
     {"label": "Chadwick front below street canopy", "cam": [688.4, 1.65, 1259.8], "look": [678.9, 6.45, 1266.1], "fov": 81, "imageSize": [800, 533], "ref": "https://exhibits.library.utoronto.ca/files/fullsize/4b94922fe5d41816173c767e1fada86d.jpg"},
     {"label": "Chadwick south cheek and garden doors", "cam": [689, 1.7, 1274.8], "look": [674, 6.5, 1267.9], "fov": 73, "imageSize": [746, 420], "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT5033_20140620_BahenCentre_4416-746x420.jpg"},
-    {"label": "College ground doors and service leaf", "cam": [604.2, 1.7, 1367.4], "look": [611, 4.9, 1353.6], "fov": 63, "imageSize": [640, 480], "ref": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"},
+    {"label": "College ground doors and service leaf", "cam": [600, 1.65, 1375], "look": [602.073, 5.383, 1365.957], "fov": 52.511, "imageSize": [225, 300], "ref": "https://w.tboake.com/sustain_casestudies/bahen/13.jpg"},
     {"label": "Huron sidewalk approach to Lot C head and jambs", "cam": [562.8, 1.68, 1370.75], "look": [587.58, 2.11, 1373.5], "fov": 39, "imageSize": [800, 534], "ref": "https://transportation.utoronto.ca/wp-content/uploads/213-Huron-St.jpg"},
+    {"label": "Chadwick garden | dusk panel, looking west", "cam": [675.71793, 1.65, 1272.39754], "look": [657.02051, 8.19863, 1275.14015], "fov": 62.84663, "imageSize": [806, 795], "ref": "https://www.tboake.com/366_research/bahen_ppt.pdf#page=2"},
+    {"label": "University 2004 | oriel and podium from southeast", "cam": [698.0, 1.67, 1333.6], "look": [685.1, 6.35, 1316.4], "fov": 72, "imageSize": [746, 420], "ref": "https://updc.utoronto.ca/wp-content/uploads/2018/04/UofT208_20040422_BahenCentre_01-746x420.jpg"},
   ],
   build(k) {
     chadwickHouse(k);
@@ -741,13 +906,13 @@ const model: BuildingModel = {
     lotCPortal(k);
     // ================= volumes =================
     towerShell(k);
-    k.prism([
+    openSideBlock(k,[
       [653.1,1293.5],[653.74,1278.49],[654.24,1278.49],[654.24,1279.43],[656.49,1279.43],
       [656.42,1253.55],[678.37,1253.55],[678.37,1254.79],[679.81,1254.79],[679.83,1261.18],
       [679.29,1261.18],[679.29,1261.83],[661.75,1261.86],[661.79,1272.88],[661.80,1275.69],
       [661.67,1275.69],[661.68,1279.42],[677.17,1279.40],[677.23,1295.59],
       [670.12,1295.60],[670.11,1293.5]
-    ],0,20.4,WALL_BRICK,ROOF);
+    ],8,20.4);
     // City part 959 is a lower L-shaped ledge on the garden side of part 960.
     k.prism([[662.6,1271.6],[662.2,1271.6],[662.2,1272.5],[661.79,1272.51],
       [661.75,1261.86],[678.99,1261.83],[680.16,1261.83],[680.19,1262.90],
@@ -757,7 +922,7 @@ const model: BuildingModel = {
     k.box(B5, 0, 33.5, WALL_BRICK, ROOF);
     const WX = 591.0, ZS = 1353.6, ZM = 1342.0, FH = 19.5, BH = 28.5;
     k.box({ cx: (WX + 616) / 2, cz: (1317.5 + ZM) / 2, w: 616 - WX, d: ZM - 1317.5 }, 0, BH, WALL_BRICK, ROOF);              // back (taller) part
-    k.box({ cx: (WX + 616) / 2, cz: (ZM - 0.04 + ZS) / 2, w: 616 - WX, d: ZS - ZM + 0.04 }, 0, FH, WALL_BRICK, ROOF);     // front part (4 cm overlap, no shared plane)
+    openSideBlock(k,[[WX,ZS],[616,ZS],[616,ZM-.04],[WX,ZM-.04]],0,FH);     // front part (4 cm overlap, no shared plane)
     drum(k, 619.6, 1325.5, 8.4, 36.5);
     halfDrum(k, 626.0, 1354.5, 8.4, 629.4, 37.5);
     const G = k.edge(629.4 + OFF, 1362.9, 629.4 + OFF, 1356, [1, 0]);               // glazed strip on the flat east face
@@ -811,13 +976,19 @@ const model: BuildingModel = {
     const BS = k.edge(629.4, 1356 + OFF, 642.3, 1356 + OFF, [0, 1]);                // B5 south end: one column of punched windows
     for (let f = 0; f < 8; f++) k.window(BS, 2.6, 2.2 + f * 4.0, 1.2, 2.2, { glass: CW, frame: MULL });
     for (const [F, h] of [[k.side(B5, '+x'), 33.5], [k.side(B5, '-x'), 33.5]] as [Frame, number][]) k.boxF(F, -0.2, h - 0.6, F.len + 0.4, 0.75, -0.05, 0.25, SMOOTH);
-    const S8 = k.edge(WX, ZS + OFF, 616, ZS + OFF, [0, 1]);                         // front part, south
+    const S8 = k.edge(WX, ZS, 616, ZS, [0, 1]);                         // front part, south
     // Fig. 15 shows the court entrance under the last louvre bays.
-    for(const t of [2.0,6.1,10.2]) k.window(S8,t,4.8,.92,1.45,{glass:VISION,frame:ALLOY});
-    k.window(S8,9.9,.07,1.9,2.55,{glass:OPAL,frame:FRAME});
-    for(let i=0;i<4;i++) {
-      const t=16.20+i*2.10;
-      k.window(S8,t,.09,2.02,2.58,{glass:DARKG,frame:ALLOY,panes:[2,1]});
+    const punched:Aperture[]=[2,6.1,10.2].map(t=>[t,4.8,.92,1.45]);
+    const serviceDoor:Aperture=[9.9,.07,1.9,2.55];
+    const pairs:Aperture[]=Array.from({length:4},(_,i)=>[16.20+i*2.10,.09,2.02,2.58]);
+    surface(k,S8,0,6.995,S8.len,FH-6.995,-.145,WALL_BRICK);
+    k.face(lightOutline(k,S8,[0,0,S8.len,6.995]),WALL_BRICK,S8.n,
+      [...punched,serviceDoor,...pairs].map(o=>lightOutline(k,S8,o)));
+    for(const o of punched)setBackLight(k,S8,o,.19,VISION,ALLOY,1,1);
+    setBackLight(k,S8,serviceDoor,.13,OPAL,FRAME,1,1);
+    for(const o of pairs){
+      const t=o[0];
+      setBackLight(k,S8,o,.16,DARKG,ALLOY,2,1);
       surface(k,S8,t,2.82,2.02,3.86,.06,VISION);
       for(const y of [3.6,4.55,5.5,6.45]) k.boxF(S8,t,y,2.02,.08,.075,.22,ALLOY);
     }
@@ -838,12 +1009,11 @@ const model: BuildingModel = {
     officeWall(k,N,13.08,20.10,4,2);
     k.boxF(N,0,20.10,N.len,.30,.05,.17,SMOOTH);
     russellFront(k);
-    const punched={glass:VISION,frame:ALLOY,surround:FRAME,sw:.13,proj:.19};
     const eastCheek=k.edge(679.83,1261.18,679.81,1254.79,[1,0]);
+    const cheekLights:Aperture[]=[[.60,5.20,2.15,2.20],[.68,.21,2.04,2.4],[3.32,.79,2.42,.64]];
+    k.face(lightOutline(k,eastCheek,[0,0,eastCheek.len,20.4]),WALL_BRICK,eastCheek.n,cheekLights.map(o=>lightOutline(k,eastCheek,o)));
     officeWall(k,eastCheek,13.15,20.22,2,2);
-    k.window(eastCheek,.6,5.2,2.15,2.2,punched);
-    k.window(eastCheek,.68,.21,2.04,2.4,{glass:DARKG,frame:ALLOY,panes:[2,1]});
-    k.window(eastCheek,3.32,.79,2.42,.64,{glass:DARKG,frame:ALLOY,panes:[2,1]});
+    for(const [i,o] of cheekLights.entries())setBackLight(k,eastCheek,o,i===1?.65:.18,i===0?VISION:DARKG,FRAME,i===1?2:1,1);
     entrance(k);
   },
 };

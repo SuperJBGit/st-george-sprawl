@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Toronto School of Theology",
+      "label": "Crescent double arch",
+      "a": [
+        1308.4,
+        917.45
+      ],
+      "b": [
+        1308.48,
+        920.5
+      ],
+      "view": 0,
+      "note": "Front arch, side opening and stairs. Door depth estimated."
+    },
+    {
+      "building": "Toronto School of Theology",
+      "label": "Canted gable bay",
+      "a": [
+        1308.48,
+        920.5
+      ],
+      "b": [
+        1308.57,
+        924.29
+      ],
+      "view": 1,
+      "note": "Sash, terracotta panels and projecting verge. Carving simplified."
+    },
+    {
+      "building": "Toronto School of Theology",
+      "label": "Corner oriel",
+      "a": [
+        1308.06,
+        912.24
+      ],
+      "b": [
+        1308.18,
+        917.45
+      ],
+      "view": 0,
+      "note": "Suspended bay and tower roof. Railing inferred from silhouettes."
+    }
+  ]
+}

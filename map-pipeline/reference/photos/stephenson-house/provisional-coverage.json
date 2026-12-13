@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Stephenson House",
+      "label": "Charles Street No. 63",
+      "a": [
+        1478.11,
+        604.81
+      ],
+      "b": [
+        1482.54,
+        604.77
+      ],
+      "view": 0,
+      "note": "2023 controls door, approach and finish. Winter and archive sources constrain upper details. Bay widths and stair limits depend on party-line registration."
+    },
+    {
+      "building": "Stephenson House",
+      "label": "East tall wall",
+      "a": [
+        1482.54,
+        604.77
+      ],
+      "b": [
+        1482.64,
+        613.41
+      ],
+      "view": 1,
+      "note": "Winter oblique supports the stepped openings and chimney. Sill heights and lower lights are partly screened."
+    },
+    {
+      "building": "Stephenson House",
+      "label": "Stacked arched return",
+      "a": [
+        1482.64,
+        613.41
+      ],
+      "b": [
+        1484.2,
+        613.4
+      ],
+      "view": 1,
+      "note": "Two stacked arches visible in the winter photo. Return width and arch sections estimated."
+    },
+    {
+      "building": "Stephenson House",
+      "label": "East wing",
+      "a": [
+        1484.2,
+        613.4
+      ],
+      "b": [
+        1484.27,
+        619.21
+      ],
+      "view": 1,
+      "note": "Wall, trim and height only. No opening layout inferred behind the fence."
+    }
+  ]
+}

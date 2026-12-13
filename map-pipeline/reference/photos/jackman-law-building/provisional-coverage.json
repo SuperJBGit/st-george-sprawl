@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Jackman Law Building",
+      "label": "West court stone wall and fins",
+      "a": [
+        1064.99,
+        767.18
+      ],
+      "b": [
+        1084.25,
+        742.51
+      ],
+      "view": 11,
+      "note": "The left side of the southwest-facing court view has projecting blades and a long stone base. The near window is partly outside the frame and the far openings are in shade. Check opening positions walking southwest from the Forum. Additional evidence from v9, v10, v11. Terminal fin brackets only. Confirm attachment depths and positions at the Forum. Opposite library wall remains generic. Earlier comparison retained at v3."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Queens Park recessed public entrance",
+      "a": [
+        1124.91,
+        720.57
+      ],
+      "b": [
+        1125.34,
+        723.52
+      ],
+      "view": 6,
+      "note": "The door is up a narrow stair at the north side of the broad atrium window under the projecting tip. The glass, pale cheeks and landing are visible. Verify the stair count, slope and exact offset from the Flavelle wall on path 2115. Additional evidence from v6. Check landing elevation, stair cheeks and pedestrian contact in the field. Earlier comparison retained at v1."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Campus Forum threshold",
+      "a": [
+        1084.25,
+        742.51
+      ],
+      "b": [
+        1081.7,
+        740.53
+      ],
+      "view": 9,
+      "note": "The Hoskin approach aligns the tall dark window over the door with the end of the path. Its exact recess and leaf width need a closer view from path 2114. Additional evidence from v9, v10, v11. Signed canopy and recessed doors. Verify path 2114 grade and door offset before placing the glass guard or altering circulation. Earlier comparison retained at v5."
+    },
+    {
+      "building": "Jackman Law Building",
+      "label": "Setback upper glazing",
+      "a": [
+        1113.95,
+        736.36
+      ],
+      "b": [
+        1089.88,
+        756.36
+      ],
+      "view": 7,
+      "note": "Central glass band is set back from the outer screen. The City roof controls its height; roofs and front fins hide the foot. Confirm the end mullions from the park."
+    }
+  ]
+}

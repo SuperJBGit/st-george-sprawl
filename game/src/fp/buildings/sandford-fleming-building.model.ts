@@ -29,6 +29,10 @@ const NB = 8, PITCH = 4.6, T0 = 3.0;   // N face: window centres t = 3.0 + 4.6 i
 const SOUTH_LANE = { label: 'Sandford Fleming, south lane two bays',
   a: [809.0, 1341.235] as V2, b: [818.4, 1341.153] as V2, photos: 2 };
 
+// Upper three rows visible beyond the Annex portal on the Faculty history spread.
+const SOUTH_THIRD = { label: 'Sandford Fleming, south lane third upper stack',
+  a: [804.2, 1341.277] as V2, b: SOUTH_LANE.a, photos: 1 };
+
 /** cornice stack: architrave, brick frieze, dentils, corona, fascia (top = y0 + 2.15). y0 = underside of the architrave. */
 function cornice(k: Kit, F: Frame, y0: number, dent: number) {
   const L = F.len;
@@ -41,30 +45,30 @@ function cornice(k: Kit, F: Frame, y0: number, dent: number) {
 }
 
 /** The north photo shows three vertical lights and a single transom in each arched opening. */
-function northWindow(k: Kit, F: Frame, center: number, y: number, w: number, h: number, transom: number, archWidth: number, glass: string) {
+function northWindow(k: Kit, F: Frame, center: number, y: number, w: number, h: number, transom: number, archWidth: number, glass: string, setback = 0) {
   const t = center - w / 2;
-  k.window(F, t, y, w, h, { shape: 'segmental', glass, surround: ARCH, sw: archWidth, proj: 0.2, sill: STONE });
+  k.window(F, t, y, w, h, { shape: 'segmental', glass, surround: ARCH, sw: archWidth, z: -setback, proj: 0.2 + setback, sill: STONE });
 
   // Follow the arched head with a continuous sash. Leave a reveal between the sash and the brick arch.
-  const rim = 0.09, depth = 0.14;
+  const rim = 0.09, depth = 0.14 - setback, pane = 0.05 - setback;
   const outer = k.outline(t, y, w, h, 'segmental');
   const inner = k.outline(t, y, w, h, 'segmental', -rim);
   k.face(outer.map(([x, z]) => k.at(F, x, z, depth)), FRAME, F.n, [inner.map(([x, z]) => k.at(F, x, z, depth))]);
   for (let i = 0; i < inner.length; i++) {
     const [ax, ay] = inner[i], [bx, by] = inner[(i + 1) % inner.length];
-    k.quad(k.at(F, ax, ay, depth), k.at(F, bx, by, depth), k.at(F, bx, by, 0.05), k.at(F, ax, ay, 0.05), FRAME);
+    k.quad(k.at(F, ax, ay, depth), k.at(F, bx, by, depth), k.at(F, bx, by, pane), k.at(F, ax, ay, pane), FRAME);
   }
 
   const innerW = w - 2 * rim, bar = 0.14;
   for (let i = 1; i <= 2; i++) {
     const f = i / 3;
     const head = y + h - rim - 0.15 * innerW * (1 - Math.sin(Math.PI * f));
-    k.boxF(F, t + rim + innerW * f - bar / 2, y + rim, bar, head - y - rim, 0.05, 0.13, FRAME);
+    k.boxF(F, t + rim + innerW * f - bar / 2, y + rim, bar, head - y - rim, pane, depth - 0.01, FRAME);
   }
   for (let i = 0; i < 3; i++) {
     const left = t + rim + innerW * i / 3 + (i === 0 ? 0 : bar / 2);
     const right = t + rim + innerW * (i + 1) / 3 - (i === 2 ? 0 : bar / 2);
-    k.boxF(F, left, y + transom * h - bar / 2, right - left, bar, 0.05, 0.13, FRAME);
+    k.boxF(F, left, y + transom * h - bar / 2, right - left, bar, pane, depth - 0.01, FRAME);
   }
   return k.outline(t, y, w, h, 'segmental', archWidth);
 }
@@ -122,6 +126,26 @@ function northFace(k: Kit) {
     k.quad(k.at(F, a, b), k.at(F, a, b, -0.1), k.at(F, c, d, -0.1), k.at(F, c, d), BRICK);
   }
   cornice(k, F, 15.0, 0.36);
+}
+
+function thirdSouthStack(k: Kit) {
+  const [x, z] = SOUTH_THIRD.a;
+  const [bx, bz] = SOUTH_THIRD.b;
+  const f = k.edge(x, z + 0.26, bx, bz + 0.26, [0, 1]);
+  const station = 806.54 - x;
+  const openings = [
+    northWindow(k, f, station, 3.49, 2.88, 3.33, 0.74, 0.20, 'glass:#3e4a4e', 0.16),
+    northWindow(k, f, station, 8.08, 2.94, 2.98, 0.74, 0.23, GLASS, 0.16),
+    northWindow(k, f, station, 12.65, 3.04, 3.10, 0.74, 0.23, GLASS, 0.16),
+  ];
+  const onWall = (loop: V2[]) => loop.map(([t, y]) => k.at(f, t, y));
+  // The foreground Annex cuts off the lowest storey in this photograph.
+  k.face(onWall(k.outline(0, 3.18, f.len, 19.49 - 3.18)), BRICK, f.n, openings.map(onWall));
+  k.boxF(f, 0, 7.58, f.len, 0.24, -0.08, 0.21, STONE_C);
+  k.boxF(f, 0, 16.34, f.len, 0.34, -0.08, 0.17, STONE_C);
+  cornice(k, f, 16.71, 0.40);
+  k.boxF(f, 0, 19.49, f.len, 0.14, -0.12, 0.15, STONE_C);
+  k.boxF(f, 0, 7.83, 0.45, 8.45, 0.02, 0.15, BRICK_P);
 }
 
 /** Two clear axes at the end of the passage between the Annex and Pratt. */
@@ -208,6 +232,7 @@ const model: BuildingModel = {
     { label: 'Sandford Fleming, E end (King\'s College Circle)', a: [852.31, 1289.39], b: [852.1, 1271.46], photos: 3 },
     ...approachFacades,
     SOUTH_LANE,
+    SOUTH_THIRD,
   ],
   views: [
     { label: 'SV Galbraith Rd Oct 2020, h164 p25 front-on', lat: 43.660489, lon: -79.3954075, heading: 164, pitch: 25, fov: 75, eye: 2.5, imageSize: [800, 729], ref: '../map-pipeline/reference/photos/sandford-fleming-building/st_2020-10_h164_p25_1.jpg' },
@@ -222,6 +247,9 @@ const model: BuildingModel = {
     { label:'Baker, winter signed shoulder entrance (local door fit)', imageSize:[1140,760],
       cam:[876,1.7,1326.4], look:[851,3.65,1324.08], fov:53.13,
       ref:'https://orientation.engsci.utoronto.ca/wp-content/uploads/2021/07/sf.jpg' },
+    { label: 'Ehrenworth, south stack behind the signed Annex entrance (reprojected detail)',
+      cam: [816.6226, 2.3068, 1357.5644], look: [803.3614, 13.081, 1347.1692], fov: 45.0665, imageSize: [780, 820],
+      ref: 'https://www.engineering.utoronto.ca/wp-content/uploads/sites/28/2024/12/18013-UofT-Engineering_Final-Book-LowRes-3.pdf#page=67' },
   ],
   build(k) {
     northFace(k);
@@ -231,6 +259,7 @@ const model: BuildingModel = {
     drawPavilionPorch(k);
     drawApproach(k);
     southLane(k);
+    thirdSouthStack(k);
   },
 };
 export default model;

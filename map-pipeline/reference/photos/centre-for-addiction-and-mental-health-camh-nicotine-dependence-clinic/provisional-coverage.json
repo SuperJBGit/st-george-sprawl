@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Centre for Addiction and Mental Health (CAMH) Nicotine Dependence Clinic",
+      "label": "College stair and switchback",
+      "a": [
+        894.21,
+        1462.79
+      ],
+      "b": [
+        879.73,
+        1462.87
+      ],
+      "view": 3,
+      "note": "Raised west entrance and two ramp legs. Verify current landing, signage and rise."
+    }
+  ]
+}

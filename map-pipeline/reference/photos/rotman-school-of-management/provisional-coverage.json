@@ -4,29 +4,113 @@
       "building": "Rotman School of Management",
       "label": "Original entrance, canopy and glazed court",
       "a": [
-        722.78,
-        660.73
+        721.0957,
+        661.5111
       ],
       "b": [
-        723.21,
-        665.28
+        721.3514,
+        665.112
       ],
       "view": 1,
-      "note": "B Sutherland, 12 April 2011. Sloping glass canopy, dark ribs and multi-leaf opening. A cabinet conceals a jamb. Obtain the opposite approach to establish canopy roll, fascia depth and clear door width."
+      "note": "Sutherland, 12 April 2011. Wall attachment of the sloping canopy at Y 3.4-3.7. Opposite approach needed for fascia depth, pitch and free-edge colour."
     },
     {
       "building": "Rotman School of Management",
-      "label": "Event Hall street and sheltered approach",
+      "label": "North vestibule recessed door plane",
       "a": [
-        716.33,
-        742.8
+        717.2617,
+        742.7931
       ],
       "b": [
-        716.35,
-        744.45
+        717.2981,
+        744.4427
       ],
       "view": 5,
-      "note": "Tom Arban, 2014. Twin leaves sit beneath the lit north corner. Threshold controls were used in the final fit. A side view showing recess, jamb, plinth and first pier would settle the setback."
+      "note": "Arban, 2014. Twin recessed leaves. Photograph the first pier and both jambs from the opposite sidewalk angle to establish threshold setback."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original court dark glazed link",
+      "a": [
+        721.7051,
+        666.3875
+      ],
+      "b": [
+        721.9236,
+        668.668
+      ],
+      "view": 1,
+      "note": "Sutherland, 12 April 2011. Narrow strip between the court returns, Y 4.4-13.5. Glass and dark rails are visible through two storeys. The sign and canopy mask the lower end. An opposite oblique would constrain the plane and mullion spacing."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original court projecting bay",
+      "a": [
+        720.5785,
+        655.272
+      ],
+      "b": [
+        720.8951,
+        659.7308
+      ],
+      "view": 1,
+      "note": "Sutherland 2011, v1. At Y 5.01–5.56 m the projecting bay has a two-course fascia. Joint spacing, projection and shaded colour are estimated. Obtain a daylight side oblique including the underside and both ends."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original roof court, east range facing west",
+      "a": [
+        749.599,
+        669.8
+      ],
+      "b": [
+        749.584,
+        687.5
+      ],
+      "view": 7,
+      "note": "Rotman 2020–21 p6 aerial. Upper court only, y15.23–22.12. Two strips over the roof deck and pale sill. The transverse roof screens the southern termination. Check a near perpendicular view from an authorised west-side upper floor."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original roof court, north range facing south",
+      "a": [
+        725.1,
+        666.331
+      ],
+      "b": [
+        739.6,
+        666.262
+      ],
+      "view": 7,
+      "note": "Rotman 2020–21 p6 aerial. Y15.23–22.12. Two ribbons, intervening brick and metal eave. Bay pitch and setback are estimates. Shoot ENE from an authorised high floor to show roof intersection, shaft and west end."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original roof court, brick shaft south face",
+      "a": [
+        740.1,
+        666.26
+      ],
+      "b": [
+        746.63,
+        666.28
+      ],
+      "view": 7,
+      "note": "Rotman 2020–21 p6 aerial. Upper brick and pale cap, y20.88–24.47. End returns and exact fascia thickness require a closer elevated oblique."
+    },
+    {
+      "building": "Rotman School of Management",
+      "label": "Original roof court, brick shaft west face",
+      "a": [
+        740.02,
+        660.35
+      ],
+      "b": [
+        740.01,
+        666.1
+      ],
+      "view": 7,
+      "note": "Rotman 2020–21 p6 aerial. West upper shaft and pale cap, y22.0–24.47. Lower service features obscured by the wing. Include cap and lower roof corner from authorised upper floor."
     }
   ]
 }

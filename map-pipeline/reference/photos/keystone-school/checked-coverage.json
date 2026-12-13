@@ -11,7 +11,7 @@
         677.46,
         225.68
       ],
-      "note": "The exposed south half of the east front, Y 4.76\u20138.32. Recess under the overhanging storey, two pairs of round columns, pale beam face, boarded blind panels and three glazed lights.",
+      "note": "The exposed south half of the east front, Y 4.76–8.32. Recess under the overhanging storey, two pairs of round columns, pale beam face, boarded blind panels and three glazed lights.",
       "view": 0
     },
     {
@@ -39,7 +39,7 @@
         677.5,
         223.44
       ],
-      "note": "Tall sash on the north half of the street wall, Y 2.03\u20134.62, and visible upper companion at Y 6.19\u20137.88. Needles interrupt both openings at their northern jamb.",
+      "note": "Tall sash on the north half of the street wall, Y 2.03–4.62, and visible upper companion at Y 6.19–7.88. Needles interrupt both openings at their northern jamb.",
       "view": 0
     },
     {
@@ -53,7 +53,7 @@
         675.75,
         219.11
       ],
-      "note": "Eastern north gable. Two upper rectangular sash, belt and paired attic lights. Strongest Y 4.62\u201311.84. Blank lower brick is visible between trees and stair.",
+      "note": "Eastern north gable. Two upper rectangular sash, belt and paired attic lights. Strongest Y 4.62–11.84. Blank lower brick is visible between trees and stair.",
       "view": 1
     },
     {
@@ -67,7 +67,7 @@
         665.27,
         218.9
       ],
-      "note": "Western north gable and visible sash, including the lower slit near X 661.32. Y 1.98\u20138.49 on exposed parts and attic lights to a 13.05 m roof apex. The stair blocks the eastern jambs.",
+      "note": "Western north gable and visible sash, including the lower slit near X 661.32. Y 1.98–8.49 on exposed parts and attic lights to a 13.05 m roof apex. The stair blocks the eastern jambs.",
       "view": 1
     },
     {
@@ -81,7 +81,7 @@
         670.72,
         218.97
       ],
-      "note": "Only the exposed silhouette of the north iron stair is checked in the aerial photograph. Pitch, landings, backing and stair foot are provisional.",
+      "note": "Exposed iron stair silhouette, open rails and landings visible between the two north gables. From the unblocked lower landing to the upper hood. Backing and lower treads are interrupted.",
       "view": 1
     },
     {
@@ -95,8 +95,22 @@
         659.7,
         219.39
       ],
-      "note": "Lower west wing facing north. One horizontally paired sash around X 655.64\u2013657.50, Y 3.70\u20134.77. The 6.36 m eave and visible upper wall down to the boundary lip are checked.",
+      "note": "Lower west wing facing north. One horizontally paired sash around X 655.64–657.50, Y 3.70–4.77. The 6.36 m eave and visible upper wall down to the boundary lip are checked.",
       "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "South porch cheek and paired column piers",
+      "a": [
+        677.43,
+        230.95
+      ],
+      "b": [
+        674.56,
+        230.89
+      ],
+      "note": "Porch cheek with address plaque, stone pier caps, paired shafts and the covered south side of the approach, Y .06–4.77. Hedge masks the lower eastern end.",
+      "view": 0
     }
   ]
 }

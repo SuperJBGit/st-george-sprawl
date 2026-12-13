@@ -1,3 +1,46 @@
 {
-  "facades": []
+  "facades": [
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "West glazed projection",
+      "a": [
+        654.803,
+        546.17
+      ],
+      "b": [
+        654.798,
+        547.1
+      ],
+      "view": 6,
+      "note": "Ground only, Y0.02–2.32. Single grey opaque door with handle and raised threshold, seen from the rear court."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "North porch return",
+      "a": [
+        674.984,
+        544.032
+      ],
+      "b": [
+        671.567,
+        543.887
+      ],
+      "view": 2,
+      "note": "Y2.14–4.17. Three unequal arched north lights in brick reveals, centre taller."
+    },
+    {
+      "building": "Lambda Chi Alpha",
+      "label": "East projecting bay centre",
+      "a": [
+        680.288,
+        550.46
+      ],
+      "b": [
+        680.282,
+        551.88
+      ],
+      "view": 0,
+      "note": "Central projected face only, two rectangular sash at Y1.88–4.29 and Y5.74–8.00. Basement light below on same facet."
+    }
+  ]
 }

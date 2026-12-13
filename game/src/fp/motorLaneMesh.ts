@@ -113,17 +113,27 @@ export function motorLaneMesh(deck: RoadMeshData, features: MotorLaneFeature[], 
   geometry.setAttribute('laneAcross',new THREE.Float32BufferAttribute(across,1));
   geometry.computeVertexNormals();
   const material = new THREE.MeshStandardMaterial({vertexColors:true,roughness:.93,transparent:true,depthWrite:false});
+  const spadinaVisibility = {value:1};
+  material.userData.spadinaVisibility = spadinaVisibility;
   material.onBeforeCompile = shader => {
+    shader.uniforms.spadinaVisibility = spadinaVisibility;
     shader.uniforms.paintGrain = { value: grain };
     shader.vertexShader = 'attribute float laneAcross; varying float laneU; varying vec2 paintXZ;\n'+shader.vertexShader.replace(
       '#include <begin_vertex>','#include <begin_vertex>\nlaneU=laneAcross; paintXZ=position.xz;');
-    shader.fragmentShader = 'varying float laneU; varying vec2 paintXZ; uniform sampler2D paintGrain;\n'+shader.fragmentShader.replace(
+    shader.fragmentShader = 'varying float laneU; varying vec2 paintXZ; uniform sampler2D paintGrain; uniform float spadinaVisibility;\n'+shader.fragmentShader.replace(
       '#include <color_fragment>',`
         #include <color_fragment>
         float footprint = max(.001, fwidth(laneU));
         float left = max(-.05, laneU-footprint*.5);
         float right = min(.05, laneU+footprint*.5);
-        diffuseColor.a *= clamp((right-left)/footprint,0.,1.) * (1.-smoothstep(.28,.70,footprint));
+        // Preserve the analytic stripe through the foreshortened College approach.
+        // The middle-distance tile also integrates thin dashes falling between samples.
+        vec2 edge = min(paintXZ-vec2(368.,1296.4),vec2(410.,1436.8)-paintXZ);
+        float corridor = smoothstep(0.,2.,min(edge.x,edge.y))*spadinaVisibility;
+        // Extend lane visibility with the 2.5x ground window. Keep the integrated
+        // stripe coverage below, so a subpixel dash never becomes a solid bar.
+        float fade = mix(smoothstep(.70,1.75,footprint),smoothstep(1.625,3.75,footprint),corridor);
+        diffuseColor.a *= clamp((right-left)/footprint,0.,1.) * (1.-fade);
         float fleck = texture2D(paintGrain,paintXZ/.73).r;
         diffuseColor.a *= .83+.17*smoothstep(.08,.78,fleck);
         diffuseColor.rgb *= .95+.10*fleck;

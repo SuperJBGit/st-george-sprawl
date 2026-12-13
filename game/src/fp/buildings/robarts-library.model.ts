@@ -142,7 +142,8 @@ function eastProwBase(k: Kit) {
   const f=faceBetween(k,EAST_SOUTH,EAST_TIP,[.50,.86]), back=.44, front=1.24;
   const left=f.len*.26, right=f.len*.71, opening=right-left;
   stackUpright(k,f,0,left,0,32.1,back,front);
-  stackUpright(k,f,right,f.len-right,0,32.1,back,front);
+  stackUpright(k,f,right,f.len-right-.29,0,4.34,back,front);
+  stackUpright(k,f,right,f.len-right,4.34,32.1,back,front);
   stackSlab(k,f,left,opening,16.35,18.0,front);
   stackSlab(k,f,left,opening,24.55,26.05,front);
   stackSlab(k,f,left,opening,30.6,32.1,front);
@@ -342,6 +343,121 @@ function upperStackRun(k: Kit,a: V2,b: V2,bays: number) {
   k.boxF(f,0,61.14,f.len,.55,.43,.72,CAST);
 }
 
+
+// San Juan, November 2008. The northeast edge of 1023 faces St George.
+// Keep the outboard corner tight to the existing south pier and path 264.
+function streetPorch(k:Kit) {
+  const f=faceBetween(k,EAST_TIP,[677.24,750.28],[.5,-.866]);
+  const door=3.42, end=f.len-.88, front=1.18;
+  for(const [a,b] of [[0,1.32],[2.35,door],[end,f.len]]) {
+    if(!a) {
+      stackUpright(k,f,.20,b-.20,0,4.34,.16,front);
+      stackUpright(k,f,0,b,4.34,16.35,.16,front);
+    } else stackUpright(k,f,a,b-a,0,16.35,.16,front);
+  }
+  for(const [a,b] of [[1.32,2.35],[door,end]]) {
+    const w=b-a;
+    if(a===door){
+      panel(k,f,a,0,w,2.94,.16,'paint:#171918');
+      glazing(k,f,a,.001+w,0,2.37,.195,1,2,{glass:'glass:#182221'});
+      for(const x of [a+.04,b-.09]) k.boxF(f,x,.01,.055,2.45,.21,.30,METAL);
+      for(const x of [a+w/2-.14,a+w/2+.10]) k.boxF(f,x,.83,.036,.48,.24,.355,'metal:#9b9181');
+      for(const y of [.12,2.34]) k.boxF(f,a,y,w,.095,.215,.302,METAL);
+    } else {
+      glazing(k,f,a,w,.05,2.94,.28,1,1,{glass:LOWER_GLASS});
+      k.boxF(f,a,.04,w,.11,.31,.86,AGG);
+    }
+    stackSlab(k,f,a,w,2.91,4.34,front);
+    k.boxF(f,a,2.91,w,.19,.14,.418,SOFFIT);
+    glazing(k,f,a,w,4.34,12.2,.28,1,a===door?2:1,{glass:LOWER_GLASS});
+    k.boxF(f,a,6.42,w,.125,.31,.43,METAL);
+    k.boxF(f,a,6.93,w,.105,.31,.43,METAL);
+    k.boxF(f,a,4.325,w,.07,.26,1.21,CAST);
+    stackSlab(k,f,a,w,12.2,13.8,1.62);
+    panel(k,f,a,13.8,w,2.55,.27,'paint:#252b2b');
+  }
+  // Diagonal coffer webs in the exposed transfer band.
+  k.boxF(f,0,12.02,f.len,.16,.12,1.66,SOFFIT);
+  for(let i=0;i<9;i++){
+    const a=f.len*i/9,b=f.len*(i+1)/9;
+    const web=faceBetween(k,plan(k,f,a,i%2?.32:1.59),plan(k,f,b,i%2?1.59:.32),[1,0]);
+    k.boxF(web,0,11.84,web.len,.16,-.045,.045,CAST);
+  }
+  stackSlab(k,f,0,f.len,16.35,18,1.24,1);
+  for(const [a,b] of [[0,1.32],[end,f.len]]) stackUpright(k,f,a,b-a,18,35.06,.16,1.18);
+  panel(k,f,1.32,18,end-1.32,17.1,.23,'paint:#252b2b');
+  stackSlab(k,f,1.32,end-1.32,24.55,26.05,1.24);
+  glazing(k,f,1.32,end-1.32,26.05,30.6,.44,2,2,{glass:LOWER_GLASS});
+  stackSlab(k,f,1.32,end-1.32,30.6,32.1,1.24);
+  // A recessed shadow plane in front of the opaque City cap. No ground
+  // door inferred in the south slot. Keep the full reveal to the beam.
+  const se=faceBetween(k,EAST_SOUTH,EAST_TIP,[.5,.86]);
+  const a=se.len*.26, w=se.len*.45;
+  panel(k,se,a,0,w,16.35,.39,'paint:#252b2b');
+  for(const x of [a,a+w]) k.boxF(se,x-.035,.01,.07,16.3,.37,.57,AGG);
+  const tip=faceBetween(k,plan(k,f,0,front),plan(k,faceBetween(k,EAST_SOUTH,EAST_TIP,[.5,.86]),Math.hypot(5.94,3.39),1.24),[1,0]);
+  courses(k,tip,0,tip.len,4.34,32.1,.015);
+  const cut=faceBetween(k,plan(k,f,.20,front),plan(k,se,se.len-.29,1.24),[1,0]);
+  courses(k,cut,0,cut.len,0,4.34,0);
+  k.face([k.at(cut,0,4.34,0),k.at(tip,0,4.34,.015),k.at(tip,tip.len,4.34,.015),k.at(cut,cut.len,4.34,0)],SOFFIT,f.n.clone().set(0,-1,0));
+  const cheek=faceBetween(k,[677.24,750.28],[676.4,747.21],[1,-.27]);
+  stackUpright(k,cheek,0,cheek.len,0,12.20,-.06,.69);
+  const back=faceBetween(k,[676.4,747.21],[673.49,745.72],[.5,-.866]);
+  stackUpright(k,back,0,back.len,0,12.18,-.05,.50);
+  // Sloping sign wall and narrow planting pocket on its inner side.
+  const c=faceBetween(k,[677.13,748.45],[677.02,744.34],[1,0]);
+  const p=(x:number,y:number,z:number)=>k.at(c,x,y,z);
+  const h=(x:number)=>3.48-1.84*x/c.len;
+  for(const d of [.22,.65])k.quad(p(0,0,d),p(c.len,0,d),p(c.len,h(c.len),d),p(0,h(0),d),CAST,c.n.clone().multiplyScalar(d>.4?1:-1));
+  k.face([p(0,h(0),.22),p(0,h(0),.65),p(c.len,h(c.len),.65),p(c.len,h(c.len),.22)],AGG);
+  for(const x of [0,c.len])k.face([p(x,0,.22),p(x,0,.65),p(x,h(x),.65),p(x,h(x),.22)],CAST);
+  for(const y of [.55,1.1,1.65,2.2,2.75])panel(k,c,0,y,Math.min(c.len,(3.46-y)*c.len/1.84),.022,.67,JOINT);
+  k.boxF(c,.65,.56,3.25,.95,.70,.78,'paint:#223f70');
+  for(let i=0;i<8;i++){
+    const x=.12+i*.45, y=.18+(i%3)*.075;
+    k.boxF(c,x,.052,.405,y,.82+.07*(i%2),1.15+.06*(i%3),'paint:#536047');
+  }
+}
+
+// Robarts bearings only. Bissell and Fisher own the continuous deck surfaces.
+function bearings(k:Kit) {
+  // Visible faces of the low stair fin on part 1034. Meet the offsets of
+  // the verified north upper skin without extending over the dark inner wall.
+  const ring:V2[]=[[655.63,734.02],[655.80,729.52],[656.40,729.12],[660.75,731.55],[660.75,732.87],[657.07,734.62]];
+  const normals=ring.slice(1).map(([x,z],i):V2=>{
+    const dx=x-ring[i][0], dz=z-ring[i][1], len=Math.hypot(dx,dz);
+    return [dz/len,-dx/len];
+  });
+  const skin=ring.map(([x,z],i):V2=>{
+    const a=normals[Math.max(0,i-1)], b=normals[Math.min(i,normals.length-1)];
+    const m=.43/(1+a[0]*b[0]+a[1]*b[1]);
+    return [x+m*(a[0]+b[0]),z+m*(a[1]+b[1])];
+  });
+  for(let i=0;i<normals.length;i++){
+    const run=faceBetween(k,skin[i],skin[i+1],normals[i]);
+    courses(k,run,0,run.len,0,34,0);
+    if(i===0||i===normals.length-1){
+      const j=i===0?0:i+1;
+      const end=faceBetween(k,ring[j],skin[j],i===0?[0,1]:[-1,0]);
+      courses(k,end,0,end.len,0,34,0);
+    }
+  }
+  const south=faceBetween(k,[631.36,785.87],[646.71,794.06],[-.47,.88]);
+  stackUpright(k,south,0,1.14,0,14.08,-.12,.95);
+  k.boxF(south,1.14,13.69,4.06,.398,.06,1.10,SOFFIT);
+  // Bissell owns its complete 16.89 m link. Butt the two scored cheeks
+  // against the library wall, either side of that corridor, never across it.
+  const wall=faceBetween(k,[630.07,720.96],[648.25,730.9],[.5,-.866]);
+  for(const t of [7.45,14.72]) {
+    stackUpright(k,wall,t,1.27,0,21.5,.08,1.04);
+    const x=t<10?t-2.6:t+1.27;
+    stackUpright(k,wall,t<10?x-.54:x+2.6,.54,0,14.95,.04,1.04);
+    stackSlab(k,wall,x,2.6,9.88,11.05,1.04,t<10?-1:1);
+    glazing(k,wall,x,2.6,11.05,13.81,.43,1,2,{glass:LOWER_GLASS});
+    stackSlab(k,wall,x,2.6,13.81,14.95,1.04,t<10?-1:1);
+  }
+}
+
 const model: BuildingModel={
   name:'Robarts Library',overlay:true,
   facades:[
@@ -358,23 +474,41 @@ const model: BuildingModel={
     {label:'Southeast upper stacks west of Fisher stair tower',a:CENTRE_W,b:CENTRE_W_LIMIT,photos:2},
     {label:'Southeast upper stacks east of Fisher stair tower',a:CENTRE_E_LIMIT,b:CENTRE_E,photos:2},
     ...robartsNorthFacades,
+    {label:'St George entrance below northeast cheek',a:EAST_TIP,b:[677.24,750.28],photos:1},
+    {label:'Robarts court junction at Bissell crossing',a:[636.61,724.53],b:[644.1,728.63],photos:2},
+    {label:'Harbord stair west jamb at Fisher bearing',a:[631.36,785.87],b:[632.37,786.41],photos:1},
   ],
   views: [
-    { label: 'Harbord wide photo fit, Clara Benson foreground', cam: [534.584,1.65,873.081], look: [556.688,10.566,849.942], fov: 45.495, imageSize:[960,720], ref: '../map-pipeline/reference/photos/robarts-library/harbord-mutovkin.jpg' },
-    { label: 'Southwest reading bay photo fit, signal at right', cam: [563.382,1.648,849.235], look: [582.177,18.835,823.336], fov: 24.726, imageSize:[960,720], ref: '../map-pipeline/reference/photos/robarts-library/southwest-lunchcase-crop.jpg' },
+    { label: 'Harbord wide photo fit, Clara Benson foreground', cam: [548.6,1.65,849.3], look: [606,33,789], fov: 60, imageSize:[960,720], ref: 'harbord-mutovkin.jpg' },
+    { label: 'Southwest reading bay photo fit, signal at right', cam: [563.382,1.648,849.235], look: [582.177,18.835,823.336], fov: 24.726, imageSize:[960,720], ref: 'southwest-lunchcase-crop.jpg' },
     { label: 'Huron west sidewalk, supplementary public view', cam: [548.252,1.65,872.9], look: [604,32,793], fov: 54 },
     { label: 'Robarts Common south entrance, September 2024', cam: [560.585,1.662,828.472], look: [571.752,9.454,800.628], fov: 48.786, imageSize:[1280,960], ref: '../map-pipeline/reference/photos/robarts-common/south-september.jpg' },
     { label: 'Robarts Common and southwest stacks, April 2024', cam: [560.838,1.632,824.635], look: [583.692,19.816,805.200], fov: 68.387, imageSize:[1280,960], ref: '../map-pipeline/reference/photos/robarts-common/south-april.jpg' },
-    { label: 'Southeast stacks behind Fisher, 2001 frontal photo', cam: [699.758,1.651,889.959], look: [685.659,11.249,863.478], fov: 41.415, imageSize:[1280,960], ref: '../map-pipeline/reference/photos/robarts-library/southeast-mutovkin.jpg' },
-    { ...robartsNorthViews[0], imageSize:[1280,817], ref:'../map-pipeline/reference/photos/robarts-library/north-hitchcock-2015.jpg' },
-    { ...robartsNorthViews[1], imageSize:[960,628], ref:'../map-pipeline/reference/photos/robarts-library/north-laurameta-2026.jpg' },
-    { label:'East stacks beside Fisher, winter pedestrian oblique', cam:[697.344,1.652,817.661], look:[672.983,22.423,800.152], fov:95.389, imageSize:[1280,524], ref:'../map-pipeline/reference/photos/robarts-library/east-lunchcase.jpg' },
+    { label: 'Southeast stacks behind Fisher, 2001 frontal photo', cam: [699.758,1.651,889.959], look: [685.659,11.249,863.478], fov: 41.415, imageSize:[1280,960], ref: 'southeast-mutovkin.jpg' },
+    { ...robartsNorthViews[0], cam:[549.5,1.65,656.9],look:[602,34,707],fov:60, imageSize:[1280,817], ref:'north-hitchcock-2015.jpg' },
+    { ...robartsNorthViews[1], imageSize:[960,628], ref:'north-laurameta-2026.jpg' },
+    { label:'East stacks beside Fisher, winter pedestrian oblique', cam:[697.344,1.652,817.661], look:[672.983,22.423,800.152], fov:95.389, imageSize:[1280,524], ref:'east-lunchcase.jpg' },
     { label:'Harbord lower stack bays and pier feet, supplementary path view', cam:[613,1.65,817.54], look:[615.60,7.30,794.90], fov:74, imageSize:[960,720] },
     { label:'Original library entrance stair from the Harbord footpath', cam:[636.5,1.65,823.8], look:[637.8,6.9,791], fov:66, imageSize:[840,530] },
-    { label:'Harbord entrance and lower stacks, January 2026', cam:[632.193,1.65,856.279], look:[635.779,15.173,826.494], fov:104.346, imageSize:[1280,524], ref:'../map-pipeline/reference/photos/robarts-library/harbord-winter-lunchcase.jpg' },
+    { label:'Harbord entrance and lower stacks, January 2026', cam:[632.193,1.65,856.279], look:[635.779,15.173,826.494], fov:104.346, imageSize:[1280,524], ref:'harbord-winter-lunchcase.jpg' },
     { label:'St George sidewalk, original library pier bases', cam:[690.777,1.65,775.5], look:[676.60,7.0,760.40], fov:72, imageSize:[960,720] },
+    {label:'DSAI · frontal Huron curtain, diagonal shoe and undercroft',cam:[515,16.68,752.02],look:[568,16.68,752.02],fov:73.09,imageSize:[1080,575],ref:'https://dsai.ca/wp-content/uploads/Robarts-exterior-4.jpg'},
+    {label:'DSAI · winter northwest oblique, Common structure and the original stacks',cam:[381,104,607],look:[599,70,794],fov:68,imageSize:[1080,650],ref:'https://dsai.ca/wp-content/uploads/Robarts-exterior-2-2.jpg'},
+    {label:'DSAI · spring plaza at the folded south entrance',cam:[570,1.70,836],look:[583,17,786],fov:48,imageSize:[864,1080],ref:'https://dsai.ca/wp-content/uploads/Robarts-Common-May-2025.jpg'},
+    {"label": "St George autumn", "ref": "fall.jpg", "cam": [685.95, 1.56, 747.05], "look": [679, 8.8, 751.9], "fov": 90, "imageSize": [720, 1080]},
+    {"label": "Court from steps", "ref": "bl1.jpg", "cam": [672.3, 1.65, 718.2], "look": [651, 6.2, 716.7], "fov": 55, "imageSize": [1080, 720]},
+    {"label": "St George south approach", "ref": "fall.jpg", "cam": [691.5, 1.4, 758.6], "look": [680.1, 4.6, 751.6], "fov": 54, "imageSize": [900, 740]},
+    {"label": "St George north approach", "ref": "fall.jpg", "cam": [683.6, 1.43, 742.7], "look": [679, 4.4, 750.8], "fov": 65, "imageSize": [900, 740]},
+    {"label": "St George soffit", "ref": "fall.jpg", "cam": [684, 1.45, 747], "look": [680, 10.3, 751.5], "fov": 79, "imageSize": [800, 900]},
+    {"label": "Fisher bearing", "ref": "harbord-winter-lunchcase.jpg", "cam": [626, 1.55, 802], "look": [631.8, 9.8, 786.5], "fov": 66, "imageSize": [900, 720]},
+    {"label": "Court stair approach", "ref": "reverse.jpg", "cam": [670.4, 1.55, 718.4], "look": [643, 13, 723.3], "fov": 69, "imageSize": [720, 960]},
+    {"label": "West service approach", "ref": "fac.jpg", "cam": [553.6, 1.55, 730], "look": [571, 6, 744], "fov": 74, "imageSize": [900, 720]},
+    {"label": "Porch grade close", "ref": "fall.jpg", "cam": [686.55, 1.54, 746.5], "look": [679.3, 3.24, 751.1], "fov": 55, "imageSize": [960, 784]},
+    {label:'Sign wall from St George',ref:'fall.jpg',cam:[685.6,1.56,748.1],look:[678.7,3.25,749.2],fov:61,imageSize:[960,790]},
+    {label:'West bearing at Bissell',ref:'bl1.jpg',cam:[630,1.55,705],look:[643,11,719],fov:64,imageSize:[720,960]},
   ],
   build(k) {
+    streetPorch(k); bearings(k);
     buildRobartsHarbordStair(k);
     buildRobartsCommon(k);
     buildRobartsNorth(k);

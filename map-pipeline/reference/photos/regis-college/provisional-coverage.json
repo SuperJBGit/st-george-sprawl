@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Christie west",
+      "a": [
+        1314.41,
+        997.6
+      ],
+      "b": [
+        1313.87,
+        1022.28
+      ],
+      "building": "Regis College",
+      "view": 0,
+      "note": "April 2025 west arrangement and dormers. Check sash groups behind the hedge."
+    },
+    {
+      "label": "Christie south",
+      "a": [
+        1313.87,
+        1022.28
+      ],
+      "b": [
+        1325.97,
+        1021.79
+      ],
+      "building": "Regis College",
+      "view": 3,
+      "note": "March corner view. Verify lower bays behind signal and hedge from Wellesley. South bays step out at the middle. Map endpoint projected onto the registered frontage, stopping short of the solarium."
+    },
+    {
+      "label": "Fontbonne cheek",
+      "a": [
+        1358,
+        1023.2
+      ],
+      "b": [
+        1358.03,
+        1026.55
+      ],
+      "building": "Regis College",
+      "view": 6,
+      "note": "2026 entrance oblique. Check vent and door from garden. Upper windows inferred from frontal."
+    },
+    {
+      "label": "North gable",
+      "a": [
+        1314.41,
+        997.6
+      ],
+      "b": [
+        1322.61,
+        997.53
+      ],
+      "building": "Regis College",
+      "view": 0,
+      "note": "April west photo. Gable mass only. Confirm windows and chimney in a north-end shot."
+    },
+    {
+      "label": "Atrium doors",
+      "a": [
+        1346.61,
+        1023.39
+      ],
+      "b": [
+        1358,
+        1023.2
+      ],
+      "building": "Regis College",
+      "view": 6,
+      "note": "May 2026. Check ramp profile, lantern depth and step edges with side-on survey."
+    }
+  ]
+}

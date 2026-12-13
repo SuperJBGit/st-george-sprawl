@@ -1,0 +1,200 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "St Joseph colonnade",
+      "a": [
+        1460.69,
+        910.05
+      ],
+      "b": [
+        1517.71,
+        908.55
+      ],
+      "view": 2,
+      "note": "2020/21 survey. Paired openings, elevated landing and recessed entrance. Stairs and pier spacing estimated.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "West dormitory",
+      "a": [
+        1451.78,
+        963.25
+      ],
+      "b": [
+        1450.43,
+        915.72
+      ],
+      "view": 5,
+      "note": "Fig 47, paired sash, stair projection. Lane-grade extent provisional.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "West garden",
+      "a": [
+        1461.06,
+        923.27
+      ],
+      "b": [
+        1461.738,
+        947.1
+      ],
+      "view": 9,
+      "note": "Fig 51. Interior turn to garden. Stop at planting.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Seminary lights",
+      "a": [
+        1484.5,
+        942.02
+      ],
+      "b": [
+        1484.32,
+        922.65
+      ],
+      "view": 10,
+      "note": "Fig 52. Pointed upper lights and rectangular lower windows.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Newman entrance",
+      "a": [
+        1470.44,
+        940.26
+      ],
+      "b": [
+        1480.21,
+        940.15
+      ],
+      "view": 11,
+      "note": "Fig 53. Arched entrance, paired narrow lights and steep gable. Ivy masks trim.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Library and addition",
+      "a": [
+        1514.83,
+        958.4
+      ],
+      "b": [
+        1514.13,
+        922.27
+      ],
+      "view": 13,
+      "note": "Figs 55–56. Narrow openings, glazed bay and green spandrel groups.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "West street stair",
+      "a": [
+        1451.24,
+        912.46
+      ],
+      "b": [
+        1460.75,
+        912.21
+      ],
+      "view": 1,
+      "note": "Fig 39. Projecting block and glazed canopy.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "East street entrance",
+      "a": [
+        1517.8,
+        911.69
+      ],
+      "b": [
+        1524.63,
+        911.51
+      ],
+      "view": 0,
+      "note": "Fig 38. Offset timber door with low roof.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "West garden back",
+      "a": [
+        1477.013,
+        922.845
+      ],
+      "b": [
+        1461.06,
+        923.27
+      ],
+      "view": 9,
+      "note": "Fig 51 partial garden return above terrace.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Newman west",
+      "a": [
+        1470.73,
+        963.4
+      ],
+      "b": [
+        1470.44,
+        940.26
+      ],
+      "view": 12,
+      "note": "Fig 54. Low side windows with overhanging roof.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Newman rear",
+      "a": [
+        1480.5,
+        963.3
+      ],
+      "b": [
+        1470.73,
+        963.4
+      ],
+      "view": 6,
+      "note": "Fig 48. South gable and small high slots.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Dormitory end",
+      "a": [
+        1462.19,
+        962.98
+      ],
+      "b": [
+        1451.78,
+        963.25
+      ],
+      "view": 6,
+      "note": "Fig 48. Narrow group near west side of rear.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Addition service wall",
+      "a": [
+        1529.27,
+        958.07
+      ],
+      "b": [
+        1514.83,
+        958.4
+      ],
+      "view": 8,
+      "note": "Fig 50. Upper service light and dark lower aperture.",
+      "building": "Cardinal Flahiff Building"
+    },
+    {
+      "label": "Addition outer wall",
+      "a": [
+        1528.47,
+        931.75
+      ],
+      "b": [
+        1529.27,
+        958.07
+      ],
+      "view": 8,
+      "note": "Figs 38/50. Recessed upper row only.",
+      "building": "Cardinal Flahiff Building"
+    }
+  ]
+}

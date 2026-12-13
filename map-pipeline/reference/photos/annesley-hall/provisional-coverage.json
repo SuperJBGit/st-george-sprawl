@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Annesley Hall",
+      "label": "Charles turret and gable",
+      "a": [
+        1235.92,
+        566.34
+      ],
+      "b": [
+        1247.64,
+        571.22
+      ],
+      "view": 2,
+      "note": "The Charles-side frame shows the ivy-covered red-brick curved gable and chimney silhouette, pale stone-edged small upper openings, and the adjacent projecting polygonal turret with a dark domed cap and projecting stone-framed window stack. Side oblique clarifies its offset from the front gable. Both views lose parts of the ground and east return."
+    }
+  ]
+}

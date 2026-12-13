@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College southeast bank row west shop",
+      "label": "College dental shop",
+      "a": [
+        421.7,
+        1452.8
+      ],
+      "b": [
+        430,
+        1452.8
+      ],
+      "view": 0,
+      "note": "Two upper blind windows over the green sign and recessed glass doors. Check the west door use."
+    }
+  ]
+}

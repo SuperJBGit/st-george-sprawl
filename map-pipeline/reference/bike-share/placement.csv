@@ -1,0 +1,53 @@
+operator_id,name,capacity,configuration,GBFS X,GBFS Z,render X,render Z,offset m,row angle game deg,rows,alignment,distance to 2025 interpreted midpoint m
+7002,St. George St / Bloor St W,19,REGULAR,706.108,467.874,706.338,468.813,0.97,90.1,1,City 2025,0.0
+7003,Madison Ave / Bloor St W,15,REGULAR,451.949,407.266,451.949,406.266,1.0,-89.84,2,curb estimate,
+7004,University Ave / Elm St,35,VAULT,1167.655,1825.108,1168.655,1825.108,1.0,-90.42,2,curb estimate,
+7006,Bay St / College St (East Side),31,REGULAR,1585.606,1492.72,1583.606,1492.72,2.0,88.87,1,curb estimate,
+7007,College St / Huron St,19,REGULAR,537.264,1452.783,536.264,1455.783,3.16,-91.19,1,curb estimate,
+7008,Wellesley St W / Queen's Park Cres,19,REGULAR,1165.382,1033.032,1153.472,1038.183,12.98,0.55,1,City 2025,0.0
+7026,Bay St / St. Joseph St,15,REGULAR,1589.357,908.27,1589.357,908.27,0.0,89.21,1,curb estimate,
+7029,Bay St / Bloor St W (East Side),15,REGULAR,1581.656,456.876,1581.656,456.876,0.0,90.09,1,curb estimate,
+7030,Bay St / Wellesley St W,35,REGULAR,1576.361,1070.109,1570.361,1064.109,8.49,-90.47,1,curb estimate,
+7058,Huron St / Harbord St,39,VAULT,562.088,821.038,563.088,821.038,1.0,89.54,2,curb estimate,
+7061,Dalton Rd / Bloor St W,15,REGULAR,132.073,397.965,131.073,397.965,1.0,89.6,1,curb estimate,
+7063,Queen's Park / Bloor St W,23,REGULAR,1184.357,453.912,1184.357,453.912,0.0,89.7,1,curb estimate,
+7066,Willcocks St / St. George St,15,REGULAR,691.735,1044.439,690.735,1040.439,4.12,0.38,1,curb estimate,
+7078,College St / Major St,15,REGULAR,131.095,1398.225,148.973,1402.592,18.4,-89.99,1,City 2025,0.0
+7127,Bay St / Scollard St,15,REGULAR,1585.678,144.788,1585.678,143.788,1.0,-179.15,1,curb estimate,
+7131,Taddle Creek Park,15,REGULAR,876.034,203.05,876.034,203.05,0.0,-90.19,1,curb estimate,
+7132,Kendal Ave / Spadina Rd,9,REGULAR,368.911,3.484,370.911,4.484,2.24,90.04,1,curb estimate,
+7161,Beverley St / College St,23,REGULAR,740.83,1586.306,743.83,1586.306,3.0,89.9,1,curb estimate,
+7162,Hayter St / La Plante Ave,23,REGULAR,1544.121,1627.129,1544.121,1622.129,5.0,-0.34,1,curb estimate,
+7170,Spadina Ave / Willcocks St,15,REGULAR,396.233,1007.004,402.233,1007.004,6.0,90.06,1,curb estimate,
+7190,St. George St / Hoskin Ave,15,REGULAR,717.144,861.303,713.144,861.303,4.0,88.58,1,curb estimate,
+7235,Bay St / College St (West Side) - SMART,16,SMARTMAPFRAME,1564.727,1527.182,1564.727,1529.182,2.0,-91.13,1,curb estimate,
+7248,Baldwin St / Spadina Ave - SMART,20,SMARTMAPFRAME,415.812,1790.822,415.812,1786.822,4.0,-179.21,1,curb estimate,
+7250,Ursula Franklin St / St. George St - SMART,16,SMARTMAPFRAME,685.305,1248.458,678.911,1241.06,9.78,0.55,1,City 2025,0.0
+7252,Robert St / Bloor St W - SMART,18,SMARTMAPFRAME,245.561,482.409,246.561,482.409,1.0,-177.86,2,curb estimate,
+7273,Bay St / Charles St W - SMART,20,SMARTMAPFRAME,1560.955,597.841,1538.997,599.461,22.02,6.94,1,City 2025,1.0
+7276,Bloor St W / Balmuto St,11,REGULAR,1681.46,441.973,1681.46,441.973,0.0,-91.5,1,curb estimate,
+7281,Charles St W / Balmuto St - SMART,24,SMARTMAPFRAME,1697.787,605.933,1689.683,610.359,9.23,2.48,1,City 2025,7.62
+7285,Spadina Ave / Harbord St - SMART,36,SMARTMAPFRAME,399.566,863.415,401.566,863.415,2.0,90.34,1,curb estimate,
+7335,Bay St / Bloor St W (West Side),19,REGULAR,1556.598,471.025,1555.598,471.025,1.0,-89.91,1,curb estimate,
+7358,Gailbraith Rd / King's College Rd,17,VAULT,821.835,1277.472,824.835,1276.472,3.16,177.56,1,curb estimate,
+7384,Cumberland St / Bay St -  SMART,9,SMARTMAPFRAME,1536.553,326.005,1536.553,327.005,1.0,-179.34,1,curb estimate,
+7389,College Park - Gerrard Entrance,25,REGULAR,1694.702,1697.051,1690.702,1692.051,6.4,91.38,1,curb estimate,
+7419,Bloor St W / Huron St,27,REGULAR,528.741,428.964,528.741,428.964,0.0,-179.9,1,curb estimate,
+7457,Queen's Park Cres W / Hoskin Ave,23,REGULAR,1076.378,794.932,1076.378,795.932,1.0,-63.67,1,curb estimate,
+7502,University Ave / College St (East),20,REGULAR,1252.262,1452.462,1244.796,1452.668,7.47,0.4,1,City 2025,0.0
+7531,541 Huron St - SMART,20,SMARTMAPFRAME,561.789,72.229,561.946,72.337,0.19,89.71,1,City 2025,0.0
+7543,Nassau St / Bellevue Ave,15,REGULAR,22.138,1684.05,23.138,1684.05,1.0,89.6,1,curb estimate,
+7545,Baldwin St / Henry St,15,REGULAR,853.197,1782.746,853.197,1779.746,3.0,0.18,1,curb estimate,
+7546,Ross St / Cecil St - SMART,18,SMARTMAPFRAME,616.579,1627.959,616.579,1633.959,6.0,0.03,1,curb estimate,
+7547,Orde St / McCaul St,15,REGULAR,953.837,1585.364,953.837,1583.364,2.0,180.0,1,curb estimate,
+7548,St. Joseph St / Bay St - SMART,20,SMARTMAPFRAME,1591.629,868.258,1589.629,874.258,6.32,89.01,1,curb estimate,
+7600,Ursula Franklin St / Huron St - SMART,20,SMARTMAPFRAME,611.761,1229.693,611.761,1230.693,1.0,-0.45,1,curb estimate,
+7667,Spadina Ave / Sussex Ave,15,REGULAR,362.384,717.197,362.384,717.197,0.0,-89.76,1,curb estimate,
+7710,11 Spadina Rd,18,ELECTRICBIKESTATION,369.964,302.243,369.964,306.243,4.0,-89.53,1,curb estimate,
+7762,College St / Henry St,14,REGULAR,828.974,1421.614,816.646,1437.848,20.38,0.37,1,City 2025,2.24
+7810,Avenue Rd / Cumberland St,15,VAULT,1184.026,296.649,1184.026,296.649,0.0,89.55,1,curb estimate,
+7864,Sussex Ave / St George St,15,REGULAR,663.271,665.716,657.823,666.756,5.55,2.21,1,City 2025,0.0
+7899,Queens Park Cres / College St,23,REGULAR,1167.113,1401.188,1168.113,1401.188,1.0,-90.42,1,curb estimate,
+7913,St. George St / Willcocks St,35,VAULT,695.042,1003.076,695.055,1019.72,16.64,88.81,1,City 2025,0.0
+8152,Surrey Pl / Dr. Emily Stowe Way - SMART,16,SMARTMAPFRAME,1415.331,1373.919,1414.331,1374.919,1.41,-151.57,1,curb estimate,
+8189,25 St. Mary St,15,VAULT,1652.533,691.532,1652.533,691.532,0.0,-179.71,1,curb estimate,

@@ -1,0 +1,76 @@
+{
+  "name": "Health Sciences Building",
+  "view": {
+    "label": "Norsworthy \u00b7 College Street front",
+    "cam": [
+      987.512,
+      1.68,
+      1427.5
+    ],
+    "look": [
+      984.462,
+      8.568,
+      1446.027
+    ],
+    "fov": 86.498,
+    "imageSize": [
+      1100,
+      593
+    ],
+    "ref": "https://torontosocietyofarchitects.ca/wp-content/uploads/2022/12/dalla-lana-03-toronto-society-architects-scott-norsworthy.jpg"
+  },
+  "imageSize": [
+    2000,
+    1078
+  ],
+  "sizeMetres": [
+    18.66640909090909,
+    8.28
+  ],
+  "baseElevationMetres": 12.15,
+  "startOffsetMetres": 0,
+  "bays": 10,
+  "wall": {
+    "source": "city:2632",
+    "edge": 2,
+    "label": "College west office ribbon, pilot",
+    "span": [
+      0,
+      0.22727272727272727
+    ]
+  },
+  "corners": [
+    [
+      1948,
+      668
+    ],
+    [
+      1486,
+      668
+    ],
+    [
+      1488,
+      468
+    ],
+    [
+      1950,
+      468
+    ]
+  ],
+  "openingPoints": [
+    [
+      1934,
+      562
+    ],
+    [
+      1900,
+      476
+    ],
+    [
+      1524,
+      562
+    ]
+  ],
+  "otherSills": [],
+  "calibrationNote": "Scott Norsworthy, Toronto Society of Architects, linked in view.ref. x increases to photograph left. The ten-bay span and two-storey height use the existing model as scale controls. Pixel marks are estimates at the masonry plane. This single-row pilot does not infer reveal depth or independently verify absolute building scale."
+}

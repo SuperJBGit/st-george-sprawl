@@ -13,6 +13,76 @@
       ],
       "view": 2,
       "note": "Y1.05–4.37 m. Boyd corner and Krawczyk Bloor oblique support the lower opening and pier rhythm. Door, plinth and sign widths remain estimates."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor east flank and corner mezzanine",
+      "a": [
+        669.57,
+        407.29
+      ],
+      "b": [
+        682.28,
+        407.33
+      ],
+      "view": 2,
+      "note": "[669.57, 407.29] to [682.28, 407.33], Y 3.49–25.53 checked, v2. The end projects beyond the middle and the horizontal belt crosses above the dental sign. Corner windows line up in v2 and the elevated ACO view. Keep the lower tenant door outside the height range."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west upper flank",
+      "a": [
+        641.25,
+        407.2
+      ],
+      "b": [
+        653.55,
+        407.24
+      ],
+      "view": 4,
+      "note": "[641.25, 407.2] to [653.55, 407.24], Y 4.92–25.53 checked, v4. Five stacked stations terminate at the street belt and projecting cornice. The visible end pier is bounded by the neighbour. No west end-wall credit."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor recessed middle upper bank",
+      "a": [
+        653.56,
+        405.68
+      ],
+      "b": [
+        669.56,
+        405.73
+      ],
+      "view": 3,
+      "note": "[653.56, 405.68] to [669.56, 405.73], Y 4.92–25.53 checked, v3. In the elevated ACO view the six middle axes sit behind the two flanks. The same recess is visible from the crossing. Accept the upper bank within these bounds."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west and middle shop openings",
+      "a": [
+        642.03,
+        407.2
+      ],
+      "b": [
+        668.54,
+        407.29
+      ],
+      "view": 2,
+      "note": "[642.03, 407.2] to [668.54, 407.29], Y 1.05–4.37 checked, v2. In v2 the storefront glazing, piers and awnings change depth along Bloor. v4 confirms the groups, with traffic masking the base. Accept group extents only. Tenant lettering, display layouts and door swings vary."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor west shoulder return",
+      "a": [
+        653.55,
+        405.68
+      ],
+      "b": [
+        653.55,
+        407.24
+      ],
+      "view": 4,
+      "note": "[653.55, 405.68] to [653.55, 407.24], Y 7.77–25.43 checked, v4. The narrow return joins the setback to the projecting western wing, visible incised against the central row in v4. Limit to this short return at the stated storeys."
     }
   ]
 }

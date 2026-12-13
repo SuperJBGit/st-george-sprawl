@@ -1,0 +1,186 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Gouinlock north portal",
+      "view": 4,
+      "a": [
+        1167.93,
+        1063.86
+      ],
+      "b": [
+        1180.98,
+        1063.71
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "Gouinlock north portal visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "North west flank",
+      "view": 4,
+      "a": [
+        1158.04,
+        1061.67
+      ],
+      "b": [
+        1167.9,
+        1061.55
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "North west flank visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "North east flank",
+      "view": 4,
+      "a": [
+        1180.96,
+        1061.64
+      ],
+      "b": [
+        1190.97,
+        1061.52
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "North east flank visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "Library west stacks",
+      "view": 5,
+      "a": [
+        1156.49,
+        1073.99
+      ],
+      "b": [
+        1156.35,
+        1063.94
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "Library west stacks visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "West library drum",
+      "view": 5,
+      "a": [
+        1155.24,
+        1090.98
+      ],
+      "b": [
+        1155.1,
+        1081.24
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "West library drum visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "East library drum",
+      "view": 6,
+      "a": [
+        1195.01,
+        1080.69
+      ],
+      "b": [
+        1195.27,
+        1090.39
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "East library drum visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "West court dormer range",
+      "view": 5,
+      "a": [
+        1132.3,
+        1133.39
+      ],
+      "b": [
+        1157.64,
+        1133.09
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "West court dormer range visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "East court glazed hip",
+      "view": 6,
+      "a": [
+        1198.69,
+        1132.2
+      ],
+      "b": [
+        1213.81,
+        1132.02
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "East court glazed hip visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "East court gable",
+      "view": 6,
+      "a": [
+        1216.56,
+        1094.47
+      ],
+      "b": [
+        1232.39,
+        1094.28
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "East court gable visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "Crescent East porch",
+      "view": 8,
+      "a": [
+        1251.28,
+        1137.8
+      ],
+      "b": [
+        1251.43,
+        1148.5
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "Crescent East porch visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "West Drive porch",
+      "view": 9,
+      "a": [
+        1103.26,
+        1150.53
+      ],
+      "b": [
+        1103.12,
+        1140.12
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "West Drive porch visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "East perimeter gable",
+      "view": 7,
+      "a": [
+        1240.87,
+        1096
+      ],
+      "b": [
+        1241.13,
+        1115.42
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "East perimeter gable visible field only. See findings for concealed grade and fitted depths."
+    },
+    {
+      "label": "Visitor canopy",
+      "view": 10,
+      "a": [
+        1133.74,
+        1164.8
+      ],
+      "b": [
+        1158.8,
+        1164.8
+      ],
+      "building": "Ontario Legislative Building",
+      "note": "Visitor canopy visible field only. See findings for concealed grade and fitted depths."
+    }
+  ]
+}

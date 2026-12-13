@@ -1,0 +1,74 @@
+{
+  "facades": [
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Willcocks · measured porthole wing",
+      "view": 0,
+      "a": [
+        490.66,
+        1062.3
+      ],
+      "b": [
+        529.51,
+        1062.29
+      ],
+      "note": "Willcocks upper rectangular and round windows, west run, rooftop greenhouse, recessed link and passage. Separate map intervals identify the two runs and the passage."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Willcocks · glazed passage and rooftop greenhouse",
+      "view": 4,
+      "a": [
+        477.0494,
+        1063.1804
+      ],
+      "b": [
+        490.2212,
+        1062.3189
+      ],
+      "note": "Glazed stair seam and projecting block with deep covered passage and rooftop greenhouse. Excludes the far court beyond its shadow."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Willcocks · east gabled cheek",
+      "view": 0,
+      "a": [
+        529.6606,
+        1062.44
+      ],
+      "b": [
+        529.7091,
+        1075.0899
+      ],
+      "note": "East cheek of the Willcocks porthole wing with a clipped upper gable, four small lights, pale lower masonry and a simple roof screen."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "Huron · north wing piers and glazed end",
+      "view": 1,
+      "a": [
+        545.9811,
+        1076.15
+      ],
+      "b": [
+        546.1632,
+        1127.7797
+      ],
+      "note": "North Huron wing only, from the tall glazed cleft south through the visible regular field. Five upper turquoise-fronted rows and a grouped ground strip."
+    },
+    {
+      "building": "Earth Sciences Centre",
+      "label": "5 Bancroft · red brick and recessed entrance",
+      "view": 6,
+      "a": [
+        482.2,
+        1155.26
+      ],
+      "b": [
+        504.9,
+        1155.26
+      ],
+      "note": "Recessed entry in a glazed seam, adjacent red-brick sash, lintels, short steps and the separate pale address panel. The number of leaves in the other recess is unclear."
+    }
+  ]
+}

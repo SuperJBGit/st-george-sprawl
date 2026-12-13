@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Victoria College",
+      "label": "Southeast gabled pavilion",
+      "a": [
+        1301.55,
+        675.58
+      ],
+      "b": [
+        1310.47,
+        675.26
+      ],
+      "view": 2,
+      "note": "Rectangular lower openings and glazed gable. Exact eastern bay spacing estimated."
+    },
+    {
+      "building": "Victoria College",
+      "label": "East northern four-light ground group",
+      "a": [
+        1310.44,
+        657.75
+      ],
+      "b": [
+        1310.52,
+        644.82
+      ],
+      "view": 3,
+      "note": "Four lower lights measured against the whole east wall, three second-level lights. North corner base is screened."
+    },
+    {
+      "building": "Victoria College",
+      "label": "North wall beside the apse",
+      "a": [
+        1281.96,
+        644.46
+      ],
+      "b": [
+        1278.68,
+        644.37
+      ],
+      "view": 5,
+      "note": "Only the near 3.28 m of the west flank is credited; base and door not resolved."
+    }
+  ]
+}

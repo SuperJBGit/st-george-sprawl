@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Daniels Architecture Commons",
+      "label": "Spadina paired arches and entries",
+      "a": [
+        405.1,
+        685.11
+      ],
+      "b": [
+        405.22,
+        701.31
+      ],
+      "view": 0,
+      "note": "2017 twin stone arches, recessed leaves, outer round sash and ramp turn. Stair count, grade and current signage uncertain."
+    },
+    {
+      "building": "Daniels Architecture Commons",
+      "label": "Spadina gables and splayed sash",
+      "a": [
+        405.1,
+        685.16
+      ],
+      "b": [
+        405.22,
+        701.33
+      ],
+      "view": 0,
+      "note": "White paired gables with splayed panes. Side returns, chimney and roof depth inferred."
+    }
+  ]
+}

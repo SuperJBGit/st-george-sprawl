@@ -1,0 +1,32 @@
+[
+  {
+    "name": "King's College Road",
+    "a": [
+      881.46,
+      1304.4
+    ],
+    "b": [
+      881.55,
+      1322.2
+    ],
+    "stage": "checked",
+    "work": "Tumbled paving and centre cobble drain",
+    "note": "Fleming / Discovery Lane. Elias+ 2004 north and 2006 reverse, City 2025 aerial. Matched north view (880.08, 1.92, 1321.70), heading slightly east of grid north. Profile at z1295\u20131304 remains separate. Stone sizes and 0.9% crossfall estimated.",
+    "date": "2026-12-04"
+  },
+  {
+    "name": "King's College Road",
+    "a": [
+      885.44,
+      1304.4
+    ],
+    "b": [
+      885.53,
+      1322.2
+    ],
+    "stage": "checked",
+    "work": "East walk and Discovery Lane apron edge",
+    "note": "East walk to 5.80 m from centre. Apron to +10.34 m only over z1307.39\u20131317.39. Transverse change at z1314.26. Inset finish provisional. Camera (889.1,1.65,1314) looking southwest.",
+    "date": "2026-12-04"
+  }
+]

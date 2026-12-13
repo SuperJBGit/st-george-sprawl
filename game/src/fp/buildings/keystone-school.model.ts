@@ -16,16 +16,28 @@ function wall(k:Kit,a:V2,b:V2,n:V2,offset=.065):Frame {
 function panel(k:Kit,f:Frame,t:number,y:number,w:number,h:number,mat:string,d=0) {
   k.quad(k.at(f,t,y,d),k.at(f,t+w,y,d),k.at(f,t+w,y+h,d),k.at(f,t,y+h,d),mat,f.n);
 }
-function sash(k:Kit,f:Frame,t:number,y:number,w:number,h:number,lights=1,finish=sage) {
-  k.boxF(f,t-.066,y-.072,w+.132,h+.144,.018,.112,finish);
-  panel(k,f,t,y,w,h,shadow,.125);
+type Opening = [t:number, y:number, w:number, h:number];
+function corners(k:Kit,f:Frame,[t,y,w,h]:Opening,depth:number) {
+  return [k.at(f,t,y,depth),k.at(f,t+w,y,depth),k.at(f,t+w,y+h,depth),k.at(f,t,y+h,depth)];
+}
+function piercedWall(k:Kit,f:Frame,bounds:Opening,mat:string,openings:Opening[]) {
+  k.face(corners(k,f,bounds,0),mat,f.n,openings.map(o=>corners(k,f,o,0)));
+}
+function sash(k:Kit,f:Frame,opening:Opening,lights=1,finish=sage) {
+  const [t,y,w,h]=opening;
+  const rim=corners(k,f,opening,.008), back=corners(k,f,opening,-.103);
+  for(let i=0;i<4;i++){
+    const j=(i+1)%4;
+    k.quad(rim[i],rim[j],back[j],back[i],i===2?shadow:finish);
+  }
+  panel(k,f,t,y,w,h,finish,-.102);
   const pitch=w/lights;
   for(let i=0;i<lights;i++) {
     const l=t+i*pitch+.052;
-    laboratoryPane(k,f,l,y+.055,pitch-.104,h-.11,.142,y<5.5);
-    panel(k,f,l,y+h*.61,pitch-.104,.050,finish,.154);
+    laboratoryPane(k,f,l,y+.055,pitch-.104,h-.11,-.093,y<5.5);
+    panel(k,f,l,y+h*.61,pitch-.104,.050,finish,-.073);
   }
-  k.boxF(f,t-.092,y-.116,w+.184,.09,.025,.163,stone);
+  k.boxF(f,t-.092,y-.116,w+.184,.09,-.008,.087,stone);
 }
 function board(k:Kit,f:Frame,x1:number,y1:number,x2:number,y2:number,width:number,depth:number,mat:string) {
   const len=Math.hypot(x2-x1,y2-y1);
@@ -37,32 +49,39 @@ function belt(k:Kit,f:Frame,y:number,deep=.16) {
   k.boxF(f,0,y-.094,f.len,.064,.018,deep*.77,shadow);
   k.boxF(f,0,y-.027,f.len,.088,.019,deep,pale);
 }
-function gableFace(k:Kit,f:Frame,base:number,apex:number,finish:string) {
+function gableFace(k:Kit,f:Frame,base:number,apex:number,finish:string,opening:Opening) {
   const half=f.len/2;
-  k.face([k.at(f,0,base,.01),k.at(f,f.len,base,.01),k.at(f,half,apex,.01)],finish,f.n);
+  k.face([k.at(f,0,base,.01),k.at(f,f.len,base,.01),k.at(f,half,apex,.01)],finish,f.n,[corners(k,f,opening,.01)]);
   board(k,f,-.12,base-.08,half,apex+.07,.19,.108,sage);
   board(k,f,half,apex+.07,f.len+.12,base-.08,.19,.108,sage);
 }
 function east(k:Kit) {
-  const f=wall(k,[677.36,231.20],[677.53,221.60],[1,0],.104);
+  const f=wall(k,[677.36,231.20],[677.53,221.60],[1,0],.22);
   // Only the solid north portion meets grade. The raised porch under the south half is open.
-  panel(k,f,5.52,.035,f.len-5.52,4.75,brick);
+  const low:Opening=[6.27,2.03,1.51,2.59], upper:Opening=[6.27,6.19,1.36,1.69];
+  const triple:Opening=[.22,6.01,2.66,1.85], attic:Opening=[3.15,9.49,3.34,1.05];
+  piercedWall(k,f,[5.52,.035,f.len-5.52,4.75],brick,[low]);
   panel(k,f,5.52,.039,f.len-5.52,1.21,plinth,.012);
-  panel(k,f,0,4.79,f.len,eave-4.79,brick);
-  const bay=2.66;
-  sash(k,f,.22,6.01,bay,1.85,3);
+  piercedWall(k,f,[0,4.79,f.len,eave-4.79],brick,[upper,triple]);
+  sash(k,f,triple,3);
   for(const t of [.10,1.00,1.90,2.82,3.64,4.45,5.29]) {
-    k.boxF(f,t,5.12,.105,2.94,.030,.128,pale);
+    if(t+.105<=triple[0] || t>=triple[0]+triple[2]) {
+      k.boxF(f,t,5.12,.105,2.94,.030,.128,pale);
+    } else {
+      k.boxF(f,t,5.12,.105,.89,.030,.128,pale);
+      k.boxF(f,t,7.86,.105,.20,.030,.128,pale);
+    }
   }
-  for(const y of [4.94,5.21,5.92,7.60,8.08])belt(k,{...f,len:5.53},y,.149);
-  sash(k,f,6.27,2.03,1.51,2.59,1,shadow);
-  sash(k,f,6.27,6.19,1.36,1.69,1,shadow);
+  for(const y of [4.94,5.21,5.92,8.08])belt(k,{...f,len:5.53},y,.149);
+  belt(k,{...f,o:k.at(f,2.88,0),len:2.65},7.60,.149);
+  sash(k,f,low,1,shadow);
+  sash(k,f,upper,1,shadow);
   k.boxF(f,5.58,1.86,3.08,.103,.027,.109,'paint:#a9876e');
   k.boxF(f,-.025,4.76,5.55,.26,.04,.175,pale);
   belt(k,f,eave,.238);
   for(let i=0;i<41;i++)k.boxF(f,i*.225+.046,eave-.20,.085,.093,.122,.183,sage);
-  gableFace(k,f,eave+.025,12.845,redShingles);
-  sash(k,f,3.15,9.49,3.34,1.05,3,sage);
+  gableFace(k,f,eave+.025,12.845,redShingles,attic);
+  sash(k,f,attic,3,sage);
   const cheek=wall(k,[677.53,221.60],[675.71,221.56],[0,-1]);
   panel(k,cheek,0,.045,cheek.len,eave-.05,brick);
   panel(k,cheek,0,.065,cheek.len,1.24,plinth,.014);belt(k,cheek,eave);
@@ -89,11 +108,17 @@ function entry(k:Kit) {
   for(let i=0;i<13;i++)k.boxF(south,.12+i*.59,4.747,.028,.024,-ceiling.d+.035,-.034,sage);
   const fill:V2[]=[...keystoneRecess,[669.58,225.52],[677.44,225.52]];
   k.prism(fill,.039,4.78,brick);
-  const door=wall(k,[671.8,231.02],[671.8,229.55],[1,0],.043);
-  panel(k,door,0,.048,door.len,4.71,brick);
-  k.boxF(door,.16,s.deck,1.32,2.43,.01,.13,shadow);
-  panel(k,door,.24,s.deck+.06,1.16,2.27,'paint:#575347',.139);
-  panel(k,door,.33,s.deck+.64,.96,1.56,'paint:#474940',.150);
+  const door=wall(k,[671.8,231.02],[671.8,229.55],[1,0],.19);
+  const mouth:Opening=[.20,s.deck+.02,1.22,2.38];
+  piercedWall(k,door,[0,.048,door.len,4.71],brick,[mouth]);
+  const jamb=corners(k,door,mouth,.004),inside=corners(k,door,mouth,-.14);
+  for(let i=0;i<4;i++){
+    const j=(i+1)%4;
+    k.quad(jamb[i],jamb[j],inside[j],inside[i],shadow);
+  }
+  panel(k,door,...mouth,shadow,-.14);
+  panel(k,door,.24,s.deck+.06,1.16,2.27,'paint:#575347',-.13);
+  panel(k,door,.33,s.deck+.64,.96,1.56,'paint:#474940',-.12);
   const deck={cx:(topX+669.63)/2,cz:229.32,w:topX-669.63,d:3.18};
   k.box(deck,.04,s.deck,deepBrick,'concrete:#b9aa98');
   for(let i=0;i<s.count;i++) {
@@ -138,38 +163,45 @@ function southReturn(k:Kit) {
   panel(k,line,0,4.875,line.len,eave-4.875,brick);
   belt(k,line,eave,.19);
   const rim:V2[]=[[672.28,231.09],[673.08,231.66],[675.21,231.70],[676.06,231.16]];
-  k.prism(rim,4.05,7.22,sage);
+  k.prism(rim,4.05,4.86,sage);
+  k.prism(rim,7.00,7.22,sage);
   for(let j=0;j<3;j++) {
-    const f=wall(k,rim[j],rim[j+1],[0,1],.031);
+    const f=wall(k,rim[j],rim[j+1],[0,1],.115);
     k.boxF(f,.015,4.14,f.len-.03,.63,.018,.129,sage);
     belt(k,f,4.84,.16);belt(k,f,7.16,.19);
-    sash(k,f,.14,4.99,f.len-.28,1.95,j===1?2:1);
+    const opening:Opening=[.14,4.99,f.len-.28,1.95];
+    piercedWall(k,f,[0,4.85,f.len,2.16],sage,[opening]);
+    sash(k,f,opening,j===1?2:1);
   }
   const f=k.edge(0,0,1,0,[0,1]),ridge=k.at(f,674.13,8.72,230.27);
   for(let i=0;i<3;i++)k.face([k.at(f,rim[i][0],7.23,rim[i][1]),k.at(f,rim[i+1][0],7.23,rim[i+1][1]),ridge],slate);
 }
 function north(k:Kit) {
-  const f=wall(k,[659.71,218.79],[675.75,219.11],[0,-1],.145);
-  panel(k,f,0,.05,f.len,eave-.05,brick);
+  const f=wall(k,[659.71,218.79],[675.75,219.11],[0,-1],.21);
   const t=(x:number)=>x-659.71;
-  for(const x of [672.13,674.27])sash(k,f,t(x)-.43,5.59,.86,2.02,1,pale);
-  for(const [x,y,w,h] of [[661.45,5.70,.69,1.76],[663.73,5.68,.68,1.68],[661.32,1.98,.70,2.14],[664.69,1.85,1.39,1.59]])sash(k,f,t(x)-w/2,y,w,h,1,pale);
+  const windows:Opening[]=[[672.13,5.59,.86,2.02],[674.27,5.59,.86,2.02],
+    [661.45,5.70,.69,1.76],[663.73,5.68,.68,1.68],[661.32,1.98,.70,2.14],[664.69,1.85,1.39,1.59]]
+    .map(([x,y,w,h])=>[t(x)-w/2,y,w,h]);
+  piercedWall(k,f,[0,.05,f.len,eave-.05],brick,windows);
+  for(const o of windows)sash(k,f,o,1,pale);
   k.boxF(f,t(670.48),4.62,5.25,.134,.020,.090,stone);
   for(let j=0;j<27;j++)k.boxF(f,t(670.53)+j*.188,4.50,.078,.114,.038,.097,deepBrick);
   const sections=[{west:670.42,east:675.75,peak:11.84,base:8.32},{west:659.71,east:665.27,peak:13.05,base:8.49}];
   for(const s of sections){
     const z=218.79+(s.west-659.71)*.01995;
     const end=wall(k,[s.west,z],[s.east,z+(s.east-s.west)*.01995],[0,-1],.205);
-    gableFace(k,end,s.base,s.peak,redShingles);
     const w=s.east>670?1.61:1.24;
-    sash(k,end,(end.len-w)/2,s.peak-2.69,w,1.22,2,pale);
+    const attic:Opening=[(end.len-w)/2,s.peak-2.69,w,1.22];
+    gableFace(k,end,s.base,s.peak,redShingles,attic);
+    sash(k,end,attic,2,pale);
     belt(k,end,s.base,.11);
     k.gable({cx:(s.east+s.west)/2,cz:z+3.28,w:6.56,d:end.len,rot:Math.PI/2},s.base+.14,s.peak,slate,undefined,.16);
   }
-  const rear=wall(k,[652.91,219.25],[659.70,219.39],[0,-1],.115);
-  panel(k,rear,0,.047,rear.len,6.33,brick);
+  const rear=wall(k,[652.91,219.25],[659.70,219.39],[0,-1],.21);
+  const paired:Opening=[2.73,3.70,1.86,1.07];
+  piercedWall(k,rear,[0,.047,rear.len,6.33],brick,[paired]);
   panel(k,rear,0,.065,rear.len,.87,plinth,.015);
-  sash(k,rear,2.73,3.70,1.86,1.07,2,pale);
+  sash(k,rear,paired,2,pale);
   belt(k,rear,6.36,.19);
   const spine=k.edge(0,0,1,0,[0,1]);
   const v=(x:number,y:number,z:number)=>k.at(spine,x,y,z);
@@ -236,13 +268,20 @@ function roofs(k:Kit) {
 const model:BuildingModel={
   name:'Keystone School',overlay:true,
   facades:[
+    {label:'South porch cheek and paired column piers',a:[677.43, 230.95],b:[669.82, 230.8],photos:1},
+    {label:'Inner porch threshold',a:[671.8, 231.02],b:[671.8, 229.55],photos:1},
+    {label:'North return of street frontage',a:[677.53, 221.6],b:[675.71, 221.56],photos:1},
+    {label:'East shoulder behind street frontage',a:[675.71, 221.56],b:[675.75, 219.11],photos:1},
+    {label:'West-facing roof return of lower wing',a:[652.91, 219.25],b:[652.86, 222.26],photos:1},
+    {label:'Projected oriel centre light and skirt',a:[673.08, 231.66],b:[675.21, 231.7],photos:1},
+
     {label:'St George gabled frontage and elevated porch',a:[677.36,231.20],b:[677.53,221.60],photos:2},
     {label:'North cross-gables and exposed iron stair',a:[659.71,218.79],b:[675.75,219.11],photos:1},
     {label:'North site retaining cheek beside exterior stair',a:[655.45,216.63],b:[670.43,216.63],photos:1},
     {label:'Lower west wing facing north',a:[652.91,219.25],b:[659.70,219.39],photos:1},
     {label:'South-facing upper bay beside Delta Upsilon',a:[672.28,231.09],b:[676.06,231.16],photos:1}
   ],
-  views:[{"cam": [691.2115, 1.7767, 219.559], "look": [673.6848, 6.7294, 227.8224], "fov": 68.4018, "imageSize": [1080, 810], "ref": "https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1", "label": "St George entrance, leasing cover"}, {"cam": [693.0745, 20.0085, 200.8042], "look": [679.4704, 12.5201, 213.4079], "fov": 69.1794, "imageSize": [1000, 563], "ref": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg", "label": "North and east cross-gables, school aerial"}, {"label": "Winter south return at right, Delta Upsilon chapter", "cam": [697.6325, 1.7098, 243.1336], "look": [678.0019, 5.5314, 243.314], "fov": 58.1335, "imageSize": [960, 720], "ref": "https://dutoronto.org/images/snow.webp"}],
+  views:[{"cam": [691.2115, 1.7767, 219.559], "look": [673.6848, 6.7294, 227.8224], "fov": 68.4018, "imageSize": [1080, 810], "ref": "https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1", "label": "St George entrance, leasing cover"}, {"cam": [693.0745, 20.0085, 200.8042], "look": [679.4704, 12.5201, 213.4079], "fov": 69.1794, "imageSize": [1000, 563], "ref": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg", "label": "North and east cross-gables, school aerial"}, {"label": "Winter south return at right, Delta Upsilon chapter", "cam": [697.6325, 1.7098, 243.1336], "look": [678.0019, 5.5314, 243.314], "fov": 58.1335, "imageSize": [960, 720], "ref": "https://dutoronto.org/images/snow.webp"}, {"label": "Porch cheek and tall sash at walking height", "cam": [685, 1.72, 233], "look": [675, 3.8, 228], "fov": 62, "imageSize": [900, 650], "ref": "https://www.metcomrealty.com/wp-content/uploads/2022/11/186-St-George-Street-BL-FEB-23.pdf#page=1"}, {"label": "North sash and stair from grade", "cam": [666, 1.72, 211.5], "look": [668, 5.1, 219], "fov": 62, "imageSize": [900, 650], "ref": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg"}, {"label": "West roof return and retaining cheek", "cam": [648, 2.2, 215], "look": [655, 5.2, 220], "fov": 62, "imageSize": [900, 650], "ref": "https://res.cloudinary.com/ourkids/image/upload/v1730394800/school/gallery/1139_gallery_image_1.jpg"}, {"label": "South oriel from the sidewalk gap", "cam": [684, 1.72, 235.2], "look": [674, 5.6, 231.6], "fov": 62, "imageSize": [900, 650], "ref": "https://dutoronto.org/images/snow.webp"}],
   build(k){east(k);entry(k);southReturn(k);north(k);northStair(k);roofs(k);buildKeystoneSpruce(k);}
 };
 export default model;

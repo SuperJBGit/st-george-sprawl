@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Ontario Institute for Studies in Education (University of Toronto)",
+      "label": "West approach and tower",
+      "a": [
+        804.7,
+        406.9
+      ],
+      "b": [
+        804.1,
+        341.1
+      ],
+      "view": 1,
+      "note": "Visible west return at the Bloor end and tower only. No full lower west opening schedule. Check the base and support returns from an offset street view. Do not extend this marker into the concealed wing."
+    },
+    {
+      "building": "Ontario Institute for Studies in Education (University of Toronto)",
+      "label": "Prince Arthur ramp and tower",
+      "a": [
+        800.1,
+        295.4
+      ],
+      "b": [
+        824.8,
+        295.2
+      ],
+      "view": 9,
+      "note": "N3 controls exposed piers, flutes, dark west return and parapets. Extreme corners, west extent, door division and slope unresolved. Check the base and support returns from an offset street view. Do not extend this marker into the concealed wing."
+    },
+    {
+      "building": "Ontario Institute for Studies in Education (University of Toronto)",
+      "label": "Bedford podium and stair",
+      "a": [
+        837.4,
+        406.8
+      ],
+      "b": [
+        837.8,
+        338.5
+      ],
+      "view": 8,
+      "note": "Lot stair and visible podium. Vehicles obscure threshold and absolute station. Check the base and support returns from an offset street view. Do not extend this marker into the concealed wing."
+    }
+  ]
+}

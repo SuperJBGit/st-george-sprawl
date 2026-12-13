@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "East court gabled stem",
+      "a": [
+        1486.02,
+        838.6
+      ],
+      "b": [
+        1486.38,
+        861.42
+      ],
+      "view": 5,
+      "note": "Upper paired sash, two gables and dormers. Base screened. Retain v0 as a second control. Upper paired sash, two gables and dormers. Base screened."
+    },
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "South wing court return and east entrance",
+      "a": [
+        1509.45,
+        866.12
+      ],
+      "b": [
+        1509.63,
+        877.64
+      ],
+      "view": 4,
+      "note": "East gable, upright dressed surround and lobby. Grade and division estimated. Retain v3 as a second control. Three triple lights, signed portal, badge and bracketed oriel. Door hardware and grade estimated."
+    }
+  ]
+}

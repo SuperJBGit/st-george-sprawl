@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Charles street head",
+      "a": [
+        1375.38,
+        605.18
+      ],
+      "b": [
+        1405.5,
+        605.47
+      ],
+      "view": 0,
+      "note": "SimonP. Nine vertical groups, pale belts and portal. Portal station provisional.",
+      "building": "Rowell Jackman Hall"
+    },
+    {
+      "label": "East drive",
+      "a": [
+        1405.44,
+        613.13
+      ],
+      "b": [
+        1405.03,
+        665.64
+      ],
+      "view": 1,
+      "note": "Toronto Blog. Tall light stacks and pale panelled upper step. North completion uncertain.",
+      "building": "Rowell Jackman Hall"
+    },
+    {
+      "label": "Mary end entrance",
+      "a": [
+        1405.03,
+        665.64
+      ],
+      "b": [
+        1387.53,
+        665.47
+      ],
+      "view": 1,
+      "note": "Toronto Blog direct and reverse. Pale deep opening below tall stack and four flanking strips. Threshold screened.",
+      "building": "Rowell Jackman Hall"
+    },
+    {
+      "building": "Rowell Jackman Hall",
+      "label": "West arm",
+      "a": [
+        1375.262625,
+        620.38001
+      ],
+      "b": [
+        1375.290038,
+        616.830116
+      ],
+      "view": 9,
+      "note": "Guarded light and short southern shoulder only. Check the lower openings from an unobstructed court view."
+    },
+    {
+      "building": "Rowell Jackman Hall",
+      "label": "Burwash court",
+      "a": [
+        1387.865175,
+        622.739942
+      ],
+      "b": [
+        1387.697318,
+        644.139284
+      ],
+      "view": 10,
+      "note": "North court opening groups above hedge. Check the lower openings from an unobstructed court view."
+    },
+    {
+      "building": "Rowell Jackman Hall",
+      "label": "Burwash court",
+      "a": [
+        1387.697005,
+        644.179282
+      ],
+      "b": [
+        1387.540835,
+        664.08867
+      ],
+      "view": 11,
+      "note": "Southern groups and terminal projection. No roof or foot. Check the lower openings from an unobstructed court view."
+    },
+    {
+      "building": "Rowell Jackman Hall",
+      "label": "Court inside return",
+      "a": [
+        1387.430024,
+        620.845365
+      ],
+      "b": [
+        1379.050468,
+        620.759046
+      ],
+      "view": 10,
+      "note": "Inside corner, pale service leaf and partial double strip. Check the lower openings from an unobstructed court view."
+    },
+    {
+      "building": "Rowell Jackman Hall",
+      "label": "North tower step",
+      "a": [
+        1389.07,
+        614.18
+      ],
+      "b": [
+        1404.16,
+        614.12
+      ],
+      "view": 5,
+      "note": "Provisional upper Charles stack above the street wing. V0, v5 and v7 show the frame and divided lights. Verify the setback and silhouette from across Charles. Excludes the roof and hidden returns."
+    }
+  ]
+}

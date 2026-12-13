@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Teefy Hall",
+      "label": "Crescent gable",
+      "a": [
+        1311.24,
+        860.6
+      ],
+      "b": [
+        1311.04,
+        850.26
+      ],
+      "view": 0,
+      "note": "SimonP 2009. Stacked mullion banks and green corner leader. Trunk obscures northern lights."
+    },
+    {
+      "building": "Teefy Hall",
+      "label": "South chapel-profile door",
+      "a": [
+        1317.24,
+        860.5
+      ],
+      "b": [
+        1312.74,
+        860.575
+      ],
+      "view": 0,
+      "note": "SimonP 2009. Pointed surround, paired leaves, lamps and stepped landing. Rise estimated."
+    },
+    {
+      "building": "Teefy Hall",
+      "label": "Fisher frontage",
+      "a": [
+        1341.005,
+        842.38
+      ],
+      "b": [
+        1341.08,
+        846.35
+      ],
+      "view": 2,
+      "note": "Hitchcock 2015. Fisher door, paired lamps, upper sash and steps only."
+    }
+  ]
+}

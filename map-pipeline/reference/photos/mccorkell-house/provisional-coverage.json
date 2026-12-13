@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "McCorkell House",
+      "label": "Elmsley shaded porch",
+      "a": [
+        1410.89,
+        860.3
+      ],
+      "b": [
+        1410.95,
+        867.98
+      ],
+      "view": 0,
+      "note": "Elmsley porch and recessed group. Door location, steps and posts estimated. Seek a full frontal from across Elmsley."
+    },
+    {
+      "building": "McCorkell House",
+      "label": "North gable and alley",
+      "a": [
+        1395.32,
+        855.73
+      ],
+      "b": [
+        1406.77,
+        855.69
+      ],
+      "view": 0,
+      "note": "Upper north red gable and partial openings. Hedge and cube distortion prevent exact spacing. Take a leaf-off north reverse."
+    },
+    {
+      "building": "McCorkell House",
+      "label": "North timber gable",
+      "a": [
+        1406.74,
+        852.17
+      ],
+      "b": [
+        1412.08,
+        852.15
+      ],
+      "view": 0,
+      "note": "Prior 2014 shows timber pattern. Take a frontal north photo for spacing."
+    }
+  ]
+}

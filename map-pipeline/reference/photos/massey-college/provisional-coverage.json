@@ -1,0 +1,158 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Massey College",
+      "label": "Master’s Court Devonshire garden screen",
+      "a": [
+        816.02,
+        784.5
+      ],
+      "b": [
+        816,
+        795.07
+      ],
+      "minY": 0.35,
+      "maxY": 2.45,
+      "view": 1,
+      "note": "The original southeast frame and plan locate this low garden wall. Ivy, later planting and the private doorway obscure its thickness and hardware."
+    },
+    {
+      "building": "Massey College",
+      "label": "Devonshire residential brick blocks",
+      "a": [
+        814.45,
+        731.37
+      ],
+      "b": [
+        814.42,
+        744.36
+      ],
+      "minY": 3.6,
+      "maxY": 9.51,
+      "view": 3,
+      "note": "Ing shows this outer wing behind the garden. The stepped brick mass and upper slit rhythm are estimates constrained by the original plan. Ground-floor windows remain unassigned."
+    },
+    {
+      "building": "Massey College",
+      "label": "Southwest commons brick fins",
+      "a": [
+        773.68,
+        795.86
+      ],
+      "b": [
+        773.7,
+        787.72
+      ],
+      "minY": 0.34,
+      "maxY": 6.22,
+      "view": 4,
+      "note": "Jowett shows tall recessed fins meeting the base. This is an archival interval. Check contemporary lower finishes along the lane."
+    },
+    {
+      "building": "Massey College",
+      "label": "West lane stepped residence",
+      "a": [
+        772.08,
+        767.21
+      ],
+      "b": [
+        772.11,
+        749.99
+      ],
+      "minY": 3.6,
+      "maxY": 9.51,
+      "view": 5,
+      "note": "The archival oblique establishes the stepped west sequence beyond the commons. Exact slit spacing and current lower finishes are unresolved."
+    },
+    {
+      "building": "Massey College",
+      "label": "North court window bank",
+      "a": [
+        796.43,
+        724.11
+      ],
+      "b": [
+        791.75,
+        724.24
+      ],
+      "minY": 0.42,
+      "maxY": 9.51,
+      "view": 7,
+      "note": "The head of the court repeats three window levels in the northern view. Foliage obscures individual lower frame positions on the central bank."
+    },
+    {
+      "building": "Massey College",
+      "label": "West court window bank",
+      "a": [
+        782.78,
+        760
+      ],
+      "b": [
+        782.92,
+        764.36
+      ],
+      "minY": 0.42,
+      "maxY": 9.51,
+      "view": 7,
+      "note": "The stepped western bank carries pale framed stacks between brick party walls. Here the modeled glass setback is 0.24 m. Current trees hide portions of the lowest tier."
+    },
+    {
+      "building": "Massey College",
+      "label": "East court window bank",
+      "a": [
+        805.01,
+        765.01
+      ],
+      "b": [
+        804.87,
+        760.44
+      ],
+      "minY": 0.42,
+      "maxY": 9.51,
+      "view": 9,
+      "note": "The winter reverse and historic oblique resolve full-height masonry cheeks, three window levels and pale mullions. The 0.24 m reveal and 0.52 m cheek projection are inferred from the visible side faces."
+    },
+    {
+      "building": "Massey College",
+      "label": "West Gate outer canopy and leaves",
+      "a": [
+        774.62,
+        775.8
+      ],
+      "b": [
+        774.62,
+        778.8
+      ],
+      "view": 12,
+      "note": "West outer station and door swing estimated from contractor views. Open leaves and canopy only. Verify the gate leaf angle, opening and canopy width in the lane."
+    },
+    {
+      "building": "Massey College",
+      "label": "Devonshire porter’s passage",
+      "a": [
+        815.6,
+        775.8
+      ],
+      "b": [
+        815.59,
+        778.8
+      ],
+      "view": 1,
+      "note": "Only the depth of the historic recessed gate opening. Retain the checked opening position. Verify the modern threshold from the Devonshire sidewalk."
+    },
+    {
+      "building": "Massey College",
+      "label": "Hoskin dining hall ribbon",
+      "a": [
+        786.89,
+        794.85
+      ],
+      "b": [
+        799.68,
+        794.89
+      ],
+      "view": 0,
+      "note": "Only the screen setback above the hedge. Lower grade is hidden. Check from the southeast across Hoskin."
+    }
+  ]
+}

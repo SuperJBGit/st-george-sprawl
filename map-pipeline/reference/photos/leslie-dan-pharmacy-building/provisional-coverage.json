@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "Queen’s Park upper fritted glass",
+      "a": [
+        1109.29,
+        1388.86
+      ],
+      "b": [
+        1109.85,
+        1423.12
+      ],
+      "view": 2,
+      "note": "Broad panel courses and stepped clear bands are visible; exact frit pattern and slat spacing remain estimates."
+    },
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "FitzGerald-facing upper glass",
+      "a": [
+        1067.78,
+        1389.28
+      ],
+      "b": [
+        1068.34,
+        1423.72
+      ],
+      "view": 4,
+      "note": "The southwest oblique shows the west-facing patchwork above FitzGerald. Confirm the northernmost courses."
+    },
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "Southwest exposed atrium corner",
+      "a": [
+        1071.2,
+        1414.9
+      ],
+      "b": [
+        1071.3,
+        1420.1
+      ],
+      "view": 4,
+      "note": "Only the first exposed west portion south of FitzGerald is proposed. Recheck the end column and sill."
+    },
+    {
+      "building": "Leslie Dan Pharmacy Building",
+      "label": "Naylor upper northeast return",
+      "a": [
+        1102.6,
+        1388.93
+      ],
+      "b": [
+        1109.29,
+        1388.86
+      ],
+      "view": 6,
+      "note": "The upward oblique shows a narrow north return above the neighbour. It supports the material and corner only."
+    }
+  ]
+}

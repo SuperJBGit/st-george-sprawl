@@ -1,0 +1,84 @@
+{
+  "facades": [
+    {
+      "building": "Massey College",
+      "label": "Hoskin dining hall ribbon",
+      "a": [
+        786.89,
+        794.85
+      ],
+      "b": [
+        799.68,
+        794.89
+      ],
+      "minY": 2.4,
+      "maxY": 7.37,
+      "view": 0,
+      "note": "The centered brick panel and inset strip are visible above the street screen. Hedge and screen hide the foot. The 0.43 m glass setback is estimated."
+    },
+    {
+      "building": "Massey College",
+      "label": "Devonshire porter’s passage",
+      "a": [
+        815.6,
+        775.8
+      ],
+      "b": [
+        815.59,
+        778.8
+      ],
+      "minY": 0,
+      "maxY": 9.51,
+      "view": 1,
+      "note": "The historic street frame and Birnbaum reverse agree on a roofed crossing. The clear modeled width is 3.0 m and the head is 3.12 m. Jamb thickness and the gate leaves are unresolved."
+    },
+    {
+      "building": "Massey College",
+      "label": "West gate inward mouth",
+      "a": [
+        782.87,
+        775.8
+      ],
+      "b": [
+        782.93,
+        778.8
+      ],
+      "minY": 0,
+      "maxY": 9.51,
+      "view": 6,
+      "note": "West-facing college photograph locates the inner portal and flat canopy in line with the paved crossing. Exterior gate hardware and the present ramp slope remain unresolved."
+    },
+    {
+      "building": "Massey College",
+      "label": "Commons north arcade",
+      "a": [
+        789.58,
+        780.8
+      ],
+      "b": [
+        807.49,
+        780.34
+      ],
+      "minY": 0.16,
+      "maxY": 7.37,
+      "view": 10,
+      "note": "The lower glazed arcade and blank dining-room brick wall meet at this court elevation. The glass lies 0.46 m behind the outer wall. The hall monitor is on its own City roof footprint."
+    },
+    {
+      "building": "Massey College",
+      "label": "Campanile north face",
+      "a": [
+        787.85,
+        770.05
+      ],
+      "b": [
+        791.51,
+        769.98
+      ],
+      "minY": 0.09,
+      "maxY": 8.38,
+      "view": 8,
+      "note": "The square-ended brick pedestal projects into the pond. The bells, clock hands and upper shafts are modeled as estimates. The checked interval ends at the top of the base."
+    }
+  ]
+}

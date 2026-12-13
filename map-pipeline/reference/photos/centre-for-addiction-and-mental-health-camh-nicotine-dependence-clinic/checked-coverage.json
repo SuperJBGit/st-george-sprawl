@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "Centre for Addiction and Mental Health (CAMH) Nicotine Dependence Clinic",
+      "label": "College eleven bay grid",
+      "a": [
+        894.21,
+        1462.79
+      ],
+      "b": [
+        879.73,
+        1462.87
+      ],
+      "view": 0,
+      "note": "Glass and pale piers, transverse bars and roof cap. Historic sign omitted."
+    }
+  ]
+}

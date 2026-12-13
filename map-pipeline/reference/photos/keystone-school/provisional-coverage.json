@@ -12,7 +12,7 @@
         230.5
       ],
       "view": 0,
-      "note": "2026-11-26 \u00b7 Front face of address pier below y0.71. Brochure cover shows rough stone courses. A low, frontal view would fix their height and corner return."
+      "note": "2026-11-26 · Front face of address pier below y0.71. Brochure cover shows rough stone courses. A low, frontal view would fix their height and corner return."
     },
     {
       "building": "Keystone School",
@@ -26,7 +26,7 @@
         219.01
       ],
       "view": 1,
-      "note": "2026-11-26 \u00b7 Iron stair projection only. Obtain a broadside at grade for the landings, return flight, lower supports and door plane."
+      "note": "2026-11-26 · Iron stair projection only. Obtain a broadside at grade for the landings, return flight, lower supports and door plane."
     },
     {
       "building": "Keystone School",
@@ -40,7 +40,7 @@
         231.14
       ],
       "view": 2,
-      "note": "2026-11-26 \u00b7 Exposed upper oriel light and skirt only. A northwest-looking winter view in the gap is needed for both ends and projection."
+      "note": "2026-11-26 · Exposed upper oriel light and skirt only. A northwest-looking winter view in the gap is needed for both ends and projection."
     },
     {
       "building": "Keystone School",
@@ -54,7 +54,77 @@
         216.63
       ],
       "view": 1,
-      "note": "2026-11-26 \u00b7 Pale upper edge visible under the stair. A level broadside would fix grade and the ends independent of the garage."
+      "note": "2026-11-26 · Pale upper edge visible under the stair. A level broadside would fix grade and the ends independent of the garage."
+    },
+    {
+      "building": "Keystone School",
+      "label": "Inner porch threshold",
+      "a": [
+        671.8,
+        231.02
+      ],
+      "b": [
+        671.8,
+        229.55
+      ],
+      "note": "Provisional location of dark porch mouth, inner wall and closed threshold, Y 1.30–4.77. The brick edge is identifiable but neither the full leaf nor its profile is clear.",
+      "view": 0
+    },
+    {
+      "building": "Keystone School",
+      "label": "North return of street frontage",
+      "a": [
+        677.53,
+        221.6
+      ],
+      "b": [
+        675.71,
+        221.56
+      ],
+      "note": "Short north-facing setback up to its eave. The spruce obscures the lower brick.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "West-facing roof return of lower wing",
+      "a": [
+        652.91,
+        219.25
+      ],
+      "b": [
+        652.86,
+        222.26
+      ],
+      "note": "Northwest roof return only, Y 6.31–8.12 at the near end. Its fall and junction with the original rear shell are approximate. No credit for the wall or lower openings of the farther extension at X 649.0.",
+      "view": 1
+    },
+    {
+      "building": "Keystone School",
+      "label": "Projected oriel centre light and skirt",
+      "a": [
+        673.15,
+        231.6613
+      ],
+      "b": [
+        674.85,
+        231.6932
+      ],
+      "view": 2,
+      "note": "2026-11-26 · Exposed upper oriel light and skirt only. A northwest-looking winter view in the gap is needed for both ends and projection."
+    },
+    {
+      "building": "Keystone School",
+      "label": "East shoulder behind street frontage",
+      "a": [
+        675.71,
+        221.56
+      ],
+      "b": [
+        675.75,
+        219.11
+      ],
+      "note": "Recessed east-facing shoulder. Roof alignment is visible. Grade-level openings are obscured.",
+      "view": 1
     }
   ]
 }

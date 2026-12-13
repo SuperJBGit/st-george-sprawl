@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "label": "Spadina west",
+      "a": [
+        405.11,
+        729
+      ],
+      "b": [
+        405.29,
+        738.84
+      ],
+      "building": "Fasken Martineau Building",
+      "view": 0,
+      "note": "SimonP 2009. Two masonry levels, three round lights and gables."
+    },
+    {
+      "label": "655 arch",
+      "a": [
+        405.18,
+        732.55
+      ],
+      "b": [
+        405.24,
+        735.96
+      ],
+      "building": "Fasken Martineau Building",
+      "view": 1,
+      "note": "Legal clinic close views. Arch courses, soffit, timber threshold, cheek rails and steps."
+    }
+  ]
+}

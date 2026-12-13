@@ -3,7 +3,7 @@ import type {Kit,Frame,V2} from '../kit/kit';
 
 const brick='brick:#ad634c,#a25b45',stone='stone:#bb8270',cap='stone:#a67562';
 const slate='shingle:#925d49',copper='metal:#668579',green='paint:#31554c';
-const glass='glass:#526968',iron='metal:#303c38',cream='paint:#ebe6d7';
+const glass='glass:#526968',iron='paint:#343a35',cream='paint:#ebe6d7';
 const west=(k:Kit,x:number,z:number)=>k.edge(x,z,x,z+1,[-1,0]);
 const east=(k:Kit,x:number,z:number)=>k.edge(x,z,x,z+1,[1,0]);
 const south=(k:Kit,x:number,z:number)=>k.edge(x,z,x+1,z,[0,1]);
@@ -45,9 +45,30 @@ function entrance(k:Kit){
   }
   k.crossGable(f,0,8.77,10.75,14.42,brick,slate,cap,4.0);
   const back=west(k,723.59,371.64);
-  k.boxF(back,.85,.87,2.98,3.05,0,.08,'wood:#463b31');
-  sash(k,back,1.22,1.47,2.19,1.77);
-  for(let i=0;i<5;i++)k.boxF(f,.56,.025,3.60,.16*(5-i),.05+i*.35,.39+i*.35,stone);
+  // Commons 001/002 show one glazed door below a round light. The other
+  // opening has a stone recess. The landing extends through the first arch.
+  const timber='paint:#493a30';
+  k.boxF(back,1.16,.87,2.44,3.41,-.02,.055,timber);
+  k.window(back,1.36,1.07,2.04,3.07,{shape:'round',glass:'paint:#656e63',frame:timber,panes:[1,1],surround:timber,sw:.10,z:.086,sill:''});
+  k.boxF(back,1.36,2.70,2.04,.14,.15,.205,timber);
+  for(const x of [1.43,3.27])k.boxF(back,x,1.10,.085,1.66,.16,.19,timber);
+  k.boxF(back,1.40,1.08,1.94,.31,.16,.20,timber);
+  for(const d of [.30,1.03]){
+    const p=k.at(f,2.37,0,-d);
+    k.ngon(p.x,p.z,.08,3.87,4.14,iron,8);
+    k.dome(p.x,p.z,.13,3.76,.17,'paint:#e6c997',12,5);
+  }
+  k.boxF(f,.60,.031,3.55,.806,-1.73,.66,stone);
+  for(let i=0;i<5;i++)k.boxF(f,.59,.018,3.56,.16*(5-i),.67+i*.33,.99+i*.33,stone);
+  k.boxF(f,.53,.016,3.66,.040,2.33,6.70,'concrete:#a39a8a');
+  for(const x of [.48,4.25]){
+    for(const [d,y] of [[.11,.85],[.65,.85],[1.35,.53],[2.22,.14]])
+      k.boxF(f,x,y,.047,.82,d,d+.049,iron);
+    for(const h of [.32,.80]){
+      k.boxF(f,x,.85+h,.047,.045,.10,.66,iron);
+      k.quad(k.at(f,x,.85+h,.66),k.at(f,x,.14+h,2.26),k.at(f,x,.19+h,2.26),k.at(f,x,.90+h,.66),iron);
+    }
+  }
   const left=k.edge(722.28,366.15,722.14,371.61,[-1,0]);
   for(const t of [.70,2.17,3.66])sash(k,left,t,1.18,1.17,2.81);
   for(const t of [1.11,3.10])sash(k,left,t,6.18,1.40,2.42);
@@ -59,11 +80,13 @@ function entrance(k:Kit){
     k.boxF(gate,0,.02,.51,1.42,-.22,.24,stone);
     k.pyramid({cx:715.50,cz:z+.255,w:.59,d:.59},1.44,1.79,cap,.01);
   }
-  sash(k,back,5.12,1.29,2.18,2.35,true);
+  k.window(back,5.17,1.52,2.34,2.57,{shape:'round',glass:'paint:#705044',surround:cap,sw:.14});
+  for(let j=0;j<4;j++)k.boxF(back,5.28,1.58+j*.37,2.12,.06,.09,.14,cap);
   hedge(k,716.80,368.17,6.48,false,.83);
   hedge(k,716.80,380.51,6.41,false,.90);
   for(const [start,n] of [[364.1,22],[377.2,21]]){
     const fence=west(k,715.52,start);
+    k.boxF(fence,0,.033,(n-1)*.37+.04,.28,-.18,.18,cap);
     for(let j=0;j<n;j++)k.boxF(fence,j*.37,.31,.032,.84,-.02,.02,iron);
     for(let j=0;j<n-1;j++){
       for(let i=0;i<12;i++){
@@ -118,12 +141,11 @@ function arcade(k:Kit,f:Frame,n:number,spacing:number){
   for(let i=0;i<n;i++){
     const t=.17+i*spacing,w=spacing-.32;
     sash(k,f,t,3.18,w,3.05,true);
-    const profile:V2[]=[];
-    for(let j=0;j<=10;j++)profile.push([t+w*j/10,5.04+.60*Math.sin(Math.PI*j/10)]);
-    for(let j=0;j<10;j++){
-      const [a,ya]=profile[j],[b,yb]=profile[j+1];
-      k.quad(k.at(f,a,ya,.73),k.at(f,b,yb,.73),k.at(f,b,yb+.49,.14),k.at(f,a,ya+.49,.14),green);
-    }
+    // Keep a clear round fanlight above the almost full-width canvas.
+    const l=t+.04,r=t+w-.04;
+    k.quad(k.at(f,l,4.90,.13),k.at(f,r,4.90,.13),k.at(f,r,4.22,1.03),k.at(f,l,4.22,1.03),green);
+    k.quad(k.at(f,l,4.22,1.03),k.at(f,r,4.22,1.03),k.at(f,r,4.08,1.03),k.at(f,l,4.08,1.03),green,f.n);
+    for(const x of [l,r])k.face([k.at(f,x,4.90,.13),k.at(f,x,4.22,1.03),k.at(f,x,4.18,.13)],green);
   }
 }
 function southWing(k:Kit){
@@ -152,6 +174,9 @@ function rear(k:Kit){
   for(const t of [1.26,1.99])k.boxF(f,t,1.04,.62,.90,-.34,-.31,glass);
   k.boxF(f,1.03,2.16,1.89,.12,-.39,.22,green);
   for(let j=0;j<11;j++)k.boxF(f,3.08,.31+j*.155,10.75,.096,1.01,1.09,green);
+  for(const t of [3.12,13.73]){
+    for(let j=0;j<11;j++)k.boxF(f,t,.31+j*.155,.067,.096,.13,1.08,green);
+  }
   for(const t of [3.1,6.6,10.15,13.68])k.boxF(f,t,.15,.09,2.01,.95,1.13,green);
   for(const t of [.17,3.65,8.29,13.67]){
     k.boxF(f,t,.04,.26,4.30,0,.11,brick);
@@ -160,11 +185,17 @@ function rear(k:Kit){
   k.box({cx:754.84,cz:372.63,w:3.46,d:16.18},.033,5.00,brick,slate);
   const high=east(k,756.53,365.62);
   k.boxF(high,.84,5.02,13.10,2.75,-3.42,0,brick);
-  for(const t of [1.17,3.04,4.91,8.24,10.11,11.98])sash(k,high,t,5.38,1.21,1.84);
+  for(const t of [1.17,3.09,5.02,8.51,10.45,12.29])
+    k.window(high,t,5.51,1.04,1.53,{glass,frame:green,panes:[1,2],surround:green,sw:.072,sill:''});
+  // A low, three-light dormer faces the flat kitchen roof from the old house.
+  const dormer=east(k,750.38,370.78);
+  k.boxF(dormer,0,9.36,5.08,2.04,-2.0,0,green);
+  for(const t of [.24,1.87,3.50])k.window(dormer,t,9.65,1.26,1.43,{glass,frame:green,panes:[2,2],surround:green,sw:.065,sill:''});
+  k.hip({cx:749.41,cz:373.32,w:2.47,d:5.50},11.42,12.29,slate,.09);
   for(const side of [south(k,753.17,379.57),k.edge(753.17,366.43,756.54,366.43,[0,-1])]){
     for(let j=0;j<4;j++)sash(k,side,.18+j*.80,5.39,.56,1.81);
   }
-  k.boxF(high,.74,7.79,13.31,.17,-3.54,.18,copper);
+  k.boxF(high,.74,7.79,13.31,.11,-3.54,.11,'paint:#69554c');
   const north=k.edge(756.65,366.80,762.19,366.80,[0,-1]);
   k.boxF(north,1.76,1.17,1.29,1.73,0,.09,green);
 }
@@ -191,14 +222,41 @@ function garden(k:Kit){
   const pergola=east(k,754.65,383.88);
   k.boxF(pergola,0,.025,3.10,.10,-10.78,.22,'brick:#b8755c,#ae6e54');
   for(const t of [.04,2.82]){
-    for(let j=0;j<5;j++)k.boxF(pergola,t,.14,.22,2.65,-10.55+j*2.59,-10.31+j*2.59,cream);
+    for(let j=0;j<5;j++){
+      const d=-10.55+j*2.59;
+      k.boxF(pergola,t,.14,.22,2.65,d,d+.24,cream);
+      for(const [y,h] of [[.15,.32],[2.63,.16]])
+        k.boxF(pergola,t-.048,y,.316,h,d-.05,d+.29,cream);
+    }
     k.boxF(pergola,t-.08,2.81,.37,.27,-10.82,.27,cream);
   }
   for(let j=0;j<28;j++)k.boxF(pergola,-.36,3.10,3.83,.17,-10.86+j*.411,-10.74+j*.411,cream);
-  for(const t of [.34,1.97]){
-    for(let j=0;j<6;j++)k.boxF(pergola,t+j*.145,.16,.032,1.79+.17*Math.sin(j*.52),.02,.065,iron);
-    for(const y of [.32,1.71])k.boxF(pergola,t,y,.76,.047,.02,.08,iron);
+  for(const [hinge,tip] of [[.23,1.12],[2.83,1.94]]){
+    const a=k.at(pergola,hinge,0,.43),b=k.at(pergola,tip,0,-.35);
+    const leaf=k.edge(a.x,a.z,b.x,b.z,[1,0]);
+    for(let j=0;j<=7;j++){
+      const x=j*leaf.len/7;
+      k.boxF(leaf,x,.15,.032,1.76+.23*j/7,-.016,.018,iron);
+    }
+    for(const h of [.22,.85,1.52,1.80])
+      k.quad(k.at(leaf,0,h),k.at(leaf,leaf.len,h+(h>1.7?.23:0)),k.at(leaf,leaf.len,h+.048+(h>1.7?.23:0)),k.at(leaf,0,h+.048),iron);
+    // Paired C-scrolls fill the middle and upper panels of the photographed leaves.
+    for(const h of [.59,1.22])for(const mirror of [-1,1]){
+      const center=leaf.len*.50+mirror*.16;
+      for(let j=0;j<12;j++){
+        const a=.36+j*.40,b=a+.40;
+        const p=(ang:number,r:number)=>k.at(leaf,center+mirror*r*Math.cos(ang),h+r*1.35*Math.sin(ang),.038);
+        k.quad(p(a,.155),p(b,.155),p(b,.135),p(a,.135),iron);
+      }
+    }
+    const sign=hinge<1?-1:1,edge=hinge+(sign<0?-1.66:.10);
+    k.boxF(pergola,edge,.22,1.56,1.13,.40,.48,green);
+    for(let j=0;j<=8;j++)k.boxF(pergola,edge+j*.19,1.36,.05,.56,.40,.46,green);
+    for(const y of [1.45,1.66,1.88])k.boxF(pergola,edge,y,1.57,.038,.465,.49,green);
   }
+  k.boxF(pergola,.06,.024,2.98,.090,-15.89,-10.79,'brick:#b8755c,#ae6e54');
+  hedge(k,741.83,383.32,3.40,true,1.04);
+  hedge(k,739.81,385.14,2.90,false,1.16);
 }
 function mansion(k:Kit,raw:number[]){
   const p=(i:number):V2=>[raw[i*2],raw[i*2+1]];
@@ -208,7 +266,10 @@ function mansion(k:Kit,raw:number[]){
   k.hip({cx:736.78,cz:372.75,w:29.0,d:16.30},9.23,15.42,slate,.25);
   k.hip({cx:732.03,cz:382.82,w:10.1,d:9.17},9.25,12.86,slate,.20);
   for(const [x,z,h] of [[740.3,366.6,16.45],[748.92,375.45,17.33],[732.88,371.4,16.09]])
-    k.chimney(x,z,.98,1.27,9.29,h,brick,cap);
+    {
+      k.chimney(x,z,.98,1.27,9.29,h,brick,cap);
+      for(const dx of [-.24,.24])k.ngon(x+dx,z,.16,h+.03,h+.60,'brick:#91523f',10);
+    }
   const cx=724.52,cz=387.15;
   k.ngon(cx,cz,2.86,.032,10.31,brick,32);
   for(const y of [4.43,8.92,10.34])k.ngon(cx,cz,2.94,y,y+.18,cap,32);
@@ -249,14 +310,26 @@ const model:BuildingModel={name:"The York Club",overlay:false,
     "photos": 3
   },
   {
-    "label": "Arcade return and south gable",
+    "label": "East-facing arcade return",
     "a": [
-      737.15,
-      378.72
+      737.16,
+      378.79
+    ],
+    "b": [
+      737.16,
+      387.44
+    ],
+    "photos": 2
+  },
+  {
+    "label": "South-facing mansion gable",
+    "a": [
+      745.43,
+      380.92
     ],
     "b": [
       755.74,
-      380.9
+      380.92
     ],
     "photos": 2
   },
@@ -351,14 +424,14 @@ const model:BuildingModel={name:"The York Club",overlay:false,
   {
     "label": "Street oblique and north return",
     "cam": [
-      706.5,
+      700.8,
       1.68,
       357.5
     ],
     "look": [
-      723.4,
+      723.0,
       5.83,
-      373.8
+      369.95
     ],
     "fov": 69,
     "imageSize": [
@@ -503,14 +576,14 @@ const model:BuildingModel={name:"The York Club",overlay:false,
   {
     "label": "St George garden ironwork",
     "cam": [
-      713.79,
+      712.4,
       1.64,
-      362.58
+      364.95
     ],
     "look": [
-      717.99,
+      716.0,
       1.56,
-      368.87
+      370.1
     ],
     "fov": 66,
     "imageSize": [
@@ -537,7 +610,9 @@ const model:BuildingModel={name:"The York Club",overlay:false,
       941
     ],
     "ref": "https://traditionalcutstone.com/wp-content/uploads/ACO_Article-pic5.jpg"
-  }
+  },
+  {label:'Street gate to the glazed entrance',cam:[713.65,1.64,373.60],look:[723.45,2.20,374.0],fov:66,imageSize:[900,650],ref:'https://upload.wikimedia.org/wikipedia/commons/0/0d/2020-09-09_135_St_George_Street_(Toronto)_002.jpg'},
+  {label:'Clear northeast roof oblique',cam:[770,19.8,356.3],look:[743.1,6.9,373.2],fov:76,imageSize:[960,720],ref:'https://media.eraarch.ca/wp-content/uploads/2024/07/10150338/04_The-York-Club_Jacob-Cote-Photography_WEB-10.jpg'}
 ],
  build(k,{parts}){
     const body=parts.find(part=>part.r[0].includes(731.12));

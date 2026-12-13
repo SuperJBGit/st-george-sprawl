@@ -41,6 +41,76 @@
       ],
       "view": 1,
       "note": "2026-11-26 \u00b7 Only strips of the north wall and low apertures show between trees and vehicles. Obtain a second angle for count and sill heights."
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Tower northwest bevel",
+      "a": [
+        713.97,
+        94.22
+      ],
+      "b": [
+        712.63,
+        95.19
+      ],
+      "note": "Provisional NW tower cheek and partly seen bevels. Cross-section fitted jointly; attachment under the roof and interior faces hidden.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Elevated porch door and screen",
+      "a": [
+        720.46,
+        97.6
+      ],
+      "b": [
+        720.46,
+        101.03
+      ],
+      "note": "Provisional entrance recess, door/light, vestibule screen and rail, Y .97\u20133.91. Stair width, setback and rail pitch partly hidden.",
+      "view": 0
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "South upper side gable",
+      "a": [
+        720.13,
+        98.94
+      ],
+      "b": [
+        725.55,
+        98.86
+      ],
+      "note": "Provisional side gable and roof join Y 7.7\u201311.48. Tree masks face and east end. No openings assigned on concealed wall.",
+      "view": 3
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "Driveway service canopy",
+      "a": [
+        725.5,
+        86.9
+      ],
+      "b": [
+        727.23,
+        86.92
+      ],
+      "note": "Provisional low north service canopy, curved brackets and dark doorway, Y 0.08\u20133.00. Sign, tree and vehicle conceal jamb and threshold.",
+      "view": 1
+    },
+    {
+      "building": "Phi Kappa Epsilon",
+      "label": "North rearward opening strip",
+      "a": [
+        727.81,
+        86.92
+      ],
+      "b": [
+        735.56,
+        86.98
+      ],
+      "note": "Provisional north narrow openings Y 1.95\u20133.26 and partial cellar lights Y .41\u2013.97. Perspective and cars prevent exact centres/count at far end. No credit beyond X 735.56.",
+      "view": 1
     }
   ]
 }

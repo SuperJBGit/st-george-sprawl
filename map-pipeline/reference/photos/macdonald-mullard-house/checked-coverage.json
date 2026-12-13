@@ -11,8 +11,218 @@
         724.61,
         1091.21
       ],
-      "note": "Recessed half of the west front. Two window axes on each level. Y 1.56\u201312.94. The 2015 image clips the far north plinth; v3 confirms the corner above it.",
+      "note": "Recessed half of the west front. Two window axes on each level. Y 1.56–12.94. The 2015 image clips the far north plinth; v3 confirms the corner above it.",
       "view": 0
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "St George projecting upper pair",
+      "a": [
+        723.69,
+        1091.23
+      ],
+      "b": [
+        723.84,
+        1099.58
+      ],
+      "note": "Projected west wall, Y 5.66–12.94, including the second-storey pair, paired attic sash and cornice. The bay hides the backing at grade.",
+      "view": 0
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "West bay north chamfer",
+      "a": [
+        723.12,
+        1092.88
+      ],
+      "b": [
+        722.16,
+        1094.04
+      ],
+      "note": "North chamfer of ground-floor bay, Y 1.40–5.96 above the historic fence; current glazing finishes from v0.",
+      "view": 3
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "West bay centre light and apron",
+      "a": [
+        722.16,
+        1094.04
+      ],
+      "b": [
+        722.2,
+        1095.96
+      ],
+      "note": "Middle street bay, plinth panels and opening from Y 0.40 to 5.96.",
+      "view": 0
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "West bay south chamfer",
+      "a": [
+        722.2,
+        1095.96
+      ],
+      "b": [
+        723.13,
+        1097.07
+      ],
+      "note": "Southern canted light and bay cap, Y 1.40–5.96; v4 confirms the projection.",
+      "view": 0
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Garden room west sash",
+      "a": [
+        724.1,
+        1099.53
+      ],
+      "b": [
+        724.16,
+        1103.29
+      ],
+      "note": "Garden room west wall, Y 1.3–4.45 including the single window and cornice.",
+      "view": 0
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Garden room south sash and sill",
+      "a": [
+        725.68,
+        1103.27
+      ],
+      "b": [
+        728.57,
+        1103.22
+      ],
+      "note": "Visible part of garden-room south wall, rough stone base and single upper sash, Y 0.13–4.45. Tree covers its western end.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Upper south sash west of entrance",
+      "a": [
+        727.25,
+        1099.525
+      ],
+      "b": [
+        730.65,
+        1099.47
+      ],
+      "note": "South-facing upper opening and horizontal bands over the low room; Y 5.97–12.94 in branch gaps.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "West oriel outer cheek",
+      "a": [
+        729.89,
+        1100.02
+      ],
+      "b": [
+        729.9,
+        1101.0
+      ],
+      "note": "West cheek of the upper corner, three-faced oriel, cornice and visible underside; Y 5.52–9.99.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "West oriel southern chamfer",
+      "a": [
+        729.9,
+        1101.0
+      ],
+      "b": [
+        730.34,
+        1101.44
+      ],
+      "note": "West cheek of the upper corner, three-faced oriel, cornice and visible underside; Y 5.52–9.99.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "South oriel western chamfer",
+      "a": [
+        730.9,
+        1102.1
+      ],
+      "b": [
+        731.36,
+        1102.55
+      ],
+      "note": "Second oriel on the south face, base brackets, window group and outer cornice from Y 5.52 to 8.96.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "South oriel front sash",
+      "a": [
+        731.36,
+        1102.55
+      ],
+      "b": [
+        732.7,
+        1102.53
+      ],
+      "note": "Second oriel on the south face, base brackets, window group and outer cornice from Y 5.52 to 8.96.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "South entrance barrel canopy and door",
+      "a": [
+        731.72,
+        1101.706
+      ],
+      "b": [
+        733.85,
+        1101.698
+      ],
+      "note": "Raised south door, side mouldings, barrel canopy and soffit. Y 1.36–5.14. Depth and joints remain approximate.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "East wing upper sash",
+      "a": [
+        734.28,
+        1101.78
+      ],
+      "b": [
+        740.25,
+        1101.68
+      ],
+      "note": "High south block: two narrow arch heads and attic opening, Y 5.95–12.94. Ivy conceals the east end.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Lower south bay western chamfer",
+      "a": [
+        735.74,
+        1102.07
+      ],
+      "b": [
+        736.54,
+        1102.8
+      ],
+      "note": "Lower canted room, visible front and west lights and broad cap Y 1.97–5.39. Back slope and far east light hidden.",
+      "view": 2
+    },
+    {
+      "building": "Macdonald-Mullard House",
+      "label": "Lower south bay front sash",
+      "a": [
+        736.54,
+        1102.8
+      ],
+      "b": [
+        738.07,
+        1102.77
+      ],
+      "note": "Lower canted room, visible front and west lights and broad cap Y 1.97–5.39. Back slope and far east light hidden.",
+      "view": 2
     }
   ]
 }

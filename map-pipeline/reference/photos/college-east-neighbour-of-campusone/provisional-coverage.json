@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "College east neighbour of CampusOne",
+      "label": "College arches and loft",
+      "a": [
+        486.09,
+        1455.999
+      ],
+      "b": [
+        489,
+        1455.95
+      ],
+      "view": 0,
+      "note": "West entrance, number and frame. Check threshold depth and jamb against a square entrance photo."
+    },
+    {
+      "building": "College east neighbour of CampusOne",
+      "label": "College arches and loft",
+      "a": [
+        489.12,
+        1455.95
+      ],
+      "b": [
+        498.25,
+        1455.802
+      ],
+      "view": 3,
+      "note": "Arches, plinth, three middle floors and attic. Detail proportions provisional. Check upper pier widths from across College."
+    },
+    {
+      "building": "College east neighbour of CampusOne",
+      "label": "Library lane",
+      "a": [
+        498.409,
+        1456.3
+      ],
+      "b": [
+        498.529,
+        1463.4
+      ],
+      "view": 6,
+      "note": "Brick end, utilities and first dark lights only. No deep claim. Verify the return and utility heights from the library lane."
+    },
+    {
+      "building": "College east neighbour of CampusOne",
+      "label": "Service cheek",
+      "a": [
+        486.002,
+        1456.13
+      ],
+      "b": [
+        486.015,
+        1457
+      ],
+      "view": 0,
+      "note": "Visible low cheek only. No CampusOne work. Check the offset beside the neighbouring service opening."
+    }
+  ]
+}

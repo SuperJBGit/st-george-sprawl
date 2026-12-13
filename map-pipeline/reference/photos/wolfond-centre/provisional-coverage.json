@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Harbord limestone base",
+      "a": [
+        510.5,
+        828.7
+      ],
+      "b": [
+        526,
+        828.5
+      ],
+      "view": 0,
+      "note": "Tallon and the Hillel Ontario owner view both show the low coursed base and rectangular windows. Bay-group spacing near the west edge is approximate. Recheck the full straight run square-on from Harbord."
+    },
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Harbord copper canopy",
+      "a": [
+        510.45,
+        831.52
+      ],
+      "b": [
+        538.64,
+        831.52
+      ],
+      "view": 0,
+      "note": "Continuous copper edge across Harbord is supported in both the Tallon and owner photos. Confirm the rooflight diameter and western end of the beam."
+    },
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Huron rounded bay, street arc",
+      "a": [
+        531.8,
+        825.2
+      ],
+      "b": [
+        534.7,
+        829.8
+      ],
+      "view": 0,
+      "note": "Cream curved base with small staggered square lights and a bowed upper glass ribbon. Use the street silhouette and material break. Individual square stations remain provisional."
+    },
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Huron projecting glass bay",
+      "a": [
+        539.6,
+        825.4
+      ],
+      "b": [
+        539.6,
+        822.2
+      ],
+      "view": 2,
+      "note": "Sharma’s 2023 exterior shows a taller glass plane with opaque mid-panel and silver jambs. Use the registered projection and height bands; the glazing artwork is credited and omitted from surface textures."
+    },
+    {
+      "building": "The Wolland Centre for Jewish Campus Life (Hillel)",
+      "label": "Huron open canopy return",
+      "a": [
+        541.85,
+        829.25
+      ],
+      "b": [
+        541.85,
+        820.3
+      ],
+      "view": 2,
+      "note": "The winter Huron oblique shows the copper edge returning over open beam slots. Check their number and span from a closer public street view."
+    }
+  ]
+}

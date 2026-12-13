@@ -1,0 +1,228 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        714.952088,
+        827.589989
+      ],
+      "b": [
+        715.190168,
+        849.24868
+      ],
+      "view": 4,
+      "note": "Leaf-off north run to the first reviewed raised bay. Tall sash, cornice and dormers. Bases under railings and trees estimated. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.204567,
+        850.558601
+      ],
+      "b": [
+        715.26634,
+        856.178261
+      ],
+      "view": 0,
+      "note": "Remaining northern bays between earlier checked patches. No new ground verification behind the bike station. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.294039,
+        858.698109
+      ],
+      "b": [
+        715.31877,
+        860.947973
+      ],
+      "view": 4,
+      "note": "Short northern join beside the arch, upper masonry only. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George quadrangle entrance",
+      "a": [
+        715.343831,
+        863.227836
+      ],
+      "b": [
+        715.679846,
+        893.795989
+      ],
+      "view": 3,
+      "note": "Long south run from the arch to the southwest extension. Repeated positions constrained by the plan. End grade and lower lights partially screened. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "St George south extension",
+      "a": [
+        715.68,
+        893.81
+      ],
+      "b": [
+        715.739784,
+        899.429682
+      ],
+      "view": 3,
+      "note": "End bay and roof from the southwest approach. Trees hide much of the base. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Southwest gable shoulder",
+      "a": [
+        715.74,
+        899.45
+      ],
+      "b": [
+        720.569804,
+        899.406456
+      ],
+      "view": 3,
+      "note": "First brick shoulder and part of the gable only. UC Union overlaps the rest. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Quadrangle west range",
+      "a": [
+        728.493285,
+        842.46998
+      ],
+      "b": [
+        728.955707,
+        880.477167
+      ],
+      "view": 5,
+      "note": "Quadrangle west wall, stairs, flanking portals and arch. Trees obscure much of the north half, supplemented by RAIC pp.114 and 115. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "North court range",
+      "a": [
+        729.169973,
+        842.193921
+      ],
+      "b": [
+        752.339047,
+        841.986803
+      ],
+      "view": 9,
+      "note": "Historic north court range. Two faceted projections and observed lights. Tree-screened centre omitted below the upper windows. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "South court range",
+      "a": [
+        729.69997,
+        880.823374
+      ],
+      "b": [
+        752.90904,
+        880.61556
+      ],
+      "view": 1,
+      "note": "Summer aerial and winter oblique. Eave and visible bay rhythm, lower endpoints and bed edges uncertain. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Mulock stair gable",
+      "a": [
+        753.559988,
+        855.127257
+      ],
+      "b": [
+        766.51948,
+        855.012571
+      ],
+      "view": 8,
+      "note": "Mulock south-facing end in figure 8, confirmed with RAIC pp.115, 116, 119 and the Varsity. No field elevation credit."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "South court stair gable",
+      "a": [
+        753.779984,
+        868.346505
+      ],
+      "b": [
+        765.809501,
+        868.238698
+      ],
+      "view": 6,
+      "note": "Opposing inside end. Door, central arched light, iron balcony and gable. Lower east sash obscured. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "North court cheek",
+      "a": [
+        753.109011,
+        842.769949
+      ],
+      "b": [
+        753.210411,
+        851.65937
+      ],
+      "view": 9,
+      "note": "Upper return and eave only. Foot behind evergreens unknown. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "South court cheek",
+      "a": [
+        753.520979,
+        879.820052
+      ],
+      "b": [
+        753.419469,
+        870.930631
+      ],
+      "view": 1,
+      "note": "Upper sash, raised doorway and stair in aerial. Side door details approximate. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Hoskin recessed wing",
+      "a": [
+        746.850243,
+        829.064463
+      ],
+      "b": [
+        731.580849,
+        829.200576
+      ],
+      "view": 1,
+      "note": "Hoskin bays following the earlier two. Low door and depth beneath branches need street verification. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "East gable, Hoskin setback return",
+      "a": [
+        752.94051,
+        827.099997
+      ],
+      "b": [
+        752.959591,
+        828.9699
+      ],
+      "view": 1,
+      "note": "Setback alignment at the visible cheek. Grade and exact thickness are estimates. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    },
+    {
+      "building": "Whitney Hall",
+      "label": "Hoskin west gable at St George",
+      "a": [
+        727.860016,
+        827.283606
+      ],
+      "b": [
+        720.940297,
+        827.345993
+      ],
+      "view": 10,
+      "note": "Outer west gable from the archival street corner, outside the checked Russell span. Present middle door follows the SimonP aerial. Check the present ground openings and setbacks from St George, Hoskin or the corresponding courtyard side in a leaf-off view."
+    }
+  ]
+}

@@ -1,32 +1,46 @@
-# St. George Sprawl
+# U of T 3D Campus Model
 
-An original open-world walking and driving game set on the University of Toronto St. George campus and the
-blocks around it, built with three.js and TypeScript. Buildings are hand-modelled from reference photos and
-compared side by side with a render loop; unphotographed sides keep a generic massing shell.
+Walk, bike or drive around the University of Toronto’s St. George campus and nearby streets. The game uses TypeScript, Three.js and baked map data. The standard city runs without an API key.
 
-## Run it
-```bash
-cd game
-npm install
-npm run dev          # then open http://localhost:5173/fp.html
+[Play the published version](https://superjbgit.github.io/uoft-3d-campus/) · [Published progress map](https://superjbgit.github.io/uoft-3d-campus/coverage.html) · [Credits](https://superjbgit.github.io/uoft-3d-campus/credits.html)
+
+The [public website](https://github.com/SuperJBGit/uoft-3d-campus) has its own release history. Run this repository locally to see changes that have yet to reach the site.
+
+## Run locally
+
+Use Node.js 26 and npm. From the repository root, run
+
+```sh
+npm --prefix game ci
+npm --prefix game run dev
 ```
-Controls: click to look, WASD move/drive, E get in/out of a car, Space handbrake, Shift sprint, C camera, M mute,
-R respawn, H hide help. `npm run typecheck` must pass.
 
-## What is where
-- `game/` the game (Vite + three.js): `fp.html` 3D game, `model.html` model-check harness, `coverage.html` progress map.
-- `game/src/fp/buildings/` one hand-built model per building; `game/public/` baked map data.
-- `map-pipeline/` Python data pipeline and per-building notes, camera views and modelling logs in `reference/`.
-- `AGENTS.md` and `game/docs/` the working process (modelling playbook, queues, reviews).
+Open the URL Vite prints. Use `/fp.html?mode=city` to enter the 3D game, `/coverage.html` for the interactive progress map and `/model.html` to inspect individual buildings. The original 2D version is at `/classic.html`.
 
-## Not in this repo
-- The reference photos (Google Street View and Earth screenshots, web photos) and the side-by-side comparison
-  sheets: third-party imagery, used as references only and never as textures. The notes and JSON that describe
-  them (camera positions, dates, facades visible) are included.
-- The City of Toronto 3D Massing shapefile (about 360 MB). The baked result is `game/public/massing.json`; to
-  re-bake, download the 2025 massing data from the City of Toronto Open Data portal into `map-pipeline/raw/massing2025/`.
-- Render outputs (`game/.renders/`), which the harness regenerates.
+Click to look around. Use **WASD** to move, **Shift** to sprint, **E** to use a car or bike, **Space** to brake, **C** for the camera and **R** to respawn. **M** toggles sound and **H** toggles help.
 
-## Data and attribution
-- Map data (c) OpenStreetMap contributors, ODbL.
-- Contains information licensed under the Open Government Licence - Toronto (3D Massing).
+## Check a change
+
+```sh
+npm --prefix game run build
+node --test game/tools/facade-inventory.test.mjs game/tools/launch-progress.test.mjs game/tools/worker-next.test.mjs
+node game/tools/check-building.mjs "Newman Centre"
+node game/tools/check-coverage.mjs --building "Newman Centre"
+node game/tools/check-coverage.mjs
+node game/tools/check-college-road-map.mjs
+```
+
+The production build includes type checking. Run `npm --prefix game run preview` to test it. The per-building coverage check is read-only. Run the full check before releasing, since it also validates the road network and checks for pending map updates.
+
+## Source and data
+
+- [Building models](game/src/fp/buildings) define the geometry and inspection views. The [modelling guide](game/docs/modelling-playbook.md) explains how to check them against photographs.
+- [Baked game data](game/public) lets you run the game without rebuilding the map. [Map preparation](map-pipeline) contains the Python scripts and core inputs. The large City of Toronto 2025 3D Massing shapefile is a separate download.
+- The [progress map](game/src/fp/progressMap.ts) distinguishes reviewed façades from provisional work. Its [streetscape layers](game/src/fp/progressStreets.ts) show track beds and wires, bike lanes and stop paving. Some surfaces and buildings are approximations.
+- Reference photos, render galleries, local worker databases, personal settings and raw aerial imagery stay outside this source release. Some maintenance scripts require those local inputs. The automated tests above use isolated fixtures.
+
+## Attribution
+
+This independent student project has no affiliation with or endorsement from the University of Toronto or the City of Toronto.
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/). See the [data notices](https://github.com/SuperJBGit/uoft-3d-campus/blob/main/DATA-LICENCE.txt).

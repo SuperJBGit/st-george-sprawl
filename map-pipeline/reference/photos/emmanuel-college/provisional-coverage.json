@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Emmanuel College",
+      "label": "West classroom and traceried bays",
+      "a": [
+        1213.26,
+        658.96
+      ],
+      "b": [
+        1213.49,
+        639.01
+      ],
+      "view": 1,
+      "note": "Tall rectilinear lower groups and pointed upper lights are on the north side of the west portal. Birch trunks obscure the furthest apertures. Check from the winter forecourt toward Birge."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "West rectangular window stacks",
+      "a": [
+        1213.62,
+        689.95
+      ],
+      "b": [
+        1213.9,
+        665.29
+      ],
+      "view": 2,
+      "note": "The southwest return shows stacked flat-headed groups. The winter street frame confirms rectangular openings south of the entrance. Measure the south end through leaf-off conditions."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "East garden north classroom wall",
+      "a": [
+        1228.77,
+        639.1
+      ],
+      "b": [
+        1228.55,
+        658.52
+      ],
+      "view": 3,
+      "note": "Three broad mid-level groups measured at 5.107 m centres, plus the narrower group at the southern end. Recheck the endpoints behind the trunk and car."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "East projecting stair bay",
+      "a": [
+        1231.48,
+        658.56
+      ],
+      "b": [
+        1231.4,
+        664.81
+      ],
+      "view": 3,
+      "note": "A projecting multi-level stone bay is visible beyond the tree. Its sash divisions are approximate. Photograph both corners straight across the garden."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "Chapel windows facing the garden",
+      "a": [
+        1231.19,
+        680.9
+      ],
+      "b": [
+        1242.5,
+        680.7
+      ],
+      "view": 4,
+      "note": "The 2018 garden photograph shows grouped windows above a pronounced sill with the east wall returning at right. A portrait and sculpture hide portions. Photograph square to the chapel wall."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "Chapel east terminal upper masonry",
+      "a": [
+        1243.8,
+        681.6
+      ],
+      "b": [
+        1243.53,
+        690.34
+      ],
+      "view": 3,
+      "note": "The circa 1931 view shows a broad masonry end wall and stepped shoulders. Lower fabric and modern fittings lack confirmation. Check the terminal from the east path."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "South porch and stair",
+      "a": [
+        1224.8,
+        692.59
+      ],
+      "b": [
+        1221.05,
+        692.55
+      ],
+      "view": 5,
+      "note": "The dated 2017 view establishes the south porch, stair and dark recessed leaf. Present handrails, landing grade and hardware need a south-path photograph."
+    },
+    {
+      "building": "Emmanuel College",
+      "label": "East garden recessed classrooms",
+      "a": [
+        1228.57,
+        665.8
+      ],
+      "b": [
+        1227.71,
+        674.85
+      ],
+      "view": 6,
+      "note": "Paired grids in the garden recess are visible behind the 2025 opening gathering. Confirm door changes independently from the paths."
+    }
+  ]
+}

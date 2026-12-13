@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "MacArthur stone porch",
+      "a": [
+        717.14,
+        546.99
+      ],
+      "b": [
+        717.17,
+        550.64
+      ],
+      "view": 0,
+      "note": "Historical raised entrance, paired supports, bearing course, balcony rail and arch, approximately Y 0.85–9.5 m. See provisional detail on carving and step sides."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "St. George tower west face",
+      "a": [
+        713.95,
+        566.64
+      ],
+      "b": [
+        713.98,
+        570.28
+      ],
+      "view": 1,
+      "note": "Retained tower on City 718. Historical two-stage composition and soffits, rail and panelled cap to approximately Y 13.8 m. June 2026 confirms retention above hoarding."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Student Laneway east brick opening bays",
+      "a": [
+        767.149,
+        522.22
+      ],
+      "b": [
+        767.21,
+        530.88
+      ],
+      "view": 7,
+      "note": "Two rows of recurring brick-sided openings within the clearer central lane reach. Window stations and recess estimates come from the O’Neill oblique."
+    },
+    {
+      "building": "Arthur M. Kruger Hall",
+      "label": "Student Laneway projecting oriel north glazing",
+      "a": [
+        767.35,
+        532.329
+      ],
+      "b": [
+        769.1,
+        532.321
+      ],
+      "view": 7,
+      "note": "North end glass and dark perimeter between solid base and roof; slab soffit above the lane. Current interior use is unknown."
+    }
+  ]
+}

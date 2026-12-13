@@ -1,0 +1,120 @@
+{
+  "facades": [
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 0,
+      "a": [
+        979.27,
+        952.02
+      ],
+      "b": [
+        980.38,
+        953.27
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 0,
+      "a": [
+        980.38,
+        953.27
+      ],
+      "b": [
+        983.07,
+        953.33
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 0,
+      "a": [
+        984.15,
+        952.32
+      ],
+      "b": [
+        993.98,
+        952.4
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 1,
+      "a": [
+        993.98,
+        952.4
+      ],
+      "b": [
+        995.32,
+        953.2
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 1,
+      "a": [
+        995.32,
+        953.2
+      ],
+      "b": [
+        997.4,
+        953.16
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "South terrace, canted bays and paired windows",
+      "note": "Six short south terrace edges compared with two Ken Lund photographs. Bay proportions, paired windows and sills revised. Obscured plinth and unobserved eastern returns remain open.",
+      "view": 1,
+      "a": [
+        998.2,
+        952.31
+      ],
+      "b": [
+        1007.91,
+        952.21
+      ]
+    },
+    {
+      "building": "Hart House",
+      "label": "Circle low theatre entrance",
+      "a": [
+        971.82,
+        952.0678
+      ],
+      "b": [
+        978.2898,
+        952.0263
+      ],
+      "view": 2,
+      "minY": 0.16,
+      "maxY": 6.46,
+      "note": "Y 0.16–6.46 m only. Two glazed door positions, display case and paired sash above. Canopy shown in its photographed 2024 state; contemporary renewal is separate."
+    },
+    {
+      "building": "Hart House",
+      "label": "Circle west raised porch",
+      "a": [
+        964.6198,
+        956.0531
+      ],
+      "b": [
+        968.3492,
+        955.9883
+      ],
+      "view": 4,
+      "minY": 1.53,
+      "maxY": 5.28,
+      "note": "Y 1.53–5.28 m only. Historic pointed entrance and stepped stone surround. Lower approach and contemporary upper arch dimensions provisional."
+    }
+  ]
+}

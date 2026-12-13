@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Graduate Students Union",
+      "label": "Bancroft curved gable and paired oriels",
+      "a": [
+        447.8,
+        1137.31
+      ],
+      "b": [
+        460.89,
+        1137.52
+      ],
+      "view": 1,
+      "note": "South front in City metres. Pair of three-sided oriels, arched brick heads and upper group survive successive photos. Ground at west obscured. V1 checks the entrance and east oriel. Keep v0 for the full gable."
+    },
+    {
+      "building": "Graduate Students Union",
+      "label": "16 Bancroft pediment and patio entrance",
+      "a": [
+        456.11,
+        1137.44
+      ],
+      "b": [
+        460.89,
+        1137.52
+      ],
+      "view": 1,
+      "note": "Signed approach, threshold, transom, pilasters and moulded pediment. Patio depth and step rise estimated."
+    }
+  ]
+}

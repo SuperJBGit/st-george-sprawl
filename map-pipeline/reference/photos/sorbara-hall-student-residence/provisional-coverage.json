@@ -1,0 +1,74 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "North wing east cap",
+      "a": [
+        1489.8,
+        823.5
+      ],
+      "b": [
+        1489.97,
+        834.86
+      ],
+      "view": 5,
+      "note": "Upper profile against church. Low glazing inferred from winter research. Verify from court. Retain v0 as a second control. Two tiers above badge and a framed low glazed opening. Function and glazing divisions provisional. Confirm the grade and jambs in a direct winter view."
+    },
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "St Joseph upper east run",
+      "a": [
+        1490.49,
+        877.91
+      ],
+      "b": [
+        1509.63,
+        877.64
+      ],
+      "view": 4,
+      "note": "City 71 upper roof and eastern run. Winter report supports lower sash but station estimates need a south sidewalk view. Retain v2 as a second control. Near single stacks, double units at projecting bays, dark dormers and limited low sash. Unresolved plinth behind shrubs. Confirm the grade and jambs in a direct winter view."
+    },
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "South inner court",
+      "a": [
+        1486.45,
+        866.44
+      ],
+      "b": [
+        1509.45,
+        866.12
+      ],
+      "view": 5,
+      "note": "Two gabled sash stacks and near base visible from winter court. Lowest stations and remaining corner behind foliage provisional. Check lower openings and end jambs from the court or St Joseph."
+    },
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "North inner cheek",
+      "a": [
+        1485.96,
+        834.91
+      ],
+      "b": [
+        1489.97,
+        834.86
+      ],
+      "view": 0,
+      "note": "Short return under dormer only. Tree obstruction limits the lower tier. Check lower openings and end jambs from the court or St Joseph."
+    },
+    {
+      "building": "Sorbara Hall Student Residence",
+      "label": "St Joseph second projection",
+      "a": [
+        1481.1,
+        878.031
+      ],
+      "b": [
+        1490.49,
+        877.91
+      ],
+      "view": 4,
+      "note": "Second visible gable and adjoining sash. Position compressed and western continuation unassigned. Check lower openings and end jambs from the court or St Joseph."
+    }
+  ]
+}

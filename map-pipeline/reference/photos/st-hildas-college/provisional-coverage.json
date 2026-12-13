@@ -12,7 +12,7 @@
         654
       ],
       "view": 9,
-      "note": "2026-11-26 \u00b7 Portico head between the column centres. SimonP establishes a recessed pale panel and central opening. A close frontal and upward photograph would resolve the relief, lamp and beam depths."
+      "note": "2026-11-26 · Portico head between the column centres. SimonP establishes a recessed pale panel and central opening. A close frontal and upward photograph would resolve the relief, lamp and beam depths."
     },
     {
       "building": "St. Hilda's College",
@@ -26,7 +26,7 @@
         624.3
       ],
       "view": 4,
-      "note": "2026-11-26 \u00b7 Meadow-side wall plane and upper opening rhythm only. A current view including the pavilion corner and the north wing door would fix bay and threshold positions."
+      "note": "2026-11-26 · Meadow-side wall plane and upper opening rhythm only. A current view including the pavilion corner and the north wing door would fix bay and threshold positions."
     },
     {
       "building": "St. Hilda's College",
@@ -40,7 +40,7 @@
         690.2
       ],
       "view": 7,
-      "note": "2026-11-26 \u00b7 North shoulder of the east addition. Photograph across Devonshire with the south pavilion and junction together to establish the first openings."
+      "note": "2026-11-26 · North shoulder of the east addition. Photograph across Devonshire with the south pavilion and junction together to establish the first openings."
     },
     {
       "building": "St. Hilda's College",
@@ -54,7 +54,35 @@
         670.26
       ],
       "view": 6,
-      "note": "2026-11-26 \u00b7 Above y=7.3 only, dormer-bearing roof slope. A garden-facing oblique at grade would resolve dormer positions, windows and grade."
+      "note": "2026-11-26 · Above y=7.3 only, dormer-bearing roof slope. A garden-facing oblique at grade would resolve dormer positions, windows and grade."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "North pavilion outer return",
+      "a": [
+        789.76,
+        627.685
+      ],
+      "b": [
+        791.76,
+        627.681
+      ],
+      "view": 12,
+      "note": "Pedimented door, grade to Y 3.53. RAIC 1940 and winter meadow views establish form, approximate station only. Obtain a direct modern threshold view."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "South pavilion outer return",
+      "a": [
+        804.33,
+        683.292
+      ],
+      "b": [
+        805.7,
+        683.29
+      ],
+      "view": 13,
+      "note": "Near corner masonry, quoin and projecting belt only. Branches hide the sill and far return. Obtain a leaf-off return photograph."
     }
   ]
 }

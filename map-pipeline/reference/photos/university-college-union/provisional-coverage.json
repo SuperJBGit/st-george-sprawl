@@ -12,7 +12,7 @@
         917
       ],
       "view": 0,
-      "note": "2026-11-26 \u00b7 SimonP shows a slatted open balcony under a pergola and a shaded porch below. Rafter spacing and post profile remain estimates. Obtain a second street oblique including the steps and entrance."
+      "note": "2026-11-26 · SimonP shows a slatted open balcony under a pergola and a shaded porch below. Rafter spacing and post profile remain estimates. Obtain a second street oblique including the steps and entrance."
     },
     {
       "building": "University College Union",
@@ -26,7 +26,7 @@
         905.66
       ],
       "view": 0,
-      "note": "2026-11-26 \u00b7 Street photo establishes the near gable and sash group. Model tree hides much of it. A leaf-off street oblique would settle the sill and side projection."
+      "note": "2026-11-26 · Street photo establishes the near gable and sash group. Model tree hides much of it. A leaf-off street oblique would settle the sill and side projection."
     },
     {
       "building": "University College Union",
@@ -40,7 +40,35 @@
         920.2
       ],
       "view": 1,
-      "note": "2026-11-26 \u00b7 University field photograph shows two pale window groups and the hip beyond Morrison. The ivy pattern and lower sash subdivisions need a closer field-end frame."
+      "note": "2026-11-26 · University field photograph shows two pale window groups and the hip beyond Morrison. The ivy pattern and lower sash subdivisions need a closer field-end frame."
+    },
+    {
+      "building": "University College Union",
+      "label": "Playhouse court recessed doorway and sash",
+      "a": [
+        734.94,
+        914.52
+      ],
+      "b": [
+        743.11,
+        914.42
+      ],
+      "view": 3,
+      "note": "Y 0.04 to 7.29. Doors, head and upper openings are legible. Shrubs and ivy hide the ends. Door position and partial lower sash inferred from image registration."
+    },
+    {
+      "building": "University College Union",
+      "label": "Playhouse court display case and upper sash",
+      "a": [
+        743.21,
+        920.83
+      ],
+      "b": [
+        746.9,
+        920.78
+      ],
+      "view": 3,
+      "note": "Y 0 to 7.24. Case and upper white sash directly visible. Ivy extent, depths and case dimensions approximate."
     }
   ]
 }

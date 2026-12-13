@@ -69,6 +69,48 @@
       ],
       "view": 4,
       "note": "Round 6 view 4 supports the short continuation of the plain stone wall on the Mechanical Engineering side beyond the second service door, from the curb to about Y 3 m. The deeper alley, connector underside and opposite building remain open. Assess the recess and the visible soffit from an unobstructed pedestrian angle."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King’s College Road clock tower",
+      "a": [
+        900.36751,
+        1364.4
+      ],
+      "b": [
+        900.37708,
+        1365.45
+      ],
+      "view": 9,
+      "note": "Y 2.9–6.4 m. Solid base to lower stair glazing. Sill estimate ±0.6 m. A perpendicular sidewalk photograph including the lower stair light and grade would fix the sill height."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Haultain alley service entrance",
+      "a": [
+        910.9,
+        1381.66297
+      ],
+      "b": [
+        913.7,
+        1381.64285
+      ],
+      "view": 4,
+      "note": "Y 0.35–3 m. Plain service face; inner fitting position approximate, toe and overhead junction unresolved. Obtain a reverse view of the Mechanical Engineering side from the public alley mouth."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Hydraulic lab east stack",
+      "a": [
+        973.24,
+        1318.13
+      ],
+      "b": [
+        973.282,
+        1323.26
+      ],
+      "view": 13,
+      "note": "Provisional historical single stack only, Y0.8-14.55. No verified current end-window configuration or grade. Exclude southern jog, tower and junction. Recheck the current stack divisions and sill from the Discovery Lane east approach."
     }
   ]
 }

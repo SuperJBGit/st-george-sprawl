@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Crescent turn",
+      "a": [
+        1310.62,
+        816.4
+      ],
+      "b": [
+        1315,
+        816.31
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 0,
+      "note": "College oblique. Court-facing gable foot only. Need street-facing elevation."
+    },
+    {
+      "label": "Court bar",
+      "a": [
+        1330.71,
+        820.2
+      ],
+      "b": [
+        1330.99,
+        830.12
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 2,
+      "note": "City fig 16. Tree-screened openings and portal approach. Check spacing from within court."
+    },
+    {
+      "label": "More House",
+      "a": [
+        1340.62,
+        821.78
+      ],
+      "b": [
+        1340.76,
+        829.25
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 5,
+      "note": "North of the signed door. Check spacing of adjacent window groups."
+    },
+    {
+      "label": "Slype west",
+      "a": [
+        1329.44,
+        831.61
+      ],
+      "b": [
+        1329.53,
+        836.49
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 3,
+      "note": "Hitchcock and residence guide. Both mouths estimated north of joint. Verify centre and widths before collision work."
+    },
+    {
+      "label": "Slype east",
+      "a": [
+        1340.82,
+        832.8
+      ],
+      "b": [
+        1340.89,
+        836.3
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 6,
+      "note": "Hitchcock and residence guide. Both mouths estimated north of joint. Verify centre and widths before collision work."
+    },
+    {
+      "label": "More House",
+      "a": [
+        1340.81,
+        831.55
+      ],
+      "b": [
+        1340.83,
+        832.6
+      ],
+      "building": "Pontifical Institute of Medieval Studies",
+      "view": 5,
+      "note": "South jamb to outside corner. Check return width from residence court."
+    }
+  ]
+}

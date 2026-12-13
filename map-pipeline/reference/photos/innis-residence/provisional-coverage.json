@@ -2,45 +2,115 @@
   "uncertainFacades": [
     {
       "building": "Innis Residence",
-      "label": "St. George · portal and curved stacked bay",
+      "label": "North inner box",
       "a": [
-        716.29,
-        611.98
+        714.12,
+        604.55
       ],
       "b": [
-        716.48,
-        617.64
-      ],
-      "view": 2,
-      "note": "ACO entrance view and the May 2002 front view establish the arch and curved bay. Door-head height, glazed strip and soffit depth are approximate. Refit against the springing line and a clear threshold view."
-    },
-    {
-      "building": "Innis Residence",
-      "label": "St. George · stepped north block",
-      "a": [
-        720.68,
-        583.61
-      ],
-      "b": [
-        716.43,
-        612.98
+        714.06,
+        609.2
       ],
       "view": 3,
-      "note": "The ACO northern oblique shows a stepped podium. The projected end bays read too flat at the lower storeys. Compare their undersides and corner glazing at pedestrian height."
+      "note": "Krawczyk v3 and the May 2002 v0 crop locate the north inner stack above Y 2.44. Tree screens part of its face. Take a leaf-off oblique showing both jambs and the ground reveal."
     },
     {
       "building": "Innis Residence",
-      "label": "St. George · stepped south block",
+      "label": "Entrance arch west face",
       "a": [
-        716.48,
-        616.69
+        713.99,
+        612.35
       ],
       "b": [
-        716.15,
-        642.08
+        713.99,
+        617.33
+      ],
+      "view": 2,
+      "note": "V0/v2 show the older leaves and lintel. The 2026 university view retains the arch but a hedge screens the threshold. Photograph the entrance at grade after the lobby works, including its reveal and springing."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "South inner box",
+      "a": [
+        714.04,
+        620.62
+      ],
+      "b": [
+        713.99,
+        625.27
       ],
       "view": 1,
-      "note": "The ACO southern oblique establishes the stepped street massing. The heights and lower projections vary between bays. Register each exposed end against the adjoining window stack."
+      "note": "Krawczyk v1 and v0 locate the south inner projection. Street tree and framing obscure the full lower run. Recheck jambs, return depth and soffit from the south sidewalk."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "South end panel",
+      "a": [
+        715.78,
+        636.75
+      ],
+      "b": [
+        715.72,
+        641.06
+      ],
+      "view": 1,
+      "note": "Krawczyk v1 shows the pale belt and infill beside the south gable, approximately Y 3.7–8.6. Foliage and angle limit panel widths. Take a leaf-off oblique with the southeast neighbour in frame."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "Southwest outer cheek",
+      "a": [
+        718.25,
+        644.87
+      ],
+      "b": [
+        721.23,
+        644.91
+      ],
+      "view": 1,
+      "note": "Krawczyk v1 establishes the short southwest turn and upper glazing. The source does not separate every jamb from the neighbour canopy. Photograph along the south side at grade, retaining the first corner."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "Quad lobby east",
+      "a": [
+        731.47,
+        607.1
+      ],
+      "b": [
+        731.25,
+        622.32
+      ],
+      "view": 5,
+      "note": "Green segmented awning, four pairs, two brick frames and recessed central link. Check stationing and renovation date."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "Quad north return",
+      "a": [
+        731.41,
+        601.09
+      ],
+      "b": [
+        739.64,
+        601.206
+      ],
+      "view": 5,
+      "note": "Short north portion only. Tree obstructs exact divisions. Check the last bay from the west walk looking north."
+    },
+    {
+      "building": "Innis Residence",
+      "label": "Quad south return",
+      "a": [
+        731.11,
+        628.32
+      ],
+      "b": [
+        734.94,
+        628.37
+      ],
+      "view": 5,
+      "note": "Short inward southern return in shadow. No extension to tip. Confirm the short return from the centre of the quad."
     }
   ]
 }

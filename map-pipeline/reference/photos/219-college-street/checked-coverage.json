@@ -1,0 +1,18 @@
+{
+  "facades": [
+    {
+      "building": "219 College Street",
+      "label": "219 College window stack",
+      "a": [
+        650.3,
+        1460.1
+      ],
+      "b": [
+        661.09,
+        1460.27
+      ],
+      "view": 1,
+      "note": "College end, central sash and cream base. Plaque lettering unresolved."
+    }
+  ]
+}

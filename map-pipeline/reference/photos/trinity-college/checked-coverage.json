@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Trinity College",
+      "label": "Henderson east portal and tower",
+      "a": [
+        978.738,
+        723.58
+      ],
+      "b": [
+        978.7,
+        726.43
+      ],
+      "view": 11,
+      "note": "Stone arch, pale hood, open centre and three tiers of paired lights. Grade behind the rail and exact reveal depth remain estimates."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Henderson passage south reveal",
+      "a": [
+        967.23,
+        726.065
+      ],
+      "b": [
+        968.04,
+        726.065
+      ],
+      "view": 14,
+      "note": "Court-end stone lining beside the opening. Brick and the rise of the curve are visible from the passage. Centreline clearance checked in the playable city. Threshold grade and exact vault profile are estimated."
+    },
+    {
+      "building": "Trinity College",
+      "label": "Henderson north residential bays",
+      "a": [
+        968.629,
+        713.06
+      ],
+      "b": [
+        968.62,
+        714.89
+      ],
+      "view": 15,
+      "note": "Ochre entrance, stair and stone cheek under Welch’s projecting bay. Station follows the prior door. Riser count, concealed cheek and projection above the landing are estimates."
+    }
+  ]
+}

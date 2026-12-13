@@ -1,0 +1,32 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "New Residence (New College)",
+      "label": "East court, column and suspended slab",
+      "a": [
+        428.75,
+        1087.4
+      ],
+      "b": [
+        428.78,
+        1113.8
+      ],
+      "view": 6,
+      "note": "Lower east cantilever, pale structural piers and approach are visible in original photographs. Later lower solarium footprint and doors require current field evidence."
+    },
+    {
+      "building": "New Residence (New College)",
+      "label": "South, stepped roof over Koffler",
+      "a": [
+        412.02,
+        1125.65
+      ],
+      "b": [
+        428.79,
+        1125.95
+      ],
+      "view": 8,
+      "note": "South roof profile and staggered Koffler contact in the aerial. Heights and footprint control the broad silhouette. No window claim below roof level."
+    }
+  ]
+}

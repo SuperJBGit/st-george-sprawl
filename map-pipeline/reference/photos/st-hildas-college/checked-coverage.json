@@ -1,3 +1,32 @@
 {
-  "facades": []
+  "facades": [
+    {
+      "building": "St. Hilda's College",
+      "label": "Original north arched pavilion",
+      "a": [
+        803.983,
+        633.86
+      ],
+      "b": [
+        803.987,
+        635.17
+      ],
+      "view": 10,
+      "note": "Centre arched opening, ground storey from sill to key Y 2.67–6.64. Its centre projects near pixel (891,261) in v10."
+    },
+    {
+      "building": "St. Hilda's College",
+      "label": "Original south arched pavilion",
+      "a": [
+        805.676,
+        671.68
+      ],
+      "b": [
+        805.681,
+        672.99
+      ],
+      "view": 11,
+      "note": "Northmost opening on the separate south pavilion, its arch and upper sash. Centre projects near pixel (64,294) in v11."
+    }
+  ]
 }

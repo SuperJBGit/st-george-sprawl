@@ -57,13 +57,22 @@ function normalFromTexture(tex: THREE.Texture, strength: number): THREE.Texture 
   const c = document.createElement('canvas'); c.width = w; c.height = h;
   const ctx = c.getContext('2d')!;
   const out = ctx.createImageData(w, h);
-  const at = (x: number, y: number) => L[((y + h) % h) * w + ((x + w) % w)];
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const dx = (at(x + 1, y - 1) + 2 * at(x + 1, y) + at(x + 1, y + 1) - at(x - 1, y - 1) - 2 * at(x - 1, y) - at(x - 1, y + 1)) * strength;
-    const dy = (at(x - 1, y + 1) + 2 * at(x, y + 1) + at(x + 1, y + 1) - at(x - 1, y - 1) - 2 * at(x, y - 1) - at(x + 1, y - 1)) * strength;
-    const invLength = 1 / Math.hypot(dx, dy, 1);
-    const o = (y * w + x) * 4;
-    out.data[o] = (0.5 - dx * invLength * 0.5) * 255; out.data[o + 1] = (0.5 + dy * invLength * 0.5) * 255; out.data[o + 2] = (0.5 + invLength * 0.5) * 255; out.data[o + 3] = 255;
+  // Wrap the two neighbours per axis once. Preserve Sobel order and edge pixels.
+  const pixels = out.data;
+  for (let y = 0; y < h; y++) {
+    const row = y*w, above = y ? row-w : (h-1)*w, below = y+1<h ? row+w : 0;
+    for (let x = 0; x < w; x++) {
+      const left = x ? x-1 : w-1, right = x+1<w ? x+1 : 0;
+      const tl = L[above+left], tr = L[above+right], bl = L[below+left], br = L[below+right];
+      const dx = (tr + 2*L[row+right] + br - tl - 2*L[row+left] - bl) * strength;
+      const dy = (bl + 2*L[below+x] + br - tl - 2*L[above+x] - tr) * strength;
+      const invLength = 1 / Math.hypot(dx, dy, 1);
+      const o = (row+x)*4;
+      pixels[o] = (0.5 - dx * invLength * 0.5) * 255;
+      pixels[o+1] = (0.5 + dy * invLength * 0.5) * 255;
+      pixels[o+2] = (0.5 + invLength * 0.5) * 255;
+      pixels[o+3] = 255;
+    }
   }
   ctx.putImageData(out, 0, 0);
   const t = new THREE.CanvasTexture(c);

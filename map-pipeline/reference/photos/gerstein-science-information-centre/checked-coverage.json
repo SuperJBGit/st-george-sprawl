@@ -1,0 +1,32 @@
+{
+  "facades": [
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Samuel · north reading-room bank",
+      "a": [
+        976.63,
+        1084.596
+      ],
+      "b": [
+        1015.7,
+        1084.471
+      ],
+      "view": 10,
+      "note": "Tall tripartite lights, short paired lights, lower grates and projecting sill. The jamb depths are photo estimates; the far western grade is screened in the oblique."
+    },
+    {
+      "building": "Gerstein Science Information Centre",
+      "label": "Historic library · first reading-room bays",
+      "a": [
+        977.539,
+        1155.04
+      ],
+      "b": [
+        977.604,
+        1159.17
+      ],
+      "view": 1,
+      "note": "Existing three upper stone archivolts beside the historic tower. Winter oblique and closer ordinary scene confirm the grouped openings. This proposal covers the upper arches only."
+    }
+  ]
+}

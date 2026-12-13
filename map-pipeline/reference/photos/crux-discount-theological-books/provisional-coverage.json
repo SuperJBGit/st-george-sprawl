@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "Tower Road period bookshop sign",
+      "a": [
+        935.11,
+        864.51
+      ],
+      "b": [
+        935.1388,
+        865.8297
+      ],
+      "minY": 2.06,
+      "maxY": 3.57,
+      "view": 1,
+      "note": "Period hanging sign and ornamental iron mounting. Current sign and offset along the wall still need a recent photograph."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "Northwest stone junction with Wycliffe",
+      "a": [
+        935.11,
+        864.51
+      ],
+      "b": [
+        937.9598,
+        864.4773
+      ],
+      "minY": 2.65,
+      "maxY": 7.38,
+      "view": 3,
+      "note": "Short pale masonry return and dressings. The photographed red bay and its plinth belong to Wycliffe."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "Southwest roof shoulder toward Hart House",
+      "a": [
+        935.14,
+        885.2
+      ],
+      "b": [
+        938.1899,
+        885.1753
+      ],
+      "minY": 6.5,
+      "maxY": 9.96,
+      "view": 0,
+      "note": "Visible stone shoulder and pitched roof edge; the lower and deep return are screened."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "North oriel north cant",
+      "a": [
+        935.2,
+        868.64
+      ],
+      "b": [
+        934.03,
+        869.68
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Two-light canted face. The City establishes the projection; angle and glazing depth are estimated from the oblique."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "North oriel south cant",
+      "a": [
+        933.94,
+        871.49
+      ],
+      "b": [
+        934.8,
+        872.15
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Two-light canted face. The City establishes the projection; angle and glazing depth are estimated from the oblique."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "South oriel north cant",
+      "a": [
+        935.16,
+        876.77
+      ],
+      "b": [
+        933.89,
+        877.82
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Two-light canted face. The City establishes the projection; angle and glazing depth are estimated from the oblique."
+    },
+    {
+      "building": "Crux Discount Theological Books",
+      "label": "South oriel south cant",
+      "a": [
+        933.77,
+        880.08
+      ],
+      "b": [
+        935.1,
+        880.96
+      ],
+      "minY": 2.68,
+      "maxY": 7.92,
+      "view": 0,
+      "note": "Two-light canted face. The City establishes the projection; angle and glazing depth are estimated from the oblique."
+    }
+  ]
+}

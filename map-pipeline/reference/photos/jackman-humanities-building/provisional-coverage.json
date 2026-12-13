@@ -27,6 +27,132 @@
       ],
       "view": 1,
       "note": "Y4.29–5.95 m. Boyd door detail shows the entablature and four shafts. Match the capitals and transom against an unobstructed frontage; the recessed door plane is separate."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George portico and door plane",
+      "a": [
+        680.83,
+        384.04
+      ],
+      "b": [
+        680.94,
+        389.58
+      ],
+      "view": 0,
+      "note": "[680.83, 384.04] to [680.94, 389.58], Y 0.23–4.28 provisional, v0. The paired door leaves, dark crossbar and upper glazing are recognizable in the two opposite obliques. LEvalyn shows branches crossing the head. The threshold and its southern outer edge need a frontal view from the sidewalk."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George entablature and four column axes",
+      "a": [
+        682.25,
+        384.02
+      ],
+      "b": [
+        682.22,
+        389.59
+      ],
+      "view": 1,
+      "note": "[682.25, 384.02] to [682.22, 389.59], Y 4.29–5.95 provisional, v1. Boyd resolves four fluted shafts, flared capitals and the inscribed entablature. The render is flatter in colour and the near capitals simplify the carved profile. A frontal photo from across St. George would fix the spacing."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George southern wing upper bank",
+      "a": [
+        682.13,
+        395.27
+      ],
+      "b": [
+        682.28,
+        407.33
+      ],
+      "view": 3,
+      "note": "[682.13, 395.27] to [682.28, 407.33], Y 4.92–25.53 provisional, v3. Southern upper lights and belt are visible round the corner in v3. The model makes the brick lighter and joints subtler. Seek a perpendicular St. George photo for bay depths."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George middle upper bank",
+      "a": [
+        680.76,
+        378.72
+      ],
+      "b": [
+        680.96,
+        395.28
+      ],
+      "view": 3,
+      "note": "[680.76, 378.72] to [680.96, 395.28], Y 7.77–25.53 provisional, v3. Central part sits behind both projecting ends. Oblique foreshortening leaves the spacing and exact depth uncertain. Look squarely west from the opposite pavement."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George northern wing upper bank",
+      "a": [
+        682.37,
+        366.24
+      ],
+      "b": [
+        682.52,
+        378.71
+      ],
+      "view": 2,
+      "note": "[682.37, 366.24] to [682.52, 378.71], Y 8.18–25.53 provisional, v2. Northern upper wing projects visibly in v2 but is furthest from the crossing. Obtain a northward approach and a west-facing elevation for the end station."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George northern wing three lower lights",
+      "a": [
+        682.41,
+        369.55
+      ],
+      "b": [
+        682.48,
+        375.1
+      ],
+      "view": 4,
+      "note": "[682.41, 369.55] to [682.48, 375.1], Y 0.83–3.26 provisional, v4. The three lower windows are partly screened in v4. Keep estimated end stations provisional until a direct shot includes both adjacent piers."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George north shoulder return",
+      "a": [
+        680.76,
+        378.72
+      ],
+      "b": [
+        682.52,
+        378.71
+      ],
+      "view": 2,
+      "note": "[680.76, 378.72] to [682.52, 378.71], Y 7.77–25.45 provisional, v2. The eastern oblique shows the offset but compresses the short north shoulder. Photograph from the northeast across St. George for depth."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "Bloor decorated upper centre",
+      "a": [
+        653.6,
+        404.53
+      ],
+      "b": [
+        669.49,
+        404.53
+      ],
+      "view": 3,
+      "note": "[653.6, 404.53] to [669.49, 404.53], Y 25.65–33.05 provisional, v3. The pale framing and dark crown openings are legible from above in v3. The cut-stone ornament is simplified. Seek a square-on telephoto of the Bloor crown to establish carving and spacing."
+    },
+    {
+      "building": "Jackman Humanities Building",
+      "label": "St. George decorated upper centre",
+      "a": [
+        679.38,
+        379.01
+      ],
+      "b": [
+        679.38,
+        394.71
+      ],
+      "view": 3,
+      "note": "[679.38, 379.01] to [679.38, 394.71], Y 25.65–33.05 provisional, v3. In v3 the crown strip recedes more sharply on St. George. Broad rhythm is credible. The small relief and termination need a separate east elevation."
     }
   ]
 }

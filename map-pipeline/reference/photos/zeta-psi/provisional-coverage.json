@@ -27,6 +27,48 @@
       ],
       "view": 2,
       "note": "2026-11-26 \u00b7 Three paired-light groups are visible. Recheck arch relief, mullion bases and sill depth in a raking oblique."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "Prince Arthur gable and chimney",
+      "a": [
+        658.48,
+        266.39
+      ],
+      "b": [
+        662.8,
+        266.49
+      ],
+      "view": 0,
+      "note": "Short dark barred basement slots below the front sash. Planting obscures their bounds and the adjacent grade."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "Southeast tower sash bay 101",
+      "a": [
+        675.298396,
+        267.927888
+      ],
+      "b": [
+        673.827322,
+        267.641941
+      ],
+      "view": 4,
+      "note": "Lower and upper tower sash and sill projection viewed obliquely from the southwest. Depth estimated from the reveal and window proportions."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "St George short east return",
+      "a": [
+        676.629,
+        255.58
+      ],
+      "b": [
+        676.626,
+        256.43
+      ],
+      "view": 5,
+      "note": "Dark east return and one low basement light. Photograph from (704.7,261.6) facing west to establish bay edges, bars and side elevation."
     }
   ]
 }

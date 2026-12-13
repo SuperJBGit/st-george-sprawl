@@ -27,6 +27,48 @@
       ],
       "view": 2,
       "note": "Three visible pairs of lights only. Moulding and window sill relief require a closer oblique."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "Prince Arthur portal and loggia",
+      "a": [
+        667.26,
+        266.59
+      ],
+      "b": [
+        669.71,
+        266.65
+      ],
+      "view": 1,
+      "note": "Continuous stone lower sill carrying the balustrade over the recessed portal, spring points and paired columns. Stair grade and carving remain provisional."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "1907 wing paired arches",
+      "a": [
+        649.86,
+        268.23
+      ],
+      "b": [
+        656.25,
+        268.27
+      ],
+      "view": 2,
+      "note": "Six tall single lights, reddish shafts, semicircular mouldings and the continuous sill beneath each pair. Fine carving and measured relief remain provisional."
+    },
+    {
+      "building": "Zeta Psi",
+      "label": "Southeast tower sash bay 45",
+      "a": [
+        677.99686,
+        266.367185
+      ],
+      "b": [
+        676.937185,
+        267.42686
+      ],
+      "view": 3,
+      "note": "Three aligned sash tiers on the exposed southeast bay, stacked cornices and relationship to entrance. No survey of the projection."
     }
   ]
 }

@@ -1,0 +1,116 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Wetmore Hall",
+      "label": "Huron · stair and wood entrance",
+      "a": [
+        545.33,
+        999.22
+      ],
+      "b": [
+        545.36,
+        1006.51
+      ],
+      "view": 9,
+      "note": "Rodrigues 2024. Canopy, return address and two flights. Check stair run at path 769 and actual grade. Wood threshold in a recessed brick bay, with concrete steps and two rails. Stair run and threshold height are perspective estimates; a straight approach would fix both."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Classic · stepped northeast frontage",
+      "a": [
+        514,
+        954.818
+      ],
+      "b": [
+        531.6,
+        954.898
+      ],
+      "view": 2,
+      "note": "Three ribbons terminate at the taller brick pier. Broad form is legible in both northeast obliques; the shade under the overhang obscures the ground glazing."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Court · west-facing residential flank",
+      "a": [
+        513.76,
+        1025.9
+      ],
+      "b": [
+        519.58,
+        1004.32
+      ],
+      "view": 3,
+      "note": "Three bands follow the curved outline. Fin spacing and narrow paired lights repeat behind planting; check lower bays from the opposite lawn."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Court · convex east arm",
+      "a": [
+        527.02,
+        995.95
+      ],
+      "b": [
+        532.49,
+        982
+      ],
+      "view": 4,
+      "note": "Brick panels alternate with inset light strips below a projecting soffit. Register each base division with a clear leaf-off traverse."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Court · south-facing head",
+      "a": [
+        522.04,
+        971.52
+      ],
+      "b": [
+        504.49,
+        966.81
+      ],
+      "view": 5,
+      "note": "The head curves under three glazing bands. Door position and steps within the low wall are approximate. A front-on court doorway photograph would fix the station."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Court · planted western bend",
+      "a": [
+        490.79,
+        968.89
+      ],
+      "b": [
+        484.76,
+        972.36
+      ],
+      "view": 8,
+      "note": "Only the upper bands and brick follow the planted bend. Lower openings and the junction with Wilson require a winter reverse."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Huron · residential ribbons",
+      "a": [
+        545.235,
+        967.5
+      ],
+      "b": [
+        545.261,
+        976.0
+      ],
+      "view": 1,
+      "note": "Northeast end only. The university oblique shows the upper bands meeting the tall brick pier. Trees conceal the lower junction. View 0 records the frontal ribbon detail."
+    },
+    {
+      "building": "Wetmore Hall",
+      "label": "Huron · residential ribbons",
+      "a": [
+        545.332,
+        999.22
+      ],
+      "b": [
+        545.339,
+        1001.5
+      ],
+      "view": 9,
+      "note": "Rodrigues 2024. Only the nearest ribbon ends above the stair. Verify mullion depths and alignment above the canopy. The longer v0 registration remains separate."
+    }
+  ]
+}

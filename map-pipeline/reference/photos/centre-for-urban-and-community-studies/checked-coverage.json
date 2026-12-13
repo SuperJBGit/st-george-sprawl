@@ -1,0 +1,36 @@
+{
+  "facades": [
+    {
+      "label": "Spadina shopfronts and triplet sash bays",
+      "a": [
+        406.52,
+        1423.52
+      ],
+      "b": [
+        406.76,
+        1390.2
+      ],
+      "building": "Centre for Urban and Community Studies",
+      "view": 0,
+      "minY": 0.52,
+      "maxY": 13.38,
+      "note": "The 33.32 m Spadina wall has double end groups, six interior triplets and three storeys of punched sashes. Retail openings and the canopy are supported, but street furniture screens some northern thresholds. The office entrance identity remains open."
+    },
+    {
+      "label": "College coffee entry and six triplet bays",
+      "a": [
+        437.67,
+        1423.81
+      ],
+      "b": [
+        406.52,
+        1423.52
+      ],
+      "building": "Centre for Urban and Community Studies",
+      "view": 1,
+      "minY": 0.52,
+      "maxY": 13.38,
+      "note": "The 31.15 m College wall has six upper triplets and a continuous retail base. The later oblique confirms the coffee opening and awnings. Vehicles screen sections near the east base."
+    }
+  ]
+}

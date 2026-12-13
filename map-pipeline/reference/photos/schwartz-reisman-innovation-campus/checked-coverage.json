@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "College lobby and entrance",
+      "a": [
+        1265,
+        1424.8
+      ],
+      "b": [
+        1308,
+        1424.8
+      ],
+      "view": 0,
+      "note": "Recessed glazing and central doors. Landing and exact threshold estimated."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "College tapered screen",
+      "a": [
+        1259.36,
+        1426.43
+      ],
+      "b": [
+        1317.67,
+        1425.94
+      ],
+      "view": 0,
+      "note": "Four base rows, double-height void and staggered crowns. Upper pitch approximate."
+    },
+    {
+      "building": "Schwartz Reisman Innovation Campus",
+      "label": "West winter garden",
+      "a": [
+        1259.05,
+        1395.76
+      ],
+      "b": [
+        1259.36,
+        1426.43
+      ],
+      "view": 10,
+      "note": "Upper bridge, inset glazing and short projecting wing. Use the v10 winter approach for alignment and v2 for the upper bridge. No change to the checked bounds."
+    }
+  ]
+}

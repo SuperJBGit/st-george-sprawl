@@ -1,0 +1,18 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Gilson House",
+      "label": "North porch turn",
+      "a": [
+        1412.61,
+        832.17
+      ],
+      "b": [
+        1408.53,
+        829.11
+      ],
+      "view": 0,
+      "note": "Near porch turn only. Need northeast walk view toward the eave for exact returns."
+    }
+  ]
+}

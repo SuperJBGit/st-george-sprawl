@@ -1,3 +1,4 @@
+import { streetLayers, streetUpgrades, type StreetLayer, type StreetUpgrade } from './progressStreets';
 import { campusVisits } from './campusVisits';
 import './progressMap.css';
 import { bboxOf, pointInRing, type BBox, type ParkWalkSurface, type Road, type World } from '../world/types';
@@ -28,25 +29,32 @@ async function json<T>(name: string): Promise<T> {
   return response.json();
 }
 const notices: string[] = [];
-const [world, mesh, evidence, walkLog] = await Promise.all([
+type Place = {way:number, ring:number, address:string, name?:string, source?:string, model?:string};
+function ringKey(ring:number[]){
+  let sig=2166136261;
+  for(const value of ring) sig=Math.imul(sig ^ Math.round(value*10),16777619);
+  return sig>>>0;
+}
+const [world, mesh, evidence, walkLog, places] = await Promise.all([
   json<World>('world.json'), json<RoadMeshData>('road-mesh.json'),
   json<Evidence>('coverage-evidence.json').then(e => {
     if (![e.facades, e.streets, e.sites].every(Array.isArray)) throw Error('Invalid manifest');
     return e;
   }).catch(() => { notices.push('Review manifest unavailable. Checked coverage is unknown.'); return { facades: [], streets: [], sites: [] } as Evidence; }),
   json<[number, number, number][]>('walk-log.json').catch(() => { notices.push('Photo walk log unavailable.'); return []; }),
+  json<Record<number,Place>>('place-index.json').catch(()=>{notices.push('Building address index unavailable.');return {} as Record<number,Place>;}),
 ]);
 const colour = { park: '#d1ddc1', path: '#fdfbf2', road: '#a2917b', deck: '#9dabb0', roof: '#bfc3bb',
   local: '#5b61a5', checkedRoad: '#164f9b', face: '#ae5019', checkedFace: '#007d69', uncertainFace: '#a02778', site: '#742c83', photo: '#794e70' };
 const group = (id: string) => shape('g', svg, { id });
 const parks = group('parks'), paths = group('footways'), sidewalks = group('city-sidewalks'), paving = group('granite-paving'), parkWalks=group('queens-park-walks');
 const roads = group('mapped-roads'), decks = group('road-decks');
-const roadHits = group('road-picks'), paintLayer=group('motor-lane-paint'), buildings = group('footprints'), streetMarks = group('street-evidence');
+const roadHits = group('road-picks'), paintLayer=group('motor-lane-paint'), buildings = group('footprints'), upgradeLayer = group('improved-streetscapes'), streetMarks = group('street-evidence');
 const faces = group('facades'), photoDots = group('walk-photos'), sites = group('qa-sites'), selectionLayer = group('selection-outline'), labels = group('map-labels');
 selectionLayer.style.pointerEvents = labels.style.pointerEvents = 'none';
 type Geometry = { d: string; box: BBox };
 type Feature = Geometry & { title: string; stage: string; evidence: string; residual: string; kind: string;
-  subtitle?: string; priority?: number; model?: BuildingModel; view?: number; searchable?: boolean; related?: number[];
+  place?: Place; subtitle?: string; priority?: number; model?: BuildingModel; view?: number; searchable?: boolean; related?: number[];
   road?: Road; point?: Point; route?: Point[]; record?: StreetEvidence; metres?: number; covering?: number[]; ways?:number[];
   paint?: MotorLaneFeature; paintStreet?: string; surfaceRef?: string };
 const features: Feature[] = [];
@@ -196,13 +204,18 @@ for (const tile of mesh.tiles) {
 const models = new Map(MODELS.map(m=>[m.name,m]));
 const namedBuildings = new Map<string, number[]>(), buildingLabels: number[] = [], campusBoxes: BBox[] = [];
 const footprintRings = new Map<number, number[][]>();
-for (const b of world.buildings) {
-  const box=bboxOf(b.r[0]), model=b.n ? models.get(b.n) : undefined;
-  const id=register({ d:polygon(b.r), box, title:b.n || 'Unnamed building', stage:'Base footprint', kind:'building', model,
-    evidence:'OSM building footprint · mapped height '+b.ht.toFixed(1)+' m.',
-    residual:'Inspect coloured wall stretches for individual façade progress.', searchable:!!b.n });
+for (const [i,b] of world.buildings.entries()) {
+  const candidate=places[i];
+  const place=!b.n && candidate && candidate.ring===ringKey(b.r[0]) ? candidate : undefined;
+  const title=b.n || place?.name || place?.address;
+  const key=place?.model || title;
+  const box=bboxOf(b.r[0]), model=key ? models.get(key) : undefined;
+  const id=register({ d:polygon(b.r), box, title:title || 'Unnamed building', stage:'Base footprint', kind:'building', model, place,
+    subtitle:place?.name ? place.address : undefined,
+    evidence:'OSM building footprint · mapped height '+b.ht.toFixed(1)+' m.'+(place&&!place.name?' Address from OpenStreetMap.':''),
+    residual:'Inspect coloured wall stretches for individual façade progress.', searchable:!!title });
   if (b.k==='uoft' || model) campusBoxes.push(box);
-  if (b.n) { groupId(namedBuildings,b.n,id); buildingLabels.push(id); footprintRings.set(id,b.r); }
+  if (key) { groupId(namedBuildings,key,id); buildingLabels.push(id); footprintRings.set(id,b.r); }
   const fill=b.ht>36?'#a9afa9':b.ht>16?'#b9beb7':colour.roof;
   shape('path', buildings, {d:features[id].d,fill,stroke:'#929a90','stroke-width':0.65,'fill-rule':'evenodd','data-id':id});
 }
@@ -308,6 +321,77 @@ for(const s of evidence.sites){const dot=marker(sites,[s.x,s.z],{title:s.name,ki
 }
 
 
+const upgrades = new Map<number, StreetUpgrade>();
+const streetProducts = new Map<string,number[]>();
+const layerNodes = new Map<StreetLayer,SVGGElement>();
+const categories = Object.keys(streetLayers) as StreetLayer[];
+for (const key of categories) layerNodes.set(key,shape('g',upgradeLayer,{'data-layer':key}));
+
+for(const u of streetUpgrades(world)){
+  if(!u.runs.length){ notices.push('Missing geometry · '+u.title); continue; }
+  const related = siteIds.filter(id=>u.sites.includes(features[id].title));
+  if(related.length!==u.sites.length) notices.push('Missing review · '+u.title);
+  const id=register({kind:'upgrade',title:u.title,stage:'In game · provisional',
+    subtitle:streetLayers[u.layer].label+' · '+u.date,related,
+    d:u.runs.map(line).join(''),box:bounds(u.runs.map(p=>bboxOf(p))),
+    evidence:u.summary,residual:u.next});
+  for(const sid of related){
+    (features[sid].related??=[]).push(id);
+  }
+  for(const street of u.streets) groupId(streetProducts,street,id);
+  upgrades.set(id,u);
+  const layer=layerNodes.get(u.layer)!;
+  const route=shape('path',layer,{d:features[id].d,fill:'none',stroke:streetLayers[u.layer].colour,
+    'stroke-width':u.layer==='stop'?5:u.layer==='cycle'?2.5:3,'stroke-linejoin':'round',
+    'stroke-linecap':'butt','data-id':id,'vector-effect':'non-scaling-stroke'});
+  shape('title',route).textContent=u.title+' · '+streetLayers[u.layer].label+' · provisional';
+}
+const filters=byId('streetFilters'),lst=byId('upgradeList');
+const toggles=new Map<string,HTMLButtonElement>();
+let mode='all';
+function filterStreets(key:string,focus:boolean){
+  mode=key;
+  for(const [k,toggle] of toggles) toggle.setAttribute('aria-pressed',String(key===k));
+  const solo=layerNodes.has(key as StreetLayer);
+  for(const [k,el] of layerNodes) el.style.display=key==='all'||k===key?'':'none';
+  streetMarks.style.display=solo?'none':'';
+  for(const group of [faces,sites,photoDots]) group.style.display=solo||key==='roads'?'none':'';
+  if(paintToggle){paintToggle.disabled=solo;paintLayer.style.display=(!solo&&paintToggle.checked)?'':'none';}
+  const ids=key==='roads'?streetIds:[...upgrades.keys()].filter(i=>key==='all'||upgrades.get(i)!.layer===key);
+  const list=byId<HTMLDetailsElement>('streetList');
+  byId('streetCount').textContent=key==='roads'?'Road and sidewalk records ('+ids.length+')':'Improved sections ('+ids.length+')';
+  lst.replaceChildren();
+  for(const id of ids){
+    const u=upgrades.get(id),f=features[id];
+    const button=resultButton(lst,id,u?u.title:f.title+' · '+recordScope(f.record!));
+    const tag=html('small',button,u?streetLayers[u.layer].label:f.stage);
+    tag.style.color=u?streetLayers[u.layer].colour:colour.checkedRoad;
+  }
+  if(!focus){redraw();return;}
+  list.open=false;
+  selected=undefined;selectionLayer.replaceChildren();
+  const panel=byId('selection');panel.replaceChildren();
+  html('h2',panel,solo?streetLayers[key as StreetLayer].label:key==='roads'?'Roads & sidewalks':'Inspection');
+  html('p',panel,solo?'Select a line to see what was built and what still needs a field check.':key==='roads'?'Dashed lines show local details. Solid blue lines show inspected stretches.':'Select a building, street, façade or site to inspect the evidence.');
+  if(key==='all')home();
+  else if(ids.length){userView=true;fitBox(bounds(ids.map(id=>features[id].box)),36,4);}
+}
+function initStreetFilters(){
+  for(const [key,caption]of [['all','All layers'],...categories.map(k=>[k,streetLayers[k].label]),['roads','Roads & walks']]){
+    const toggle=html('button',filters);
+    toggle.type='button';toggle.dataset.filter=key;
+    if(key!=='all')toggle.style.setProperty('--layer',key==='roads'?colour.checkedRoad:streetLayers[key as StreetLayer].colour);
+    toggle.textContent=caption;toggle.addEventListener('click',()=>filterStreets(mode===key?'all':key,true));
+    toggles.set(key,toggle);
+  }
+  const key=new URLSearchParams(location.search).get('streets')||'all';
+  const initial=!overviewImage&&toggles.has(key)?key:'all';
+  filterStreets(initial,initial!=='all');
+  lst.addEventListener('click',event=>{
+    if((event.target as Element).closest('button'))byId<HTMLDetailsElement>('streetList').open=false;
+  });
+}
+
 function countOf(n:number,unit:string){return n.toLocaleString()+' '+unit+(n===1?'':'s');}
 const overviewImage=new URLSearchParams(location.search).has('overview');
 let paintToggle:HTMLInputElement|undefined;
@@ -374,7 +458,10 @@ if(overviewImage){
 const search=byId<HTMLInputElement>('search'), results=byId('results');
 function resultButton(parent:HTMLElement,id:number,caption:string){
   const button=html('button',parent,caption);button.type='button';button.className='item';
-  button.addEventListener('click',()=>{choose(features[id],true);results.replaceChildren();});
+  button.addEventListener('click',()=>{
+    choose(features[id],true);results.replaceChildren();
+    if (upgrades.has(id)||lst.contains(button)) byId('selection').scrollIntoView({block:'nearest'});
+  });
   return button;
 }
 const index=byId('stretches');
@@ -407,7 +494,7 @@ function streetLinks(parent:HTMLElement,f:Feature){
   if(url)openLink(parent,'Open matched QA render',url);
   const name=f.record?recordScope(f.record):[f.model?.name,f.title].filter(Boolean).join(' · ');
   let start=cityStarts.find(s=>s.match.test(name));
-  if(!start && (f.record||f.kind==='site')){
+  if(!start && (f.record||f.kind==='site'||f.kind==='upgrade')){
     const p:Point=camera&&url?[camera.cam[0],camera.cam[2]]:f.point??midpoint(f.box);
     let nearest=180;
     for(const s of cityStarts){
@@ -448,16 +535,17 @@ function shortName(n:string){return n==='University of Toronto Schools'?'Univers
 function norm(n:string){return n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').toLowerCase();}
 function searchNow(){
   results.replaceChildren();
-  const q=norm(search.value.trim());if(!q)return;
+  const q=norm(search.value.trim()).replace(/\bst\./g,'st');if(!q)return;
   const hits=features.flatMap((f,id)=>{
     if(f.searchable===false)return [];
-    const name=norm(shortName(f.title)), context=norm(f.subtitle||''),stage=norm(f.stage);
+    const name=norm(shortName(f.title)).replace(/\bst\./g,'st'), context=norm(f.subtitle||'').replace(/\bst\./g,'st'),stage=norm(f.stage);
     const scope=f.record?norm([f.record.work,f.record.from,f.record.to,f.record.date].filter(Boolean).join(' ')):'';
     const alias=f.model?.name==='McLennan Physical Laboratories'?'physics labs physics building mclennan labs burton tower':'';
-    const terms=[name,context,stage,scope,alias].join(' ');
+    const product=upgrades.get(id);
+    const terms=[name,context,stage,scope,alias,product?norm([...product.streets,product.summary,product.sites.join(' '),'improved streetscapes', product.layer==='stop'?'streetcar stops concrete platforms':product.layer==='rail'?'streetcar tracks wires':'cycling bicycle lanes'].join(' ')):'',norm(f.place?.model||'')].join(' ');
     if(!q.replace(/_/g,' ').split(/\s+/).every(term=>terms.includes(term)))return [];
     const work=norm(f.record?.work??'');
-    const rank=name===q||work===q?0:name.startsWith(q)||work.startsWith(q)?1:name.includes(q)||work.includes(q)?2:3;
+    const rank=name===q||work===q||(f.place&&context===q)?0:name.startsWith(q)||work.startsWith(q)?1:name.includes(q)||work.includes(q)?2:3;
     return [{id,rank:rank*10+(f.kind==='street'?-1:f.kind==='stretch'||f.kind==='building'||f.kind==='site'?0:1)}];
   }).sort((a,b)=>a.rank-b.rank);
   if(!hits.length){html('p',results,'No matching places or stretches.');return;}
@@ -526,8 +614,17 @@ function redraw(){
         'dominant-baseline':'central','stroke-width':3/zoom,transform:'rotate('+angle+' '+p[0]+' '+p[1]+')'});
       el.style.strokeWidth=String(3/zoom);el.textContent=name;return true;
     }
-    for(const id of siteIds){const f=features[id];label(f.title,[f.point![0],f.point![1]-12/zoom],'feature',11);}
-    for(const id of modelLabels){
+    if(mode==='all')for(const id of siteIds){const f=features[id];label(f.title,[f.point![0],f.point![1]-12/zoom],'feature',11);}
+    if(mode!=='all'&&mode!=='roads'){
+      for (const [id,entry] of upgrades) {
+        if(entry.layer!==mode)continue;
+        const [x,z]=midpoint(features[id].box);
+        const text=features[id].title.replace(/^Spadina · /,'').replace(/ · (stop paving|bike lanes)$/,'');
+        const offset=entry.layer==='cycle'?25:15;
+        label(text,[x,z-offset/zoom],'feature',12);
+      }
+    }
+    if(mode==='all'||zoom>1.25)for(const id of modelLabels){
       const f=features[id],p=midpoint(f.box);
       for(const offset of [0,-15,15,-30,30]){
         if(label(shortName(f.title),[p[0],p[1]+offset/zoom],'feature',zoom<1?10:12)){
@@ -536,7 +633,7 @@ function redraw(){
         }
       }
     }
-    if(zoom>3)for(const id of faceIds){const f=features[id],p=midpoint(f.box);label(f.title,[p[0],p[1]-8/zoom],'feature',11);}
+    if(mode==='all'&&zoom>3)for(const id of faceIds){const f=features[id],p=midpoint(f.box);label(f.title,[p[0],p[1]-8/zoom],'feature',11);}
     for(const street of namedStreetLabels){
       const major=/^(College Street|St\. George Street|Bloor Street West|King's College Road|Spadina Avenue|Harbord Street|Queen's Park)/.test(street.name);
       for(const run of street.candidates){
@@ -545,13 +642,24 @@ function redraw(){
         if(label(street.name,run.p,'street',11,angle))break;
       }
     }
-    if(zoom>.8)for(const id of buildingLabels){const f=features[id];if(!f.model)label(f.title,midpoint(f.box),'',11);}
+    if(zoom>(mode==='all' ? .8 : 2.7))for(const id of buildingLabels){
+      const f=features[id];
+      if(!f.model && (!f.place || f.place.name))label(f.title,midpoint(f.box),'',11);
+    }
+    // Street numbers are a last-priority layer. Preserve model, street and landmark labels.
+    if(mode==='all'&&zoom>2.4)for(const id of buildingLabels){
+      const f=features[id];
+      if(f.place && !f.place.name && !f.model)label(f.place.address.split(' ')[0],midpoint(f.box),'',10);
+    }
     const units=[1,2,5,10,20,50,100,200,500,1000].filter(n=>n*zoom<=100);
     const meters=units.at(-1)??1;byId('scale').textContent=meters+' m';byId('scale').style.width=meters*zoom+'px';
     if(selected?.point)selectionLayer.querySelector('circle')?.setAttribute('r',String(9/zoom));
   });
 }
 function choose(f:Feature,focus=false){
+  const current=f.kind==='upgrade'?upgrades.get(features.indexOf(f)):undefined;
+  if(current&&mode!=='all'&&mode!==current.layer)filterStreets(current.layer,false);
+  else if(!current&&mode!=='all'&&!(mode==='roads'&&['street','stretch','road','overlap','motor','motorStreet'].includes(f.kind)))filterStreets('all',false);
   selected=f;selectionLayer.replaceChildren();
   if(f.paintStreet)selectionLayer.setAttribute('clip-path','url(#motor-deck-clip)');
   else selectionLayer.removeAttribute('clip-path');
@@ -559,7 +667,13 @@ function choose(f:Feature,focus=false){
   if(f.surfaceRef){
     const refs=f.surfaceRef==='city-sidewalks'?sidewalkIds.map(id=>features[id].surfaceRef!):[f.surfaceRef];
     for(const ref of refs)shape('use',selectionLayer,{href:'#'+ref,color:'#885d2d'});
-  }else if(f.point)shape('circle',selectionLayer,{cx:f.point[0],cy:f.point[1],r:9/zoom,fill:'none',stroke:'#21222a','stroke-width':2,'vector-effect':'non-scaling-stroke'});
+  }else if(current){
+    for (const [stroke,width] of [['#fff',8],[streetLayers[current.layer].colour,5]] as const) {
+      shape('path',selectionLayer,{d:f.d,fill:'none',stroke,'stroke-width':width,'stroke-linejoin':'round',
+        'vector-effect':'non-scaling-stroke'});
+    }
+  }
+  else if(f.point)shape('circle',selectionLayer,{cx:f.point[0],cy:f.point[1],r:9/zoom,fill:'none',stroke:'#21222a','stroke-width':2,'vector-effect':'non-scaling-stroke'});
   else for(const [stroke,width] of [['#fff',6],['#302434',2]] as const)shape('path',selectionLayer,
     {d:f.d,fill:'none',stroke,'stroke-width':width,'stroke-dasharray':width===2?'5 3':'','vector-effect':'non-scaling-stroke'});
   if(focus){userView=true;const pad=Math.min(75,svg.clientWidth*.15,svg.clientHeight*.15);fitBox(f.box,pad,f.kind==='face'||f.kind==='stretch'?8:4);}
@@ -572,6 +686,10 @@ function choose(f:Feature,focus=false){
   const dl=html('dl',panel);html('dt',dl,'Evidence');html('dd',dl,f.evidence);
   const residual=f.evidence.split(/(?<=[.!?])\s+/).filter(s=>/\b(still|residual|uncertain|estimate[sd]?|needs? refinement)\b/i.test(s));
   html('dt',dl,'Residual / scope');html('dd',dl,residual.length?residual.join(' '):f.residual);
+  if(f.place){
+    if(f.place.source?.startsWith('https://'))openLink(panel,'Building name source ↗',f.place.source);
+    openLink(panel,'OpenStreetMap footprint ↗','https://www.openstreetmap.org/way/'+f.place.way);
+  }
   if(f.ways?.length){
     const d=html('details',panel);html('summary',d,'Source OSM ways ('+f.ways.length+')');
     html('p',d,f.ways.join(', '));
@@ -586,7 +704,11 @@ function choose(f:Feature,focus=false){
     openLink(panel,'Open matched view · '+f.model.views[f.view].label,'model.html?'+new URLSearchParams({b:f.model.name,v:String(f.view)}));
   }
   streetLinks(panel,f);
-  if(f.kind==='motorStreet'){
+  if (current) {
+    const checks=html('details',panel);
+    html('summary',checks,'Field checks ('+f.related!.length+')');
+    for (const id of f.related!)resultButton(checks,id,features[id].title);
+  }else if(f.kind==='motorStreet'){
     const d=html('details',panel);html('summary',d,'Source markings ('+f.related!.length+')');
     for(const id of f.related!){const p=features[id].paint!;resultButton(d,id,markingName[p.kind]+' · way '+p.wayId);}
   }else if(f.covering?.length){
@@ -597,6 +719,11 @@ function choose(f:Feature,focus=false){
     for(const id of f.related){const part=features[id],button=resultButton(d,id,part.title+' · '+part.stage);
       if(part.kind==='face')html('small',button,' · '+part.d.slice(1).split(' ').map(v=>Number(v).toFixed(1)).join(', '));}}
   const street=f.paintStreet??f.record?.name??f.road?.n??(f.kind==='street'||f.kind==='overlap'?f.title:undefined);
+  if (street && streetProducts.has(street)) {
+    const list=html('details',panel);const ids=streetProducts.get(street)!;
+    html('summary',list,'Improved streetscapes ('+ids.length+')');
+    for(const id of ids)resultButton(list,id,features[id].title+' · '+streetLayers[upgrades.get(id)!.layer].label);
+  }
   if(street && (f.paintStreet||f.road)){
     const ids=(recordsByStreet.get(street)??[]).filter(id=>qaRenderUrl(features[id].record?.camera));
     if(ids.length){
@@ -657,6 +784,7 @@ svg.addEventListener('keydown',e=>{
 new ResizeObserver(()=>{if(userView)redraw();else home();}).observe(svg);
 svg.setAttribute('aria-description',deckTriangles.toLocaleString()+' road deck triangles. Search also provides keyboard access to named features.');
 home();
+initStreetFilters();
 const initialQuery = new URLSearchParams(location.search).get('q');
 if (initialQuery && !overviewImage) {
   search.value = initialQuery;

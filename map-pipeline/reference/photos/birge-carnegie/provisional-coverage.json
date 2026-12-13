@@ -1,0 +1,60 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Birge Carnegie",
+      "label": "Reading room north bank",
+      "a": [
+        1199.08,
+        611.32
+      ],
+      "b": [
+        1217.86,
+        611.57
+      ],
+      "view": 2,
+      "note": "Large pointed bays and western gable. Verify last bay behind vegetation."
+    },
+    {
+      "building": "Birge Carnegie",
+      "label": "Queen’s Park entrance",
+      "a": [
+        1213.81,
+        620.81
+      ],
+      "b": [
+        1211.7,
+        637.31
+      ],
+      "view": 4,
+      "note": "Historic portal and grouped lights. Check new opening at Emmanuel."
+    },
+    {
+      "building": "Birge Carnegie",
+      "label": "East pavilion",
+      "a": [
+        1232.39,
+        620.69
+      ],
+      "b": [
+        1242.48,
+        620.82
+      ],
+      "view": 6,
+      "note": "Tall pairs and short gable. Verify current glazing and grade."
+    },
+    {
+      "building": "Birge Carnegie",
+      "label": "Victoria quad entrance",
+      "a": [
+        1229.49,
+        624.7
+      ],
+      "b": [
+        1229.32,
+        639.06
+      ],
+      "view": 7,
+      "note": "Smaller east arch and grouped sash. Check current threshold from path 98."
+    }
+  ]
+}

@@ -224,10 +224,10 @@ function schoolName(k: Kit, f: Frame, x: number, y: number, d: number) {
 
 function parkette(k: Kit) {
   // Near-orthogonal City corners (maximum straightening 6 cm). Upper walls meet
-  // at one corner. The smaller glass footprint can reveal only the veneer depth.
+  // at one corner. The library setback is estimated from the underside in Arban.
   const east=frame(k,[518.65,514.76],[518.65,488.95],[1,0]);
   const south=frame(k,[493.31,514.76],[518.65,514.76],[0,1]);
-  const wall=0.99, glass=0.19, under=4.88, top=20.20;
+  const wall=0.99, glass=-4.10, under=4.88, top=20.20;
   function cladding(f: Frame, start: number, length: number) {
     panel(k,f,start,under,length,top-under,wall,whiteBrick);
     for(const y of [7.36,12.52]) panel(k,f,start,y,length,0.032,wall+0.008,'paint:#9f9d97');
@@ -237,14 +237,20 @@ function parkette(k: Kit) {
   cladding(east,-wall,east.len+wall);
   // Cap the overlay shoulder up to the already-baked roof.
   for(const [f,start,len] of [[south,0,south.len+wall],[east,0.04,east.len-0.04]] as const) {
-    k.quad(k.at(f,start,top,-0.04),k.at(f,start+len,top,-0.04),k.at(f,start+len,top,wall),k.at(f,start,top,wall),coping);
+    k.quad(k.at(f,start,top,-0.07),k.at(f,start+len,top,-0.07),k.at(f,start+len,top,wall),k.at(f,start,top,wall),coping);
   }
+  // Wrap the rear corner to the existing west wall. No inferred court fenestration.
+  const rear=frame(k,[493.31,515.75],[493.31,514.68],[-1,0]);
+  panel(k,rear,0,under,rear.len,top-under,0,whiteBrick);
+  panel(k,rear,0,0.01,rear.len,under-0.01,0,whiteBrick);
+  const shoulder=frame(k,[518.60,488.95],[519.64,488.95],[0,-1]);
+  panel(k,shoulder,0,19.08,shoulder.len,1.12,0,whiteBrick);
   // Solid west jamb of the south face. Glass turns the corner and continues along
   // the east, under the projecting auditorium. The soffit is visible at eye level.
   const solid=8.35;
   panel(k,south,0,0.04,solid,under-0.04,wall,whiteBrick);
   k.quad(k.at(south,solid,0.04,glass),k.at(south,solid,0.04,wall),k.at(south,solid,under,wall),k.at(south,solid,under,glass),whiteBrick);
-  curtain(k,south,solid+0.012,south.len-solid+glass-0.012,0.045,under,9,[2.28,3.62],glass);
+  curtain(k,south,solid,south.len-solid+glass,0.045,under,9,[2.28,3.62],glass);
   curtain(k,east,-glass,east.len+glass,0.045,under,13,[2.28,3.62],glass);
   // Continuous shadow at the glass head and the darker glazing below the transom.
   for (const [f,start,end] of [[south,solid+0.02,south.len+glass],[east,-glass,east.len]] as const) {
@@ -272,6 +278,12 @@ function parkette(k: Kit) {
   // South face of the 19.1 m connector. Four glass lights, a broad masonry pier,
   // and a narrow glazed stair slot against the Huron wing.
   const link=frame(k,[518.65,488.97],[531.48,488.97],[0,1]);
+  curtain(k,link,glass,-glass+0.02,0.015,under,3,[2.28,3.62],0);
+  // Bridge the glass offset at the corner and close the connector roof strips.
+  const jamb=frame(k,[518.67,488.97],[518.67,489.19],[1,0]);
+  panel(k,jamb,0,0.01,jamb.len,under-0.01,0,metal);
+  k.quad(k.at(link,0,19.1,-.03),k.at(link,13.12,19.1,-.03),k.at(link,13.12,19.1,.42),k.at(link,0,19.1,.42),coping);
+  k.quad(k.at(link,12.83,19.1,-3.97),k.at(link,13.12,19.1,-3.97),k.at(link,13.12,19.1,-.03),k.at(link,12.83,19.1,-.03),coping);
   const d=0.42, cap=19.10, slot=10.43, slotW=2.03;
   curtain(k,link,0.02,4.86,0.04,18.94,4,[2.35,5.72,9.60,13.51],0.22);
   panel(k,link,4.88,0.04,slot-4.88,cap-0.04,d,whiteBrick);
@@ -299,6 +311,165 @@ function parkette(k: Kit) {
   }
 }
 
+
+// City pier centrelines control bay widths. West openings are the less certain mirror.
+function extensions(k: Kit) {
+  for(const [x,z,w] of [[429,437.06,25.3],[508.54,437.24,24.45]]) {
+    const f=frame(k,[x,z],[x+w,z],[0,-1]);
+    k.boxF(f,0,0.01,w,17.59,-0.85,0,brick);
+    panel(k,f,0,0.02,w,1.49,0.012,base);
+    for(const y of [1.55,15.09,17.45]) k.boxF(f,0.01,y,w-0.02,0.14,0,0.19,coping);
+    for(const [cx,width,n] of [[0.16,4.95,4],[0.36,2.24,2],[0.46,2.24,2],[0.60,2.24,2],[0.70,2.24,2],[0.88,4.25,4]]) {
+      for(const [y,h] of rows) sash(k,f,w*cx,y,width,h,n,0.025);
+    }
+    for(const t of [0.04,0.266,0.53,0.76,0.987]) {
+      k.boxF(f,t*w-0.29,1.74,0.58,15.9,0,0.18,brick);
+      k.boxF(f,t*w-0.22,15.37,0.44,2.36,0.18,0.29,limestone);
+    }
+    for(const depth of [0.01,-0.7]) k.quad(k.at(f,w*.3,17.6,depth),k.at(f,w*.5,18.96,depth),
+      k.at(f,w*.51,18.96,depth),k.at(f,w*.76,17.6,depth),brick);
+    for(const [a,h,b,j] of [[.3,17.6,.5,18.96],[.5,18.96,.51,18.96],[.51,18.96,.76,17.6]])
+      k.quad(k.at(f,w*a,h,.01),k.at(f,w*b,j,.01),k.at(f,w*b,j,-.7),k.at(f,w*a,h,-.7),coping);
+  }
+  const light='brick:#af8066,#907467';
+  const head=frame(k,[403.6,444.77],[403.6,454.72],[-1,0]);
+  const low=frame(k,[405.19,442.19],[429.4,442.25],[0,-1]);
+  const range=frame(k,[404.72,457.2],[404.72,505.1],[-1,0]);
+  const turn=frame(k,[403.6,444.77],[405.19,442.19],[-1,0]);
+  const tail=frame(k,[403.6,454.72],[404.72,457.2],[-1,0]);
+  for(const f of [head,low,range,turn,tail]) {
+    const h=f===range?16:12.3;
+    k.boxF(f,0,0.015,f.len,h-0.015,-0.49,0,light);
+    k.boxF(f,0.01,h-0.18,f.len-0.02,0.17,0,0.09,metal);
+  }
+  const step=frame(k,[404.72,456.81],[411.75,456.81],[0,-1]);
+  k.boxF(step,0,12.3,7.03,3.7,-.48,0,light);
+  sash(k,step,3.7,12.67,2.11,2.54,2,.016);
+  for(const f of [frame(k,[428.66,437.06],[428.66,442.3],[-1,0]),
+    frame(k,[454.3,437.06],[455.99,437.79],[0,-1]),frame(k,[455.99,437.79],[458.44,440.24],[0,-1]),
+    frame(k,[458.44,440.24],[458.44,442.18],[1,0]),frame(k,[508.24,437.24],[508.24,442.21],[-1,0])]){
+    k.boxF(f,0,.03,f.len,17.57,-.55,0,brick);
+    k.boxF(f,.015,15.07,f.len-.03,.14,0,.14,coping);
+    if(f.len>3) for(const [y,h] of rows) sash(k,f,f.len/2,y,2.2,h,2,.023);
+  }
+  for(const y of [3.9,7.95,12.48]) {
+    curtain(k,range,0.71,46.41,y,y+(y>12?2.53:3.03),28,[y+1.93],0.04);
+    k.boxF(range,0.63,y-0.19,46.58,0.18,0,0.22,coping);
+    for(let i=0;i<=28;i++) k.boxF(range,0.61+i*1.65,y-0.01,0.21,y>12?2.57:3.07,0.19,0.31,limestone);
+  }
+  curtain(k,range,1,0.01+2.2,0.03,3.22,2,[2.38],0.032);
+  for(const t of [0.73,3.22]) k.boxF(range,t,0.02,0.26,3.26,0,0.55,light);
+  k.boxF(range,.72,3.29,2.78,.32,0,.65,coping);
+  for(const t of [1.9,2.23]) k.boxF(range,t,.89,.043,.49,.17,.27,timber);
+
+  // Huron. The paired cants flank a 2.91 m flat centred on Z453.265.
+  const north=frame(k,[533.06,437.89],[533.06,450.32],[1,0]);
+  const south=frame(k,[533.06,456.08],[533.06,483.61],[1,0]);
+  for(const f of [north,south]) {
+    k.boxF(f,0,0.024,f.len,17.576,-.72,0,brick);
+    panel(k,f,0,.04,f.len,1.51,.014,base);
+    k.boxF(f,.01,15.1,f.len-.02,.18,0,.16,coping);
+    for(const z of (f===north?[438.65,444.6]:[463.19,466.47,473.79,477.07])) {
+      const t=z-(f===north?437.89:456.08);
+      k.boxF(f,t-.66,1.56,1.32,15.99,0,.22,brick);
+      for(const y of [5.32,10.18,14.96]) k.boxF(f,t-.69,y,1.38,.17,.22,.32,coping);
+      panel(k,f,t-.29,15.36,.58,2.14,.25,limestone);
+    }
+  }
+  for(const [y,h] of rows) {
+    sash(k,north,3.79,y,3.82,h,3,.027);
+    if(y>5) sash(k,north,9.82,y,3.32,h,3,.027);
+  }
+  const door=frame(k,[534.48,450.33],[534.48,456.2],[1,0]);
+  k.boxF(door,0,.012,5.87,5.82,-1.48,0,limestone);
+  curtain(k,door,1.91,.01+2.04,.98,4.19,2,[3.45],.045);
+  for(const t of [.17,1.38,4.04,5.18]) {
+    k.boxF(door,t,1.01,.51,3.7,0,.44,limestone);
+    k.boxF(door,t-.04,4.67,.59,.21,.44,.55,coping);
+  }
+  for(let i=0;i<16;i++) k.boxF(door,.09+i*.36,4.99,.21,.37,0,.29,coping);
+  k.boxF(door,-.12,5.41,6.11,.29,0,.56,limestone);
+  k.boxF(door,-.17,5.71,6.21,.14,0,.65,'metal:#668477');
+  for(let i=0;i<6;i++) k.boxF(door,.13,i*.17,5.61,.17,.48+(5-i)*.36,.84+(5-i)*.36,base);
+  k.boxF(door,.13,.01,5.61,1.01,0,.48,base);
+  for(const t of [.42,5.38]) {
+    for(let i=0;i<=5;i++) k.boxF(door,t,1-i*.17,.06,.95,.61+i*.36,.68+i*.36,metal);
+    k.quad(k.at(door,t,1.89,.61),k.at(door,t,1.04,2.48),k.at(door,t,1.12,2.48),k.at(door,t,1.97,.61),metal);
+  }
+  for(const t of [2.74,3.1]) k.boxF(door,t,1.93,.04,.62,.2,.29,coping);
+  const cants: V2[]=[[533.06,450.32],[534.48,451.81],[534.48,454.72],[533.06,456.08]];
+  for(let i=1;i<cants.length;i++){
+    const f=frame(k,cants[i-1],cants[i],[1,0]);
+    panel(k,f,0,5.83,f.len,11.77,0,brick);
+    for(const [y,h] of rows.slice(1)) sash(k,f,f.len/2,y,f.len-.46,h,i===2?2:1,.014);
+    k.boxF(f,.01,15.01,f.len-.02,.17,0,.13,coping);
+  }
+}
+
+
+function rearCorrection(k: Kit) {
+  // City 1791 steps south by 540 mm at X412.60. Keep stationing from the west end.
+  const outer=frame(k,[404.70,505.31],[412.39,505.31],[0,1]);
+  const cap=frame(k,[404.70,505.90],[425.43,505.90],[0,1]);
+  k.boxF(outer,0,0,outer.len,15.995,-.26,.07,brick);
+  k.boxF(cap,outer.len,0,cap.len-outer.len,15.995,-.80,.07,brick);
+  for(const x of [12,15]) sash(k,cap,x,11.75,1.12,1.88,1,.08);
+  for(const [f,x] of [[outer,5],[cap,9]] as const) {
+    panel(k,f,x,.56,1.58,1.55,.09,'brick:#865748,#745951');
+    k.boxF(f,x-.06,.43,1.7,.13,.07,.23,base);
+  }
+  k.boxF(cap,11,.03,.5,15.9,.07,.28,brick);
+  k.boxF(cap,14,2.54,1.12,.75,.07,.47,base);
+  for(let i=0;i<6;i++) panel(k,cap,14.08,2.64+i*.09,.96,.04,.48,metal);
+  k.boxF(cap,17.4,.03,1.36,2.47,.07,.12,metal);
+  for(const x of [17.3,18.76]) k.boxF(cap,x,.03,.1,2.47,.07,.29,base);
+  k.boxF(cap,17.3,2.5,1.56,.15,.07,.32,base);
+  k.boxF(cap,18.48,.97,.17,.05,.12,.2,coping);
+  const back=frame(k,[493.11,487.84],[493.10,514.68],[-1,0]);
+  k.boxF(back,0,.01,back.len,20.19,-.25,.044,'paint:#aaa9a2');
+  for(const [y,h,n] of [[.03,4.91,10],[5,7,5],[12.05,8.13,5]]) {
+    const pitch=back.len/n;
+    for(let i=0;i<n;i++) k.boxF(back,i*pitch+.02,y,pitch-.04,h,.044,.109,y<1?'concrete:#cecac0':'paint:#f3f2eb');
+  }
+  // Close the offset panel edge over the City corner to the parkette jamb.
+  k.boxF(back,back.len,0,1.07,20.19,-.23,.045,whiteBrick);
+  const link=frame(k,[493.12,480.24],[493.11,487.84],[-1,0]);
+  const screen=frame(k,[498.15,468.32],[498.14,482.08],[-1,0]);
+  for(const [f,y,h] of [[link,.03,18.4],[screen,18.41,22.7]] as const){
+    k.boxF(f,0,y,f.len,h-y,-.25,.05,'metal:#a6a7a5');
+    for(let t=y+.2;t<h;t+=.29) k.boxF(f,0,t,f.len,.045,.05,.105,'metal:#cccac4');
+  }
+  const court=frame(k,[467.67,480.40],[493.32,480.45],[0,1]);
+  const side=frame(k,[467.67,466.04],[467.67,480.40],[-1,0]);
+  for(const [f,n] of [[court,6],[side,3]] as const){
+    const pitch=f.len/n;
+    k.boxF(f,0,.02,f.len,17.58,-.25,.06,brick);
+    k.boxF(f,0,15.3,f.len,.18,.06,.33,coping);
+    for(let i=0;i<n;i++){
+      k.boxF(f,i*pitch+.03,1.4,.54,13.9,.06,.29,brick);
+      for(const [y,h] of rows.slice(1)) {
+        if(f===court) sash(k,f,(i+.56)*pitch,y+.52,1.53,h-.66,2,.08);
+        else sash(k,f,(i+.56)*pitch,y,3.16,h,3,.08);
+      }
+    }
+  }
+  const south=frame(k,[493.31,514.76],[518.65,514.76],[0,1]);
+  const east=frame(k,[518.65,514.76],[518.65,488.95],[1,0]);
+  for(const [f,x,w] of [[south,8.4,17.8],[east,4.15,21.6]] as const){
+    for(let i=0;i<25;i++){
+      const d=-4+i*.194;
+      k.boxF(f,x,4.848,w,.032,d,d+.178,i%3?'paint:#a47b58':'paint:#926a49');
+    }
+    for(const d of [-2.78,-.45]) k.boxF(f,x+.4,4.817,w-.8,.031,d,d+.082,'paint:#fff4d8');
+  }
+  for(const x of [11.23,12.67]){
+    panel(k,south,x,.08,1.39,2.16,-3.93,'glass:#394c48');
+    for(const t of [x,x+1.33]) k.boxF(south,t,.08,.06,2.16,-3.93,-3.86,metal);
+    k.boxF(south,x,2.21,1.39,.06,-3.93,-3.84,metal);
+    k.boxF(south,x+(x<12?1.16:.17),.84,.04,.75,-3.93,-3.76,coping);
+  }
+}
+
 const model: BuildingModel = {
   name: 'University of Toronto Schools', overlay: true,
   facades: [
@@ -310,11 +481,52 @@ const model: BuildingModel = {
     {label:'Glazed link to Huron wing, south',a:[518.63,488.94],b:[531.48,488.97],photos:1},
     {label:'Link return at heritage wing',a:[531.48,488.97],b:[531.48,485.00],photos:1},
     {label:'Exposed brick end at the connector',a:[531.53,485.18],b:[532.93,485.18],photos:1},
+    {"label":"Spadina low head","a":[404.04,444.8],"b":[404.03,454.67],"photos":1},
+    {"label":"Spadina classroom ribbons","a":[405.09,457.22],"b":[405.07,505.1],"photos":1},
+    {"label":"West Bloor pavilion","a":[429,437.63],"b":[454.27,437.69],"photos":1},
+    {"label":"East Bloor pavilion","a":[508.94,437.83],"b":[532.95,437.89],"photos":1},
+    {"label":"Huron north classrooms","a":[532.95,437.89],"b":[532.92,450.32],"photos":1},
+    {"label":"Huron restored portal","a":[532.92,450.32],"b":[532.92,456.08],"photos":1},
+    {"label":"Huron southern piers","a":[532.92,456.08],"b":[532.93,483.61],"photos":1},
+    {"label":"Spadina driveway end","a":[405.07,505.1],"b":[425.27,505.69],"photos":1},
+    {"label":"West panel wall","a":[493.32,487.84],"b":[493.31,514.7],"photos":1},
+    {"label":"Court brick return","a":[467.88,480.19],"b":[493.32,480.24],"photos":1},
+    {"label":"Atrium exposed screen","a":[498.36,468.32],"b":[498.35,482.08],"photos":1},
+    {"label":"Living Lane entrance","a":[501.66,510.66],"b":[514.55,510.66],"photos":1},
   ],
   views: [
-    {label:'Historic Bloor entrance from the northwest · SimonP, 2005',cam:[464.369,1.7,417.881],look:[481,9.75,441],fov:67,ref:'https://commons.wikimedia.org/wiki/File:U_of_T_School.JPG'},
-    {label:'Auditorium, library and Huron wing from the parkette · Tom Arban, 2022',cam:[534.814,1.802,535.073],look:[517,10,504],fov:64,ref:'https://commons.wikimedia.org/wiki/File:UTS_(10).jpg'},
+    {label:'Historic Bloor entrance from the northwest · SimonP, 2005',cam:[464.369,1.7,417.881],look:[481,9.75,441],fov:67,imageSize:[960,606],ref:'https://commons.wikimedia.org/wiki/File:U_of_T_School.JPG'},
+    {label:'Auditorium, library and Huron wing from the parkette · Tom Arban, 2022',cam:[534.814,1.802,535.073],look:[517,10,504],fov:64,imageSize:[1280,1046],ref:'https://commons.wikimedia.org/wiki/File:UTS_(10).jpg'},
+    {"label":"Guatto · Spadina and Bloor","cam":[361,1.65,413],"look":[405,10,446],"fov":71,"imageSize":[1140,760],"ref":"map-pipeline/reference/photos/university-of-toronto-schools/builder-review/sources/0-0.jpg"},
+    {"label":"Canuckistan · Huron corner","cam":[548,1.65,414],"look":[514,8,438],"fov":73,"imageSize":[1024,768],"ref":"map-pipeline/reference/photos/university-of-toronto-schools/bloor-canuckistan-2011.jpg"},
+    {"label":"UTS reopening · Huron portal","cam":[544,1.62,450],"look":[534,1.1,451.15],"fov":77,"imageSize":[1200,970],"ref":"map-pipeline/reference/photos/university-of-toronto-schools/builder-review/sources/4-15.jpg"},
+    {"label":"Living Lane rear approach","cam":[467,1.65,514],"look":[497,9,493],"fov":82,"imageSize":[800,520]},
+    {"label":"West court looking north","cam":[445,1.7,493],"look":[445,8,463],"fov":84,"imageSize":[800,520]},
+    {"label":"Spadina wing from court","cam":[455,2,483],"look":[425,8,481],"fov":76,"imageSize":[800,520]},
+    {"label":"Behind theatre at grade","cam":[484,1.7,495],"look":[494,8,486],"fov":86,"imageSize":[800,520]},
+    {"label":"Court from above","cam":[461,38,522],"look":[470,6,471],"fov":87,"imageSize":[800,520]},
+    {"label":"Rear cap looking north","cam":[414,2,528],"look":[415,7,505],"fov":74,"imageSize":[800,520]},
+    {"label":"South soffit looking east","cam":[500,1.62,520],"look":[513,3.1,510],"fov":90,"imageSize":[800,520]},
+    {"label":"Underside looking north","cam":[517,1.66,513],"look":[516,3.8,492],"fov":87,"imageSize":[800,520]},
+    {"label":"Huron link looking west","cam":[542,1.58,494],"look":[518,6,487],"fov":73,"imageSize":[800,520]},
+    {"label":"Inner roof junction","cam":[486,31,475],"look":[511,16,485],"fov":87,"imageSize":[800,520]},
+    {"label":"Spadina inside corner","cam":[439,1.7,474],"look":[426,9,463],"fov":88,"imageSize":[800,520]},
+    {"label":"Back of south volume","cam":[485,1.68,526],"look":[498,8,512],"fov":78,"imageSize":[800,520]},
+    {"label":"South cap from lane","cam":[416,1.7,515],"look":[415,6,505],"imageSize":[800,520],"fov":98},
+    {"label":"Spadina historic","cam":[391,2,522],"look":[414,7,505],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=ssy4jj8kMmDMTpD1Ch7nZg&heading=45&pitch=8&fov=78","fov":83,"imageSize":[900,600]},
+    {"label":"Driveway today","cam":[414,1.65,508.46],"look":[419,2.6,505],"ref":"https://www.google.com/maps/@?api=1&map_action=pano&pano=xwf_lDNh4zsv4KA0qbb1Kw&heading=49&pitch=8&fov=78","fov":83,"imageSize":[900,600]},
+    {"label":"Lot looking east","cam":[460,2,503],"look":[493,9,499],"ref":"https://urbantoronto.ca/forum/attachments/20220423_162307-jpg.395654/","fov":83,"imageSize":[900,600]},
+    {"label":"Panel junction","cam":[477,2,498],"look":[493,10,488],"ref":"https://urbantoronto.ca/forum/attachments/20220423_162312-jpg.395655/","fov":83,"imageSize":[900,600]},
+    {"label":"Historic return","cam":[449,2,491],"look":[468,9,474],"ref":"https://urbantoronto.ca/forum/attachments/20220423_162307-jpg.395654/","fov":83,"imageSize":[900,600]},
+    {"label":"Court end","cam":[477,2,506],"look":[480,8,480],"ref":"https://urbantoronto.ca/forum/attachments/20220423_162312-jpg.395655/","fov":83,"imageSize":[900,600]},
+    {"label":"Roof closure","cam":[473,28,486],"look":[498,18,477],"ref":"https://dsai.ca/wp-content/uploads/UTS-North-South-Section.jpg","fov":83,"imageSize":[900,600]},
+    {"label":"Lane threshold","cam":[505,1.65,521],"look":[505,3,511],"ref":"https://urbantoronto.ca/forum/attachments/20220423_161645-jpg.395653/","fov":83,"imageSize":[900,600]},
+    {"label":"Covered walk","cam":[517,1.6,490],"look":[516,3,508],"ref":"https://dsai.ca/wp-content/uploads/UTS-Exterior-class.jpg","fov":83,"imageSize":[900,600]},
+    {label:'Driveway reverse',cam:[424,1.5,508],look:[412,2,505.7],fov:84,imageSize:[900,600]},
+    {label:'West panels reverse',cam:[481,1.5,520],look:[493,4,503],fov:85,imageSize:[900,600]},
+    {label:'Court reverse',cam:[490,1.5,485],look:[471,4,480],fov:85,imageSize:[900,600]},
+    {label:'Library below corner',cam:[517,1.45,513],look:[506,3.7,511],fov:88,imageSize:[900,600]},
   ],
-  build(k) { bloor(k); parkette(k); },
+  build(k) { bloor(k); parkette(k); extensions(k); rearCorrection(k); },
 };
 export default model;

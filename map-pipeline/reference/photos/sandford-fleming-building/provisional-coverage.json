@@ -12,7 +12,8 @@
         1334
       ],
       "view": 8,
-      "note": "Y 8.54–11.89 m. Two upper sash axes and the middle hood. ACO winter angle, with Baker as an independent check on hood shape; branches cross the hood. Recheck the second oblique for opening depth and station."
+      "note": "Y 8.54–11.89 m. Two upper sash axes and the middle hood. ACO winter angle, with Baker as an independent check on hood shape; branches cross the hood. Recheck the second oblique for opening depth and station.",
+      "packet": "sandford-fleming-building/provisional-coverage.json"
     },
     {
       "building": "Sandford Fleming Building",
@@ -26,7 +27,8 @@
         1339.5
       ],
       "view": 8,
-      "note": "Y 3.31–6.35 m. Middle lower opening and flanking stone from the winter oblique. Branches obscure pieces of the sash. Recheck the second oblique for opening depth and station."
+      "note": "Y 3.31–6.35 m. Middle lower opening and flanking stone from the winter oblique. Branches obscure pieces of the sash. Recheck the second oblique for opening depth and station.",
+      "packet": "sandford-fleming-building/provisional-coverage.json"
     },
     {
       "building": "Sandford Fleming Building",
@@ -40,7 +42,8 @@
         1334.45
       ],
       "view": 8,
-      "note": "Y 5.55–6.35 m. Head and upper portion of the farther lower sash. Tree-screened lower jamb and sill excluded. Recheck the second oblique for opening depth and station."
+      "note": "Y 5.55–6.35 m. Head and upper portion of the farther lower sash. Tree-screened lower jamb and sill excluded. Recheck the second oblique for opening depth and station.",
+      "packet": "sandford-fleming-building/provisional-coverage.json"
     },
     {
       "building": "Sandford Fleming Building",
@@ -51,10 +54,25 @@
       ],
       "b": [
         852.13961,
-        1344.0
+        1344
       ],
       "view": 8,
-      "note": "Y 0.99–2.14 m. Visible core of the near basement light only. Grille layout, sill depth and both farther basement lights are provisional. Recheck the second oblique for opening depth and station."
+      "note": "Y 0.99–2.14 m. Visible core of the near basement light only. Grille layout, sill depth and both farther basement lights are provisional. Recheck the second oblique for opening depth and station.",
+      "packet": "sandford-fleming-building/provisional-coverage.json"
+    },
+    {
+      "building": "Sandford Fleming Building",
+      "label": "Sandford Fleming, south lane third upper stack",
+      "a": [
+        804.2,
+        1341.277
+      ],
+      "b": [
+        808.9,
+        1341.236
+      ],
+      "view": 10,
+      "note": "Only the upper stack, from the sill at 3.35 m to the coping at 19.63 m. Ehrenworth, Faculty history p67. One 4.74 m pitch west of x811.28. First-camera comparison supports the three rows. Surveyed position, setback and basement are unresolved."
     }
   ]
 }

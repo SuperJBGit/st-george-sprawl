@@ -3,7 +3,7 @@ import type { Frame, Kit, V2 } from '../kit/kit';
 import type { BuildingModel } from '../kit/models';
 import { mowatSteps as stair, mowatLanding } from '../mowatEntry';
 
-const brick='longBrick:#bba998,#b6aa9b', ash='rubble:#c2ae96,#bcb0a3', trim='paint:#dbccb5';
+const brick='longBrick:#cbb9a8,#c8bcae', ash='rubble:#c2ae96,#bcb0a3', trim='paint:#dbccb5';
 const darkTrim='paint:#928677', ivory='paint:#e3dbca', roof='paint:#716d62';
 const glass='glass:#303830', blind='paint:#a9a89b', rail='paint:#333333';
 function frame(k:Kit,a:V2,b:V2,n:V2,out=.20) {
@@ -143,6 +143,7 @@ function southEntry(k:Kit){
   for(const t of [2.45,5.25])sash(k,a,t,5.97,1.12,2.29);
   const low=frame(k,[724.16,1103.29],[728.57,1103.22],[0,1],.05);
   panel(k,low,0,.039,low.len,1.28,'rubble:#ab9e8c,#b9b1a1');
+  k.boxF(low,0,1.86,low.len,.095,.034,.199,trim);
   sash(k,low,2.54,2.05,1.05,1.95);fascia(k,low,4.45,.19);
   const end=frame(k,[728.57,1103.22],[728.52,1099.48],[1,0],.05);
   panel(k,end,0,.039,end.len,1.28,ash);fascia(k,end,4.45,.17);
@@ -160,6 +161,14 @@ function southEntry(k:Kit){
   panel(k,f,c-doorWidth/2+.10,1.54,doorWidth-.20,1.68,'paint:#262c29',.071);
   panel(k,f,c-.19,2.67,.24,.31,'paint:#b79c49',.084);
   k.boxF(f,c+.30,2.20,.035,.28,.078,.146,'metal:#ada58c');
+  // The rectangular transom sits in shadow behind the barrel and its two spring blocks.
+  k.boxF(f,c-.88,3.82,1.76,.41,.052,.217,trim);
+  panel(k,f,c-.57,3.86,1.14,.32,'paint:#55514b',.23);
+  for(const side of [-1,1]){
+    const jamb=c+side*.82;
+    k.boxF(f,jamb-.09,3.55,.18,.40,.26,.67,trim);
+    k.boxF(f,jamb-.12,3.91,.24,.28,.22,.93,ivory);
+  }
   canopy(k,f,c);
   // Recessed carved stone shoulders spring from either side of the door.
   for(const offset of [-.73,.73]){
@@ -187,9 +196,9 @@ function southEntry(k:Kit){
   openRail(k,[735.76,1102.88],[739.62,1102.84],1.39,1.39);
   for(let i=0;i<stair.count;i++){
     const x=stair.x+i*stair.run,h=stair.base+(i+1)*stair.rise;
-    k.box({cx:x+stair.run/2,cz:(stair.north+stair.south)/2,w:stair.run-.003,d:stair.south-stair.north},.026,h,ash,trim);
+    k.box({cx:x+stair.run/2,cz:(stair.north+stair.south)/2,w:stair.run-.003,d:stair.south-stair.north},.026,h,'paint:#cfbfab','paint:#ded4c4');
   }
-  k.prism(mowatLanding,.031,stair.top,ash,trim);
+  k.prism(mowatLanding,.031,stair.top,'paint:#b4a48e',trim);
   openRail(k,[stair.x+.03,stair.south-.032],[stair.x+stair.run*stair.count-.03,stair.south-.032],.17,stair.top);
   openRail(k,[stair.x+.04,stair.north+.035],[stair.x+stair.run*stair.count-.02,stair.north+.035],.17,stair.top);
   openRail(k,[731.07,1104.59],[734.0,1104.59],stair.top,stair.top);
@@ -243,10 +252,26 @@ function studentServicesSign(k:Kit){
 const model:BuildingModel={
   name:'Macdonald-Mullard House',overlay:true,
   facades:[
-    {label:'St George paired sash and canted bay',a:[724.48,1084.11],b:[723.84,1099.58],photos:4},
-    {label:'Front room and south garden return',a:[724.10,1099.53],b:[728.57,1103.22],photos:3},
-    {label:'Knox-facing stair, vault and oriels',a:[730.65,1099.47],b:[741.00,1101.67],photos:3},
-    {label:'North cornice above the passage',a:[724.48,1084.11],b:[731.56,1084.09],photos:1}
+    {label:"St George paired sash and canted bay",a:[724.48, 1084.11],b:[724.61, 1091.21],photos:1},
+    {label:"St George projecting upper pair",a:[723.69, 1091.23],b:[723.84, 1099.58],photos:1},
+    {label:"West bay north chamfer",a:[723.12, 1092.88],b:[722.16, 1094.04],photos:1},
+    {label:"West bay centre light and apron",a:[722.16, 1094.04],b:[722.2, 1095.96],photos:1},
+    {label:"West bay south chamfer",a:[722.2, 1095.96],b:[723.13, 1097.07],photos:1},
+    {label:"Garden room west sash",a:[724.1, 1099.53],b:[724.16, 1103.29],photos:1},
+    {label:"Garden room south sash and sill",a:[725.68, 1103.27],b:[728.57, 1103.22],photos:1},
+    {label:"Upper south sash west of entrance",a:[727.25, 1099.525],b:[730.65, 1099.47],photos:1},
+    {label:"West oriel outer cheek",a:[729.89, 1100.02],b:[729.9, 1101.0],photos:1},
+    {label:"West oriel southern chamfer",a:[729.9, 1101.0],b:[730.34, 1101.44],photos:1},
+    {label:"South oriel western chamfer",a:[730.9, 1102.1],b:[731.36, 1102.55],photos:1},
+    {label:"South oriel front sash",a:[731.36, 1102.55],b:[732.7, 1102.53],photos:1},
+    {label:"South entrance barrel canopy and door",a:[731.72, 1101.706],b:[733.85, 1101.698],photos:1},
+    {label:"East wing upper sash",a:[734.28, 1101.78],b:[740.25, 1101.68],photos:1},
+    {label:"Lower south bay western chamfer",a:[735.74, 1102.07],b:[736.54, 1102.8],photos:1},
+    {label:"Lower south bay front sash",a:[736.54, 1102.8],b:[738.07, 1102.77],photos:1},
+    {label:"North cornice above the passage",a:[724.48, 1084.11],b:[731.56, 1084.09],photos:1},
+    {label:"St George recessed setback cheek",a:[724.61, 1091.21],b:[723.69, 1091.23],photos:1},
+    {label:"South stair tread run",a:[728.57, 1104.62],b:[731.05, 1104.62],photos:1},
+    {label:"Retained garden face east of landing",a:[735.74, 1102.91],b:[739.65, 1102.87],photos:1}
   ],
   views:[{"cam": [710.6659, 1.7449, 1098.9807], "look": [730.5442, 3.8128, 1099.7399], "fov": 98.5109, "imageSize": [600, 400], "label": "St George west facade, University of Toronto 2015", "ref": "https://www.utoronto.ca/sites/default/files/picpath/2015-12-09-sgs-renovations-exterior.jpg"}, {"cam": [697.4326, 1.6707, 1115.1147], "look": [713.8827, 2.8344, 1103.7992], "fov": 50.3759, "imageSize": [640, 480], "label": "St George winter southwest oblique, Alan L Brown", "ref": "https://torontoplaques.ca/Graphics/Macdonald-Mowat_House.jpg"}, {"cam": [720.1915, 1.6776, 1109.6602], "look": [733.9189, 6.7054, 1096.0117], "fov": 67.0018, "imageSize": [650, 488], "label": "Knox-facing stair and oriels, Andrew Ruppenstein 2010", "ref": "https://www.hmdb.org/Photos1/132/Photo132554.jpg?11252005"}, {"cam": [697.5913, 1.727, 1077.1084], "look": [715.5788, 2.6867, 1085.7991], "fov": 42.7201, "imageSize": [695, 860], "label": "Front and north return, M O Hammond 1926", "ref": "map-pipeline/reference/photos/macdonald-mullard-house/hammond-1926-nw.jpg"}, {"cam": [698.5296, 1.5223, 1110.2748], "look": [716.47, 1.8425, 1101.4407], "fov": 44.9254, "imageSize": [960, 1200], "label": "Front and south projection, M O Hammond 1926", "ref": "map-pipeline/reference/photos/macdonald-mullard-house/hammond-1926-sw.jpg"}],
   build(k){shell(k);street(k);southEntry(k);corners(k);studentServicesSign(k);}

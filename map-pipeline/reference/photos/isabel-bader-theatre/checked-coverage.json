@@ -1,0 +1,46 @@
+{
+  "facades": [
+    {
+      "building": "Isabel Bader Theatre",
+      "label": "Charles entrance and glazed bank",
+      "a": [
+        1248.97,
+        606.5
+      ],
+      "b": [
+        1271.45,
+        604.14
+      ],
+      "view": 0,
+      "note": "Charles glazed bank, piers, canopy and panel screen. Exact sill and stair heights estimated."
+    },
+    {
+      "building": "Isabel Bader Theatre",
+      "label": "West stucco return",
+      "a": [
+        1248.97,
+        606.5
+      ],
+      "b": [
+        1248.98,
+        626.34
+      ],
+      "view": 1,
+      "note": "Blank wall, trim and recess at rear. No vine geometry."
+    },
+    {
+      "building": "Isabel Bader Theatre",
+      "label": "Old Vic glazed lobby",
+      "a": [
+        1250.19,
+        632.17
+      ],
+      "b": [
+        1280.31,
+        632.24
+      ],
+      "view": 4,
+      "note": "Rear glass corner and stone stacks. Threshold, door divisions and far blank reach provisional."
+    }
+  ]
+}

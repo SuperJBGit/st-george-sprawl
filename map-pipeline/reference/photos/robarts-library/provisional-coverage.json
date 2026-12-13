@@ -1,0 +1,130 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, northwest folded glass",
+      "a": [
+        571.05,
+        720.87
+      ],
+      "b": [
+        568.56,
+        728.27
+      ],
+      "view": 14,
+      "note": "Upper west-facing fold, from sill to roof only. Glazing remains continuous around the turn; exact lean and projections are estimates. No north cap or grade claim."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, Huron glazing between the folds",
+      "a": [
+        568.56,
+        728.27
+      ],
+      "b": [
+        568.03,
+        734.66
+      ],
+      "view": 13,
+      "note": "Short upper glass run between two City arrises, four occupied levels. The head of the northern diagonal is estimated from the Huron photo."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts Common, Huron undercroft",
+      "a": [
+        568.03,
+        734.66
+      ],
+      "b": [
+        568.1,
+        771.02
+      ],
+      "view": 13,
+      "note": "Shaded underside and visibly set-back dark base behind the stepped retaining walls. End stations have a 2–3 m tolerance; the rear depth and internal openings need a close public approach."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "St George entrance below northeast cheek",
+      "a": [
+        683.22,
+        753.31
+      ],
+      "b": [
+        677.24,
+        750.28
+      ],
+      "view": 16,
+      "note": "Provisional below the transfer beam. Oblique San Juan around 2008. Check door axis, current sign and depth before acceptance."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Robarts court junction at Bissell crossing",
+      "a": [
+        636.61,
+        724.53
+      ],
+      "b": [
+        644.1,
+        728.63
+      ],
+      "view": 22,
+      "note": "Provisional jambs only, crossing excluded. Check both heights at landing."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord stair west jamb at Fisher bearing",
+      "a": [
+        631.36,
+        785.87
+      ],
+      "b": [
+        632.37,
+        786.41
+      ],
+      "view": 21,
+      "note": "Provisional western jamb only. No adjacent connector coverage."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Sussex stacks · between the two concrete fins",
+      "a": [
+        636.62546,
+        724.51506
+      ],
+      "b": [
+        644.13103,
+        728.58536
+      ],
+      "view": 7,
+      "note": "Lower return below the Sussex stacks only. The upper ribbed bands stay checked. v7 is an elevated locator. See v22 for the current Bissell bearing. Verify the obscured base from the north."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "East stack prow and reading bay, southeast cheek",
+      "a": [
+        682.1508,
+        753.9202
+      ],
+      "b": [
+        679.8342,
+        755.2423
+      ],
+      "view": 8,
+      "note": "Lower southeast slot and concrete cheek only. Winter v8 sets the alignment. Check the lower opening near the St George entrance separately from the checked upper bay."
+    },
+    {
+      "building": "Robarts Library",
+      "label": "Harbord entrance below Fisher link",
+      "a": [
+        632.98682,
+        787.28204
+      ],
+      "b": [
+        640.75083,
+        791.42453
+      ],
+      "view": 11,
+      "note": "Lower junction with Fisher only. January v11 and the low west jamb in v21 leave the contact and soffit depth provisional. The earlier stair selection remains separate."
+    }
+  ]
+}

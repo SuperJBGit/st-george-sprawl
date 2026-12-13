@@ -1,0 +1,88 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Design Haus",
+      "label": "College shops and 231",
+      "a": [
+        551.27,
+        1455.28
+      ],
+      "b": [
+        580.22,
+        1455.28
+      ],
+      "view": 0,
+      "note": "Pahwa four bays and clipped corner, E1 shows the 231 canopy. Verify address and storefront tenant film in a current frontal shot."
+    },
+    {
+      "building": "Design Haus",
+      "label": "Huron and 181",
+      "a": [
+        549.42,
+        1478.1
+      ],
+      "b": [
+        549.42,
+        1457.16
+      ],
+      "view": 5,
+      "note": "W1 canopy and glazed doors, N2 and SU frontage. Measure recess and threshold on site."
+    },
+    {
+      "building": "Design Haus",
+      "label": "South balcony return",
+      "a": [
+        570,
+        1491.08
+      ],
+      "b": [
+        549.86,
+        1491.08
+      ],
+      "view": 2,
+      "note": "S1 balcony slabs and W1 finished drive. Hoist and cars hide rear closure. Need an unobstructed southeast view."
+    },
+    {
+      "building": "Design Haus",
+      "label": "East high shoulder",
+      "a": [
+        570,
+        1458.1
+      ],
+      "b": [
+        570,
+        1478.9
+      ],
+      "view": 4,
+      "note": "E1 shows high return only. ES screened by adjacent canopy. Verify upper grid from southeast. Exclude blind party wall."
+    },
+    {
+      "building": "Design Haus",
+      "label": "Bevel",
+      "a": [
+        549.42,
+        1457.16
+      ],
+      "b": [
+        551.27,
+        1455.28
+      ],
+      "view": 3,
+      "note": "N2 bevel detailing. Check relief profiles and plane registration with survey."
+    },
+    {
+      "building": "Design Haus",
+      "label": "Huron curtain wall",
+      "a": [
+        549.86,
+        1491.08
+      ],
+      "b": [
+        549.86,
+        1478.1
+      ],
+      "view": 5,
+      "note": "W1 meter and balcony transition. Check exact floor edges and setbacks from the opposite curb."
+    }
+  ]
+}

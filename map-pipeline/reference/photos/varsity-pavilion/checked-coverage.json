@@ -1,0 +1,60 @@
+{
+  "facades": [
+    {
+      "building": "Varsity Pavilion",
+      "label": "Track-facing silver box and recessed ground glazing",
+      "a": [
+        891.94,
+        615.04
+      ],
+      "b": [
+        915.42,
+        600.43
+      ],
+      "view": 0,
+      "note": "27.65 m angular metal upper, layered blue strip, real soffit, columns and recessed doors."
+    },
+    {
+      "building": "Varsity Pavilion",
+      "label": "Blue stair and brick arena end",
+      "a": [
+        918.3,
+        605.05
+      ],
+      "b": [
+        924.37,
+        601.16
+      ],
+      "view": 1,
+      "note": "7.21 m glazed stair and short return; divisions and glass relief estimated from CPCI 302. Brick terminal retained."
+    },
+    {
+      "building": "Varsity Pavilion",
+      "label": "Trackside open colonnade",
+      "a": [
+        849.12,
+        616.15
+      ],
+      "b": [
+        890.43,
+        616.13
+      ],
+      "view": 2,
+      "note": "41.31 m core straight run; canopy continues around west bend. Column spacing inferred between visible supports."
+    },
+    {
+      "building": "Varsity Pavilion",
+      "label": "Folded roof and east junction",
+      "a": [
+        915.42,
+        600.43
+      ],
+      "b": [
+        918.3,
+        605.05
+      ],
+      "view": 0,
+      "note": "5.45 m short silver return and adjoining roof at the stair. Fold rises toward glazed end; heights approximate."
+    }
+  ]
+}

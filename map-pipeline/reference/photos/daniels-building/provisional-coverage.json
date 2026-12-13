@@ -1,0 +1,186 @@
+{
+  "uncertainFacades": [
+    {
+      "building": "Daniels Building",
+      "label": "South College frontage, west paired bays",
+      "a": [
+        363.62,
+        1265.495
+      ],
+      "b": [
+        376.63,
+        1265.495
+      ],
+      "view": 0,
+      "note": "West paired lancets and stone belts at three levels. Tree cover and restored masonry obscure plinth details. Check a leaf-off south frontal."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "South College frontage, east paired bays",
+      "a": [
+        392.1,
+        1265.495
+      ],
+      "b": [
+        405.11,
+        1265.495
+      ],
+      "view": 0,
+      "note": "East paired ranks and roof dormers. Verify end bay spacing in a leaf-off perpendicular photograph."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "West residence, doors and gabled dormers",
+      "a": [
+        355.35,
+        1242.06
+      ],
+      "b": [
+        355.35,
+        1267.74
+      ],
+      "view": 2,
+      "note": "Residence sash, projecting door and dormers run between both gables. A current perpendicular photo would settle sash spacing and thresholds."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "West dining gable",
+      "a": [
+        347.75,
+        1233.53
+      ],
+      "b": [
+        347.75,
+        1242.08
+      ],
+      "view": 3,
+      "note": "West end has the tiered lancets and high square vent. Check individual jambs from the west plaza."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East residence and stair tower",
+      "a": [
+        413.35,
+        1267.61
+      ],
+      "b": [
+        413.35,
+        1243.94
+      ],
+      "view": 6,
+      "note": "Stair spire and long east range registered separately from the lecture gable. Check lower openings after restoration from the southeast walk."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East public portal, glass threshold",
+      "a": [
+        413.57,
+        1231.87
+      ],
+      "b": [
+        413.57,
+        1226.35
+      ],
+      "view": 10,
+      "note": "Haydenmlh 2020 and Horner show the old north return leading to a dark east doorway and the hood extending below the modern bays. Door glass is 1.08 m behind the fin datum. Verify cheek depth and north tip from the plaza."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "West public portal, glass threshold",
+      "a": [
+        359.9,
+        1227.82
+      ],
+      "b": [
+        359.9,
+        1232.96
+      ],
+      "view": 3,
+      "note": "Completed west photo v3 shows the solid high-side cheek and dark threshold beneath the descending soffit. Door plane is 1.08 m behind the screen datum. Check recess and cheek thickness from the west path."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East addition, folded precast panels",
+      "a": [
+        414.7,
+        1206.8
+      ],
+      "b": [
+        414.7,
+        1216.8
+      ],
+      "view": 5,
+      "note": "Straight east precast field and slit pattern above plaza. Verify exact rib spacing and exposed grade with a close east elevation."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "West addition, folded precast panels",
+      "a": [
+        358.7,
+        1207.1
+      ],
+      "b": [
+        358.6,
+        1227.8
+      ],
+      "view": 3,
+      "note": "Upper exposed slotted precast over the west approach. Check the ramp grade and panel base from public northwest path. Service threshold excluded."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "North curtain wall and gallery cut",
+      "a": [
+        414.7,
+        1206.8
+      ],
+      "b": [
+        358.7,
+        1207.1
+      ],
+      "view": 7,
+      "note": "The full upper glass elevation dips in the middle. The central gallery is recessed between earth banks. Verify mullion count, recess and berm heights in daylight."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East roof shoulder and clerestory",
+      "a": [
+        414.7,
+        1216.8
+      ],
+      "b": [
+        416.85,
+        1225.45
+      ],
+      "view": 8,
+      "note": "Hadal (May 2023) and Haydenmlh (September 2020) resolve the lifted southeast shoulder, triangular rooflights and inset dark slots. Its south station is fitted to both views. Check the absolute east setback and rooflight peaks against a completed roof section."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "West dining hall, exposed south return",
+      "a": [
+        347.75,
+        1242.08
+      ],
+      "b": [
+        355.35,
+        1242.08
+      ],
+      "view": 1,
+      "note": "MacCallum southwest frame. Two open registers and short roof dormers now continue behind the dining gable. Verify the step at the house junction in a perpendicular daylight view."
+    },
+    {
+      "building": "Daniels Building",
+      "label": "East lecture hall, exposed south return",
+      "a": [
+        413.83,
+        1243.9
+      ],
+      "b": [
+        422.75,
+        1243.9
+      ],
+      "view": 6,
+      "note": "MacCallum southeast frame. The returned wing and slope are visible beside the stair tower. Trees interrupt the lower bays. Keep the return provisional pending a leaf-off close oblique."
+    }
+  ]
+}

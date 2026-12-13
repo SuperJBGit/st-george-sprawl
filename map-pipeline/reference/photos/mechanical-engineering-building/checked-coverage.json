@@ -2,7 +2,7 @@
   "facades": [
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road north ribbon and entrance",
+      "label": "King\u2019s College Road north ribbon and entrance",
       "a": [
         902.1,
         1324.91
@@ -12,11 +12,11 @@
         1357.96
       ],
       "view": 2,
-      "note": "Round 2 views 2 and 0 support the three upper ribbons and the separate punched stack, Y 5.55–14.93 m. View 5 confirms the gap between the long bands and punched windows. Ground floor is credited at the public entrance only."
+      "note": "Round 2 views 2 and 0 support the three upper ribbons and the separate punched stack, Y 5.55\u201314.93 m. View 5 confirms the gap between the long bands and punched windows. Ground floor is credited at the public entrance only."
     },
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road north ribbon and entrance",
+      "label": "King\u2019s College Road north ribbon and entrance",
       "a": [
         902.342,
         1352.63
@@ -30,7 +30,7 @@
     },
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road northwest corner pier",
+      "label": "King\u2019s College Road northwest corner pier",
       "a": [
         902.91,
         1320.85
@@ -44,7 +44,7 @@
     },
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road clock tower",
+      "label": "King\u2019s College Road clock tower",
       "a": [
         900.31,
         1358.09
@@ -86,7 +86,7 @@
     },
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road south ribbon",
+      "label": "King\u2019s College Road south ribbon",
       "a": [
         902.918,
         1377.0
@@ -110,7 +110,7 @@
         1320.7482
       ],
       "view": 2,
-      "note": "Round 2 view 2 supports the west corner and the three long upper strips, Y 5.55–14.93 m. The join between the long and short groups and most of the ground-level wall remain pending."
+      "note": "Round 2 view 2 supports the west corner and the three long upper strips, Y 5.55\u201314.93 m. The join between the long and short groups and most of the ground-level wall remain pending."
     },
     {
       "building": "Mechanical Engineering Building",
@@ -124,7 +124,7 @@
         1320.7189
       ],
       "view": 2,
-      "note": "Round 2 view 2 supports the short upper window group, Y 5.55–14.93 m. The vertical wall step to its west and the ground level remain pending."
+      "note": "Round 2 view 2 supports the short upper window group, Y 5.55\u201314.93 m. The vertical wall step to its west and the ground level remain pending."
     },
     {
       "building": "Mechanical Engineering Building",
@@ -152,7 +152,7 @@
         1316.6
       ],
       "view": 3,
-      "note": "Round 5 clearance-adjusted view 3 shows the historic gable, stone quoins, oculus, stacked central openings and projecting doorway hood compared with Bob Krawczyk’s ACO photograph. The barrier screens the source threshold and the lowest masonry."
+      "note": "Round 5 clearance-adjusted view 3 shows the historic gable, stone quoins, oculus, stacked central openings and projecting doorway hood compared with Bob Krawczyk\u2019s ACO photograph. The barrier screens the source threshold and the lowest masonry."
     },
     {
       "building": "Mechanical Engineering Building",
@@ -198,7 +198,7 @@
     },
     {
       "building": "Mechanical Engineering Building",
-      "label": "King’s College Road north ribbon and entrance",
+      "label": "King\u2019s College Road north ribbon and entrance",
       "a": [
         902.263558,
         1343.55
@@ -208,7 +208,7 @@
         1352.63
       ],
       "view": 7,
-      "note": "Round 6 view 7 and view 5 support the two visible recessed ground-floor bays immediately north of No. 5, their dark lower panels and the closed fascia underside, roughly Y 0.85–3.37 m. Planting masks portions of the base and the next bays north. The entrance itself is covered by the earlier view 5 interval."
+      "note": "Round 6 view 7 and view 5 support the two visible recessed ground-floor bays immediately north of No. 5, their dark lower panels and the closed fascia underside, roughly Y 0.85\u20133.37 m. Planting masks portions of the base and the next bays north. The entrance itself is covered by the earlier view 5 interval."
     },
     {
       "building": "Mechanical Engineering Building",
@@ -251,6 +251,76 @@
       ],
       "view": 4,
       "note": "Round 6 view 4 supports the short continuation of the plain stone wall on the Mechanical Engineering side beyond the second service door, from the curb to about Y 3 m. The deeper alley, connector underside and opposite building remain open."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "King\u2019s College Road north ribbon and entrance",
+      "a": [
+        902.10518,
+        1325.5
+      ],
+      "b": [
+        902.18854,
+        1335.0
+      ],
+      "view": 8,
+      "note": "Y 0.9\u20133.4 m. Three lower sash bays, posts and soffit. Bicycle-screened toe excluded."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics west of portal",
+      "a": [
+        927.5,
+        1319.73235
+      ],
+      "b": [
+        929.0,
+        1319.71029
+      ],
+      "view": 11,
+      "note": "Y 0.9\u20135 m. Low opening, sill and middle sash beside west quoin."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        929.7,
+        1316.7
+      ],
+      "b": [
+        930.4,
+        1316.69186
+      ],
+      "view": 11,
+      "note": "Y 0.2\u20133.6 m. West ashlar foot."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics stone portal",
+      "a": [
+        937.56,
+        1316.6086
+      ],
+      "b": [
+        938.3,
+        1316.6
+      ],
+      "view": 11,
+      "note": "Y 0.2\u20133.6 m. East ashlar foot."
+    },
+    {
+      "building": "Mechanical Engineering Building",
+      "label": "Discovery Lane Thermodynamics arched laboratory",
+      "a": [
+        938.5,
+        1318.3677
+      ],
+      "b": [
+        941.2,
+        1318.34922
+      ],
+      "view": 11,
+      "note": "Y 0.9\u20136 m. Visible lower subdivision of nearest laboratory arch. Rail screens toe."
     }
   ]
 }

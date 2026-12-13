@@ -1,0 +1,46 @@
+{
+  "uncertainFacades": [
+    {
+      "label": "Splayed bay",
+      "a": [
+        405.29,
+        738.84
+      ],
+      "b": [
+        405.31,
+        741.31
+      ],
+      "building": "Fasken Martineau Building",
+      "view": 0,
+      "note": "SimonP 2009. Check splay angles and projection from Glen Morris. First south arched axis only."
+    },
+    {
+      "label": "Glen Morris return",
+      "a": [
+        405.31,
+        741.31
+      ],
+      "b": [
+        411.32,
+        741.18
+      ],
+      "building": "Fasken Martineau Building",
+      "view": 0,
+      "note": "SimonP 2009. Check splay angles and projection from Glen Morris. First south arched axis only."
+    },
+    {
+      "label": "655 arch",
+      "a": [
+        405.18,
+        732.55
+      ],
+      "b": [
+        405.24,
+        735.96
+      ],
+      "building": "Fasken Martineau Building",
+      "view": 2,
+      "note": "Alumni oblique. Verify step count, landing run and arch position with a square-on survey."
+    }
+  ]
+}

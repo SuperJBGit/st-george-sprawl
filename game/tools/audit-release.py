@@ -101,6 +101,7 @@ def audit():
             return
         row = differences.setdefault(rel,dict(kind=category(rel),saved=deployed,origins={}))
         row["origins"][origin] = value
+    archive_wall_digests = {}
     def coverage(rel, data, origin):
         for r in data.get("facades", []):
             if wall_key(r) not in checked:
@@ -138,11 +139,41 @@ def audit():
                     if own or (not (stage/rel).exists() and not (saved/rel).exists() and category(rel) == "runtime"):
                         compare(rel,value,archive.name)
                     if own and "/photos/" in rel and "coverage" in Path(rel).name and rel.endswith(".json") and not (stage/rel).is_file():
-                        coverage(rel,json.loads(z.read(rel)),archive.name)
+                        raw = z.read(rel)
+                        archive_wall_digests[archive.name, rel] = hashlib.sha256(raw).hexdigest()
+                        coverage(rel,json.loads(raw),archive.name)
                     if model and model[1] == slug:
                         manifests[archive.name] = value
         except (ValueError,OSError,zipfile.BadZipFile) as err:
             issues.append(archive.name+": "+str(err))
+    # Hold legacy comparisons apart from open requests. Neither the source packet
+    # nor the live map is edited. Reopen if the geometry, source or marker changes.
+    ledger_file = output / "wall-reconciliations.json"
+    wall_reviews = read_json(ledger_file) if ledger_file.is_file() else {}
+    reviewed_walls, pending_walls = [], []
+    for row in gaps:
+        name, rel = row["building"], row["path"]
+        record = wall_reviews.get(name)
+        if record:
+            origin = row["origin"]
+            if origin == "staging":
+                source = record["sources"].get(rel)
+                actual = hashed(stage/rel) if (stage/rel).is_file() else None
+            else:
+                # A historical packet may carry the same proposal under a different
+                # path. Require a separate decision pinned to that exact member.
+                source = record.get("archives", {}).get(origin, {}).get(rel)
+                actual = archive_wall_digests.get((origin, rel))
+            model = "game/src/fp/buildings/" + building_slug(record["slug"]) + ".model.ts"
+            rows = [[r for r in evidence[k] if r.get("building") == name]
+                    for k in ("facades", "uncertainFacades")]
+            if ((stage/model).is_file() and (saved/model).is_file() and source and source == actual
+                    and record["staging"] == hashed(stage/model) and record["saved"] == hashed(saved/model)
+                    and record["markers"] == hashlib.sha256(json.dumps(rows, sort_keys=True).encode()).hexdigest()):
+                reviewed_walls.append(dict(row, reason=record["note"]))
+                continue
+        pending_walls.append(row)
+    gaps = pending_walls
     models=[]
     slugs={m[1] for f in differences if (m:=model_pattern.fullmatch(f))}
     aliases = {building_slug(b["name"]): key for key, b in claims.items()}
@@ -164,7 +195,7 @@ def audit():
         elif ck and inspections.get(ck,{}).get("finished"):
             reason = "Independent review ready. Integrate exact checkpoint and approved amendments."
         elif ck:
-            reason = "Checkpoint exists. Recover or await independent review."
+            reason = "Checkpoint exists. Integrate from the verified builder gallery, using any assigned review or completed amendment."
         elif review:
             reason = review["stage"]+" — "+review["detail"]
         else:
@@ -172,6 +203,10 @@ def audit():
         models.append(dict(slug=slug,checkpoint=ck,reason=reason,modelFileDiff=rel in differences,
                            deployed=deployed,acceptedCheckpointHash=effective))
     dispositions = {m["slug"]:m for m in models}
+    # Only the exact saved file and the complete set of reviewed inputs qualify.
+    # A changed input or a new checkpoint automatically reopens the comparison.
+    ledger_path = output / "reconciliations.json"
+    reviewed = read_json(ledger_path) if ledger_path.is_file() else {}
     runtime_rows = []
     for path, row in sorted(differences.items()):
         match = model_pattern.fullmatch(path)
@@ -189,13 +224,18 @@ def audit():
             action = "Compare with source packet, stage or release decision. Keep original references and QA frames with the building; link-only research and superseded renders are evidence."
         if not action:
             action = "Compare purpose and version against saved tooling or bake inputs. Install the scoped change only if the released feature consumes it."
+        decision = reviewed.get(path)
+        if (row["kind"] == "runtime" and row["saved"] and decision
+                and (decision["saved"], decision["origins"]) == (row["saved"], row["origins"])):
+            action = "Reconciled · " + decision["note"]
+            row["reconciled"] = True
         row["disposition"] = action
         if row["kind"] == "runtime":
             runtime_rows.append((path, "saved file differs" if row["saved"] else "missing in saved game", action))
     counts=Counter(r["kind"] for r in differences.values())
     stamp=datetime.now(timezone.utc).isoformat(timespec="seconds")
     atomic(output/"inventory.json",json.dumps(dict(asOf=stamp,files=differences,buildings=models,
-           coverageCandidates=gaps,readIssues=issues),indent=2,ensure_ascii=False)+"\n")
+           coverageCandidates=gaps,reconciledCoverage=reviewed_walls,readIssues=issues),indent=2,ensure_ascii=False)+"\n")
     atomic(cache_path,json.dumps(cache))
     lines=["# Campus release audit","",f"Checked {stamp}. {len(differences)} distinct paths have staged or archived bytes absent from the saved copy. Changes in an old checkpoint can be superseded. Each source and destination digest is in [the inventory](inventory.json).","",
            "## Coordinator queue","","| Building | Exact checkpoint or legacy source | Disposition |","|---|---|---|"]
@@ -205,7 +245,7 @@ def audit():
     for path, state, action in runtime_rows:
         lines.append("| "+path+" | "+state+" | "+action.replace("|","/")+" |")
     lines+=["","## Files and coverage",""]+["- "+k+": "+str(v) for k,v in sorted(counts.items())]
-    lines += ["",f"{len(gaps)} source coverage rows need comparison with the checked map. The JSON retains wall endpoints and identifies already provisional rows.",
+    lines += ["",f"{len(gaps)} source coverage rows need comparison with the checked map. {len(reviewed_walls)} previously compared rows are retained separately under reconciledCoverage. A change to the source, model or map reopens them.",
               "", "Reconcile runtime files by owner and parent revision. Inspect imports and bake dependencies in the originating checkpoint. A shared module or public dataset needs a scoped merge and the relevant scene or street checks. Retain published reviewer amendments. Reconcile candidate walls against the physical plane and photo before marking them. Archive reference photos, tools and notes with their release when needed. Generated distributions, dependencies, session internals and handoff copies are outside the staging file comparison. Checkpoints are scanned separately.",
               "", "## Read issues",""]+(issues or ["None."])
     atomic(output/"README.md","\n".join(lines)+"\n")
